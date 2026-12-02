@@ -13,6 +13,12 @@ function initToolsApp() {
   initSubnetCheatSheet();
   initIpAddressChecker();
   initDnsPropagationChecker();
+  initMacVendorLookup();
+  initIpv6SubnetCalculator();
+  initDnsSpeedTest();
+  initCgnatChecker();
+  initWifiChannelPlanner();
+  initMtuCalculator();
 }
 
 if (document.readyState === 'loading') {
@@ -1114,4 +1120,338 @@ function initDnsPropagationChecker() {
     if (qType && typeSelect) typeSelect.value = qType;
     runPropagationCheck();
   }
+}
+
+
+/* ==========================================================================
+   10. MAC Address Vendor & OUI Lookup
+   ========================================================================== */
+function initMacVendorLookup() {
+  const macInput = document.getElementById('mac-input');
+  const macBtn = document.getElementById('mac-lookup-btn');
+  const macOut = document.getElementById('mac-results');
+  const macChips = document.querySelectorAll('.mac-sample-chip');
+  if (!macInput || !macOut) return;
+
+  const OUI_DB = {
+    '00:09:5B': 'NETGEAR', '00:14:6C': 'NETGEAR', '00:1B:2F': 'NETGEAR', '00:24:B2': 'NETGEAR',
+    '28:C6:8E': 'NETGEAR', '38:94:ED': 'NETGEAR', 'A0:04:60': 'NETGEAR', 'C4:04:15': 'NETGEAR',
+    '00:11:22': 'CIMSYS / Test', '00:1A:70': 'Linksys / Cisco', '00:18:F8': 'Linksys / Cisco',
+    '00:25:9C': 'Cisco-Linksys', '20:AA:4B': 'Linksys', '58:EF:68': 'Linksys',
+    '00:0C:6E': 'ASUSTek Computer (ASUS)', '00:1E:8C': 'ASUSTek Computer (ASUS)',
+    '1C:87:2C': 'ASUSTek Computer (ASUS)', '2C:FD:A1': 'ASUSTek Computer (ASUS)',
+    '50:46:5D': 'ASUSTek Computer (ASUS)', 'AC:9E:17': 'ASUSTek Computer (ASUS)',
+    '00:27:19': 'TP-Link Technologies', '14:CC:20': 'TP-Link Technologies',
+    '18:D6:C7': 'TP-Link Technologies', '50:C7:BF': 'TP-Link Technologies',
+    '60:E3:27': 'TP-Link Technologies', '98:DA:C4': 'TP-Link Technologies',
+    'B0:BE:76': 'TP-Link Technologies', 'D8:07:B6': 'TP-Link Technologies',
+    '00:1B:11': 'D-Link Corporation', '00:26:5A': 'D-Link Corporation',
+    '1C:7E:E5': 'D-Link Corporation', 'B8:A3:86': 'D-Link Corporation',
+    '00:15:6D': 'Ubiquiti Inc.', '00:27:22': 'Ubiquiti Inc.', '24:A4:3C': 'Ubiquiti Inc.',
+    '44:D9:E7': 'Ubiquiti Inc.', '68:72:51': 'Ubiquiti Inc.', '74:83:C2': 'Ubiquiti Inc.',
+    '80:2A:A8': 'Ubiquiti Inc.', 'F0:9F:C2': 'Ubiquiti Inc.',
+    '00:0C:42': 'MikroTik (RouterBOARD)', '4C:5E:0C': 'MikroTik (RouterBOARD)',
+    '6C:3B:6B': 'MikroTik (RouterBOARD)', 'B8:69:F4': 'MikroTik (RouterBOARD)',
+    'D4:CA:6D': 'MikroTik (RouterBOARD)', 'E4:8D:8C': 'MikroTik (RouterBOARD)',
+    '00:11:32': 'Synology Inc.', '00:03:93': 'Apple, Inc.', '3C:07:54': 'Apple, Inc.',
+    'F0:18:98': 'Apple, Inc.', 'A4:83:E7': 'Apple, Inc.', 'DC:A6:32': 'Raspberry Pi Foundation',
+    'B8:27:EB': 'Raspberry Pi Foundation', 'E4:5F:01': 'Raspberry Pi Foundation',
+    '00:15:5D': 'Microsoft Hyper-V', '00:50:56': 'VMware, Inc.', '08:00:27': 'Oracle VirtualBox',
+    '00:1E:67': 'Intel Corporate', '3C:97:0E': 'Wistron / Lenovo', '00:E0:4C': 'Realtek Semiconductor',
+    '24:0A:C4': 'Espressif (ESP32 IoT)', '84:F3:EB': 'Espressif (ESP8266 IoT)',
+    '30:AE:A4': 'Espressif (ESP32 IoT)', '70:B3:D5': 'IEEE Registration Authority',
+    'F4:F5:D8': 'Google, Inc.', '54:60:09': 'Google, Inc.', '3C:5A:B4': 'Google, Inc.',
+    '44:65:0D': 'Amazon Technologies (eero/Echo)', '74:C2:46': 'Amazon Technologies'
+  };
+
+  function runLookup() {
+    const raw = macInput.value.trim().toUpperCase().replace(/[^0-9A-F]/g, '');
+    if (raw.length < 6) {
+      macOut.innerHTML = '<div style="color:#ef4444; font-weight:600;">Enter at least the first 6 hex characters (OUI prefix), e.g. <code>28:C6:8E:11:22:33</code>.</div>';
+      return;
+    }
+    const padded = raw.padEnd(12, '0').slice(0, 12);
+    const colon = padded.match(/.{2}/g).join(':');
+    const hyphen = padded.match(/.{2}/g).join('-');
+    const cisco = padded.match(/.{4}/g).join('.');
+    const oui = colon.slice(0, 8);
+    const firstByte = parseInt(padded.slice(0, 2), 16);
+    const isLocal = (firstByte & 2) !== 0;
+    const isMulticast = (firstByte & 1) !== 0;
+    const vendor = OUI_DB[oui] || (isLocal ? 'Locally Administered / Randomized MAC (iOS/Android Privacy)' : 'Generic / Unlisted IEEE OUI Prefix');
+
+    macOut.innerHTML = `
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:0.75rem;">
+        <div style="background:var(--bg-secondary); padding:0.9rem; border-radius:var(--radius-md); border:1px solid var(--border-color);">
+          <div style="font-size:0.78rem; color:var(--text-muted);">Detected Vendor / Manufacturer</div>
+          <div style="font-weight:700; color:var(--text-accent); margin-top:0.2rem;">${vendor}</div>
+        </div>
+        <div style="background:var(--bg-secondary); padding:0.9rem; border-radius:var(--radius-md); border:1px solid var(--border-color);">
+          <div style="font-size:0.78rem; color:var(--text-muted);">OUI Prefix (24-bit)</div>
+          <div style="font-family:var(--font-mono); font-weight:700; margin-top:0.2rem;">${oui}</div>
+        </div>
+        <div style="background:var(--bg-secondary); padding:0.9rem; border-radius:var(--radius-md); border:1px solid var(--border-color);">
+          <div style="font-size:0.78rem; color:var(--text-muted);">Address Type</div>
+          <div style="font-weight:600; margin-top:0.2rem;">${isLocal ? 'Randomized / LAA' : 'Universal (Burned-In)'} &bull; ${isMulticast ? 'Multicast' : 'Unicast'}</div>
+        </div>
+      </div>
+      <div style="margin-top:0.9rem; font-size:0.875rem; color:var(--text-secondary);">
+        <strong>Normalized Formats:</strong>
+        <code class="cell-code">${colon}</code> &nbsp;|&nbsp;
+        <code class="cell-code">${hyphen}</code> &nbsp;|&nbsp;
+        <code class="cell-code">${cisco.toLowerCase()}</code>
+      </div>`;
+  }
+
+  if (macBtn) macBtn.addEventListener('click', runLookup);
+  macInput.addEventListener('input', runLookup);
+  macChips.forEach(c => c.addEventListener('click', () => {
+    macInput.value = c.getAttribute('data-mac');
+    runLookup();
+  }));
+  runLookup();
+}
+
+/* ==========================================================================
+   11. IPv6 Subnet & Prefix Calculator
+   ========================================================================== */
+function initIpv6SubnetCalculator() {
+  const ipIn = document.getElementById('ipv6-input');
+  const pfxIn = document.getElementById('ipv6-prefix');
+  const out = document.getElementById('ipv6-results');
+  if (!ipIn || !pfxIn || !out) return;
+
+  function expandIPv6(addr) {
+    let parts = addr.trim().toLowerCase().split('::');
+    if (parts.length > 2) return null;
+    let left = parts[0] ? parts[0].split(':') : [];
+    let right = parts.length === 2 && parts[1] ? parts[1].split(':') : [];
+    if (parts.length === 1 && left.length !== 8) return null;
+    let missing = 8 - (left.length + right.length);
+    if (missing < 0) return null;
+    let full = [...left, ...Array(missing).fill('0'), ...right];
+    if (full.length !== 8 || full.some(h => !/^[0-9a-f]{1,4}$/.test(h))) return null;
+    return full.map(h => h.padStart(4, '0'));
+  }
+
+  function calc() {
+    const groups = expandIPv6(ipIn.value);
+    const pfx = parseInt(pfxIn.value, 10);
+    if (!groups) {
+      out.innerHTML = '<div style="color:#ef4444; font-weight:600;">Invalid IPv6 address. Example: <code>2001:db8:85a3::8a2e:370:7334</code></div>';
+      return;
+    }
+    const expanded = groups.join(':');
+    let big = BigInt('0x' + groups.join(''));
+    const mask = pfx === 0 ? 0n : ((~0n << BigInt(128 - pfx)) & ((1n << 128n) - 1n));
+    const net = big & mask;
+    const end = net | (~mask & ((1n << 128n) - 1n));
+    const fmt = (n) => n.toString(16).padStart(32, '0').match(/.{4}/g).join(':');
+    const subnets64 = pfx <= 64 ? (1n << BigInt(64 - pfx)).toLocaleString() : 'N/A (< /64)';
+
+    out.innerHTML = `
+      <table class="calc-results-table">
+        <tbody>
+          <tr><td>Expanded IPv6</td><td><code class="cell-code">${expanded}</code></td></tr>
+          <tr><td>Network Prefix (/${pfx})</td><td><code class="cell-code">${fmt(net)}</code></td></tr>
+          <tr><td>Last Address in Range</td><td><code class="cell-code">${fmt(end)}</code></td></tr>
+          <tr><td>Available /64 LAN Subnets</td><td><strong>${subnets64}</strong></td></tr>
+          <tr><td>Prefix Classification</td><td><span>${expanded.startsWith('fe80') ? 'Link-Local (RFC 4291)' : expanded.startsWith('fc') || expanded.startsWith('fd') ? 'Unique Local ULA (RFC 4193)' : expanded.startsWith('2001:0db8') ? 'Documentation Block (RFC 3849)' : 'Global Unicast IPv6'}</span></td></tr>
+        </tbody>
+      </table>`;
+  }
+
+  ipIn.addEventListener('input', calc);
+  pfxIn.addEventListener('change', calc);
+  calc();
+}
+
+/* ==========================================================================
+   12. Public DNS Latency & Speed Benchmark
+   ========================================================================== */
+function initDnsSpeedTest() {
+  const btn = document.getElementById('dns-bench-btn');
+  const tbody = document.getElementById('dns-bench-body');
+  const summary = document.getElementById('dns-bench-summary');
+  if (!btn || !tbody) return;
+
+  const SERVERS = [
+    { name: 'Cloudflare DNS', ip: '1.1.1.1 / 1.0.0.1', url: 'https://cloudflare-dns.com/dns-query?name=routeriphub.com&type=A' },
+    { name: 'Google Public DNS', ip: '8.8.8.8 / 8.8.4.4', url: 'https://dns.google/resolve?name=routeriphub.com&type=A' },
+    { name: 'Quad9 Security DNS', ip: '9.9.9.9 / 149.112.112.112', url: 'https://dns.quad9.net:5053/dns-query?name=routeriphub.com&type=A' },
+    { name: 'AdGuard DNS (Ad-Block)', ip: '94.140.14.14 / 94.140.15.15', url: 'https://dns.adguard-dns.com/resolve?name=routeriphub.com&type=A' }
+  ];
+
+  async function runBench() {
+    btn.disabled = true;
+    btn.textContent = 'Benchmarking...';
+    tbody.innerHTML = '<tr><td colspan="4" style="text-align:center; padding:1.5rem;">Running live DNS-over-HTTPS latency probes...</td></tr>';
+    const results = [];
+    for (const s of SERVERS) {
+      const times = [];
+      let status = 'OK';
+      for (let i = 0; i < 2; i++) {
+        const t0 = performance.now();
+        try {
+          const r = await fetch(s.url + '&_=' + Date.now() + i, { headers: { 'Accept': 'application/dns-json' } });
+          if (!r.ok) status = 'HTTP ' + r.status;
+          await r.json();
+          times.push(Math.round(performance.now() - t0));
+        } catch (e) {
+          status = 'Blocked/Timeout';
+        }
+      }
+      const avg = times.length ? Math.round(times.reduce((a, b) => a + b, 0) / times.length) : 9999;
+      results.push({ ...s, avg, status });
+    }
+    results.sort((a, b) => a.avg - b.avg);
+    tbody.innerHTML = results.map((r, idx) => `
+      <tr>
+        <td><strong>${r.name}</strong> ${idx === 0 && r.avg < 9999 ? '<span class="badge" style="background:rgba(34,197,94,0.15);color:#16a34a;">Fastest</span>' : ''}</td>
+        <td><code class="cell-code">${r.ip}</code></td>
+        <td><strong>${r.avg < 9999 ? r.avg + ' ms' : 'N/A'}</strong></td>
+        <td>${r.status}</td>
+      </tr>`).join('');
+    if (summary && results[0].avg < 9999) {
+      summary.style.display = 'block';
+      summary.innerHTML = `Recommended Router DNS: <strong>${results[0].name}</strong> (<code>${results[0].ip}</code>) &mdash; averaged <strong>${results[0].avg} ms</strong> from your location.`;
+    }
+    btn.disabled = false;
+    btn.textContent = 'Run DNS Speed Benchmark';
+  }
+
+  btn.addEventListener('click', runBench);
+}
+
+/* ==========================================================================
+   13. CGNAT & Double NAT Detector
+   ========================================================================== */
+function initCgnatChecker() {
+  const wanIn = document.getElementById('cgnat-wan-ip');
+  const pubIn = document.getElementById('cgnat-pub-ip');
+  const btn = document.getElementById('cgnat-check-btn');
+  const out = document.getElementById('cgnat-results');
+  if (!wanIn || !out) return;
+
+  fetch('https://api.ipify.org?format=json').then(r => r.json()).then(d => {
+    if (d && d.ip && pubIn && !pubIn.value) pubIn.value = d.ip;
+  }).catch(() => {});
+
+  function ipToInt(ip) {
+    const p = ip.trim().split('.').map(Number);
+    if (p.length !== 4 || p.some(n => isNaN(n) || n < 0 || n > 255)) return null;
+    return ((p[0] << 24) >>> 0) + (p[1] << 16) + (p[2] << 8) + p[3];
+  }
+
+  function analyze() {
+    const wan = wanIn.value.trim();
+    const pub = pubIn ? pubIn.value.trim() : '';
+    const wInt = ipToInt(wan);
+    if (wInt === null) {
+      out.innerHTML = '<div style="color:#ef4444; font-weight:600;">Enter a valid IPv4 WAN IP from your router status page (e.g. <code>100.64.12.5</code> or <code>192.168.1.45</code>).</div>';
+      return;
+    }
+    const o = wan.split('.').map(Number);
+    const isCgnat = o[0] === 100 && o[1] >= 64 && o[1] <= 127;
+    const isRfc1918 = o[0] === 10 || (o[0] === 172 && o[1] >= 16 && o[1] <= 31) || (o[0] === 192 && o[1] === 168);
+    let badge, title, advice;
+    if (isCgnat) {
+      badge = 'background:rgba(239,68,68,0.15);color:#ef4444;';
+      title = 'Carrier-Grade NAT (CGNAT) Detected (RFC 6598)';
+      advice = 'Your ISP shares this IPv4 address across multiple subscribers. Standard port forwarding will NOT work. Request a static/public IPv4 from your ISP or use Tailscale / Cloudflare Tunnel.';
+    } else if (isRfc1918) {
+      badge = 'background:rgba(234,88,12,0.15);color:#ea580c;';
+      title = 'Double NAT Detected (Private RFC 1918 WAN IP)';
+      advice = 'Your router sits behind an upstream ISP modem/gateway. Enable Bridge Mode or IP Passthrough on the ISP modem to eliminate Double NAT for gaming and port forwarding.';
+    } else if (pub && wan !== pub) {
+      badge = 'background:rgba(234,88,12,0.15);color:#ea580c;';
+      title = 'WAN IP & Public IP Mismatch (Upstream NAT / VPN)';
+      advice = 'Your router WAN IP differs from your detected public IP. Check for an active VPN or upstream ISP NAT.';
+    } else {
+      badge = 'background:rgba(34,197,94,0.15);color:#16a34a;';
+      title = 'Direct Public IPv4 (Port Forwarding Ready)';
+      advice = 'Your router has a true routable public IPv4 address. Standard port forwarding and Open NAT will work cleanly.';
+    }
+    out.innerHTML = `<div style="padding:1rem; border-radius:var(--radius-md); border:1px solid var(--border-color); background:var(--bg-secondary);">
+      <span class="badge" style="${badge} margin-bottom:0.5rem; display:inline-block;">${title}</span>
+      <p style="margin:0.4rem 0 0; color:var(--text-secondary); font-size:0.95rem;">${advice}</p>
+    </div>`;
+  }
+
+  if (btn) btn.addEventListener('click', analyze);
+  wanIn.addEventListener('input', analyze);
+  analyze();
+}
+
+/* ==========================================================================
+   14. Wi-Fi Channel & Bandwidth Planner
+   ========================================================================== */
+function initWifiChannelPlanner() {
+  const bandSel = document.getElementById('wifi-band-sel');
+  const widthSel = document.getElementById('wifi-width-sel');
+  const out = document.getElementById('wifi-channel-out');
+  if (!bandSel || !widthSel || !out) return;
+
+  function update() {
+    const band = bandSel.value;
+    const width = widthSel.value;
+    if (band === '2.4') {
+      out.innerHTML = `
+        <div style="padding:1rem; background:var(--bg-secondary); border-radius:var(--radius-md); border:1px solid var(--border-color);">
+          <strong>Recommended 2.4 GHz Channels:</strong> <code class="cell-code">1</code>, <code class="cell-code">6</code>, or <code class="cell-code">11</code> (at <strong>20 MHz</strong> width).<br>
+          <span style="font-size:0.9rem; color:var(--text-secondary);">Avoid 40 MHz on 2.4 GHz in apartments—it overlaps adjacent networks and cuts real throughput.</span>
+        </div>`;
+    } else if (band === '5') {
+      const rec = width === '160'
+        ? 'Channels <code>36–64</code> (uses DFS) or <code>100–128</code> (DFS). Ensure radar detection is stable.'
+        : 'Non-DFS Channels: <code class="cell-code">36</code> (UNII-1) or <code class="cell-code">149</code> (UNII-3) for maximum stability without radar drops.';
+      out.innerHTML = `
+        <div style="padding:1rem; background:var(--bg-secondary); border-radius:var(--radius-md); border:1px solid var(--border-color);">
+          <strong>Recommended 5 GHz (${width} MHz):</strong> ${rec}<br>
+          <span style="font-size:0.9rem; color:var(--text-secondary);">80 MHz is the sweet spot for Wi-Fi 6/6E speed without excessive interference.</span>
+        </div>`;
+    } else {
+      out.innerHTML = `
+        <div style="padding:1rem; background:var(--bg-secondary); border-radius:var(--radius-md); border:1px solid var(--border-color);">
+          <strong>Recommended 6 GHz PSC Channels:</strong> <code class="cell-code">5</code>, <code class="cell-code">21</code>, <code class="cell-code">37</code>, <code class="cell-code">53</code>, <code class="cell-code">69</code>, <code class="cell-code">85</code>.<br>
+          <span style="font-size:0.9rem; color:var(--text-secondary);">Preferred Scanning Channels (PSC) allow Wi-Fi 6E &amp; Wi-Fi 7 clients to discover 160 MHz / 320 MHz channels faster.</span>
+        </div>`;
+    }
+  }
+  bandSel.addEventListener('change', update);
+  widthSel.addEventListener('change', update);
+  update();
+}
+
+/* ==========================================================================
+   15. MTU & TCP MSS Packet Size Calculator
+   ========================================================================== */
+function initMtuCalculator() {
+  const linkSel = document.getElementById('mtu-link-type');
+  const out = document.getElementById('mtu-results');
+  if (!linkSel || !out) return;
+
+  const PRESETS = {
+    ethernet: { mtu: 1500, mss4: 1460, mss6: 1440, ping: 1472, note: 'Standard Fiber / Cable DOCSIS Ethernet frame.' },
+    pppoe: { mtu: 1492, mss4: 1452, mss6: 1432, ping: 1464, note: 'PPPoE adds an 8-byte header (common on DSL & some FTTH ISPs).' },
+    wireguard: { mtu: 1420, mss4: 1380, mss6: 1360, ping: 1392, note: 'WireGuard IPv4 UDP encapsulation overhead (80 bytes reserved).' },
+    openvpn: { mtu: 1400, mss4: 1360, mss6: 1340, ping: 1372, note: 'Safe baseline for OpenVPN UDP tunnels to prevent fragmentation.' },
+    ipsec: { mtu: 1380, mss4: 1340, mss6: 1320, ping: 1352, note: 'IPsec ESP + NAT-T overhead safe margin.' }
+  };
+
+  function calc() {
+    const p = PRESETS[linkSel.value] || PRESETS.ethernet;
+    out.innerHTML = `
+      <table class="calc-results-table">
+        <tbody>
+          <tr><td>Optimal Interface MTU</td><td><strong style="color:var(--text-accent);">${p.mtu} bytes</strong></td></tr>
+          <tr><td>TCP MSS Clamping (IPv4)</td><td><code class="cell-code">${p.mss4} bytes</code></td></tr>
+          <tr><td>TCP MSS Clamping (IPv6)</td><td><code class="cell-code">${p.mss6} bytes</code></td></tr>
+          <tr><td>Max Ping Payload (<code>ping -f -l</code>)</td><td><code class="cell-code">${p.ping} bytes</code></td></tr>
+          <tr><td>Engineering Note</td><td><span>${p.note}</span></td></tr>
+        </tbody>
+      </table>`;
+  }
+  linkSel.addEventListener('change', calc);
+  calc();
 }

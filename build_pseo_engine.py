@@ -14321,7 +14321,7 @@ def generate_custom_192_168_1_250_page():
 def generate_custom_192_168_1_1_page():
     canonical = "https://routeriphub.com/ip/192-168-1-1/"
     title = "192.168.1.1 — Router Admin Login, Default Credentials & Setup Guide"
-    desc = "192.168.1.1 is the default gateway for TP-Link, Netgear, Linksys, ASUS, and D-Link routers. Step-by-step login instructions, default passwords, Wi-Fi setup, and troubleshooting."
+    desc = "Log in to 192.168.1.1 for TP-Link, Netgear, Linksys, ASUS, and D-Link routers. Get default passwords, Wi-Fi setup steps, and connection fixes."
     
     breadcrumbs = [
         ("Home", "/"),
@@ -16939,8 +16939,8 @@ def generate_custom_192_168_1_2_page():
 
 def generate_custom_192_168_100_1_page():
     canonical = "https://routeriphub.com/ip/192-168-100-1/"
-    title = "192.168.100.1 – Router Admin Login Page & Default Passwords | RouterIPHub"
-    desc = "Open 192.168.100.1 to reach your cable modem status page or gateway login. Get default passwords for 192.168.100.1, PC, Mac, Android and iPhone steps, and fixes when 192.168.100.1 won't load."
+    title = "192.168.100.1 – Cable Modem & Router Login | RouterIPHub"
+    desc = "Open 192.168.100.1 to view your cable modem status page or gateway login. Includes default passwords, device steps, and fixes when it won't load."
 
     breadcrumbs = [
         ("Home", "/"),
@@ -25780,6 +25780,122 @@ def generate_tool_pages():
         </div>
       </div>
             """
+        elif slug == "mac-vendor-lookup":
+            tool_ui = """
+      <div class="tool-card">
+        <div class="form-group">
+          <label for="mac-input">MAC Address or OUI Prefix</label>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+            <input type="text" id="mac-input" class="form-control" style="flex: 1; min-width: 240px; font-family: var(--font-mono);" value="28:C6:8E:1A:2B:3C" placeholder="e.g. 28:C6:8E:1A:2B:3C or 28C68E">
+            <button id="mac-lookup-btn" class="btn-primary">Lookup Vendor</button>
+          </div>
+        </div>
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.25rem; font-size: 0.825rem; color: var(--text-muted); align-items: center;">
+          <span>Samples:</span>
+          <button class="btn btn-secondary mac-sample-chip" data-mac="28:C6:8E:11:22:33" style="font-size:0.78rem; padding:0.2rem 0.55rem;">NETGEAR</button>
+          <button class="btn btn-secondary mac-sample-chip" data-mac="AC:9E:17:44:55:66" style="font-size:0.78rem; padding:0.2rem 0.55rem;">ASUS</button>
+          <button class="btn btn-secondary mac-sample-chip" data-mac="50:C7:BF:77:88:99" style="font-size:0.78rem; padding:0.2rem 0.55rem;">TP-Link</button>
+          <button class="btn btn-secondary mac-sample-chip" data-mac="74:83:C2:AA:BB:CC" style="font-size:0.78rem; padding:0.2rem 0.55rem;">Ubiquiti</button>
+        </div>
+        <div id="mac-results"></div>
+      </div>
+            """
+        elif slug == "ipv6-subnet-calculator":
+            tool_ui = """
+      <div class="tool-card">
+        <div class="tool-grid-2">
+          <div class="form-group">
+            <label for="ipv6-input">IPv6 Address</label>
+            <input type="text" id="ipv6-input" class="form-control" style="font-family: var(--font-mono);" value="2001:db8:85a3::8a2e:370:7334" placeholder="e.g. 2001:db8::1">
+          </div>
+          <div class="form-group">
+            <label for="ipv6-prefix">Prefix Length</label>
+            <select id="ipv6-prefix" class="form-control">
+              <option value="32">/32 (ISP RIR Allocation)</option>
+              <option value="48">/48 (Enterprise / Site Allocation)</option>
+              <option value="56" selected>/56 (Standard Residential Fiber Delegation)</option>
+              <option value="64">/64 (Single LAN / SLAAC Subnet)</option>
+              <option value="128">/128 (Single Host)</option>
+            </select>
+          </div>
+        </div>
+        <div id="ipv6-results" style="margin-top: 1rem;"></div>
+      </div>
+            """
+        elif slug == "dns-speed-test":
+            tool_ui = """
+      <div class="tool-card">
+        <p style="color: var(--text-secondary); margin-bottom: 1rem;">Measure real-time DNS-over-HTTPS query latency from your current connection to pick the fastest DNS for your router.</p>
+        <button id="dns-bench-btn" class="btn-primary" style="margin-bottom: 1.25rem;">Run DNS Speed Benchmark</button>
+        <div id="dns-bench-summary" style="display: none; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 0.9rem 1.1rem; margin-bottom: 1rem;"></div>
+        <div style="overflow-x: auto;">
+          <table class="table">
+            <thead><tr><th>Provider</th><th>IPv4 Resolvers</th><th>Avg Latency</th><th>Status</th></tr></thead>
+            <tbody id="dns-bench-body">
+              <tr><td colspan="4" style="text-align: center; padding: 1.5rem; color: var(--text-muted);">Click <strong>Run DNS Speed Benchmark</strong> to test Cloudflare, Google, Quad9, and AdGuard DNS.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+            """
+        elif slug == "cgnat-double-nat-checker":
+            tool_ui = """
+      <div class="tool-card">
+        <div class="tool-grid-2">
+          <div class="form-group">
+            <label for="cgnat-wan-ip">Router WAN / Internet IP (from Router Status Page)</label>
+            <input type="text" id="cgnat-wan-ip" class="form-control" style="font-family: var(--font-mono);" value="100.64.12.5" placeholder="e.g. 100.64.12.5 or 192.168.1.45">
+          </div>
+          <div class="form-group">
+            <label for="cgnat-pub-ip">Detected Public IPv4</label>
+            <input type="text" id="cgnat-pub-ip" class="form-control" style="font-family: var(--font-mono);" placeholder="Auto-detecting...">
+          </div>
+        </div>
+        <button id="cgnat-check-btn" class="btn-primary" style="margin-bottom: 1rem;">Analyze NAT Topology</button>
+        <div id="cgnat-results"></div>
+      </div>
+            """
+        elif slug == "wifi-channel-planner":
+            tool_ui = """
+      <div class="tool-card">
+        <div class="tool-grid-2">
+          <div class="form-group">
+            <label for="wifi-band-sel">Wi-Fi Frequency Band</label>
+            <select id="wifi-band-sel" class="form-control">
+              <option value="2.4">2.4 GHz (Long Range / IoT)</option>
+              <option value="5" selected>5 GHz (High Speed / Gaming)</option>
+              <option value="6">6 GHz (Wi-Fi 6E / Wi-Fi 7)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="wifi-width-sel">Channel Width</label>
+            <select id="wifi-width-sel" class="form-control">
+              <option value="20">20 MHz (Best Stability)</option>
+              <option value="40">40 MHz</option>
+              <option value="80" selected>80 MHz (Recommended for 5 GHz)</option>
+              <option value="160">160 MHz (Max Throughput / DFS)</option>
+            </select>
+          </div>
+        </div>
+        <div id="wifi-channel-out" style="margin-top: 1rem;"></div>
+      </div>
+            """
+        elif slug == "mtu-mss-calculator":
+            tool_ui = """
+      <div class="tool-card">
+        <div class="form-group">
+          <label for="mtu-link-type">ISP Connection / VPN Tunnel Type</label>
+          <select id="mtu-link-type" class="form-control">
+            <option value="ethernet" selected>Standard Fiber / Cable DOCSIS Ethernet (1500)</option>
+            <option value="pppoe">PPPoE DSL / Fiber (1492)</option>
+            <option value="wireguard">WireGuard VPN Tunnel (1420)</option>
+            <option value="openvpn">OpenVPN UDP Tunnel (1400)</option>
+            <option value="ipsec">IPsec / L2TP VPN (1380)</option>
+          </select>
+        </div>
+        <div id="mtu-results" style="margin-top: 1rem;"></div>
+      </div>
+            """
 
         # Rich SEO & Educational Content with <h2> headings
         tool_editorial = ""
@@ -26210,6 +26326,64 @@ def generate_tool_pages():
         </div>
         <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
           For a <code>/24</code> prefix: 2<sup>(32 &minus; 24)</sup> &minus; 2 = 2<sup>8</sup> &minus; 2 = 256 &minus; 2 = <strong>254 usable hosts</strong>.
+        </p>
+      </section>
+"""
+        elif slug == "mac-vendor-lookup":
+            tool_editorial = """
+      <section style="margin-top: 3.5rem;">
+        <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">What Is an IEEE OUI Prefix in a MAC Address?</h2>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
+          Every Wi-Fi router, Ethernet adapter, and smart-home device carries a 48-bit Media Access Control (MAC) address. The first 24 bits (the first 6 hexadecimal characters) form the <strong>Organizationally Unique Identifier (OUI)</strong> assigned by the IEEE to the hardware manufacturer. Looking up the OUI inside your router's DHCP client list helps you immediately identify unknown devices on your LAN.
+        </p>
+        <h2 style="font-size: 1.6rem; font-weight: 700; margin-top: 2rem; margin-bottom: 1rem; color: var(--text-primary);">Understanding Randomized (Private) MAC Addresses</h2>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
+          Modern iOS, Android, and Windows 11 devices enable <strong>Private Wi-Fi Address</strong> randomization by default. If the second hex character of a MAC address is <code>2</code>, <code>6</code>, <code>A</code>, or <code>E</code>, it is a Locally Administered Address (LAA) generated by software rather than a burned-in manufacturer OUI.
+        </p>
+      </section>
+"""
+        elif slug == "ipv6-subnet-calculator":
+            tool_editorial = """
+      <section style="margin-top: 3.5rem;">
+        <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">Understanding IPv6 Prefix Delegation (/48, /56, /64)</h2>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
+          Unlike IPv4, residential and enterprise IPv6 networks do not use Network Address Translation (NAT). Instead, ISPs delegate a prefix block (typically <code>/56</code> or <code>/60</code> for homes, and <code>/48</code> for businesses) to your router via DHCPv6-PD. Your router then assigns a dedicated <code>/64</code> prefix to each local VLAN or Wi-Fi SSID, supporting SLAAC (Stateless Address Autoconfiguration).
+        </p>
+      </section>
+"""
+        elif slug == "dns-speed-test":
+            tool_editorial = """
+      <section style="margin-top: 3.5rem;">
+        <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">Why Custom Router DNS Improves Browsing Speed</h2>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
+          Every website lookup starts with a DNS query. Default ISP resolvers are often overloaded or physically distant, adding 40&ndash;120 ms before a page even begins loading. Switching your router's WAN DNS to the lowest-latency Anycast resolver—such as <strong>Cloudflare (1.1.1.1)</strong>, <strong>Google (8.8.8.8)</strong>, or <strong>Quad9 (9.9.9.9)</strong>—speeds up every device on your Wi-Fi without installing client software.
+        </p>
+      </section>
+"""
+        elif slug == "cgnat-double-nat-checker":
+            tool_editorial = """
+      <section style="margin-top: 3.5rem;">
+        <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">CGNAT (100.64.0.0/10) vs. Double NAT Explained</h2>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
+          If your port forwarding rules fail even when configured correctly, your router likely lacks a direct public IPv4 address. If your router's WAN IP falls inside <code>100.64.0.0 &ndash; 100.127.255.255</code>, your ISP uses <strong>Carrier-Grade NAT (RFC 6598)</strong>—common on Starlink, T-Mobile 5G, and regional fiber ISPs. If your WAN IP starts with <code>192.168.</code>, <code>10.</code>, or <code>172.16&ndash;31.</code>, you have local <strong>Double NAT</strong> caused by an upstream ISP gateway that needs Bridge Mode or IP Passthrough enabled.
+        </p>
+      </section>
+"""
+        elif slug == "wifi-channel-planner":
+            tool_editorial = """
+      <section style="margin-top: 3.5rem;">
+        <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">Choosing Non-Overlapping Wi-Fi Channels</h2>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
+          On the congested <strong>2.4 GHz band</strong>, only channels <strong>1, 6, and 11</strong> do not overlap at 20 MHz width. Using channels like 3 or 8 causes adjacent-channel interference that degrades throughput for both you and your neighbors. On <strong>5 GHz</strong>, non-DFS channels <strong>36</strong> and <strong>149</strong> avoid radar-induced channel hops while delivering full 80 MHz Wi-Fi 6 speeds.
+        </p>
+      </section>
+"""
+        elif slug == "mtu-mss-calculator":
+            tool_editorial = """
+      <section style="margin-top: 3.5rem;">
+        <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">Fixing Fragmentation with Correct MTU &amp; TCP MSS</h2>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
+          Standard Ethernet supports a 1500-byte Maximum Transmission Unit (MTU). However, PPPoE fiber/DSL connections consume 8 bytes for encapsulation (reducing optimal MTU to <strong>1492</strong>), and VPN tunnels like WireGuard or OpenVPN consume 80&ndash;100 bytes. Setting your router's WAN MTU and TCP MSS clamping accurately prevents stalled HTTPS handshakes and slow downloads.
         </p>
       </section>
 """

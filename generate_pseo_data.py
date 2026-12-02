@@ -872,5 +872,47 @@ TOOL_PAGES = [
         "short_title": "DNS Propagation",
         "desc": "Check real-time DNS record propagation (A, AAAA, CNAME, MX, TXT, NS, SOA) across multiple worldwide recursive DNS servers via DNS-over-HTTPS.",
         "icon": "satellite"
+    },
+    {
+        "slug": "mac-vendor-lookup",
+        "title": "MAC Address Vendor & OUI Lookup",
+        "short_title": "MAC Vendor Lookup",
+        "desc": "Identify hardware manufacturers (Netgear, ASUS, TP-Link, Apple, Ubiquiti, Intel) from any MAC address OUI prefix and normalize formats.",
+        "icon": "cpu"
+    },
+    {
+        "slug": "ipv6-subnet-calculator",
+        "title": "IPv6 Subnet & Prefix Calculator",
+        "short_title": "IPv6 Calculator",
+        "desc": "Expand compressed IPv6 addresses, compute network prefixes (/48, /56, /64), and calculate total /64 LAN allocations instantaneously.",
+        "icon": "layers"
+    },
+    {
+        "slug": "dns-speed-test",
+        "title": "Public DNS Latency & Speed Benchmark",
+        "short_title": "DNS Speed Test",
+        "desc": "Benchmark real-time response latency of Cloudflare (1.1.1.1), Google (8.8.8.8), Quad9 (9.9.9.9), and AdGuard DNS directly from your browser.",
+        "icon": "zap"
+    },
+    {
+        "slug": "cgnat-double-nat-checker",
+        "title": "CGNAT & Double NAT Port Forwarding Checker",
+        "short_title": "CGNAT / Double NAT",
+        "desc": "Compare your router WAN IP against your public IPv4 to detect Carrier-Grade NAT (100.64.0.0/10) or Double NAT blocking port forwarding.",
+        "icon": "shield"
+    },
+    {
+        "slug": "wifi-channel-planner",
+        "title": "Wi-Fi Channel & Bandwidth Planner",
+        "short_title": "Wi-Fi Channel Planner",
+        "desc": "Find non-overlapping 2.4 GHz (1, 6, 11), 5 GHz (UNII-1/DFS/UNII-3), and 6 GHz Wi-Fi channels to eliminate neighbor interference.",
+        "icon": "wifi"
+    },
+    {
+        "slug": "mtu-mss-calculator",
+        "title": "MTU & TCP MSS Packet Size Calculator",
+        "short_title": "MTU / MSS Calculator",
+        "desc": "Calculate optimal MTU and TCP MSS values for Fiber Ethernet, PPPoE DSL, WireGuard, OpenVPN, and IPsec tunnels to prevent fragmentation.",
+        "icon": "sliders"
     }
 ]

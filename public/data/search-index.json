@@ -2552,6 +2552,54 @@
     "keywords": "dns propagation dns-propagation tool utility networking"
   },
   {
+    "title": "MAC Address Vendor & OUI Lookup",
+    "category": "Interactive Tool",
+    "badge": "Tool",
+    "url": "/tools/mac-vendor-lookup/",
+    "snippet": "Identify hardware manufacturers (Netgear, ASUS, TP-Link, Apple, Ubiquiti, Intel) from any MAC address OUI prefix and normalize formats.",
+    "keywords": "mac vendor lookup mac-vendor-lookup tool utility networking"
+  },
+  {
+    "title": "IPv6 Subnet & Prefix Calculator",
+    "category": "Interactive Tool",
+    "badge": "Tool",
+    "url": "/tools/ipv6-subnet-calculator/",
+    "snippet": "Expand compressed IPv6 addresses, compute network prefixes (/48, /56, /64), and calculate total /64 LAN allocations instantaneously.",
+    "keywords": "ipv6 calculator ipv6-subnet-calculator tool utility networking"
+  },
+  {
+    "title": "Public DNS Latency & Speed Benchmark",
+    "category": "Interactive Tool",
+    "badge": "Tool",
+    "url": "/tools/dns-speed-test/",
+    "snippet": "Benchmark real-time response latency of Cloudflare (1.1.1.1), Google (8.8.8.8), Quad9 (9.9.9.9), and AdGuard DNS directly from your browser.",
+    "keywords": "dns speed test dns-speed-test tool utility networking"
+  },
+  {
+    "title": "CGNAT & Double NAT Port Forwarding Checker",
+    "category": "Interactive Tool",
+    "badge": "Tool",
+    "url": "/tools/cgnat-double-nat-checker/",
+    "snippet": "Compare your router WAN IP against your public IPv4 to detect Carrier-Grade NAT (100.64.0.0/10) or Double NAT blocking port forwarding.",
+    "keywords": "cgnat / double nat cgnat-double-nat-checker tool utility networking"
+  },
+  {
+    "title": "Wi-Fi Channel & Bandwidth Planner",
+    "category": "Interactive Tool",
+    "badge": "Tool",
+    "url": "/tools/wifi-channel-planner/",
+    "snippet": "Find non-overlapping 2.4 GHz (1, 6, 11), 5 GHz (UNII-1/DFS/UNII-3), and 6 GHz Wi-Fi channels to eliminate neighbor interference.",
+    "keywords": "wi-fi channel planner wifi-channel-planner tool utility networking"
+  },
+  {
+    "title": "MTU & TCP MSS Packet Size Calculator",
+    "category": "Interactive Tool",
+    "badge": "Tool",
+    "url": "/tools/mtu-mss-calculator/",
+    "snippet": "Calculate optimal MTU and TCP MSS values for Fiber Ethernet, PPPoE DSL, WireGuard, OpenVPN, and IPsec tunnels to prevent fragmentation.",
+    "keywords": "mtu / mss calculator mtu-mss-calculator tool utility networking"
+  },
+  {
     "title": "How Do I Access My Router Settings Page? \u2014 Login & Fixes",
     "category": "Setup Guide",
     "badge": "Featured Guide",

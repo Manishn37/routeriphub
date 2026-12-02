@@ -1,7 +1,7 @@
 # RouterIPHub - Complete Programmatic Technical Knowledgebase
 > Uncompressed technical dataset of router default gateways, hardware models, factory credentials, and network configuration profiles.
 
-Date: 2026-11-27
+Date: 2026-12-02
 Website: https://routeriphub.com
 
 ## 1. Gateway IP Directory
@@ -339,3 +339,9 @@ Website: https://routeriphub.com
 - [CIDR Subnet Cheat-Sheet & CSV Exporter](https://routeriphub.com/tools/cidr-cheat-sheet/): Complete reference table for IPv4 prefix lengths (/0 to /32) with total IPs, usable hosts, and wildcard masks with CSV download.
 - [Public IP Address & Geolocation Lookup](https://routeriphub.com/tools/ip-address-checker/): Inspect your public IPv4 and IPv6 address, ISP provider, Autonomous System Number (ASN), reverse DNS, and geolocation details.
 - [Global DNS Propagation Checker](https://routeriphub.com/tools/dns-propagation/): Check real-time DNS record propagation (A, AAAA, CNAME, MX, TXT, NS, SOA) across multiple worldwide recursive DNS servers via DNS-over-HTTPS.
+- [MAC Address Vendor & OUI Lookup](https://routeriphub.com/tools/mac-vendor-lookup/): Identify hardware manufacturers (Netgear, ASUS, TP-Link, Apple, Ubiquiti, Intel) from any MAC address OUI prefix and normalize formats.
+- [IPv6 Subnet & Prefix Calculator](https://routeriphub.com/tools/ipv6-subnet-calculator/): Expand compressed IPv6 addresses, compute network prefixes (/48, /56, /64), and calculate total /64 LAN allocations instantaneously.
+- [Public DNS Latency & Speed Benchmark](https://routeriphub.com/tools/dns-speed-test/): Benchmark real-time response latency of Cloudflare (1.1.1.1), Google (8.8.8.8), Quad9 (9.9.9.9), and AdGuard DNS directly from your browser.
+- [CGNAT & Double NAT Port Forwarding Checker](https://routeriphub.com/tools/cgnat-double-nat-checker/): Compare your router WAN IP against your public IPv4 to detect Carrier-Grade NAT (100.64.0.0/10) or Double NAT blocking port forwarding.
+- [Wi-Fi Channel & Bandwidth Planner](https://routeriphub.com/tools/wifi-channel-planner/): Find non-overlapping 2.4 GHz (1, 6, 11), 5 GHz (UNII-1/DFS/UNII-3), and 6 GHz Wi-Fi channels to eliminate neighbor interference.
+- [MTU & TCP MSS Packet Size Calculator](https://routeriphub.com/tools/mtu-mss-calculator/): Calculate optimal MTU and TCP MSS values for Fiber Ethernet, PPPoE DSL, WireGuard, OpenVPN, and IPsec tunnels to prevent fragmentation.
