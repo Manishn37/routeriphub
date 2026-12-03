@@ -56,6 +56,7 @@ from internal_linking_engine import apply_contextual_internal_links
 ROOT_DIR = r"C:\Users\acer\.gemini\antigravity\scratch\routeriphub"
 PUBLIC_DIR = os.path.join(ROOT_DIR, "public")
 TODAY = datetime.now().strftime("%Y-%m-%d")
+CURRENT_MONTH_YEAR = datetime.strptime(TODAY, "%Y-%m-%d").strftime("%B %Y")
 
 AUTHOR_VIKAS = {
     "@type": "Person",
@@ -77,7 +78,7 @@ REVIEWER_LAB = {
 
 def get_byline_html(updated_date=None):
     if not updated_date:
-        updated_date = datetime.strptime(TODAY, "%Y-%m-%d").strftime("%B %Y")
+        updated_date = CURRENT_MONTH_YEAR
     return f"""
       <div class="byline-meta-card">
         <div class="byline-author-group">
@@ -14437,7 +14438,7 @@ def generate_custom_192_168_1_1_page():
         <header class="post-header">
           <div class="post-meta-top" style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
             <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">Private Gateway IP</span>
-            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified December 2026</span>
+            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified {CURRENT_MONTH_YEAR}</span>
           </div>
           <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.1.1: Router Login, Default Passwords &amp; Setup Guide</h1>
           {byline_html}
@@ -14865,7 +14866,7 @@ def generate_custom_192_168_0_1_page():
         <header class="post-header">
           <div class="post-meta-top" style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
             <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">Private Gateway IP</span>
-            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified December 2026</span>
+            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified {CURRENT_MONTH_YEAR}</span>
           </div>
           <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.0.1: Router Login, Default Passwords &amp; Setup Guide</h1>
           {byline_html}
@@ -15389,7 +15390,7 @@ def generate_custom_192_168_1_254_page():
         <header class="post-header">
           <div class="post-meta-top" style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
             <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">ISP &amp; Gateway IP</span>
-            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified December 2026</span>
+            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified {CURRENT_MONTH_YEAR}</span>
           </div>
           <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.1.254: Router Admin Login, Default Credentials &amp; Setup Guide</h1>
           {byline_html}
