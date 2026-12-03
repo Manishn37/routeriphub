@@ -14945,8 +14945,8 @@ def generate_custom_192_168_0_1_page():
 
 def generate_custom_192_168_1_254_page():
     canonical = "https://routeriphub.com/ip/192-168-1-254/"
-    title = "192.168.1.254: Router Admin Login, Default Credentials & Setup Guide"
-    desc = "192.168.1.254 is the local gateway IP for AT&T Fiber (BGW320, BGW210), BT Home Hub, and Pace/Arris routers. Log in, find your Device Access Code, fix SSL blocks, and configure IP Passthrough."
+    title = "192.168.1.254: Gateway Login, Access Code & Setup Guide"
+    desc = "Log in to 192.168.1.254 for AT&T Fiber (BGW320, BGW210), BT Smart Hub, and Pace/Arris gateways. Find your Access Code, fix SSL, or set IP Passthrough."
 
     breadcrumbs = [
         ("Home", "/"),
@@ -14969,38 +14969,32 @@ def generate_custom_192_168_1_254_page():
 
     howto_schema = {
         "@type": "HowTo",
-        "name": "How to Log In to 192.168.1.254 Gateway Admin Page",
-        "description": "Step-by-step instructions to connect to 192.168.1.254, bypass HTTPS certificate warnings, enter the Device Access Code, and configure IP Passthrough.",
+        "name": "How to Log In at 192.168.1.254 and Configure IP Passthrough",
+        "description": "Step-by-step instructions to log in at 192.168.1.254 with your Device Access Code, bypass HTTPS warnings, and configure IP Passthrough on AT&T BGW320/BGW210.",
         "step": [
             {
                 "@type": "HowToStep",
                 "position": 1,
-                "name": "Connect Directly to the Gateway",
-                "text": "Connect your computer to a yellow LAN Ethernet port or join the gateway's Wi-Fi network. Turn off mobile data and any active VPN."
+                "name": "Connect Directly and Disable VPN",
+                "text": "Connect your laptop to a yellow LAN port on the gateway or join its main Wi-Fi. Turn off any active VPN and smartphone Mobile / Cellular Data."
             },
             {
                 "@type": "HowToStep",
                 "position": 2,
                 "name": "Open http://192.168.1.254 in the Address Bar",
-                "text": "Type http://192.168.1.254 directly into your browser's URL address bar, not the search box, and press Enter."
+                "text": "Type http://192.168.1.254 into your browser's top address bar and press Enter. Bypass any local certificate warning via Advanced > Proceed."
             },
             {
                 "@type": "HowToStep",
                 "position": 3,
-                "name": "Bypass Local HTTPS Warnings",
-                "text": "If your browser forces HTTPS and displays a certificate warning, click Advanced and Proceed to 192.168.1.254 (unsafe)."
+                "name": "Enter Your Device Access Code",
+                "text": "Open Home Network or Firewall and enter the 10-digit Device Access Code printed on the rear unit sticker (or pull-out settings card on BT Smart Hub 2)."
             },
             {
                 "@type": "HowToStep",
                 "position": 4,
-                "name": "Authenticate with Your Device Access Code",
-                "text": "Open Home Network or Firewall and enter the unique 10-character Device Access Code printed on the gateway's chassis sticker."
-            },
-            {
-                "@type": "HowToStep",
-                "position": 5,
-                "name": "Configure Wi-Fi or IP Passthrough",
-                "text": "Update your WPA3/WPA2 Wi-Fi credentials or enable IP Passthrough (DHCPS-fixed) if using a personal mesh router behind the ISP gateway."
+                "name": "Configure AT&T IP Passthrough (If Using Own Router)",
+                "text": "Wire your personal router WAN into Port 1 (blue 5 Gbps port on BGW320), set Allocation Mode to Passthrough (DHCPS-fixed), disable gateway Wi-Fi radios, and reboot BGW320 first."
             }
         ]
     }
@@ -15013,15 +15007,15 @@ def generate_custom_192_168_1_254_page():
                 "name": "What is 192.168.1.254 used for?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "192.168.1.254 is a private local IPv4 address assigned as the web administration portal on ISP gateways like the AT&T BGW320, BGW210, BT Home Hub, and Pace/Arris units. Opening it lets you manage Wi-Fi credentials, IP Passthrough, DHCP leases, and port forwarding directly on your local network."
+                    "text": "192.168.1.254 is a private IPv4 gateway address reserved under RFC 1918 that ISP gateways like the AT&T BGW320, BGW210, BT Smart Hub 2, and Pace/Arris units use for their local admin portal. You open it in a browser on your local network to manage Wi-Fi, IP Passthrough, and port forwarding."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Why won't 192.168.1.254 load on my iPhone or laptop?",
+                "name": "Do I need a username for 192.168.1.254?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Your browser cannot reach 192.168.1.254 if a VPN is active, cellular data overrides weak Wi-Fi, or your device sits behind a second personal router running a 192.168.0.x or 10.0.0.x subnet. Turn off VPNs and mobile data, connect directly to the ISP gateway, and confirm your actual gateway IP first."
+                    "text": "Usually not on AT&T gateways, which only ask for the Device Access Code printed on the rear sticker. BT, Pace, and Arris units commonly use admin alongside a sticker or pull-out card password."
                 }
             },
             {
@@ -15029,15 +15023,15 @@ def generate_custom_192_168_1_254_page():
                 "name": "Is 192.168.1.254 the same as 192.168.1.1?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. Both live inside the 192.168.1.0/24 subnet, yet they belong to opposite ends of the address range. ISP gateways frequently pick .254 specifically so they do not conflict with consumer routers wired behind them on .1."
+                    "text": "No. Both live inside the 192.168.1.0/24 subnet, yet ISP gateways intentionally take .254 at the top of the range so they won't collide with consumer routers sitting at .1."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Can I log into 192.168.1.254 remotely outside my home?",
+                "name": "Can I open 192.168.1.254 outside my home?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. Private RFC 1918 addresses do not route across the public internet. For security, leave remote WAN management disabled and use a self-hosted WireGuard or OpenVPN server if you ever need remote LAN administration."
+                    "text": "No. Private IPv4 addresses don't route across the public internet. Leave remote WAN management off and use a self-hosted WireGuard or OpenVPN server if you need remote LAN access."
                 }
             },
             {
@@ -15045,7 +15039,7 @@ def generate_custom_192_168_1_254_page():
                 "name": "What if I lost my gateway's Device Access Code?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Look on the underside or back panel of the hardware for the factory sticker, as well as the plastic setup card tucked inside the original box. If someone changed the admin code and forgot it, hold the recessed rear Reset pinhole for 15 seconds to revert to the printed code."
+                    "text": "Check the sticker on the back or bottom of the unit, or look for the pull-out settings card on BT Smart Hubs. If someone changed the code and forgot it, hold the recessed rear Reset pinhole for 15 seconds while powered on to revert to the printed code."
                 }
             }
         ]
@@ -15063,7 +15057,7 @@ def generate_custom_192_168_1_254_page():
             <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">ISP &amp; Gateway IP</span>
             <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified {CURRENT_MONTH_YEAR}</span>
           </div>
-          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.1.254: Router Admin Login, Default Credentials &amp; Setup Guide</h1>
+          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.1.254: Gateway Login, Access Code &amp; Setup Guide</h1>
           {byline_html}
         </header>
 
@@ -15072,307 +15066,226 @@ def generate_custom_192_168_1_254_page():
           <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">AT&amp;T broadband gateway connected to a laptop via Ethernet cable for direct 192.168.1.254 local gateway management.</figcaption>
         </figure>
 
-        <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <strong>Quick Summary:</strong> <code>192.168.1.254</code> is the local private gateway IP used primarily by ISP-supplied broadband hardware, including AT&amp;T Fiber gateways (BGW320, BGW210), BT Home Hubs, and select Pace or Arris units. Connect directly to the gateway's Wi-Fi or Ethernet port, turn off any VPN or mobile data, open <a href="http://192.168.1.254" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600;"><code>http://192.168.1.254</code></a> in your browser's address bar, and authenticate with the <strong>Device Access Code</strong> printed on the router label.
-        </div>
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.1.254</code> is a private gateway IP used mostly by ISP-supplied hardware, including AT&amp;T Fiber gateways (BGW320, BGW210), BT Smart Hubs, and select Pace or Arris boxes. Join the gateway's Wi-Fi or wire into a yellow LAN port, type <code>http://192.168.1.254</code> straight into your browser's address bar (local <code>192.168.1.x</code> LAN only), and sign in with the <strong>Device Access Code</strong> printed on the rear sticker (never your Wi-Fi password).</p>
+        </aside>
 
-        <!-- What Is 192.168.1.254 -->
-        <section id="what-is-192-168-1-254" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What Is 192.168.1.254 and Why Do ISP Gateways Use It?</h2>
+        <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Check If 192.168.1.254 Is Really Your Gateway</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            <code>192.168.1.254</code> is the highest usable host address inside the standard <code>192.168.1.0/24</code> private IPv4 subnet defined by RFC 1918. Telecom providers such as AT&amp;T, BT, Telmex, and Orange assign this top-end address to their Pace, Arris, and Humax gateways so it avoids colliding with consumer routers that normally default to <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>. Because it is strictly a local network address, the admin panel only opens while your device sits directly on that gateway's subnet.
+            Don't guess blindly. Most home routers sit on <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>, while <code>192.168.1.254</code> belongs almost exclusively to ISP-issued broadband gateways. Checking takes ten seconds:
           </p>
+          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li><strong>Windows:</strong> Command Prompt &gt; <code>ipconfig</code> &gt; read <strong>Default Gateway</strong>.</li>
+            <li><strong>macOS:</strong> <strong>System Settings &gt; Wi-Fi &gt; Details &gt; TCP/IP</strong> and check <strong>Router</strong>.</li>
+            <li><strong>iPhone / iPad:</strong> Tap the <strong>(i)</strong> next to your Wi-Fi network under <strong>Settings &gt; Wi-Fi</strong> and look at <strong>Router</strong>.</li>
+            <li><strong>Android:</strong> Open your active network's gear icon in Wi-Fi settings, expand <strong>Advanced</strong>, and read <strong>Gateway</strong>.</li>
+          </ul>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            Confirm that field actually says <code>192.168.1.254</code> before moving on (or check with our <a href="/tools/detect-gateway/">Local Gateway Auto-Detector</a>). If you see <code>192.168.1.1</code> or <code>192.168.0.1</code>, you're likely sitting behind your own personal router plugged into the ISP box, so run an Ethernet cable straight into a yellow LAN port on the ISP gateway when you need to reach <code>.1.254</code> directly.
+          </p>
+        </section>
+
+        <section id="how-to-login" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Log In at 192.168.1.254</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Connect your laptop to a yellow LAN port on the gateway, or join its main Wi-Fi network. Stay off Guest Wi-Fi; guest isolation blocks admin page access by design.
+          </p>
+          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Turn off any active VPN and switch off <strong>Mobile / Cellular Data</strong> on your phone so iOS Wi-Fi Assist doesn't push local requests out over LTE.</li>
+            <li>Open Chrome, Safari, Edge, or Firefox and click the top <strong>address bar</strong>. Not the Google search box in the center of a blank tab. Sounds obvious, yet it's easily the number one reason <code>192.168.1.254</code> fails to load.</li>
+            <li>Type <code>http://192.168.1.254</code> and press <strong>Enter</strong>.</li>
+            <li>Verify you see your gateway's status screen (such as AT&amp;T's gateway dashboard or BT Hub Manager) before entering credentials.</li>
+            <li>Click any configuration tab (like <strong>Home Network</strong> or <strong>Firewall</strong> on AT&amp;T) and enter the <strong>Device Access Code</strong> when prompted.</li>
+          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            <strong>Privacy warning popping up?</strong> Chrome and Edge push HTTPS-First rules that rewrite <code>192.168.1.254</code> to <code>https://192.168.1.254</code>, hitting the gateway's self-signed local certificate and throwing <code>NET::ERR_CERT_AUTHORITY_INVALID</code>. Nothing is hacked. Provided you typed <code>192.168.1.254</code> yourself on your own network, click <strong>Advanced &gt; Proceed to 192.168.1.254 (unsafe)</strong> or retype <code>http://192.168.1.254</code> explicitly.
+          </p>
+        </section>
+
+        <section id="what-is-192-168-1-254" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What 192.168.1.254 Actually Is (and Why ISPs Pick <code>.254</code>)</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            Many users confuse <code>192.168.1.254</code> with <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>. Those are completely separate LAN interfaces, and a healthy router answers on only one of them unless a secondary mesh node or range extender creates a nested subnet behind it.
+            <code>192.168.1.254</code> is the highest usable host IP inside the <code>192.168.1.0/24</code> private IPv4 block defined by RFC 1918. Telecom providers like AT&amp;T, BT, Telmex, and Orange assign the top <code>.254</code> address intentionally so their gateway avoids colliding with consumer routers that default to <code>.1.1</code> at the bottom of the exact same subnet. Because it runs locally on the gateway chip, it loads offline too, even when your fiber line drops and your phone says &ldquo;No Internet.&rdquo;
           </p>
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
+          <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
               <thead>
                 <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Quick Reference Item</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Standard Value / Detail</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Quick Reference</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Standard Value</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Admin Portal URL</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="http://192.168.1.254" target="_blank" rel="noopener" style="color: var(--accent); font-family: var(--font-mono);">http://192.168.1.254</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login Address</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://192.168.1.254</code> <span style="font-size: 0.8rem; color: var(--text-muted);">(local <code>192.168.1.x</code> LAN only)</span></td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Primary Hardware</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">AT&amp;T BGW320, BGW210, NVG589/599, BT Home Hub, Pace/Arris ISP Gateways</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Subnet Mask</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>255.255.255.0</code> (<code>/24</code>)</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Default Username</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None required (AT&amp;T) or <code>admin</code> (BT, Pace, Arris)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common Hardware</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">AT&amp;T BGW320, BGW210, NVG589/599, BT Smart Hub 2, Pace/Arris ISP Gateways</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Default Password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Unique <strong>Device Access Code</strong> or <strong>Admin Password</strong> on the chassis sticker</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Default Login</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username (AT&amp;T) + <strong>Device Access Code</strong> on the rear label</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Core Controls</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Wi-Fi SSID/WPA3, IP Passthrough (DHCPS-fixed), Port Forwarding, DHCP, Diagnostics</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Fallback Gateway IPs</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>, <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>, <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds while powered on</td>
                 </tr>
               </tbody>
             </table>
           </div>
         </section>
 
-        <!-- Verify Gateway IP -->
-        <section id="verify-gateway-ip" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Verify Your Gateway IP Before Logging In</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Confirming your active default gateway takes ten seconds and prevents wasted troubleshooting when an ISP pushes a non-standard subnet or when a personal router sits in front of your devices. Every major operating system displays the exact gateway IP inside its network status panel or terminal output without requiring admin software.
-          </p>
-          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Windows:</strong> Open Command Prompt, run <code>ipconfig</code>, and read the IPv4 address listed beside <strong>Default Gateway</strong>.</li>
-            <li><strong>macOS:</strong> Open <strong>System Settings &gt; Wi-Fi &gt; Details &gt; TCP/IP</strong> and check the number next to <strong>Router</strong>.</li>
-            <li><strong>iPhone / iPad:</strong> Go to <strong>Settings &gt; Wi-Fi</strong>, tap the blue <strong>i</strong> icon beside your active network name, and read the <strong>Router</strong> field.</li>
-            <li><strong>Android:</strong> Open <strong>Settings &gt; Wi-Fi</strong>, tap the gear icon for your connected network, expand <strong>Advanced</strong> (or <strong>View more</strong>), and read the <strong>Gateway</strong> line.</li>
-          </ul>
-          <p style="line-height: 1.7; color: var(--text-secondary);">
-            If your device reports <code>192.168.1.1</code>, <code>192.168.0.1</code>, or <code>10.0.0.1</code> instead of <code>192.168.1.254</code>, stop and open that reported IP in your browser (or use our <a href="/tools/detect-gateway/">Local Gateway Auto-Detector</a>). If a second personal router is daisy-chained behind your ISP modem, plug a laptop directly into a yellow Ethernet port on the ISP gateway to reach <code>192.168.1.254</code> cleanly.
-          </p>
-        </section>
-
-        <!-- How to Log In -->
-        <section id="how-to-login" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Log In to 192.168.1.254 Step by Step</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Logging into <code>192.168.1.254</code> requires a direct local connection to the gateway and an explicit <code>http://</code> request in your browser's address bar. Disable mobile data on smartphones and pause any active VPN clients first, because external DNS tunnels intercept local <code>192.168.x.x</code> lookups and force the request onto the public internet where it times out.
-          </p>
-          <h3 style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Desktop Setup (Windows &amp; macOS)</h3>
-          <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Connect your computer directly to one of the gateway's yellow <strong>LAN</strong> Ethernet ports, or join the gateway's wireless SSID.</li>
-            <li>Launch Chrome, Edge, Firefox, or Safari.</li>
-            <li>Click the <strong>URL address bar</strong> at the top of the window (never the search engine box in the middle of a new tab) and type <code>http://192.168.1.254</code>.</li>
-            <li>Bypass browser HTTPS warnings if prompted. Modern browsers running HTTPS-First mode sometimes force <code>https://192.168.1.254</code> and trigger a <code>NET::ERR_CERT_AUTHORITY_INVALID</code> screen because the router uses a self-signed local certificate. Click <strong>Advanced &gt; Proceed to 192.168.1.254 (unsafe)</strong> to load the portal.</li>
-            <li>Select any configuration tab (such as <strong>Home Network</strong> or <strong>Firewall</strong>) and enter your <strong>Device Access Code</strong> when the gateway asks for authentication.</li>
-          </ol>
-
-          <h3 style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Mobile Setup (iPhone &amp; Android)</h3>
-          <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Open your phone's <strong>Wi-Fi</strong> settings and join the gateway's network.</li>
-            <li>Turn off <strong>Cellular / Mobile Data</strong> temporarily so iOS Wi-Fi Assist or Android Adaptive Connectivity does not route traffic over LTE/5G when broadband is down.</li>
-            <li>Open Safari or Chrome, type <code>http://192.168.1.254</code> into the address bar, and enter the printed access code when prompted.</li>
-          </ol>
-          <p style="line-height: 1.7; color: var(--text-secondary);">
-            Note that the gateway login page loads even when your phone displays <strong>&ldquo;No Internet Connection.&rdquo;</strong> The admin portal runs on the local router chip inside your home and works independently of your ISP's upstream fiber or DSL signal.
-          </p>
-        </section>
-
-        <!-- Default Usernames & Access Codes -->
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Usernames and Access Codes by Device</h2>
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Usernames and Access Codes</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            Modern ISP gateways abandoned universal <code>admin/admin</code> logins years ago to stop automated botnets from hijacking home networks. Instead, units like the AT&amp;T BGW320 and BGW210 authenticate with a unique 10-digit <strong>Device Access Code</strong> etched onto the bottom or rear specification sticker, with no username field required at all.
+            Flip the gateway around and read the physical sticker first. Or slide out the plastic <strong>settings card</strong> tucked into the back of a <strong>BT Smart Hub 2</strong>. ISP gateways stopped using generic <code>admin/admin</code> logins years ago, replacing them with per-unit codes etched directly onto each chassis.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-254-gateway-label-device-access-code.webp" alt="Close-up of AT&amp;T gateway rear label showing the unique 10-digit Device Access Code and Wi-Fi password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
             <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Factory specification sticker showing the unique Device Access Code used to authenticate 192.168.1.254 settings.</figcaption>
           </figure>
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
+          <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
               <thead>
                 <tr style="background: var(--bg-secondary); text-align: left;">
                   <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Gateway Model / Brand</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Default Username</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Default Password / Credential</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Username</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password / Credential</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Where to Find It</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">AT&amp;T BGW320 &amp; BGW210</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/att-fiber-gateway-login-admin-access/">AT&amp;T BGW320 &amp; BGW210</a></td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None needed</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Unique <strong>Device Access Code</strong> on the unit label</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><strong>Device Access Code</strong></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the rear/underside unit label (10 digits).</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">AT&amp;T NVG589 / NVG599</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None needed</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Unique <strong>Device Access Code</strong> on the unit label</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><strong>Device Access Code</strong></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the side or underside sticker.</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">BT Home Hub (4 / 5 / Smart Hub)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/bt-smart-hub-manager-login-admin-access/">BT Smart Hub (4 / 5 / Smart Hub 2)</a></td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><strong>Admin password</strong> on the pull-out settings card or rear label</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><strong>Admin password</strong></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the pull-out settings card on the back/base.</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Pace &amp; Arris ISP Units</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Pace &amp; <a href="/brands/arris/">Arris</a> ISP Units</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed label password or ISP-provisioned key</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Generic / Legacy Routers</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code>, <code>password</code>, or blank (check chassis sticker)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Label password</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the unit sticker or ISP welcome sheet.</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            Do not enter your <strong>Wi-Fi Password (Network Key)</strong> into the Device Access Code prompt. On AT&amp;T and BT hardware, the wireless passphrase and the hardware admin code sit side by side on the same sticker, making swapped credentials the single most common login failure. Read characters carefully, since printed codes are case-sensitive and often mix <code>B</code>, <code>8</code>, <code>0</code>, and <code>O</code> depending on the label font.
+            One mistake trips up callers all day: <strong>your Wi-Fi Network Key and your Device Access Code aren't the same thing.</strong> On AT&amp;T and BT labels, both codes sit right next to each other, so read the box title carefully and watch out for lookalike characters (<code>0</code> vs <code>O</code>, <code>8</code> vs <code>B</code>).
           </p>
         </section>
 
-        <!-- Essential Configuration -->
-        <section id="essential-configuration" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Essential Configuration: Wi-Fi, IP Passthrough &amp; Port Forwarding</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            Once authenticated inside <code>192.168.1.254</code>, lock down wireless encryption, custom credentials, and double-NAT settings before touching advanced routing tables. On ISP-managed fiber gateways, misconfiguring IP Passthrough or leaving overlapping wireless radios enabled creates silent packet loss and inconsistent speeds across connected devices.
+        <section id="first-settings" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">First Settings, Wi-Fi Changes &amp; Port Forwarding</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Once authenticated inside <code>192.168.1.254</code>, replace weak defaults before touching advanced firewall rules:
           </p>
-
-          <h3 id="first-settings-to-change" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">1. First Settings to Lock Down</h3>
-          <ul style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Wi-Fi Passphrase &amp; Encryption:</strong> Set a unique 12+ character password (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>) and choose <strong>WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong> if older smart-home gear refuses WPA3).</li>
-            <li><strong>Custom Access Code:</strong> Change the printed Device Access Code under <strong>System &gt; Access Code</strong> if your firmware permits edits.</li>
-            <li><strong>Remote Management:</strong> Leave remote WAN access disabled so nobody outside your LAN can probe the admin interface.</li>
-            <li><strong>Firmware Updates:</strong> ISP gateways pull firmware patches automatically over TR-069 during overnight maintenance windows; never pull power if the status LED flashes amber or white.</li>
+          <ul style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li><strong>Change your Wi-Fi password</strong> to 12+ characters using <strong>WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong> if older smart-home gear refuses WPA3; generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
+            <li><strong>Update the Device Access Code</strong> if your gateway lets you customize it under <strong>System &gt; Access Code</strong>.</li>
+            <li><strong>Leave Remote Management switched off.</strong> ISP gateways also pull firmware updates automatically over TR-069 overnight, so don't unplug power if the front status light flashes amber or white.</li>
           </ul>
 
-          <h3 id="change-wifi" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">2. Changing Your Wi-Fi Name and Password</h3>
-          <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Navigate to <strong>Home Network &gt; Wi-Fi</strong> (on AT&amp;T gateways) or <strong>Wireless &gt; Basic Settings</strong>.</li>
-            <li>Enter the <strong>Device Access Code</strong> if challenged again.</li>
-            <li>Update the <strong>Network Name (SSID)</strong> and <strong>Password</strong> for both 2.4 GHz and 5 GHz bands, then click <strong>Save</strong>.</li>
-            <li>Reconnect every laptop and phone manually, since changing wireless credentials immediately drops active Wi-Fi sessions.</li>
-          </ol>
-
-          <h3 id="ip-passthrough" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">3. Configuring IP Passthrough (AT&amp;T Fiber &amp; Double NAT Fix)</h3>
+          <h3 id="wifi-and-port-forwarding" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Updating Wi-Fi and Adding Port Forwards</h3>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Plugging your own mesh system (such as an ASUS, Eero, or TP-Link BE3600) behind an AT&amp;T gateway without bridge configuration causes <strong>Double NAT</strong>, breaking multiplayer matchmaking, VPN tunnels, and port forwards. Because AT&amp;T gateways lack a traditional dumb-modem Bridge Mode, you must enable <strong>IP Passthrough</strong> instead. (Verify anytime with our <a href="/tools/cgnat-double-nat-checker/">CGNAT &amp; Double NAT Checker</a>.)
+            To rename your Wi-Fi on AT&amp;T hardware, open <strong>Home Network &gt; Wi-Fi</strong>, update the 2.4 GHz and 5 GHz SSIDs and passwords, and click <strong>Save</strong>. Your phone will drop offline the second the changes apply; reconnect with the new passphrase.
+          </p>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            For <strong>Port Forwarding</strong>, give your console or NAS a fixed local IP under <strong>Home Network &gt; IP Allocation</strong> first, then add your TCP/UDP rule under <strong>Firewall &gt; NAT/Gaming</strong> (AT&amp;T) or <strong>Advanced &gt; Port Forwarding</strong> (see our <a href="/tools/port-checker/">Port Forwarding Directory</a>). Open only the exact ports your application needs.
+          </p>
+        </section>
+
+        <section id="ip-passthrough" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">AT&amp;T IP Passthrough &amp; BT Smart Hub Caveats (Avoid Double NAT)</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Plugging your own ASUS, Eero, or TP-Link router behind an AT&amp;T gateway without turning on <strong>IP Passthrough</strong> creates <strong>Double NAT</strong>, breaking VPN tunnels, console open-NAT lobbies, and port forwards (verify anytime with our <a href="/tools/cgnat-double-nat-checker/">CGNAT &amp; Double NAT Checker</a>). Because AT&amp;T boxes lack a simple modem-only toggle, set it up like this on a <strong>BGW320</strong> or <strong>BGW210</strong>:
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-254-router-admin-dashboard-ip-passthrough.webp" alt="192.168.1.254 AT&amp;T Gateway IP Passthrough DHCPS-fixed settings screen" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
             <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Configuring Allocation Mode to Passthrough and Passthrough Mode to DHCPS-fixed in the 192.168.1.254 Firewall tab.</figcaption>
           </figure>
-          <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Connect the <strong>WAN</strong> port of your personal router to any active LAN port on the ISP gateway.</li>
+          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Wire your personal router's <strong>WAN</strong> port into <strong>Port 1 (the blue 5 Gbps multi-gig port)</strong> on the back of a BGW320 (or any yellow LAN port on a BGW210).</li>
             <li>Log into <code>http://192.168.1.254</code> and open <strong>Firewall &gt; IP Passthrough</strong>.</li>
-            <li>Set <strong>Allocation Mode</strong> to <strong>Passthrough</strong> and <strong>Passthrough Mode</strong> to <strong>DHCPS-fixed</strong>.</li>
-            <li>Choose your personal router's <strong>WAN MAC Address</strong> from the dropdown list (or paste it manually from your router's label), then click <strong>Save</strong>.</li>
-            <li><strong>Disable the gateway's built-in Wi-Fi radios:</strong> Go to <strong>Home Network &gt; Wi-Fi &gt; Advanced Options</strong> and switch both 2.4 GHz and 5 GHz radios <strong>Off</strong>. Leaving the ISP Wi-Fi active causes channel interference and tricks devices into joining the wrong subnet.</li>
-            <li>Turn off <strong>Packet Filter</strong> rules under <strong>Firewall &gt; Packet Filter</strong> if your personal router handles its own firewalling, then reboot the ISP gateway first and your personal router second.</li>
+            <li>Set <strong>Allocation Mode</strong> to <strong>Passthrough</strong>, <strong>Passthrough Mode</strong> to <strong>DHCPS-fixed</strong>, and select your personal router's WAN MAC address under <strong>Passthrough Fixed MAC Address</strong>, then hit <strong>Save</strong>.</li>
+            <li>Clean up interference: go to <strong>Firewall &gt; Packet Filter</strong> and disable packet filters, then open <strong>Home Network &gt; Wi-Fi</strong> and switch <strong>Wi-Fi Operation</strong> to <strong>Off</strong> on both 2.4 GHz and 5 GHz radios so the gateway stops competing with your personal router.</li>
+            <li>Reboot the <strong>BGW320 first</strong> and wait for its solid white/green service light, then reboot your personal router so it pulls the public WAN IP cleanly.</li>
           </ol>
-
-          <h3 id="port-forwarding" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">4. Setting Up Port Forwarding</h3>
-          <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Assign your target console, NAS, or server a fixed local IP via <strong>Home Network &gt; IP Allocation</strong> (DHCP reservation) so its address never drifts after a power outage.</li>
-            <li>Open <strong>Firewall &gt; NAT/Gaming</strong> (AT&amp;T) or <strong>Advanced &gt; Port Forwarding</strong>.</li>
-            <li>Select or add a custom service defining the exact <strong>TCP/UDP port range</strong> (see our <a href="/tools/port-checker/">Port Forwarding Directory</a>) and map it to your reserved internal device.</li>
-            <li>Save your changes and verify reachability from an external cellular connection. Open only the minimum ports your application requires, because every forwarded port exposes that internal host directly to automated internet scanners.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            <strong>Running a residential BT Smart Hub 2?</strong> Standard residential Smart Hub 2 firmware has <strong>no official Bridge or Modem Mode toggle</strong> inside <code>192.168.1.254</code>. If you have BT Full Fibre (FTTP) and don't rely on BT Digital Voice, unplug the Smart Hub 2 completely and plug your personal router straight into the <strong>Openreach ONT</strong> instead.
+          </p>
         </section>
 
-        <!-- Diagnostic Table -->
         <section id="troubleshooting" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Diagnostic Table: Fixing 192.168.1.254 Connection Errors</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Most <code>192.168.1.254</code> access errors stem from browser DNS hijacking, active VPN tunnels, or nested router subnets when no hardware fault exists. Match your exact symptom below to apply the fastest verified fix without wiping your configuration.
-          </p>
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
-            <table class="data-table" style="width: 100%; border-collapse: collapse;">
-              <thead>
-                <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Symptom</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Root Cause</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Verified Resolution</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Page times out or refuses connection</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Active VPN, mobile data active, or wrong subnet IP</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Disconnect VPN, turn off cellular data, and verify <code>Default Gateway</code> via <code>ipconfig</code>.</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Browser opens Google/Bing search results</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">IP typed into search box or missing protocol prefix</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Type <code>http://192.168.1.254</code> directly into the top address bar.</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">SSL / Privacy certificate warning</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Browser forced <code>https://</code> on a self-signed local IP</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Explicitly use <code>http://</code> or click <strong>Advanced &gt; Proceed</strong> to bypass the local warning.</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Access code rejected</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Entered Wi-Fi key instead of Device Access Code</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Read the 10-character <strong>Device Access Code</strong> on the physical unit label; check <code>0</code> vs <code>O</code>.</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">IP Passthrough option missing or broken</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Connected behind a second router or ISP app lockout</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Wire directly into the gateway's yellow LAN port, or check ISP Smart Home Manager.</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Loads in Incognito only</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Corrupted browser cache or strict ad-block extension</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Clear cached site data for <code>192.168.1.254</code> or use a clean private window.</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3 id="common-misspellings" style="font-size: 1.15rem; font-weight: 700; margin: 1.5rem 0 0.75rem;">Watch Out for Common IP Typos</h3>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 0.75rem;">
-            Typing errors send thousands of users to dead browser searches every day. Double-check your address bar for these frequent mistakes:
-          </p>
-          <ul style="margin: 0.5rem 0 1rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><code>192.168.1.254.1</code> (trailing <code>.1</code> added)</li>
-            <li><code>192.168.l.254</code> (lowercase letter <code>l</code> typed instead of numeral <code>1</code>)</li>
-            <li><code>192.168.01.254</code> (leading zero inside the third octet)</li>
-            <li><code>192.168.1.245</code> (transposed final digits)</li>
-            <li><code>192.168.254.1</code> (reversed final octets; this is a completely different private address used by older SpeedStream and Aztech modems)</li>
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Why 192.168.1.254 Still Won't Open</h2>
+          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
+            <li><strong>Page times out completely:</strong> You're probably on cellular data, behind a VPN, or sitting behind a personal downstream router running on <code>192.168.0.x</code> or <code>10.0.0.x</code>. Wire straight into a yellow LAN port on the ISP gateway and run <code>ipconfig</code> to confirm.</li>
+            <li><strong>Browser drops you onto Google or Bing:</strong> You typed into a search box or skipped <code>http://</code>. Retype <code>http://192.168.1.254</code> cleanly in the top URL bar.</li>
+            <li><strong>Access code rejected:</strong> Double-check you aren't typing the Wi-Fi passphrase, and remember the code is case-sensitive.</li>
+            <li><strong>Menu options missing:</strong> ISPs sometimes lock Wi-Fi edits inside their mobile app (like AT&amp;T Smart Home Manager).</li>
+            <li><strong>Typo check:</strong> Watch out for <code>192.168.1.254.1</code> (extra <code>.1</code>), <code>192.168.l.254</code> (lowercase <code>L</code>), <code>192.168.1.245</code> (transposed digits), or <code>192.168.254.1</code> (different private subnet).</li>
           </ul>
         </section>
 
-        <!-- Factory Reset -->
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Factory Reset a 192.168.1.254 Gateway</h2>
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Resetting a 192.168.1.254 Gateway</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            A factory reset wipes every custom Wi-Fi name, edited access code, port forwarding rule, and IP Passthrough binding, restoring the gateway to the default credentials printed on its physical sticker. Perform this only when you are permanently locked out or troubleshooting persistent routing corruption, because ISP fiber gateways can take up to eight minutes to re-authenticate with the network afterward.
+            A factory reset wipes custom Wi-Fi names, IP Passthrough bindings, port forwards, and any edited Access Code, restoring the factory sticker defaults. Save this for when you're permanently locked out, because AT&amp;T fiber gateways with built-in ONTs can take five to eight minutes to re-authenticate over TR-069 afterward.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-254-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on ISP gateway rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
             <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory Device Access Code credentials.</figcaption>
           </figure>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Keep the gateway powered on and plugged into the wall outlet.</li>
-            <li>Locate the recessed <strong>Reset</strong> pinhole on the rear panel.</li>
-            <li>Insert a straightened paperclip or SIM ejector tool, press firmly until the pinhole button clicks, and <strong>hold it down for 10 to 15 seconds</strong>. Releasing after two seconds only triggers a soft reboot and keeps your locked password intact.</li>
-            <li>Release the pin when the front status light flashes red or restarts, then step away for 5 to 8 minutes while the unit boots and re-syncs with your ISP's optical terminal.</li>
-            <li>Reconnect using the original factory SSID and password on the sticker, open <code>http://192.168.1.254</code>, and reconfigure your Wi-Fi or IP Passthrough settings from scratch.</li>
+            <li>Keep the gateway plugged into wall power and turned on.</li>
+            <li>Find the recessed <strong>Reset</strong> pinhole on the back panel.</li>
+            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it down for 10 to 15 seconds</strong>. Letting go after two seconds only triggers a soft reboot without clearing your Access Code.</li>
+            <li>Release the pin when the front status light flashes red or restarts, then step away for 5 to 8 minutes while the unit re-syncs with your ISP.</li>
+            <li>Reconnect with the factory SSID and key printed on the sticker, open <code>http://192.168.1.254</code>, and reconfigure IP Passthrough or Wi-Fi from scratch.</li>
           </ol>
         </section>
 
-        <!-- FAQs -->
         <section id="faqs" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Frequently Asked Questions</h2>
           <div style="display: flex; flex-direction: column; gap: 1rem;">
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What is 192.168.1.254 used for?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><code>192.168.1.254</code> is a private local IPv4 address assigned as the web administration portal on ISP gateways like the AT&amp;T BGW320, BGW210, BT Home Hub, and Pace/Arris units. Opening it lets you manage Wi-Fi credentials, IP Passthrough, DHCP leases, and port forwarding directly on your local network.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><code>192.168.1.254</code> is a private IPv4 gateway address reserved under RFC 1918 that ISP gateways like the AT&amp;T BGW320, BGW210, BT Smart Hub 2, and Pace/Arris units use for their local admin portal. You open it in a browser on your local network to manage Wi-Fi, IP Passthrough, and port forwarding.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
-              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Why won't 192.168.1.254 load on my iPhone or laptop?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Your browser cannot reach <code>192.168.1.254</code> if a VPN is active, cellular data overrides weak Wi-Fi, or your device sits behind a second personal router running a <code>192.168.0.x</code> or <code>10.0.0.x</code> subnet. Turn off VPNs and mobile data, connect directly to the ISP gateway, and confirm your actual gateway IP first.</p>
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Do I need a username for 192.168.1.254?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Usually not on AT&amp;T gateways, which only ask for the <strong>Device Access Code</strong> printed on the rear sticker. BT, Pace, and Arris units commonly use <code>admin</code> alongside a sticker or pull-out card password.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 192.168.1.254 the same as 192.168.1.1?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. Both live inside the <code>192.168.1.0/24</code> subnet, yet they belong to opposite ends of the address range. ISP gateways frequently pick <code>.254</code> specifically so they do not conflict with consumer routers wired behind them on <code>.1</code>.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. Both live inside the <code>192.168.1.0/24</code> subnet, yet ISP gateways intentionally take <code>.254</code> at the top of the range so they won't collide with consumer routers sitting at <code>.1</code>.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
-              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Can I log into 192.168.1.254 remotely outside my home?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. Private RFC 1918 addresses do not route across the public internet. For security, leave remote WAN management disabled and use a self-hosted WireGuard or OpenVPN server if you ever need remote LAN administration.</p>
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Can I open 192.168.1.254 outside my home?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. Private IPv4 addresses don't route across the public internet. Leave remote WAN management off and use a self-hosted WireGuard or OpenVPN server if you need remote LAN access.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I lost my gateway's Device Access Code?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Look on the underside or back panel of the hardware for the factory sticker, as well as the plastic setup card tucked inside the original box. If someone changed the admin code and forgot it, hold the recessed rear <strong>Reset</strong> pinhole for 15 seconds to revert to the printed code.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check the sticker on the back or bottom of the unit, or look for the pull-out settings card on BT Smart Hubs. If someone changed the code and forgot it, hold the recessed rear <strong>Reset</strong> pinhole for 15 seconds while powered on to revert to the printed code.</p>
             </div>
           </div>
         </section>
@@ -15386,14 +15299,14 @@ def generate_custom_192_168_1_254_page():
             Table of Contents
           </h3>
           <ul class="sidebar-toc-list">
-            <li><a href="#what-is-192-168-1-254">What Is 192.168.1.254?</a></li>
-            <li><a href="#verify-gateway-ip">Verify Your Gateway IP</a></li>
-            <li><a href="#how-to-login">How to Log In Step by Step</a></li>
-            <li><a href="#default-credentials">Default Usernames &amp; Access Codes</a></li>
-            <li><a href="#essential-configuration">Wi-Fi, IP Passthrough &amp; Ports</a></li>
-            <li><a href="#troubleshooting">Fixing Connection Errors</a></li>
-            <li><a href="#common-misspellings">Common IP Typos</a></li>
-            <li><a href="#factory-reset">Factory Reset Guide</a></li>
+            <li><a href="#check-gateway-ip">Check Gateway IP First</a></li>
+            <li><a href="#how-to-login">How to Log In at 192.168.1.254</a></li>
+            <li><a href="#what-is-192-168-1-254">What 192.168.1.254 Actually Is</a></li>
+            <li><a href="#default-credentials">Usernames &amp; Access Codes</a></li>
+            <li><a href="#first-settings">First Settings &amp; Port Forwards</a></li>
+            <li><a href="#ip-passthrough">AT&amp;T IP Passthrough &amp; BT Hub</a></li>
+            <li><a href="#troubleshooting">Why It Still Won't Open</a></li>
+            <li><a href="#factory-reset">Factory Resetting</a></li>
             <li><a href="#faqs">Frequently Asked Questions</a></li>
           </ul>
         </div>
@@ -15404,7 +15317,7 @@ def generate_custom_192_168_1_254_page():
             Alternative Gateways
           </h3>
           <ul class="sidebar-links-list">
-            <li><a href="/ip/192-168-1-1/"><span>192.168.1.1 (Primary Gateway)</span> &rarr;</a></li>
+            <li><a href="/ip/192-168-1-1/"><span>192.168.1.1 (ASUS / Netgear)</span> &rarr;</a></li>
             <li><a href="/ip/192-168-0-1/"><span>192.168.0.1 (TP-Link / D-Link)</span> &rarr;</a></li>
             <li><a href="/ip/10-0-0-1/"><span>10.0.0.1 (Xfinity / Comcast)</span> &rarr;</a></li>
             <li><a href="/ip/192-168-100-1/"><span>192.168.100.1 (Cable Modems)</span> &rarr;</a></li>
