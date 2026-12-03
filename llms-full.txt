@@ -1,7 +1,7 @@
 # RouterIPHub - Complete Programmatic Technical Knowledgebase
 > Uncompressed technical dataset of router default gateways, hardware models, factory credentials, and network configuration profiles.
 
-Date: 2026-12-02
+Date: 2026-12-04
 Website: https://routeriphub.com
 
 ## 1. Gateway IP Directory

@@ -3277,7 +3277,7 @@ def generate_custom_netgear_nighthawk_rax50_page(m):
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on Netgear Nighthawk AX6 (RAX50) hardware under controlled lab conditions.
           </p>
@@ -3446,7 +3446,7 @@ def generate_custom_netgear_nighthawk_rax120_page(m):
             <span>&bull;</span>
             <span><strong>Standard:</strong> Wi-Fi 6 (AX6000 12-Stream)</span>
             <span>&bull;</span>
-            <span><strong>Updated:</strong> November 2026</span>
+            <span><strong>Updated:</strong> {CURRENT_MONTH_YEAR}</span>
           </div>
         </header>
 
@@ -3908,7 +3908,7 @@ def generate_custom_netgear_nighthawk_xr1000_page(m):
             <span>&bull;</span>
             <span><strong>OS:</strong> DumaOS 3.0 Gaming OS</span>
             <span>&bull;</span>
-            <span><strong>Updated:</strong> November 2026</span>
+            <span><strong>Updated:</strong> {CURRENT_MONTH_YEAR}</span>
           </div>
         </header>
 
@@ -4717,7 +4717,7 @@ def generate_custom_asus_rt_ax88u_page(m):
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; border: 1px solid var(--border-color);">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on ASUS RT-AX88U (AX6000) hardware under controlled lab conditions.
           </p>
@@ -5250,7 +5250,7 @@ def generate_custom_xfinity_xfi_page(isp):
         ]
     }
 
-    byline_html = get_byline_html("November 2026")
+    byline_html = get_byline_html()
     internal_links_html = build_isp_internal_links_html("xfinity-gateway-login-admin-access", "10.0.0.1")
 
     content = f"""
@@ -5890,7 +5890,7 @@ def generate_custom_att_bgw320_page(isp):
         ]
     }
 
-    byline_html = get_byline_html("November 2026")
+    byline_html = get_byline_html()
     internal_links_html = build_isp_internal_links_html("att-fiber-gateway-login-admin-access", "192.168.1.254")
 
     content = f"""
@@ -13078,7 +13078,7 @@ def generate_custom_10_10_10_1_page():
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested across commercial hardware, travel routers, and custom Class A subnets under lab conditions.
           </p>
@@ -13755,7 +13755,7 @@ def generate_custom_10_0_0_1_page():
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on Xfinity XB6/XB7/XB8, Cisco, Apple AirPort, and Arris hardware under lab conditions.
           </p>
@@ -15260,7 +15260,7 @@ def generate_custom_192_168_0_1_page():
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on TP-Link, D-Link, Tenda, and Netgear hardware under lab conditions.
           </p>
@@ -15771,7 +15771,7 @@ def generate_custom_192_168_1_254_page():
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on AT&amp;T BGW320/BGW210, BT Smart Hub, and Pace gateways under lab conditions.
           </p>
@@ -16384,7 +16384,7 @@ def generate_custom_192_168_1_2_page():
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested with secondary access points, dual-router cascaded setups, and Wi-Fi range extenders under controlled network lab conditions.
           </p>
@@ -16538,7 +16538,7 @@ def generate_custom_192_168_100_1_page():
           </div>
           <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; font-size: 0.85rem; color: var(--text-muted); padding: 0.75rem 1rem; background: var(--bg-secondary); border-radius: 6px; border-left: 3px solid var(--accent); margin-bottom: 1.5rem;">
             <span>Written &amp; Tested by <strong>Vikas Behl</strong>, 12+ Yrs Exp, Senior Technical Support &amp; Network Engineer</span>
-            <span>Reviewed by <strong>RouterIPHub Technical Lab</strong> &bull; Last Updated November 2026</span>
+            <span>Reviewed by <strong>RouterIPHub Technical Lab</strong> &bull; Last Updated {CURRENT_MONTH_YEAR}</span>
           </div>
         </header>
 
@@ -17204,7 +17204,7 @@ def generate_custom_192_168_100_1_page():
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; border: 1px solid var(--border-color);">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on Arris SURFboard, Motorola, Netgear cable modems, and Huawei ONTs under controlled lab conditions.
           </p>
@@ -17862,7 +17862,7 @@ def generate_custom_192_168_50_1_page():
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on ASUS RT-AX88U, ROG Rapture GT-AX6000, and ZenWiFi AX systems under controlled lab conditions.
           </p>
@@ -18380,7 +18380,7 @@ def generate_custom_192_168_212_1_page():
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on ZyXEL Multy mesh and NBG series systems under controlled lab conditions.
           </p>
@@ -18909,7 +18909,7 @@ def generate_custom_192_168_128_1_page():
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on ZTE MF975S mobile hotspots and Cisco Meraki Go systems under controlled lab conditions.
           </p>
