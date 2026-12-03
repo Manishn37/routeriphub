@@ -15982,8 +15982,8 @@ def generate_custom_192_168_1_2_page():
 
 def generate_custom_192_168_100_1_page():
     canonical = "https://routeriphub.com/ip/192-168-100-1/"
-    title = "192.168.100.1 – Cable Modem & Router Login | RouterIPHub"
-    desc = "Open 192.168.100.1 to view your cable modem status page or gateway login. Includes default passwords, device steps, and fixes when it won't load."
+    title = "192.168.100.1: Cable Modem Status, ONT Login & Signal Guide"
+    desc = "Open 192.168.100.1 for Arris SURFboard, Motorola, and Huawei ONT diagnostics. Check default passwords, read DOCSIS signal levels, and fix timeouts."
 
     breadcrumbs = [
         ("Home", "/"),
@@ -15993,7 +15993,7 @@ def generate_custom_192_168_100_1_page():
 
     tech_schema = {
         "@type": "TechArticle",
-        "headline": "192.168.100.1 – Router Admin Login Page & Default Passwords",
+        "headline": title,
         "description": desc,
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
@@ -16006,32 +16006,32 @@ def generate_custom_192_168_100_1_page():
 
     howto_schema = {
         "@type": "HowTo",
-        "name": "How to Open and Log In to 192.168.100.1",
-        "description": "Step-by-step instructions to open 192.168.100.1 on a cable modem status page or gateway login.",
+        "name": "How to Open 192.168.100.1 and Read Cable Modem Signal Levels",
+        "description": "Step-by-step instructions to connect to 192.168.100.1, set a static 192.168.100.10 IP if offline, and check DOCSIS signal levels or Huawei ONT settings.",
         "step": [
             {
                 "@type": "HowToStep",
                 "position": 1,
-                "name": "Connect directly to modem or gateway",
-                "text": "Connect to the modem or gateway by Ethernet if possible, or by its Wi-Fi. Turn off mobile data and any VPN."
+                "name": "Connect Directly via Ethernet and Disable VPN",
+                "text": "Plug a laptop straight into the modem's Ethernet port if Wi-Fi is blocked, and turn off any active VPN or smartphone Mobile / Cellular Data."
             },
             {
                 "@type": "HowToStep",
                 "position": 2,
-                "name": "Type 192.168.100.1 into address bar",
-                "text": "Type 192.168.100.1 into the browser address bar, not the search bar."
+                "name": "Open http://192.168.100.1 in the Address Bar",
+                "text": "Type http://192.168.100.1 into your browser's top address bar and press Enter."
             },
             {
                 "@type": "HowToStep",
                 "position": 3,
-                "name": "Inspect page type",
-                "text": "A status page means you reached a cable modem. A login page means you reached a gateway or ONT."
+                "name": "Set Static IP 192.168.100.10 If Offline",
+                "text": "If coax is disconnected and DHCP times out, set your Ethernet IPv4 manually to 192.168.100.10 with subnet mask 255.255.255.0 and reload."
             },
             {
                 "@type": "HowToStep",
                 "position": 4,
-                "name": "Direct Ethernet fallback",
-                "text": "If it fails, plug your computer directly into the modem with an Ethernet patch cable."
+                "name": "Read Signal Levels or Sign In to ONT",
+                "text": "Inspect Downstream Power (-7 to +7 dBmV), Downstream SNR (>= 36 dB), Upstream Power (40 to 50 dBmV), and Event Log T3/T4 timeouts, or sign in on Huawei ONTs."
             }
         ]
     }
@@ -16044,760 +16044,377 @@ def generate_custom_192_168_100_1_page():
                 "name": "What is 192.168.100.1?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "192.168.100.1 is a private IPv4 address that most cable modems use for a local status page. Some ONTs and gateways use 192.168.100.1 for a full login."
+                    "text": "192.168.100.1 is a private IPv4 address used primarily as the built-in diagnostic status page for DOCSIS cable modems (Arris, Motorola, Netgear) and as the admin login portal for select fiber ONTs (like Huawei) and bridged Virgin Media Hubs."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Is 192.168.100.1 my router login?",
+                "name": "Is 192.168.100.1 my Wi-Fi router login?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Usually not. Your router normally sits at 192.168.1.1 or 192.168.0.1, and 192.168.100.1 belongs to the modem."
+                    "text": "Usually not. If 192.168.100.1 loads signal power tables with no Wi-Fi menus, you're looking at a standalone modem; log into your separate wireless router at 192.168.1.1 or 192.168.0.1 instead."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What is the default password for 192.168.100.1?",
+                "name": "Why won't 192.168.100.1 open over Wi-Fi?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Most devices use admin with password, but the label wins. Arris S33 and S34 units may use the last eight serial digits."
+                    "text": "Separate wireless routers often block private 192.168.100.x traffic headed out their WAN port. Connect a laptop straight to the modem with an Ethernet cable (and assign static IP 192.168.100.10 if coax is unplugged) to reach it cleanly."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Can I open 192.168.100.1 from outside my home?",
+                "name": "What is the default password for 192.168.100.1 on an Arris SB8200?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. 192.168.100.1 is private, so keep admin pages off the internet."
+                    "text": "Most read-only modems need no password at all, though newer firmware on the Arris SB8200 uses username admin and either password or the last 8 digits of the serial number printed on the white bottom sticker."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Why does 192.168.100.1 work only on Ethernet?",
+                "name": "Should I factory reset my modem or ONT to fix 192.168.100.1?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Some devices and routers block 192.168.100.1 over Wi-Fi, or your router sits between you and the modem."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How do I open 192.168.100.1 on my phone?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Join the modem's own Wi-Fi, switch off mobile data, and enter 192.168.100.1 in Chrome or Safari."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Why can't I reach 192.168.100.1 after changing routers?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The modem often locks 192.168.100.1 to the old router. Power-cycle the modem for 30 seconds."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is 192.168.100.1 safe?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, from inside your own network. Change default passwords on any device that has a login."
+                    "text": "No, try power-cycling for 30 seconds and wiring directly via Ethernet first. Resetting a Huawei fiber ONT can erase your ISP's WAN provisioning and knock your internet offline completely."
                 }
             }
         ]
     }
 
+    byline_html = get_byline_html()
+
     content = f"""
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
-    <div class="content-layout" style="display: grid; grid-template-columns: 1fr 340px; gap: 2.5rem; align-items: start;">
-      <article class="article-content" style="min-width: 0;">
-        <header style="margin-bottom: 2rem;">
-          <div style="display: inline-block; background: var(--bg-surface-2); border: 1px solid var(--border-color); color: var(--primary); font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px; margin-bottom: 0.85rem;">
-            Cable Modem &amp; ONT Gateway Diagnostic Portal
+    <div class="post-layout">
+      <!-- Main Content Column -->
+      <article class="post-main-content">
+        <header class="post-header">
+          <div class="post-meta-top" style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
+            <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">Modem &amp; ONT IP</span>
+            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified {CURRENT_MONTH_YEAR}</span>
           </div>
-          <h1 style="font-size: 2.35rem; font-weight: 800; color: var(--text-main); line-height: 1.25; margin-bottom: 0.75rem;">
-            192.168.100.1 – Router Admin Login Page
-          </h1>
-          <div style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.25rem;">
-            Home &rsaquo; <a href="/ip/" style="color: var(--text-muted); text-decoration: underline;">IP Directory</a> &rsaquo; 192.168.100.1
-          </div>
-          <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; font-size: 0.85rem; color: var(--text-muted); padding: 0.75rem 1rem; background: var(--bg-secondary); border-radius: 6px; border-left: 3px solid var(--accent); margin-bottom: 1.5rem;">
-            <span>Written &amp; Tested by <strong>Vikas Behl</strong>, 12+ Yrs Exp, Senior Technical Support &amp; Network Engineer</span>
-            <span>Reviewed by <strong>RouterIPHub Technical Lab</strong> &bull; Last Updated {CURRENT_MONTH_YEAR}</span>
-          </div>
+          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.100.1: Cable Modem Status, ONT Login &amp; Signal Guide</h1>
+          {byline_html}
         </header>
 
-        <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.2rem 1.4rem; border-radius: 6px; font-size: 1.05rem; line-height: 1.65; margin-bottom: 2rem; color: var(--text-main);">
-          <strong>192.168.100.1 is usually not your router's login page.</strong> On most cable setups, 192.168.100.1 is the built-in status page of the cable modem. It shows signal levels, logs and connection status, and it often has no Wi-Fi settings at all. A few fiber ONTs and ISP gateways, notably Huawei units, also use 192.168.100.1, and those do have a real login.
-        </div>
+        <figure style="margin: 1.5rem 0 2rem 0;">
+          <img src="/images/ip/192-168-100-1-cable-modem-ont-setup.webp" alt="DOCSIS cable modem and fiber ONT connected via Ethernet to laptop for 192.168.100.1 diagnostics" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Cable modem connected via Ethernet to a laptop for direct 192.168.100.1 DOCSIS signal and event log diagnostics.</figcaption>
+        </figure>
 
-        <!-- Quick Answer -->
-        <section id="quick-answer" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">Quick Answer: Open 192.168.100.1</h2>
-          <ol style="line-height: 1.8; margin-left: 1.5rem; margin-bottom: 1.25rem; font-size: 1rem;">
-            <li>Connect to the modem or gateway by Ethernet if possible, or by its Wi-Fi. Turn off mobile data and any VPN.</li>
-            <li>Type <strong>192.168.100.1</strong> into the <strong>address bar</strong>, not the search bar.</li>
-            <li>Read what loads. A status page means you reached a cable modem. A login page means you reached a gateway or ONT.</li>
-            <li>If it fails, plug your computer directly into the modem.</li>
-          </ol>
-          <div style="background: var(--bg-surface-2); border-left: 3px solid #059669; padding: 0.85rem 1.15rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.55; margin-bottom: 1.5rem;">
-            <strong>Fastest diagnostic step:</strong> Plug a laptop into the modem with Ethernet, open <a href="http://192.168.100.1" style="color: var(--accent); font-weight: 600;">http://192.168.100.1</a>, and read the downstream and upstream signal levels before you call your ISP.
-          </div>
-          <figure style="margin: 1.5rem 0; text-align: center;">
-            <img src="/images/ip/192-168-100-1-cable-modem-ont-setup.webp" alt="Cable modem and broadband gateway connected via coax and Ethernet to diagnose 192.168.100.1 status" width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Cable modem and broadband gateway connected for 192.168.100.1 status diagnostics and signal inspection.</figcaption>
-          </figure>
-        </section>
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.100.1</code> is usually not your Wi-Fi router's admin page. On most DOCSIS cable setups (Arris SURFboard, Motorola, Netgear), <code>192.168.100.1</code> opens the modem's built-in diagnostic screen showing signal levels and event logs, with zero Wi-Fi settings inside. On <strong>Huawei fiber ONTs</strong> or a <strong>Virgin Media Hub in Modem Mode</strong>, it acts as a full login portal instead.</p>
+        </aside>
 
-        <!-- Quick Reference Table -->
-        <section id="quick-reference" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">192.168.100.1 Quick Reference</h2>
-          <div style="overflow-x: auto; margin-bottom: 1.5rem;">
-            <table class="router-table" style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
-              <thead>
-                <tr style="background: var(--bg-secondary); border-bottom: 2px solid var(--border-color); text-align: left;">
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">192.168.100.1 detail</th>
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">Value</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Login URL for 192.168.100.1</td>
-                  <td style="padding: 10px 14px;"><code>http://192.168.100.1</code></td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Devices that use 192.168.100.1</td>
-                  <td style="padding: 10px 14px;">Arris SURFboard, Motorola, Netgear and TP-Link cable modems, Huawei ONTs, ISP gateways</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Typical 192.168.100.1 page</td>
-                  <td style="padding: 10px 14px;">Modem status, signal levels, event logs, product info</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Common username at 192.168.100.1</td>
-                  <td style="padding: 10px 14px;"><code>admin</code> (on devices with a login)</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Common password at 192.168.100.1</td>
-                  <td style="padding: 10px 14px;"><code>password</code>, <code>admin</code>, or a label password (varies)</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Main 192.168.100.1 settings</td>
-                  <td style="padding: 10px 14px;">Signal levels, logs, restart, sometimes Wi-Fi on gateways</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- Diagnostic Table -->
-        <section id="diagnostic-table" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">192.168.100.1 Diagnostic Table</h2>
-          <div style="overflow-x: auto; margin-bottom: 1.5rem;">
-            <table class="router-table" style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
-              <thead>
-                <tr style="background: var(--bg-secondary); border-bottom: 2px solid var(--border-color); text-align: left;">
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">192.168.100.1 symptom</th>
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">Likely cause</th>
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">Quick fix</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">192.168.100.1 will not load</td>
-                  <td style="padding: 10px 14px;">Your device sits behind a router, not on the modem's network</td>
-                  <td style="padding: 10px 14px;">Connect your computer directly to the modem by Ethernet</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">192.168.100.1 loads but has no Wi-Fi settings</td>
-                  <td style="padding: 10px 14px;">It is a modem status page</td>
-                  <td style="padding: 10px 14px;">Log in to your router at its own IP, usually <a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">192.168.1.1</a></td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Login page appears</td>
-                  <td style="padding: 10px 14px;">Expected on combined gateways and ONTs</td>
-                  <td style="padding: 10px 14px;">Use the credentials on the label</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Loads only on Ethernet</td>
-                  <td style="padding: 10px 14px;">Wi-Fi client isolation or a router firewall block</td>
-                  <td style="padding: 10px 14px;">Use a wired Ethernet patch cable</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Times out on mobile data</td>
-                  <td style="padding: 10px 14px;">Phone is not on the local network</td>
-                  <td style="padding: 10px 14px;">Turn off cellular data and join the local LAN</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">"Not secure" warning at 192.168.100.1</td>
-                  <td style="padding: 10px 14px;">Local device with no SSL certificate</td>
-                  <td style="padding: 10px 14px;">Normal for 192.168.100.1 (safe to proceed)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- What Is 192.168.100.1 -->
-        <section id="what-is" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">What Is 192.168.100.1?</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            192.168.100.1 is a private IPv4 address in the 192.168.x.x range. Cable modems (DOCSIS 3.0 and 3.1) use 192.168.100.1 as a fixed management address. It works from your local network even when the broadband connection is down.
-          </p>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Think of 192.168.100.1 as a diagnostic window on the modem. It tells you whether the coax line is healthy. Your router at <a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">192.168.1.1</a> or <a href="/ip/192-168-0-1/" style="color: var(--accent); font-weight: 600;">192.168.0.1</a> controls Wi-Fi and DHCP.
-          </p>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            In most setups, 192.168.100.1 stays reachable through a router, but some routers and ISP gateways block it. If 192.168.100.1 fails, try a direct Ethernet connection.
-          </p>
-        </section>
-
-        <!-- Modem Page or Router Login -->
         <section id="modem-or-router" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">Modem Page or Router Login at 192.168.100.1?</h2>
-          <div style="overflow-x: auto; margin-bottom: 1.5rem;">
-            <table class="router-table" style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Modem Status Page or Router Login: Which One Are You Looking At?</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Stop looking for Wi-Fi settings here if you have a standalone cable modem. Before troubleshooting a missing menu, check what actually loads when you open <code>http://192.168.100.1</code> (local <code>192.168.100.x</code> LAN only):
+          </p>
+          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li><strong>Signal tables, bonded channels, and startup logs appear:</strong> You reached a standalone cable modem (like an <a href="/routers/arris-surfboard-sbg8300/">Arris</a> or Motorola MB8600). Use <code>192.168.100.1</code> strictly for coax diagnostics, then open <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a> to change your Wi-Fi password on your router.</li>
+            <li><strong>A username and password prompt loads:</strong> You reached a combined ISP gateway, a <strong>Huawei ONT</strong> (<code>HG8245H</code>, <code>EG8145V5</code>), a bridged <a href="/isp/virgin-media-hub-login-admin-access/">Virgin Media Hub</a>, or an <strong>Arris SB8200</strong> running newer security firmware.</li>
+            <li><strong>Nothing loads at all:</strong> Your wireless router is blocking RFC 1918 requests toward its WAN port, or the coax line is down and the modem stopped issuing local DHCP leases.</li>
+          </ul>
+          <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
+            <table class="data-table" style="width: 100%; border-collapse: collapse;">
               <thead>
-                <tr style="background: var(--bg-secondary); border-bottom: 2px solid var(--border-color); text-align: left;">
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">What 192.168.100.1 shows</th>
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">What it means</th>
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">Next step</th>
+                <tr style="background: var(--bg-secondary); text-align: left;">
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Quick Reference</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Standard Value</th>
                 </tr>
               </thead>
               <tbody>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Signal levels, logs, startup procedure</td>
-                  <td style="padding: 10px 14px;">A cable modem status page</td>
-                  <td style="padding: 10px 14px;">Use 192.168.100.1 for diagnostics; manage Wi-Fi on the router</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Access URL</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://192.168.100.1</code> <span style="font-size: 0.8rem; color: var(--text-muted);">(local LAN / modem link)</span></td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">A login prompt</td>
-                  <td style="padding: 10px 14px;">A combined modem and router, or an ONT</td>
-                  <td style="padding: 10px 14px;">Sign in at 192.168.100.1 to manage Wi-Fi and security</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common Hardware</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Arris SURFboard (SB8200, S33), Motorola MB8600, Netgear CM1000/CM2000, Huawei ONTs, Virgin Media Hub (Modem Mode)</td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Nothing loads</td>
-                  <td style="padding: 10px 14px;">Wrong network, or a router firewall block</td>
-                  <td style="padding: 10px 14px;">Connect to the modem by Ethernet and retry 192.168.100.1</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Primary Purpose</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">DOCSIS downstream/upstream signal diagnostics, event logs, reboot, or ONT Wi-Fi config</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical Username</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None (read-only) or <code>admin</code> (<code>Epuser</code> / <code>telecomadmin</code> on Huawei ONTs)</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Static IP Trick</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Set Ethernet IPv4 to <code>192.168.100.10</code> / <code>255.255.255.0</code> if unreachable offline</td>
                 </tr>
               </tbody>
             </table>
           </div>
         </section>
 
-        <!-- Find Real Gateway -->
-        <section id="find-gateway" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">Find Your Real Gateway Before Using 192.168.100.1</h2>
+        <section id="how-to-open" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Open 192.168.100.1 (and What to Do When It Times Out)</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Your default gateway is usually your wireless router, not 192.168.100.1. Check it first using your operating system:
+            Plug a laptop straight into the modem's Ethernet port if your phone won't open <code>192.168.100.1</code> over Wi-Fi. On modem-only boxes like the <strong>Netgear CM1000</strong> or <strong>Arris SB8200</strong>, phones sitting behind a separate Wi-Fi router often get blocked by the router's firewall or subnet isolation.
           </p>
-          <ul style="line-height: 1.8; margin-left: 1.5rem; margin-bottom: 1.25rem;">
-            <li><strong>Windows:</strong> Open Command Prompt, run <code>ipconfig</code>, and read <strong>Default Gateway</strong>.</li>
-            <li><strong>Mac:</strong> Go to <em>System Settings &gt; Wi-Fi &gt; Details &gt; TCP/IP</em> and read <strong>Router</strong>.</li>
-            <li><strong>iPhone / iPad:</strong> Go to <em>Settings &gt; Wi-Fi</em>, tap the <strong>(i)</strong> icon, and read <strong>Router</strong>.</li>
-            <li><strong>Android:</strong> Go to <em>Wi-Fi</em>, tap the network gear icon, open <em>Advanced</em>, and read <strong>Gateway</strong>.</li>
-          </ul>
+          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Turn off any active VPN and switch off <strong>Mobile / Cellular Data</strong> if testing from a phone or tablet.</li>
+            <li>Open Chrome, Safari, Edge, or Firefox and click the top <strong>address bar</strong>. Not the Google search box. Typing <code>192.168.100.1</code> into a search bar pulls up web results instead of talking to your hardware.</li>
+            <li>Type <code>http://192.168.100.1</code> and press <strong>Enter</strong>.</li>
+            <li>Verify you see either a <strong>DOCSIS Connection Status</strong> table or an ONT login screen before entering any password.</li>
+          </ol>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            If the gateway is <a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">192.168.1.1</a>, <a href="/ip/192-168-0-1/" style="color: var(--accent); font-weight: 600;">192.168.0.1</a> or <a href="/ip/10-0-0-1/" style="color: var(--accent); font-weight: 600;">10.0.0.1</a>, use that address for Wi-Fi, passwords and port forwarding. Use 192.168.100.1 only for the modem. You can also run our automated <a href="/tools/detect-gateway/" style="color: var(--accent); font-weight: 600;">Detect Gateway Tool</a>.
+            <strong>Still timing out on a direct Ethernet cable?</strong> When a cable modem loses coax sync completely, it sometimes stops handing out <code>192.168.100.x</code> DHCP addresses. Set your laptop's Ethernet IPv4 settings manually to IP <code>192.168.100.10</code> and subnet mask <code>255.255.255.0</code> (leave gateway blank), reload <code>http://192.168.100.1</code>, and switch your adapter back to automatic DHCP when you're done.
+          </p>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            <strong>Browser throwing a certificate warning?</strong> Chrome and Edge force HTTPS-First rules that rewrite <code>192.168.100.1</code> to <code>https://192.168.100.1</code>. Because modems use self-signed local certificates, the browser flags <code>NET::ERR_CERT_COMMON_NAME_INVALID</code>. Provided you typed the IP yourself on your own cable, click <strong>Advanced &gt; Proceed to 192.168.100.1 (unsafe)</strong> or type <code>http://192.168.100.1</code> explicitly.
           </p>
         </section>
 
-        <!-- Login PC and Mac -->
-        <section id="login-pc-mac" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">How to Log In to 192.168.100.1 on PC and Mac</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            You get the most reliable 192.168.100.1 session from a computer wired straight to the modem. Chrome, Edge, Firefox and Safari all work.
-          </p>
-          <figure style="margin: 1.5rem 0; text-align: center;">
-            <img src="/images/howto/browser-address-bar-vs-search-bar-192-168-100-1.webp" alt="Browser address bar versus search bar comparison when entering 192.168.100.1" width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Always type 192.168.100.1 directly into the top browser address bar, never the search box.</figcaption>
-          </figure>
-
-          <h3 style="font-size: 1.25rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.5rem; color: var(--text-main);">Windows PC</h3>
-          <ol style="line-height: 1.8; margin-left: 1.5rem; margin-bottom: 1.25rem;">
-            <li>Plug an Ethernet cable from your PC into the modem's LAN port.</li>
-            <li>Open a browser and type <code>http://192.168.100.1</code> in the address bar.</li>
-            <li>Press Enter and wait for the page.</li>
-            <li>Sign in if 192.168.100.1 shows a login box.</li>
-            <li>If 192.168.100.1 times out, run <code>ipconfig</code> and confirm the gateway matches 192.168.100.1.</li>
-          </ol>
-
-          <h3 style="font-size: 1.25rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.5rem; color: var(--text-main);">Mac</h3>
-          <ol style="line-height: 1.8; margin-left: 1.5rem; margin-bottom: 1.25rem;">
-            <li>Connect your Mac to the modem by Ethernet. Use a USB-C adapter if needed.</li>
-            <li>Open Safari or Chrome and enter <code>http://192.168.100.1</code>.</li>
-            <li>Sign in if prompted.</li>
-            <li>If 192.168.100.1 will not open, check <em>System Settings &gt; Network &gt; Details &gt; TCP/IP</em> for the router address.</li>
-          </ol>
-
-          <div style="background: var(--bg-surface-2); border-left: 3px solid var(--accent); padding: 0.85rem 1.15rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.55; margin-top: 1.25rem;">
-            <strong>Static IP trick for 192.168.100.1:</strong> If a direct wired connection still fails, set your computer's IP manually to <code>192.168.100.10</code> with netmask <code>255.255.255.0</code>. Then reload 192.168.100.1. Switch back to automatic (DHCP) when you finish.
-          </div>
-        </section>
-
-        <!-- Login Mobile -->
-        <section id="login-mobile" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">How to Log In to 192.168.100.1 on Mobile (Android &amp; iPhone)</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            A phone can reach 192.168.100.1 only when it sits on the modem's own network. A phone on your wireless router's Wi-Fi often cannot open 192.168.100.1 on a modem-only device.
-          </p>
-
-          <h3 style="font-size: 1.25rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem; color: var(--text-main);">iPhone and iPad</h3>
-          <ol style="line-height: 1.8; margin-left: 1.5rem; margin-bottom: 1.25rem;">
-            <li>Open <em>Settings &gt; Wi-Fi</em> and join the gateway's network.</li>
-            <li>Turn off Low Data Mode and any active VPN.</li>
-            <li>Open Safari and enter <code>192.168.100.1</code>.</li>
-            <li>Sign in if prompted.</li>
-          </ol>
-
-          <h3 style="font-size: 1.25rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem; color: var(--text-main);">Android</h3>
-          <ol style="line-height: 1.8; margin-left: 1.5rem; margin-bottom: 1.25rem;">
-            <li>Open <em>Settings &gt; Wi-Fi</em> and join the gateway's network.</li>
-            <li>Turn off mobile data so the phone stays on the local LAN.</li>
-            <li>Open Chrome and enter <code>http://192.168.100.1</code>.</li>
-            <li>Sign in if prompted.</li>
-          </ol>
-
-          <div style="background: var(--bg-surface-2); border-left: 3px solid #f59e0b; padding: 0.85rem 1.15rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.55; margin-top: 1.25rem;">
-            <strong>Direct connection note:</strong> On a modem-only device such as an Arris SB8200 or Netgear CM1000, phones on your router's Wi-Fi usually cannot reach 192.168.100.1 because the router separates the subnets. Use a laptop on Ethernet for 192.168.100.1.
-          </div>
-        </section>
-
-        <!-- Default Credentials -->
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">192.168.100.1 Default Credentials</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Check the label on the device first. These are common manufacturer defaults for 192.168.100.1, not guarantees:
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Usernames and Passwords</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            Many older cable modems show live signal tables with no password at all. Newer DOCSIS 3.1 firmware and fiber ONTs lock the diagnostic page behind a login prompt, so check your unit's underside sticker first:
           </p>
-          <div style="overflow-x: auto; margin-bottom: 1.5rem;">
-            <table class="router-table" style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
+          <figure style="margin: 1.5rem 0;">
+            <img src="/images/ip/192-168-100-1-modem-ont-label-credentials.webp" alt="Close-up of cable modem and ONT bottom sticker showing serial number and default login details" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Underside specification label showing serial number digits and ONT/modem default access credentials.</figcaption>
+          </figure>
+          <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
+            <table class="data-table" style="width: 100%; border-collapse: collapse;">
               <thead>
-                <tr style="background: var(--bg-secondary); border-bottom: 2px solid var(--border-color); text-align: left;">
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">Device at 192.168.100.1</th>
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">Username</th>
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">Password</th>
+                <tr style="background: var(--bg-secondary); text-align: left;">
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Device / Model Line</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Username</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Default Password</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Unit-Specific Quirk</th>
                 </tr>
               </thead>
               <tbody>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Arris SURFboard (S33, S34, SB8200)</td>
-                  <td style="padding: 10px 14px;"><code>admin</code></td>
-                  <td style="padding: 10px 14px;"><code>password</code>, or the last eight digits of serial number</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/arris/">Arris SURFboard (SB8200, S33, S34)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or <strong>last 8 digits of serial number</strong></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer ISP firmware switched from <code>password</code> to the last 8 serial digits on the white base sticker.</td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Motorola cable modems</td>
-                  <td style="padding: 10px 14px;"><code>admin</code></td>
-                  <td style="padding: 10px 14px;"><code>password</code>, <code>motorola</code> or blank</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/motorola/">Motorola Cable Modems (MB8600 / MB8611)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>motorola</code> or <code>password</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the bottom label if customized.</td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Netgear cable modems</td>
-                  <td style="padding: 10px 14px;"><code>admin</code></td>
-                  <td style="padding: 10px 14px;"><code>password</code> (CM2000 uses unique label password)</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/netgear/">Netgear Cable Modems (CM1000 / CM2000)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or printed sticker key</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">CM2000 and newer models print a unique password on the base.</td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">TP-Link cable modems</td>
-                  <td style="padding: 10px 14px;"><code>admin</code></td>
-                  <td style="padding: 10px 14px;"><code>admin</code> or <code>password</code></td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/huawei/">Huawei Fiber ONTs (<code>HG8245H</code>, <code>EG8145V5</code>)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>Epuser</code> (or <code>telecomadmin</code>)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>userEp</code> (or <code>admintelecom</code>)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">User login is case-sensitive (<code>Epuser</code> / <code>userEp</code>); ISPs frequently lock or change <code>telecomadmin</code> on provisioning.</td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Huawei ONTs and gateways</td>
-                  <td style="padding: 10px 14px;">Varies, often set by ISP</td>
-                  <td style="padding: 10px 14px;">Varies, often printed on device label</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/virgin-media-hub-login-admin-access/">Virgin Media Hub (Modem Mode)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Settings password</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the Hub base sticker; shifts here from <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a> once Modem Mode is on.</td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">ISP broadband gateways</td>
-                  <td style="padding: 10px 14px;"><code>admin</code></td>
-                  <td style="padding: 10px 14px;">Printed on the device sticker</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Many modem status pages</td>
-                  <td style="padding: 10px 14px;">None</td>
-                  <td style="padding: 10px 14px;">None (read-only diagnostics)</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Legacy Read-Only Modems</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Opens straight to signal status with zero login box.</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <figure style="margin: 1.5rem 0; text-align: center;">
-            <img src="/images/ip/192-168-100-1-modem-ont-label-credentials.webp" alt="Hardware specification label sticker on modem showing default credentials and 192.168.100.1 address" width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Check the hardware barcode label on the bottom of your cable modem or ONT for model-specific credentials.</figcaption>
-          </figure>
-          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6;">
-            Many status pages need no login. Some ISPs lock gateway credentials, so call your provider if the label does not work. Newer Arris models require a unique password after first sign-in.
-          </p>
         </section>
 
-        <!-- Signal Metrics -->
-        <section id="signal-metrics" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">What You Can Check at 192.168.100.1</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Cable modem status pages at 192.168.100.1 show live DOCSIS signal data:
+        <section id="signal-levels" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Reading DOCSIS Signal Levels at 192.168.100.1</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            If your internet keeps dropping, opening <code>192.168.100.1</code> before calling your ISP gives you hard numbers so support can't brush you off with another reboot script. Check these five lines under <strong>Connection</strong> or <strong>Status</strong>:
           </p>
-          <div style="overflow-x: auto; margin-bottom: 1.5rem;">
-            <table class="router-table" style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
+          <figure style="margin: 1.5rem 0;">
+            <img src="/images/ip/192-168-100-1-modem-signal-status-dashboard.webp" alt="192.168.100.1 DOCSIS cable modem signal status dashboard showing downstream SNR and upstream power levels" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">DOCSIS Connection Status page at 192.168.100.1 displaying downstream power, SNR, and upstream bonded channels.</figcaption>
+          </figure>
+          <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
+            <table class="data-table" style="width: 100%; border-collapse: collapse;">
               <thead>
-                <tr style="background: var(--bg-secondary); border-bottom: 2px solid var(--border-color); text-align: left;">
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">192.168.100.1 metric</th>
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">What it tells you</th>
+                <tr style="background: var(--bg-secondary); text-align: left;">
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Diagnostic Metric</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Healthy Target Range</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">What Out-of-Spec Numbers Mean</th>
                 </tr>
               </thead>
               <tbody>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Downstream power (dBmV)</td>
-                  <td style="padding: 10px 14px;">Signal strength from the street. A healthy range is typically &minus;7 to +7 dBmV.</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Downstream Power</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>-7</code> to <code>+7 dBmV</code> (acceptable <code>-10</code> to <code>+10</code>)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Too low means loose coax or too many splitters; too high can overload the tuner.</td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Signal-to-noise ratio (dB)</td>
-                  <td style="padding: 10px 14px;">Signal quality. Values above 33 dB, ideally 36 dB or more, support stable speeds.</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Downstream SNR (Signal-to-Noise)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>36 dB</code> or higher (minimum <code>33 dB</code>)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Values dropping below <code>33 dB</code> cause packet loss, jitter, and sudden speed crashes.</td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Upstream power (dBmV)</td>
-                  <td style="padding: 10px 14px;">Strength of your transmit signal. A healthy range is 40 to 50 dBmV. Above 51 dBmV causes drops.</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Upstream Power</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>40</code> to <code>50 dBmV</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Climbing above <code>51&ndash;53 dBmV</code> forces the modem to drop upstream channels and reboot.</td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Locked channels</td>
-                  <td style="padding: 10px 14px;">Whether downstream and upstream channels are bonded and synchronized.</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Locked Bonded Channels</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">All provisioned channels <code>Locked</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Unlocked or missing OFDM/OFDMA channels point straight to coax noise.</td>
                 </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Event log</td>
-                  <td style="padding: 10px 14px;">T3 and T4 timeouts, DHCP errors, SYNC loss and automatic reboots.</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Software version</td>
-                  <td style="padding: 10px 14px;">Firmware provisioned directly by your ISP.</td>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Event Log</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Few or no critical errors</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Repeated <strong>T3</strong> and <strong>T4 Timeouts</strong> or <strong>SYNC Timing Synchronization failure</strong> prove an outside line or tap fault.</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <figure style="margin: 1.5rem 0; text-align: center;">
-            <img src="/images/ip/192-168-100-1-modem-signal-status-dashboard.webp" alt="Cable modem signal diagnostic dashboard showing downstream power levels, SNR, and event logs" width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Live DOCSIS diagnostic panel displaying downstream SNR and upstream power levels.</figcaption>
-          </figure>
-          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6;">
-            Reading these numbers helps when you call support. Healthy ranges vary by provider, so ask your ISP for its targets before booking a technician.
-          </p>
         </section>
 
-        <!-- Change WiFi Settings -->
-        <section id="change-wifi" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">Change Wi-Fi Settings at 192.168.100.1</h2>
+        <section id="wifi-settings" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Changing Wi-Fi Settings (Huawei ONTs &amp; Gateways Only)</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            This applies only if 192.168.100.1 is a combined gateway or fiber ONT with a login:
+            Standalone DOCSIS modems don't broadcast Wi-Fi, so skip this step if you only see signal charts. If <code>192.168.100.1</code> opens a <strong>Huawei HG8245H / EG8145V5</strong> or combined fiber gateway instead:
           </p>
-          <ol style="line-height: 1.8; margin-left: 1.5rem; margin-bottom: 1.25rem;">
-            <li>Sign in at <code>http://192.168.100.1</code> with the admin credentials.</li>
-            <li>Open <strong>Wi-Fi</strong>, <strong>Wireless</strong> or <strong>WLAN</strong>.</li>
-            <li>Pick the 2.4 GHz or 5 GHz band and edit the SSID and passphrase.</li>
-            <li>Choose <strong>WPA2-PSK (AES)</strong> or <strong>WPA3-Personal</strong> and click Save.</li>
-            <li>Reconnect your devices with the new password.</li>
-          </ol>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            If 192.168.100.1 is a standalone modem with no Wi-Fi, log in to your separate router at <a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">192.168.1.1</a> or <a href="/ip/192-168-0-1/" style="color: var(--accent); font-weight: 600;">192.168.0.1</a> instead.
-          </p>
-        </section>
-
-        <!-- Basic Setup Steps -->
-        <section id="setup-steps" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">Basic Setup Steps Before Opening 192.168.100.1</h2>
-          <ol style="line-height: 1.8; margin-left: 1.5rem; margin-bottom: 1.25rem;">
-            <li>Connect the coaxial cable (or fiber) firmly to the modem or ONT.</li>
-            <li>Power on the modem and wait several minutes for the Power, Downstream, Upstream and Online lights to turn solid.</li>
-            <li>Connect your router's WAN port to the modem's LAN port with Ethernet.</li>
-            <li>Power on the router and finish setup at its own address, usually 192.168.1.1.</li>
-            <li>Open <code>http://192.168.100.1</code> to inspect signal levels if the connection drops.</li>
-            <li>Call your ISP to activate the modem's MAC address if the Online light keeps blinking.</li>
+          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Sign in with your user credentials (such as <code>Epuser</code> / <code>userEp</code> or the sticker password).</li>
+            <li>Open <strong>WLAN</strong> (or <strong>Wi-Fi &gt; Basic Network Settings</strong>).</li>
+            <li>Edit the 2.4 GHz and 5 GHz SSID names and passphrases (stick to 12+ characters; generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
+            <li>Set encryption to <strong>WPA2-PSK (AES)</strong> or <strong>WPA3-Personal</strong>, click <strong>Apply</strong>, and reconnect your phone using the updated key.</li>
           </ol>
         </section>
 
-        <!-- Troubleshooting -->
         <section id="troubleshooting" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">Troubleshooting 192.168.100.1</h2>
-          
-          <div style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.25rem; border: 1px solid var(--border-color);">
-            <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-main);">1. 192.168.100.1 will not load</h3>
-            <p style="margin-bottom: 0.5rem; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              <strong>Cause:</strong> A separate router drops the request, you are on guest Wi-Fi, or you are on mobile data.
-            </p>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              <strong>Fix:</strong> Connect your laptop to the modem's Ethernet port, turn off any VPN and disable cellular data. If 192.168.100.1 still fails, power-cycle the modem for 30 seconds. The modem ties its 192.168.100.1 page to your router's MAC address, so a new router or firmware often breaks access until a restart.
-            </p>
-          </div>
-
-          <div style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.25rem; border: 1px solid var(--border-color);">
-            <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-main);">2. 192.168.100.1 loads but shows no settings</h3>
-            <p style="margin-bottom: 0.5rem; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              <strong>Cause:</strong> Standalone modems give read-only data.
-            </p>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              <strong>Fix:</strong> Manage Wi-Fi, port forwarding and DHCP from your router's own address, such as <a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">192.168.1.1</a>.
-            </p>
-          </div>
-
-          <div style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.25rem; border: 1px solid var(--border-color);">
-            <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-main);">3. Poor signal values at 192.168.100.1</h3>
-            <p style="margin-bottom: 0.5rem; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              <strong>Cause:</strong> A loose coax connector, too many splitters, or line damage near the street tap.
-            </p>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              <strong>Fix:</strong> Tighten the connectors, remove unneeded splitters, and call your ISP with the 192.168.100.1 downstream dBmV and SNR readings.
-            </p>
-          </div>
-
-          <div style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.25rem; border: 1px solid var(--border-color);">
-            <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-main);">4. Modem keeps restarting</h3>
-            <p style="margin-bottom: 0.5rem; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              <strong>Cause:</strong> A weak power supply, overheating, or upstream power surges.
-            </p>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              <strong>Fix:</strong> Give the modem airflow, plug it straight into a wall outlet, check the event log, and ask your ISP for a line check.
-            </p>
-          </div>
-
-          <div style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.25rem; border: 1px solid var(--border-color);">
-            <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-main);">5. Login rejected at 192.168.100.1</h3>
-            <p style="margin-bottom: 0.5rem; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              <strong>Cause:</strong> The ISP changed the remote-management credentials.
-            </p>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              <strong>Fix:</strong> Check the label password, or ask support for customer admin credentials.
-            </p>
-          </div>
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Fixes When 192.168.100.1 Breaks or Shows Bad Numbers</h2>
+          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
+            <li><strong>Page refuses connections after swapping routers:</strong> Power-cycle the cable modem for 30 seconds. Many DOCSIS modems bind <code>192.168.100.1</code> management routing to the previous router's MAC address until restarted.</li>
+            <li><strong>Signals look awful (<code>+52 dBmV</code> upstream or SNR under <code>33 dB</code>):</strong> Remove unused 2-way or 3-way coax splitters, finger-tighten every coax barrel connector, and read the <strong>Event Log</strong> T3/T4 timestamps to your ISP technician.</li>
+            <li><strong>Modem reboots every few hours:</strong> Move the power brick straight into a wall outlet instead of a crowded surge strip, give the vents breathing room, and watch upstream transmit power under load.</li>
+            <li><strong>Huawei ONT password rejected:</strong> Many fiber providers overwrite <code>telecomadmin</code> remotely via TR-069; check the base sticker for the customer-level <code>Epuser</code> account or ask your ISP for portal access.</li>
+            <li><strong>Typo check:</strong> Watch out for <code>192.168.l00.1</code> (lowercase <code>L</code>), <a href="/ip/192-168-10-1/"><code>192.168.10.1</code></a> (different subnet), <code>192.168.1.100</code> (a client DHCP address), or <code>192.168.100.01</code> (leading zero).</li>
+          </ul>
         </section>
 
-        <!-- Factory Reset -->
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">Factory Reset for 192.168.100.1 Gateways</h2>
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Don't Reset a Modem Just to Read Signal Levels</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Use a reset only when you cannot recover access to a combined gateway:
+            Factory resetting a cable modem rarely helps, because signal pages usually need no custom settings, and resetting a <strong>Huawei fiber ONT</strong> can wipe your ISP's <strong>PPPoE</strong>, <strong>VLAN</strong>, and <strong>OMCI</strong> provisioning completely, knocking your house offline until a technician re-pushes the config.
           </p>
-          <ol style="line-height: 1.8; margin-left: 1.5rem; margin-bottom: 1.25rem;">
-            <li>Keep the device powered on.</li>
-            <li>Find the recessed <strong>Reset</strong> pinhole on the back.</li>
-            <li>Hold it for <strong>10 to 15 seconds</strong> with a straightened paperclip.</li>
-            <li>Wait several minutes while the device restarts and re-locks channels.</li>
-            <li>Sign in with the label credentials and set up again.</li>
-          </ol>
-          <figure style="margin: 1.5rem 0; text-align: center;">
-            <img src="/images/ip/192-168-100-1-factory-reset-button-pinhole.webp" alt="Close-up macro photo of a hand using a paperclip to press the recessed factory reset button" width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Press the recessed reset pinhole for 10-15 seconds to restore factory default credentials.</figcaption>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            Only hold the rear recessed <strong>Reset</strong> pinhole for <strong>10 to 15 seconds</strong> when you changed the admin password on a combined gateway or Arris SB8200 and locked yourself out. Keep power connected for three to five minutes afterward while the modem re-locks its downstream and upstream channels, and call your ISP if the <strong>Online</strong> light keeps blinking after ten minutes.
+          </p>
+          <figure style="margin: 1.5rem 0;">
+            <img src="/images/ip/192-168-100-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on DOCSIS cable modem rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Recessed rear Reset pinhole on a cable modem (only use if locked out of a custom admin password).</figcaption>
           </figure>
-          <div style="background: rgba(220, 38, 38, 0.08); border-left: 3px solid #dc2626; padding: 0.85rem 1.15rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.55;">
-            <strong>Warning:</strong> A reset can erase Wi-Fi settings and, on some fiber ONTs, ISP provisioning files. Do not reset a modem just to read signal levels, because the 192.168.100.1 status page rarely needs a login.
-          </div>
         </section>
 
-        <!-- Common Misspellings -->
-        <section id="misspellings" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">Common 192.168.100.1 Misspellings</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            If you get search results instead of the page, check for these mistakes:
-          </p>
-          <ul style="line-height: 1.8; margin-left: 1.5rem; margin-bottom: 1.25rem;">
-            <li><code>192.168.100.1.1</code> is an invalid five-octet address.</li>
-            <li><code>192.168.l00.1</code> uses a lowercase L instead of the digit 1.</li>
-            <li><a href="/ip/192-168-10-1/" style="color: var(--accent); font-weight: 600;">192.168.10.1</a> is a different private gateway subnet.</li>
-            <li><code>192.168.1.100</code> is a typical DHCP host address, not 192.168.100.1.</li>
-            <li><code>192.168.100.01</code> has a leading zero that modern web browsers reject.</li>
-            <li><a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">192.168.1.1</a> or <a href="/ip/192-168-0-1/" style="color: var(--accent); font-weight: 600;">192.168.0.1</a> is your wireless router, not the modem at 192.168.100.1.</li>
-          </ul>
-        </section>
-
-        <!-- FAQs -->
-        <section id="faq" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1.25rem; color: var(--text-main);">Frequently Asked Questions About 192.168.100.1</h2>
-          
-          <div style="margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px; padding: 1.15rem 1.25rem; background: var(--bg-secondary);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-main);">What is 192.168.100.1?</h3>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              192.168.100.1 is a private IPv4 address that most cable modems use for a local status page. Some ONTs and gateways use 192.168.100.1 for a full login.
-            </p>
-          </div>
-
-          <div style="margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px; padding: 1.15rem 1.25rem; background: var(--bg-secondary);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-main);">Is 192.168.100.1 my router login?</h3>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              Usually not. Your router normally sits at <a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">192.168.1.1</a> or <a href="/ip/192-168-0-1/" style="color: var(--accent); font-weight: 600;">192.168.0.1</a>, and 192.168.100.1 belongs to the modem.
-            </p>
-          </div>
-
-          <div style="margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px; padding: 1.15rem 1.25rem; background: var(--bg-secondary);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-main);">What is the default password for 192.168.100.1?</h3>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              Most devices use <code>admin</code> with <code>password</code>, but the label wins. Arris S33 and S34 units may use the last eight serial digits.
-            </p>
-          </div>
-
-          <div style="margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px; padding: 1.15rem 1.25rem; background: var(--bg-secondary);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-main);">Can I open 192.168.100.1 from outside my home?</h3>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              No. 192.168.100.1 is private, so keep admin pages off the public internet.
-            </p>
-          </div>
-
-          <div style="margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px; padding: 1.15rem 1.25rem; background: var(--bg-secondary);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-main);">Why does 192.168.100.1 work only on Ethernet?</h3>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              Some devices and routers block 192.168.100.1 over Wi-Fi, or your router sits between you and the modem.
-            </p>
-          </div>
-
-          <div style="margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px; padding: 1.15rem 1.25rem; background: var(--bg-secondary);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-main);">How do I open 192.168.100.1 on my phone?</h3>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              Join the modem's own Wi-Fi, switch off mobile data, and enter 192.168.100.1 in Chrome or Safari.
-            </p>
-          </div>
-
-          <div style="margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px; padding: 1.15rem 1.25rem; background: var(--bg-secondary);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-main);">Why can't I reach 192.168.100.1 after changing routers?</h3>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              The modem often locks 192.168.100.1 to the old router's MAC address. Power-cycle the modem for 30 seconds.
-            </p>
-          </div>
-
-          <div style="margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px; padding: 1.15rem 1.25rem; background: var(--bg-secondary);">
-            <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-main);">Is 192.168.100.1 safe?</h3>
-            <p style="margin: 0; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
-              Yes, from inside your own network. Change default passwords on any device that has a login.
-            </p>
+        <section id="faqs" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Frequently Asked Questions</h2>
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What is 192.168.100.1?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><code>192.168.100.1</code> is a private IPv4 address used primarily as the built-in diagnostic status page for DOCSIS cable modems (Arris, Motorola, Netgear) and as the admin login portal for select fiber ONTs (like Huawei) and bridged Virgin Media Hubs.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 192.168.100.1 my Wi-Fi router login?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Usually not. If <code>192.168.100.1</code> loads signal power tables with no Wi-Fi menus, you're looking at a standalone modem; log into your separate wireless router at <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a> instead.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Why won't 192.168.100.1 open over Wi-Fi?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Separate wireless routers often block private <code>192.168.100.x</code> traffic headed out their WAN port. Connect a laptop straight to the modem with an Ethernet cable (and assign static IP <code>192.168.100.10</code> if coax is unplugged) to reach it cleanly.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What is the default password for 192.168.100.1 on an Arris SB8200?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Most read-only modems need no password at all, though newer firmware on the <strong>Arris SB8200</strong> uses username <code>admin</code> and either <code>password</code> or the <strong>last 8 digits of the serial number</strong> printed on the white bottom sticker.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Should I factory reset my modem or ONT to fix 192.168.100.1?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No, try power-cycling for 30 seconds and wiring directly via Ethernet first. Resetting a Huawei fiber ONT can erase your ISP's WAN provisioning and knock your internet offline completely.</p>
+            </div>
           </div>
         </section>
-
-        <!-- Bottom Line -->
-        <section id="bottom-line" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">Bottom Line on 192.168.100.1</h2>
-          <div style="background: var(--bg-surface-2); border-left: 4px solid var(--accent); padding: 1.2rem 1.4rem; border-radius: 6px; font-size: 1rem; line-height: 1.65; margin-bottom: 1.5rem;">
-            <strong>192.168.100.1 is the local address of many cable modems and some ISP gateways.</strong> Use 192.168.100.1 to check signal and connection health, not to manage home Wi-Fi. If 192.168.100.1 loads a status page, use your router's own address for settings.
-          </div>
-
-          <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: var(--text-main);">Modem Diagnostic Specs</h3>
-          <div style="overflow-x: auto; margin-bottom: 1.5rem;">
-            <table class="router-table" style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
-              <thead>
-                <tr style="background: var(--bg-secondary); border-bottom: 2px solid var(--border-color); text-align: left;">
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">Spec</th>
-                  <th style="padding: 10px 14px; font-weight: 700; color: var(--text-main);">Value</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Management IP</td>
-                  <td style="padding: 10px 14px;"><code>192.168.100.1</code></td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Standard</td>
-                  <td style="padding: 10px 14px;">DOCSIS 3.0 / 3.1</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Downstream target</td>
-                  <td style="padding: 10px 14px;">&minus;7 to +7 dBmV</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Minimum SNR</td>
-                  <td style="padding: 10px 14px;">Above 33 dB</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Upstream target</td>
-                  <td style="padding: 10px 14px;">40 to 50 dBmV</td>
-                </tr>
-                <tr style="border-bottom: 1px solid var(--border-color);">
-                  <td style="padding: 10px 14px; font-weight: 600;">Primary router</td>
-                  <td style="padding: 10px 14px;"><a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">192.168.1.1</a></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- Internal Links Block -->
-        <div style="margin-top: 2.5rem; padding: 1.5rem; background: var(--bg-secondary); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
-          <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.75rem; color: var(--text-main);">Related Gateway and Diagnostic Resources</h3>
-          <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.75rem; font-size: 0.9rem;">
-            <li><a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">&rarr; 192.168.1.1 Router Login Guide</a></li>
-            <li><a href="/ip/192-168-0-1/" style="color: var(--accent); font-weight: 600;">&rarr; 192.168.0.1 Fallback Guide</a></li>
-            <li><a href="/ip/10-0-0-1/" style="color: var(--accent); font-weight: 600;">&rarr; 10.0.0.1 Gateway Guide</a></li>
-            <li><a href="/tools/detect-gateway/" style="color: var(--accent); font-weight: 600;">&rarr; Detect Router Gateway Tool</a></li>
-            <li><a href="/tools/subnet-calculator/" style="color: var(--accent); font-weight: 600;">&rarr; Subnet CIDR Calculator</a></li>
-            <li><a href="/brands/arris/" style="color: var(--accent); font-weight: 600;">&rarr; Arris SURFboard Modems &amp; Routers</a></li>
-          </ul>
-        </div>
       </article>
 
-      <!-- Sticky Responsive Sidebar -->
-      <aside class="sidebar" style="position: sticky; top: 2rem;">
-        <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem; border: 1px solid var(--border-color);">
-          <h3 style="margin: 0 0 1rem 0; font-size: 1.05rem; font-weight: 700; color: var(--text-primary);">Table of Contents</h3>
-          <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.88rem; line-height: 1.8;">
-            <li><a href="#quick-answer" style="color: var(--text-secondary); text-decoration: none;">&rarr; Quick Answer: Open 192.168.100.1</a></li>
-            <li><a href="#quick-reference" style="color: var(--text-secondary); text-decoration: none;">&rarr; 192.168.100.1 Quick Reference</a></li>
-            <li><a href="#diagnostic-table" style="color: var(--text-secondary); text-decoration: none;">&rarr; 192.168.100.1 Diagnostic Table</a></li>
-            <li><a href="#what-is" style="color: var(--text-secondary); text-decoration: none;">&rarr; What Is 192.168.100.1?</a></li>
-            <li><a href="#modem-or-router" style="color: var(--text-secondary); text-decoration: none;">&rarr; Modem or Router Page?</a></li>
-            <li><a href="#find-gateway" style="color: var(--text-secondary); text-decoration: none;">&rarr; Find Real Gateway</a></li>
-            <li><a href="#login-pc-mac" style="color: var(--text-secondary); text-decoration: none;">&rarr; PC and Mac Setup</a></li>
-            <li><a href="#login-mobile" style="color: var(--text-secondary); text-decoration: none;">&rarr; Android &amp; iPhone Setup</a></li>
-            <li><a href="#default-credentials" style="color: var(--text-secondary); text-decoration: none;">&rarr; Default Credentials</a></li>
-            <li><a href="#signal-metrics" style="color: var(--text-secondary); text-decoration: none;">&rarr; What You Can Check</a></li>
-            <li><a href="#change-wifi" style="color: var(--text-secondary); text-decoration: none;">&rarr; Change Wi-Fi Settings</a></li>
-            <li><a href="#setup-steps" style="color: var(--text-secondary); text-decoration: none;">&rarr; Basic Setup Steps</a></li>
-            <li><a href="#troubleshooting" style="color: var(--text-secondary); text-decoration: none;">&rarr; Troubleshooting Guide</a></li>
-            <li><a href="#factory-reset" style="color: var(--text-secondary); text-decoration: none;">&rarr; Factory Reset Guide</a></li>
-            <li><a href="#misspellings" style="color: var(--text-secondary); text-decoration: none;">&rarr; Common Misspellings</a></li>
-            <li><a href="#faq" style="color: var(--text-secondary); text-decoration: none;">&rarr; Frequently Asked Questions</a></li>
-            <li><a href="#bottom-line" style="color: var(--text-secondary); text-decoration: none;">&rarr; Bottom Line on 192.168.100.1</a></li>
+      <!-- Sticky Sidebar -->
+      <aside class="post-sidebar">
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+            Table of Contents
+          </h3>
+          <ul class="sidebar-toc-list">
+            <li><a href="#modem-or-router">Modem Status vs Router Login</a></li>
+            <li><a href="#how-to-open">How to Open 192.168.100.1</a></li>
+            <li><a href="#default-credentials">Default Usernames &amp; Passwords</a></li>
+            <li><a href="#signal-levels">Reading DOCSIS Signal Levels</a></li>
+            <li><a href="#wifi-settings">Huawei ONT Wi-Fi Settings</a></li>
+            <li><a href="#troubleshooting">Quick Fixes &amp; Bad Signals</a></li>
+            <li><a href="#factory-reset">When Not to Factory Reset</a></li>
+            <li><a href="#faqs">Frequently Asked Questions</a></li>
           </ul>
         </div>
 
-        <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem; border: 1px solid var(--border-color);">
-          <h3 style="margin: 0 0 1rem 0; font-size: 1.05rem; font-weight: 700; color: var(--text-primary);">Modem Diagnostic Specs</h3>
-          <table style="width: 100%; font-size: 0.88rem; border-collapse: collapse;">
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Management IP:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right; color: var(--text-primary);">192.168.100.1</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Standard:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right; color: var(--text-primary);">DOCSIS 3.0 / 3.1</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Downstream target:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right; color: var(--text-primary);">&minus;7 to +7 dBmV</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Minimum SNR:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right; color: var(--text-primary);">&gt; 33 dB</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Upstream target:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right; color: var(--text-primary);">40 to 50 dBmV</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Primary Router:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;"><a href="/ip/192-168-1-1/" style="color: var(--accent);">192.168.1.1</a></td>
-            </tr>
-          </table>
-        </div>
-
-        <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem; border: 1px solid var(--border-color);">
-          <h3 style="margin: 0 0 1rem 0; font-size: 1.05rem; font-weight: 700; color: var(--text-primary);">Related IP Guides</h3>
-          <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.88rem; line-height: 1.8;">
-            <li><a href="/ip/192-168-1-1/" style="color: var(--accent); text-decoration: none;">&rarr; 192.168.1.1 Gateway Guide</a></li>
-            <li><a href="/ip/192-168-0-1/" style="color: var(--accent); text-decoration: none;">&rarr; 192.168.0.1 Fallback Guide</a></li>
-            <li><a href="/ip/10-0-0-1/" style="color: var(--accent); text-decoration: none;">&rarr; 10.0.0.1 Xfinity Gateway</a></li>
-            <li><a href="/tools/detect-gateway/" style="color: var(--accent); text-decoration: none;">&rarr; Detect Gateway IP Tool</a></li>
-            <li><a href="/tools/subnet-calculator/" style="color: var(--accent); text-decoration: none;">&rarr; IPv4 Subnet Calculator</a></li>
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+            Alternative Gateways
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/ip/192-168-1-1/"><span>192.168.1.1 (ASUS / Netgear)</span> &rarr;</a></li>
+            <li><a href="/ip/192-168-0-1/"><span>192.168.0.1 (TP-Link / D-Link)</span> &rarr;</a></li>
+            <li><a href="/ip/10-0-0-1/"><span>10.0.0.1 (Xfinity / Comcast)</span> &rarr;</a></li>
+            <li><a href="/ip/192-168-1-254/"><span>192.168.1.254 (AT&amp;T / BT Hub)</span> &rarr;</a></li>
+            <li><a href="/ip/"><span>All Gateway IP Hubs</span> &rarr;</a></li>
           </ul>
         </div>
 
-        <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem; border: 1px solid var(--border-color);">
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+            Diagnostic Tools
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/tools/detect-gateway/"><span>Gateway Auto-Detector</span> &rarr;</a></li>
+            <li><a href="/tools/cgnat-double-nat-checker/"><span>CGNAT &amp; Double NAT Checker</span> &rarr;</a></li>
+            <li><a href="/tools/mtu-mss-calculator/"><span>MTU &amp; TCP MSS Calculator</span> &rarr;</a></li>
+            <li><a href="/tools/dns-speed-test/"><span>Public DNS Speed Test</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            Related Router Guides
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/isp/virgin-media-hub-login-admin-access/"><span>Virgin Media Hub Modem Mode</span> &rarr;</a></li>
+            <li><a href="/brands/arris/"><span>Arris SURFboard Directory</span> &rarr;</a></li>
+            <li><a href="/brands/motorola/"><span>Motorola Cable Modems</span> &rarr;</a></li>
+            <li><a href="/brands/huawei/"><span>Huawei ONT &amp; Router Directory</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
           <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
-            Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on Arris SURFboard, Motorola, Netgear cable modems, and Huawei ONTs under controlled lab conditions.
+            Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on Arris SB8200/S33, Motorola MB8600, Netgear CM1000, and Huawei ONT hardware under lab conditions.
           </p>
         </div>
       </aside>
     </div>
   </main>
 """
-    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-100-1-cable-modem-ont-setup.webp", og_image_alt="Cable modem and broadband gateway connected for 192.168.100.1 status diagnostics", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-100-1-cable-modem-ont-setup.webp", og_image_alt="DOCSIS cable modem and fiber ONT connected for 192.168.100.1 diagnostics", og_type="article") + content + get_footer()
 
 
 def generate_custom_192_168_50_1_page():
