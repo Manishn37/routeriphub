@@ -627,6 +627,7 @@ def build_tool_internal_links_html(slug=""):
 
 def _sanitize_schema_node(node):
     if isinstance(node, dict):
+        node.pop("@context", None)
         if "publisher" in node and isinstance(node["publisher"], dict):
             node["publisher"].setdefault("logo", LOGO_SCHEMA)
             if node["publisher"].get("logo") == "https://routeriphub.com/favicon.svg":
