@@ -152,7 +152,7 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Disable VPN and Mobile Data",
-          "text": "Turn off any active VPN and switch off Mobile / Cellular Data on your phone so iOS Wi-Fi Assist doesn't route around a local LAN address."
+          "text": "Kill any active VPN and turn off Mobile / Cellular Data on your phone so iOS Wi-Fi Assist doesn't sneak local requests out over LTE."
         },
         {
           "@type": "HowToStep",
@@ -164,19 +164,19 @@
           "@type": "HowToStep",
           "position": 3,
           "name": "Open http://192.168.1.1",
-          "text": "Type http://192.168.1.1 and hit Enter. If a local certificate warning appears, click Advanced > Proceed to 192.168.1.1 (unsafe)."
+          "text": "Type http://192.168.1.1 and press Enter. If a certificate warning appears, click Advanced > Proceed to 192.168.1.1 (unsafe)."
         },
         {
           "@type": "HowToStep",
           "position": 4,
           "name": "Verify Brand Login Screen",
-          "text": "Verify you see your actual router brand's login screen before typing any password."
+          "text": "Check that the login screen matches your router brand before typing credentials."
         },
         {
           "@type": "HowToStep",
           "position": 5,
-          "name": "Sign In With Your Credentials",
-          "text": "Enter your admin username and password from your router's underside label, then click Sign In."
+          "name": "Enter Credentials and Submit",
+          "text": "Enter your admin username and password from your router's underside label, then submit."
         }
       ]
     },
@@ -220,7 +220,7 @@
           "name": "What if I forgot my 192.168.1.1 password?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Check the chassis sticker in case the factory password was never changed. If someone set a custom admin password and lost it, press and hold the recessed rear Reset pinhole for 10 to 15 seconds while the router is powered on to restore the factory defaults."
+            "text": "Check the chassis sticker in case the factory password was never changed, or try three failed logins on supported Netgear Nighthawk models to trigger serial-number recovery. If neither works, hold the recessed rear Reset pinhole for 10 to 15 seconds while the router is powered on to restore factory defaults."
           }
         }
       ]
@@ -506,40 +506,43 @@
         <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Check Your Gateway IP Before Guessing</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Skip the guessing game. Most people try <code>192.168.1.1</code>, fail, try <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>, fail again, and assume the router died, when their device already knows the exact IP it's talking to. Checking takes ten seconds:
+            Skip the guessing game. Most people try <code>192.168.1.1</code>, fail, try <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>, fail again, and assume the router died, when their device already knows the exact IP it's talking to. Takes ten seconds:
           </p>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Windows:</strong> Open Command Prompt, run <code>ipconfig</code>, and read <strong>Default Gateway</strong>.</li>
-            <li><strong>macOS:</strong> Go to <strong>System Settings &gt; Wi-Fi &gt; Details &gt; TCP/IP</strong> and check <strong>Router</strong>.</li>
-            <li><strong>iPhone / iPad:</strong> Open <strong>Settings &gt; Wi-Fi</strong>, tap the <strong>(i)</strong> icon beside your network, and look at <strong>Router</strong>.</li>
-            <li><strong>Android:</strong> Open <strong>Settings &gt; Wi-Fi</strong>, tap your network's gear icon, expand <strong>Advanced</strong>, and read <strong>Gateway</strong>.</li>
+            <li><strong>Windows:</strong> Command Prompt &gt; <code>ipconfig</code> &gt; read <strong>Default Gateway</strong>.</li>
+            <li><strong>macOS:</strong> <strong>System Settings &gt; Wi-Fi &gt; Details &gt; TCP/IP</strong> and look at <strong>Router</strong>.</li>
+            <li><strong>iPhone / iPad:</strong> Tap the <strong>(i)</strong> next to your Wi-Fi network under <strong>Settings &gt; Wi-Fi</strong> and check <strong>Router</strong>.</li>
+            <li><strong>Android:</strong> Open your active network's gear icon in Wi-Fi settings, expand <strong>Advanced</strong>, and read <strong>Gateway</strong>.</li>
           </ul>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Confirm that number actually reads <code>192.168.1.1</code> before opening a browser. If you see <code>192.168.0.1</code>, <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a>, or <a href="/ip/192-168-1-254/"><code>192.168.1.254</code></a>, open that IP instead (or use our <a href="/tools/detect-gateway/">Local Gateway Auto-Detector</a>).
+          </p>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            Confirm that field actually says <code>192.168.1.1</code> before opening a browser. If it prints <code>192.168.0.1</code>, <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a>, or <a href="/ip/192-168-1-254/"><code>192.168.1.254</code></a>, stop trying <code>.1.1</code> and open whatever number your screen just showed you (or run our <a href="/tools/detect-gateway/">Local Gateway Auto-Detector</a>). And if your personal router sits behind an ISP modem that already grabbed <code>192.168.1.1</code>, the secondary router usually bumps itself over to <a href="/ip/192-168-2-1/"><code>192.168.2.1</code></a> or <code>10.0.0.1</code> automatically on boot.
+            Watch for automatic subnet shifts on ASUS units too. When an ASUS router detects an ISP modem already holding <code>192.168.1.1</code> on its WAN port, it quietly bumps its own admin IP over to <a href="/ip/192-168-50-1/"><code>192.168.50.1</code></a> (or <a href="/ip/192-168-2-1/"><code>192.168.2.1</code></a>) to stop routing loops, which leaves <code>192.168.1.1</code> completely unreachable until you check <strong>LAN &gt; LAN IP</strong> via <code>asusrouter.com</code>.
           </p>
         </section>
 
         <section id="how-to-login" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Log In at 192.168.1.1</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Connect your phone or laptop to your main home Wi-Fi, or run an Ethernet cable into a numbered LAN port if you'd rather skip wireless quirks. Do not use a Guest Wi-Fi network; guest isolation blocks admin page access by design.
+            Join your main Wi-Fi network, or plug an Ethernet cable into a numbered LAN port if you'd rather skip wireless quirks. Stay off Guest Wi-Fi. Guest isolation blocks the admin page by design.
           </p>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Turn off any active VPN and switch off <strong>Mobile / Cellular Data</strong> on your phone so iOS Wi-Fi Assist doesn't route around a local LAN address.</li>
-            <li>Open Chrome, Safari, Edge, or Firefox and click the top <strong>address bar</strong>. Not the Google search box in the middle of a new tab. That sounds obvious, yet it's easily the number one reason <code>192.168.1.1</code> fails to load.</li>
-            <li>Type <code>http://192.168.1.1</code> and hit <strong>Enter</strong>.</li>
-            <li>Verify you see your actual router brand's login screen (for example, an ASUS, Linksys, or Netgear logo) before typing any password.</li>
-            <li>Enter your admin username and password, then click <strong>Sign In</strong>.</li>
+            <li>Kill any active VPN and turn off <strong>Mobile / Cellular Data</strong> on your phone so iOS Wi-Fi Assist doesn't sneak local requests out over LTE.</li>
+            <li>Open Chrome, Safari, Edge, or Firefox and click the top <strong>address bar</strong>. Not the Google search box in the middle of a blank tab. Sounds obvious, yet it's the number one reason <code>192.168.1.1</code> fails to load.</li>
+            <li>Type <code>http://192.168.1.1</code> and press <strong>Enter</strong>.</li>
+            <li>Check that the login screen matches your router brand (for instance, Netgear's Nighthawk header or ASUSWRT) before typing credentials.</li>
+            <li>Enter your admin username and password, then submit.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            <strong>Why a privacy warning pops up:</strong> Chrome and Edge now push HTTPS-First rules that quietly rewrite <code>192.168.1.1</code> to <code>https://192.168.1.1</code>. Because home routers ship with self-signed local certificates, the browser throws <code>NET::ERR_CERT_AUTHORITY_INVALID</code>. Nothing is hacked. As long as you typed <code>192.168.1.1</code> yourself over your own Wi-Fi, click <strong>Advanced &gt; Proceed to 192.168.1.1 (unsafe)</strong> or retype <code>http://192.168.1.1</code> explicitly.
+            <strong>Privacy warning popping up?</strong> Chrome and Edge now push HTTPS-First rules that rewrite <code>192.168.1.1</code> to <code>https://192.168.1.1</code>, hitting the router's self-signed local certificate and throwing <code>NET::ERR_CERT_AUTHORITY_INVALID</code>. Nothing is hacked. Provided you typed <code>192.168.1.1</code> yourself on your own Wi-Fi, click <strong>Advanced &gt; Proceed to 192.168.1.1 (unsafe)</strong> or retype <code>http://192.168.1.1</code> explicitly.
           </p>
         </section>
 
         <section id="what-is-192-168-1-1" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What 192.168.1.1 Actually Is</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            <code>192.168.1.1</code> is the first usable host address inside the <code>192.168.1.0/24</code> private IPv4 block defined by RFC 1918. Because private addresses never route onto the public internet, your router and your neighbor's router can both use <code>192.168.1.1</code> at the exact same moment inside their own local bubbles without colliding. It also works offline, so the admin screen loads even when your ISP's coax or fiber line goes dead.
+            <code>192.168.1.1</code> is the first usable host address inside the <code>192.168.1.0/24</code> private IPv4 block defined by RFC 1918. Because private addresses never route onto the public internet, your router and your neighbor's can both sit on <code>192.168.1.1</code> at the exact same moment without colliding. It works offline too, so the dashboard still opens when your ISP's coax or fiber line goes dead.
           </p>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -564,7 +567,7 @@
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical Legacy Login</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> / <code>admin</code> or <code>admin</code> / <code>password</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> / <code>admin</code> or <code>admin</code> / blank</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
@@ -578,10 +581,10 @@
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Usernames and Passwords (and Why Tables Lie)</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Check the sticker on the bottom of your router first. Or the plastic setup card that came in the box. That label is your real source of truth, not a generic brand list compiled years ago.
+            Flip the router over and read the sticker first. Or pull the setup card out of the box. That label is your real source of truth, not a generic brand chart copied across old blogs.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            Hardware makers largely abandoned hardcoded <code>admin/admin</code> logins after automated botnets started hijacking unpatched home routers. Most Wi-Fi 6 and Wi-Fi 7 units either print a unique random password per chassis or force you to create one during initial setup. Still, if you're working on an older box or an unconfigured unit, here's where common brands start:
+            Most Wi-Fi 6 and Wi-Fi 7 hardware abandoned hardcoded <code>admin/admin</code> logins years ago after automated botnets started hijacking unpatched home routers, opting instead for a random password per unit or forcing a custom passphrase during initial setup. Still, on older boxes or unconfigured units, here's where common brands start:
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-1-router-label-default-password.webp" alt="Close-up of router bottom specification label showing 192.168.1.1 admin username and default password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
@@ -638,61 +641,64 @@
             </table>
           </div>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            One common trap: <strong>your Wi-Fi password and your router admin password aren't the same thing</strong> unless you set them identically. Look carefully at the label for two separate boxes.
+            One trap trips up half of callers: <strong>your Wi-Fi passphrase and your router admin password aren't the same thing</strong> unless you set them identically. Look for two separate boxes on the chassis sticker.
           </p>
         </section>
 
         <section id="key-router-settings" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Once You're In: Four Settings People Forget</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            Most owners log into <code>192.168.1.1</code>, change their Wi-Fi name, and close the tab. That's backwards. Leaving the factory admin password active means anyone on your Wi-Fi (or outside your house if remote management is on) can rewrite your DNS and firewall rules whenever they please.
+            Most owners log into <code>192.168.1.1</code>, rename their Wi-Fi, and close the tab. That's backwards. Leaving the factory admin password active means anyone on your Wi-Fi (or outside your house if remote management is switched on) can rewrite your DNS and firewall rules at will.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-1-router-admin-dashboard-wifi-settings.webp" alt="Router web admin dashboard at 192.168.1.1 showing Wireless SSID, WPA3 security, and DHCP settings" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
             <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">192.168.1.1 wireless security and DHCP management panel inside the router dashboard.</figcaption>
           </figure>
           <ul style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Change the admin login password first.</strong> Make it 14+ characters and completely different from your Wi-Fi passphrase (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
-            <li><strong>Check your wireless encryption.</strong> Pick <strong>WPA3-Personal</strong> if your gear is recent, or <strong>WPA2/WPA3 Mixed</strong> when older smart plugs throw connection errors.</li>
-            <li><strong>Audit connected devices.</strong> Takes ten seconds under <strong>Client List</strong> or <strong>Attached Devices</strong> and catches freeloaders immediately.</li>
-            <li><strong>Turn off Remote Management.</strong> Leave WAN admin access disabled unless you run a proper WireGuard or OpenVPN tunnel.</li>
+            <li><strong>Change the admin login password first.</strong> Give it 14+ characters and keep it completely separate from your Wi-Fi passphrase (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
+            <li><strong>Pick WPA3-Personal</strong> (or <strong>WPA2/WPA3 Mixed</strong> if older smart plugs refuse to connect).</li>
+            <li><strong>Skim the Client List / Attached Devices page.</strong> Takes ten seconds and catches uninvited neighbors right away.</li>
+            <li><strong>Kill Remote Management</strong> unless you explicitly need it and know why. Leaving WAN admin access open to the public internet invites brute-force scans all day long.</li>
           </ul>
 
-          <h3 id="wifi-and-port-forwarding" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Changing Wi-Fi Credentials and Port Forwarding</h3>
+          <h3 id="wifi-and-port-forwarding" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Updating Wi-Fi and Port Forwarding</h3>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            To update your Wi-Fi, open <strong>Wireless</strong> (or <strong>Wi-Fi Settings</strong>), edit the 2.4 GHz and 5 GHz SSIDs, pick a 12+ character passphrase, and click <strong>Apply</strong>. Your phone will drop off Wi-Fi right as the new settings take effect, so reconnect using the updated password.
+            Open <strong>Wireless</strong> (or <strong>Wi-Fi Settings</strong>), edit your 2.4 GHz and 5 GHz SSIDs with a 12+ character passphrase, and hit <strong>Apply</strong>. Your phone will drop offline the second the new settings save; reconnect with the updated key.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            For <strong>Port Forwarding</strong> (consoles, cameras, or a home NAS), bind a static IP to that device under <strong>LAN &gt; DHCP Server / Address Reservation</strong> before adding a rule under <strong>Advanced &gt; Port Forwarding</strong> (see our <a href="/tools/port-checker/">Port Forwarding Directory</a>). Forwarding ports to an unreserved IP breaks the rule the next time your router reboots and hands that device a different address. Keep forwarded ports to the bare minimum you actually need.
+            Before adding rules under <strong>Advanced &gt; Port Forwarding</strong> (or <strong>WAN &gt; Virtual Server</strong> on ASUS; see our <a href="/tools/port-checker/">Port Forwarding Directory</a>), reserve a static LAN IP for your console, camera NVR, or NAS under <strong>DHCP Server / Address Reservation</strong>. Otherwise the router may hand that device a fresh IP after a power blink and break your port rule silently. Open only the exact ports you need.
           </p>
         </section>
 
         <section id="troubleshooting" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Why 192.168.1.1 Still Won't Open (Quick Fixes)</h2>
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Why 192.168.1.1 Still Won't Open</h2>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
-            <li><strong>Page times out completely:</strong> You're probably on cellular data, behind a VPN, connected to a Guest SSID, or sitting on a router in <strong><a href="/howto/two-routers-access-point-mode/">Access Point (AP) Mode</a></strong>. In AP Mode, the upstream main router assigns it a different DHCP address, so <code>192.168.1.1</code> won't answer at all; check your main router's client list for its current IP.</li>
-            <li><strong>Browser opens search results:</strong> You dropped the IP into a search box or forgot <code>http://</code>. Retype <code>http://192.168.1.1</code> directly in the top URL bar.</li>
-            <li><strong>Password rejected:</strong> Check Caps Lock, look closely at <code>0</code> vs <code>O</code> and <code>1</code> vs <code>l</code> on the sticker, and make sure you didn't type your Wi-Fi passphrase by mistake.</li>
-            <li><strong>Dashboard loads half-broken:</strong> A browser ad-blocker or stale cache is breaking the router's local scripts. Open a Private/Incognito window or try another browser.</li>
+            <li><strong>Page times out completely:</strong> Check for an active VPN, cellular data, Guest Wi-Fi isolation, or a router running in <strong>Access Point (AP) Mode</strong>. In AP Mode, the router drops <code>192.168.1.1</code> and takes a dynamic IP from your main upstream router instead; grab its real IP from your main router's connected devices table.</li>
+            <li><strong>Browser drops you onto Google or Bing:</strong> You typed into a search box or skipped <code>http://</code>. Retype <code>http://192.168.1.1</code> in the top URL bar.</li>
+            <li><strong>Password rejected:</strong> Check Caps Lock, squint at <code>0</code> vs <code>O</code> and <code>1</code> vs <code>l</code> on the label, and make sure you didn't enter your Wi-Fi password.</li>
+            <li><strong>UI loads half-broken or blank:</strong> Ad-blockers and stale browser caches love breaking old router scripts. Try an Incognito window.</li>
             <li><strong>Typo check:</strong> Watch out for <code>192.168.l.1</code> (lowercase <code>L</code>), <code>192.168.1.1.1</code> (extra digit), or <code>192.168.01.1</code> (leading zero).</li>
           </ul>
         </section>
 
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Resetting When Locked Out</h2>
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Recovering or Factory Resetting When Locked Out</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Check whether your router supports password recovery before nuking your setup. On Netgear Nighthawk models like the <a href="/routers/netgear-nighthawk-rax50/"><strong>RAX50</strong></a>, entering a wrong password (or clicking <strong>Cancel</strong>) three times at <code>routerlogin.net</code> or <code>192.168.1.1</code> triggers a recovery screen where typing the chassis <strong>serial number</strong> and answering your two setup security questions lets you change the admin password without touching your Wi-Fi.
+          </p>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            A factory reset wipes your custom Wi-Fi names, port forwards, static DHCP leases, and forgotten admin password, reverting everything to the sticker defaults. Save this for last, and write down any ISP <strong>PPPoE</strong> login details first if your fiber or DSL line requires them.
+            No recovery option, or forgot your security answers? Then a factory reset is your only path in. Write down any ISP <strong>PPPoE</strong> username or VLAN ID first if your fiber or DSL line requires them.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on wireless router rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
             <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory defaults.</figcaption>
           </figure>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Keep the router plugged into wall power and turned on.</li>
-            <li>Find the tiny recessed <strong>Reset</strong> pinhole on the back panel. Don't press the larger <strong>WPS</strong> or <strong>Wi-Fi</strong> buttons next to it.</li>
-            <li>Push a straightened paperclip inward until you feel a click, and <strong>hold it down for 10 to 15 seconds</strong>. Letting go after two seconds only triggers a quick reboot and leaves your locked password untouched.</li>
-            <li>Release the pin once the Power/Status LED blinks rapidly, then wait three to five minutes for the router to finish booting.</li>
-            <li>Rejoin the factory Wi-Fi SSID printed on the sticker, open <code>http://192.168.1.1</code>, and verify the setup wizard loads cleanly.</li>
+            <li>Leave the router plugged into wall power and turned on.</li>
+            <li>Locate the recessed <strong>Reset</strong> pinhole on the back panel. Ignore the larger <strong>WPS</strong> or <strong>Wi-Fi</strong> buttons beside it.</li>
+            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it for 10 to 15 seconds</strong>. Letting go after two seconds only triggers a warm reboot without wiping old passwords.</li>
+            <li>Release the pin when the Power or Status LED starts flashing rapidly, then wait three to five minutes for the boot sequence to settle.</li>
+            <li>Join the factory Wi-Fi SSID printed on the sticker, open <code>http://192.168.1.1</code>, and confirm the setup wizard appears.</li>
           </ol>
         </section>
 
@@ -717,7 +723,7 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I forgot my 192.168.1.1 password?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check the chassis sticker in case the factory password was never changed. If someone set a custom admin password and lost it, press and hold the recessed rear <strong>Reset</strong> pinhole for 10 to 15 seconds while the router is powered on to restore the factory defaults.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check the chassis sticker in case the factory password was never changed, or try three failed logins on supported Netgear Nighthawk models to trigger serial-number recovery. If neither works, hold the recessed rear <strong>Reset</strong> pinhole for 10 to 15 seconds while the router is powered on to restore factory defaults.</p>
             </div>
           </div>
         </section>
@@ -736,8 +742,8 @@
             <li><a href="#what-is-192-168-1-1">What 192.168.1.1 Actually Is</a></li>
             <li><a href="#default-credentials">Default Usernames &amp; Passwords</a></li>
             <li><a href="#key-router-settings">4 Settings People Forget</a></li>
-            <li><a href="#troubleshooting">Quick Fixes When It Won't Open</a></li>
-            <li><a href="#factory-reset">Factory Resetting</a></li>
+            <li><a href="#troubleshooting">Why It Still Won't Open</a></li>
+            <li><a href="#factory-reset">Recovery &amp; Factory Reset</a></li>
             <li><a href="#faqs">Frequently Asked Questions</a></li>
           </ul>
         </div>
