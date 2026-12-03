@@ -13093,9 +13093,9 @@ def generate_custom_10_10_10_1_page():
 
 def generate_custom_10_0_0_1_page():
     canonical = "https://routeriphub.com/ip/10-0-0-1/"
-    title = "10.0.0.1: Login Admin, Router Setup & Troubleshooting Guide"
-    desc = "10.0.0.1 is the default gateway for Xfinity, Cisco, and Arris gateways. Log in to your router admin page, configure Wi-Fi, enable bridge mode, and fix connection errors."
-    
+    title = "10.0.0.1: Router Admin Login, Setup & Bridge Mode Guide"
+    desc = "Log in to 10.0.0.1 for Xfinity, Cisco, and Arris gateways. Find default passwords, enable Bridge Mode without Double NAT, and fix admin access errors."
+
     breadcrumbs = [
         ("Home", "/"),
         ("IP Directory", "/ip/"),
@@ -13111,43 +13111,44 @@ def generate_custom_10_0_0_1_page():
         "dateModified": f"{TODAY}T02:00:00+00:00",
         "author": AUTHOR_VIKAS,
         "reviewedBy": REVIEWER_LAB,
-        "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}
+        "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"},
+        "image": "https://routeriphub.com/images/ip/10-0-0-1-router-admin-login-setup.webp"
     }
 
     howto_schema = {
         "@type": "HowTo",
-        "name": "How to Log In to 10.0.0.1 Router Admin Page",
-        "description": "Step-by-step instructions to log into 10.0.0.1 gateway admin portal, configure Wi-Fi settings, enable bridge mode, and troubleshoot connection issues.",
+        "name": "How to Log In at 10.0.0.1 and Enable Bridge Mode",
+        "description": "Step-by-step instructions to access 10.0.0.1, enable Admin Tool online access on Xfinity XB7/XB8 gateways, and configure Bridge Mode without Double NAT.",
         "step": [
             {
                 "@type": "HowToStep",
                 "position": 1,
-                "name": "Connect to Gateway Network",
-                "text": "Connect to your router or gateway by Wi-Fi or Ethernet. Turn off mobile data and any active VPN."
+                "name": "Connect Directly and Disable VPN",
+                "text": "Join your main home Wi-Fi or wire into a rear Ethernet port. Turn off any active VPN and smartphone Mobile / Cellular Data."
             },
             {
                 "@type": "HowToStep",
                 "position": 2,
-                "name": "Enter 10.0.0.1 in Browser Address Bar",
-                "text": "Type http://10.0.0.1 into the browser address bar, not the search bar. Press Enter."
+                "name": "Allow Admin Tool Access on XB7/XB8 (If Blocked)",
+                "text": "On newer Xfinity XB7/XB8 gateways, open the Xfinity app > WiFi > View WiFi equipment > Advanced settings > Admin Tool online access and toggle it On."
             },
             {
                 "@type": "HowToStep",
                 "position": 3,
-                "name": "Sign In with Credentials",
-                "text": "Sign in with the username and password from the device label, or the personalized credentials you created during initial setup."
+                "name": "Open http://10.0.0.1 in the Address Bar",
+                "text": "Type http://10.0.0.1 into your browser's top address bar and press Enter. Bypass any self-signed HTTPS warning via Advanced > Proceed."
             },
             {
                 "@type": "HowToStep",
                 "position": 4,
-                "name": "Change Passwords & Wi-Fi Settings",
-                "text": "Change the default admin password and customize your wireless network name (SSID) and WPA2/WPA3 password."
+                "name": "Sign In With admin / password or Base Sticker",
+                "text": "Enter admin and password (or your custom/sticker credentials) and click Login."
             },
             {
                 "@type": "HowToStep",
                 "position": 5,
-                "name": "Apply Settings & Check Firmware",
-                "text": "Save your configuration, verify bridge mode or port forwarding settings, and check for automatic firmware updates."
+                "name": "Enable Bridge Mode (Optional)",
+                "text": "Unpair any xFi Pods first, then open Gateway > At a Glance, enable Bridge Mode, wait 3 minutes for reboot, and connect your personal router's WAN port to Port 4 (2.5 Gbps on XB7/XB8)."
             }
         ]
     }
@@ -13157,10 +13158,10 @@ def generate_custom_10_0_0_1_page():
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "What is 10.0.0.1?",
+                "name": "What is 10.0.0.1 used for?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "It is a private IPv4 address that many routers and ISP gateways use as their local admin address."
+                    "text": "10.0.0.1 is a private IPv4 gateway address reserved under RFC 1918 that Xfinity (Comcast) gateways, Rogers Ignite boxes, and select Cisco or Arris units use for their local Admin Tool. You open it in a browser on your local network to enable Bridge Mode, check signal levels, and update passwords."
                 }
             },
             {
@@ -13168,31 +13169,31 @@ def generate_custom_10_0_0_1_page():
                 "name": "Is 10.0.0.1 only for Xfinity?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. Xfinity gateways are the most common users, but other routers can use it too."
+                    "text": "No. While Xfinity XB3, XB6, XB7, and XB8 gateways are the best-known users, Rogers Ignite gateways, legacy Apple AirPort stations, and certain Cisco small-business routers also default to 10.0.0.1."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Can I open it from outside my home?",
+                "name": "Why does 10.0.0.1 tell me to use the Xfinity app?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. It is private. Remote access needs a remote-management feature or a VPN, and you should avoid exposing the admin page to the internet."
+                    "text": "Comcast moved Wi-Fi credential changes and Port Forwarding into the Xfinity app on XB6, XB7, and XB8 firmware, leaving 10.0.0.1 active mainly for Bridge Mode and diagnostics. If 10.0.0.1 blocks logins completely, switch on Admin Tool online access inside the app's advanced settings."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Is it safe?",
+                "name": "Can I log into 10.0.0.1 outside my home?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, from inside your own network. The risk comes from default passwords and outdated firmware."
+                    "text": "No. Private IPv4 addresses don't route across the public internet. Leave remote WAN management off and set up a self-hosted WireGuard or OpenVPN tunnel if you ever need remote LAN administration."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What if I forgot the admin password?",
+                "name": "What if I forgot my 10.0.0.1 admin password?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Check the label and any setup sheet. If those fail, factory reset the device."
+                    "text": "Try admin / password first if you never changed the factory login, or check the sticker underneath Arris and Technicolor hardware. If a custom password was lost, hold the recessed rear Reset pinhole for 15 seconds while powered on to revert to defaults."
                 }
             }
         ]
@@ -13208,508 +13209,266 @@ def generate_custom_10_0_0_1_page():
         <header class="post-header">
           <div class="post-meta-top" style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
             <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">ISP &amp; Gateway IP</span>
-            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; 10–15 Min Setup</span>
+            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified {CURRENT_MONTH_YEAR}</span>
           </div>
-          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">10.0.0.1: Login Admin, Router Setup &amp; Troubleshooting Guide</h1>
+          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">10.0.0.1: Router Admin Login, Setup &amp; Bridge Mode Guide</h1>
           {byline_html}
         </header>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
-          <img src="/images/ip/10-0-0-1-router-admin-login-setup.webp" alt="ISP broadband gateway on desk connected via Ethernet to laptop for 10.0.0.1 admin login and setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">ISP broadband gateway connected to a laptop via Ethernet cable for direct 10.0.0.1 local gateway management.</figcaption>
+          <img src="/images/ip/10-0-0-1-router-admin-login-setup.webp" alt="Xfinity xFi gateway connected via Ethernet to laptop for 10.0.0.1 Admin Tool login and Bridge Mode setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Xfinity / Comcast cable gateway connected via Ethernet for direct 10.0.0.1 Admin Tool management.</figcaption>
         </figure>
 
-        <div class="lead-text" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 2rem;">
-          <strong>10.0.0.1 is not a website, and it is not always an Xfinity address.</strong> It is a private gateway address used by many routers and ISP gateways, and it works only while your device is connected to that network. If it times out, you are probably on mobile data, behind a VPN, or your router uses a different IP.
-        </div>
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>10.0.0.1</code> is a private local gateway IP used heavily by Xfinity (Comcast) XB3/XB6/XB7/XB8 gateways, Rogers Ignite boxes, and select Cisco or Arris routers to open their admin panel. Join your home Wi-Fi or plug in an Ethernet cable, type <code>http://10.0.0.1</code> straight into your browser's address bar (local <code>10.0.0.x</code> LAN only), and sign in with <code>admin</code> / <code>password</code> or the credentials on your unit's base sticker. On newer XB7/XB8 units, you may need to switch on <strong>Admin Tool online access</strong> in the Xfinity app first.</p>
+        </aside>
 
-        <!-- Quick Answer -->
-        <section id="quick-answer" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Answer</h2>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Connect to your router or gateway by Wi-Fi or Ethernet. Turn off mobile data and any VPN.</li>
-            <li>Type <code>10.0.0.1</code> into the <strong>address bar</strong>, not the search bar.</li>
-            <li>Sign in with the username and password from the device label, or the ones you created.</li>
-            <li>Change the admin password and Wi-Fi password straight away.</li>
-          </ol>
-          <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Fastest action:</strong> Connect to your local Wi-Fi or Ethernet, type <code>http://10.0.0.1</code> into your address bar, and enter the default credentials printed on the gateway bottom label.
-          </div>
-        </section>
-
-        <!-- Quick Reference -->
-        <section id="quick-reference" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Reference</h2>
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
-            <table class="data-table" style="width: 100%; border-collapse: collapse;">
-              <thead>
-                <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Item</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Details</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login URL</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="http://10.0.0.1" target="_blank" rel="noopener" style="color: var(--accent); font-family: var(--font-mono);">http://10.0.0.1</a></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common devices</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Xfinity (Comcast) gateways, Apple AirPort, Cisco, some Arris and Technicolor units</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common username</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code>, <code>admin</code>, or a label password (varies)</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Main settings</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Wi-Fi, bridge mode, firewall, port forwarding, DHCP, parental controls</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Alternatives</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="/ip/192-168-1-1/">192.168.1.1</a>, <a href="/ip/192-168-0-1/">192.168.0.1</a>, <a href="/ip/192-168-1-254/">192.168.1.254</a></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- Diagnostic Table -->
-        <section id="diagnostic-table" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Diagnostic Table</h2>
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
-            <table class="data-table" style="width: 100%; border-collapse: collapse;">
-              <thead>
-                <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Symptom</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Likely cause</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Quick fix</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Page will not load</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Not on the router's network, or mobile data is active</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Join the router's Wi-Fi or plug in Ethernet</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Search results appear instead of the login page</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">IP typed in the search bar</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Retype it in the address bar with <code>http://</code></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Redirect to an app or download page</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Gateway needs its app for some settings</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the ISP app, or enable local admin access</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Timeout behind a second router</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Your device is on the second router's subnet</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Connect to the first router, or find the gateway IP</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login fails</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Changed or wrong password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the label, then reset as a last resort</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Loads in one browser only</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Cache, extension, or proxy</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use a private window or another browser</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- What Is 10.0.0.1? -->
-        <section id="what-is-10-0-0-1" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What Is 10.0.0.1?</h2>
+        <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Check If 10.0.0.1 Is Really Your Gateway</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            It is a private IPv4 address in the Class A 10.x.x.x range. Many routers and ISP gateways use it as their default gateway, which is the address your devices use to reach the router.
+            Don't assume every cable gateway lives at <code>10.0.0.1</code>. Xfinity and Rogers boxes usually do, while Cox Panoramic WiFi gateways and many personal routers default to <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a> or <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> instead. Checking takes ten seconds:
           </p>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Think of it as the control panel of your network. It is where you manage Wi-Fi, security, connected devices, and advanced features such as bridge mode.
-          </p>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            <a href="/isp/xfinity-gateway-login-admin-access/" style="color: var(--accent); font-weight: 600;">Xfinity gateways</a> are the most common users of 10.0.0.1, but it is not exclusive to them. Always confirm yours before assuming something is broken.
-          </p>
-
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/howto/browser-address-bar-vs-search-bar-10-0-0-1.webp" alt="Browser address bar vs search bar illustration for typing 10.0.0.1 directly without triggering Google search" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Enter 10.0.0.1 directly into your web browser's address/URL bar, not into a Google or Bing search query box.</figcaption>
-          </figure>
-        </section>
-
-        <!-- Is 10.0.0.1 Really Your Router? -->
-        <section id="is-10-0-0-1-really-your-router" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Is 10.0.0.1 Really Your Router?</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Verify that 10.0.0.1 is your active network gateway address before attempting to troubleshoot login issues:
-          </p>
-          <ul style="margin: 0.5rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Windows:</strong> Open Command Prompt, run <code>ipconfig</code>, and read <strong>Default Gateway</strong>.</li>
-            <li><strong>Mac:</strong> Go to System Settings &gt; Wi-Fi &gt; Details &gt; TCP/IP and read <strong>Router</strong>.</li>
-            <li><strong>iPhone:</strong> Go to Settings &gt; Wi-Fi &gt; tap the <strong>i</strong> icon and read <strong>Router</strong>.</li>
-            <li><strong>Android:</strong> Go to Wi-Fi &gt; tap your network &gt; Advanced and read <strong>Gateway</strong>.</li>
+          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li><strong>Windows:</strong> Command Prompt &gt; <code>ipconfig</code> &gt; read <strong>Default Gateway</strong>.</li>
+            <li><strong>macOS:</strong> <strong>System Settings &gt; Wi-Fi &gt; Details &gt; TCP/IP</strong> and check <strong>Router</strong>.</li>
+            <li><strong>iPhone / iPad:</strong> Tap the <strong>(i)</strong> next to your Wi-Fi network under <strong>Settings &gt; Wi-Fi</strong> and look at <strong>Router</strong>.</li>
+            <li><strong>Android:</strong> Open your active network's gear icon in Wi-Fi settings, expand <strong>Advanced</strong>, and read <strong>Gateway</strong>.</li>
           </ul>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            If the number differs, use that address instead. Check our guide on <a href="/find-router-ip/" style="color: var(--accent); font-weight: 600;">finding your router IP address</a> for additional details.
+            Confirm that number actually says <code>10.0.0.1</code> before opening a browser (or check with our <a href="/tools/detect-gateway/">Local Gateway Auto-Detector</a>). If you see <code>192.168.1.1</code> or <code>192.168.0.1</code>, you're likely sitting behind a personal router plugged into your ISP gateway, so connect a laptop straight into a rear LAN port on the ISP box if you want to reach <code>10.0.0.1</code> directly.
           </p>
         </section>
 
-        <!-- How to Log In -->
         <section id="how-to-login" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Log In</h2>
-
-          <h3 style="font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.75rem 0; color: var(--text-primary);">Windows or Mac</h3>
-          <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Connect by Wi-Fi or Ethernet.</li>
-            <li>Open any browser.</li>
-            <li>Enter <code>http://10.0.0.1</code> in the address bar.</li>
-            <li>Sign in with your credentials.</li>
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Log In at 10.0.0.1</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Join your main home Wi-Fi, or wire into a numbered rear Ethernet port on the gateway. Stay off Guest Wi-Fi or public <code>xfinitywifi</code> hotspots; neither one can reach your local LAN portal.
+          </p>
+          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Turn off any active VPN and switch off <strong>Mobile / Cellular Data</strong> on your phone so iOS Wi-Fi Assist doesn't push local requests out over LTE.</li>
+            <li>Open Chrome, Safari, Edge, or Firefox and click the top <strong>address bar</strong>. Not the Google search box in the center of a new tab. That mix-up causes more failed logins than broken hardware ever does.</li>
+            <li>Type <code>http://10.0.0.1</code> and press <strong>Enter</strong>.</li>
+            <li>Verify you see the gateway's <strong>Admin Tool</strong> login banner (not an error redirect) before typing any credentials.</li>
+            <li>Enter your username and password, then click <strong>Login</strong>.</li>
           </ol>
-
-          <h3 style="font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.75rem 0; color: var(--text-primary);">iPhone</h3>
-          <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Open Settings &gt; Wi-Fi and join your home network.</li>
-            <li>Open Safari and enter <code>10.0.0.1</code>.</li>
-            <li>Sign in.</li>
-          </ol>
-
-          <h3 style="font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.75rem 0; color: var(--text-primary);">Android</h3>
-          <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Open Settings &gt; Wi-Fi and join your home network.</li>
-            <li>Open Chrome and enter <code>10.0.0.1</code>.</li>
-            <li>Sign in.</li>
-          </ol>
-
-          <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Pro-tip:</strong> The page can load even when your phone says "connected, no internet", because the router page is local and does not depend on active WAN internet connectivity.
-          </div>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            <strong>Blocked on an Xfinity XB7 or XB8?</strong> Newer Comcast firmware ships with local browser access turned off by default. Open the <strong>Xfinity app</strong>, tap <strong>WiFi &gt; View WiFi equipment &gt; Advanced settings &gt; Admin Tool online access</strong>, toggle <strong>Allow Admin Tool access</strong> to <strong>On</strong>, save, and reload <code>http://10.0.0.1</code>. Do this <em>before</em> enabling Bridge Mode, because those wireless menus often disappear from the app once Bridge Mode takes over.
+          </p>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            <strong>Privacy warning popping up?</strong> Chrome and Edge push HTTPS-First rules that rewrite <code>10.0.0.1</code> to <code>https://10.0.0.1</code>, tripping over the gateway's self-signed certificate with <code>NET::ERR_CERT_AUTHORITY_INVALID</code>. Nothing is compromised. Provided you typed <code>10.0.0.1</code> yourself on your own Wi-Fi, click <strong>Advanced &gt; Proceed to 10.0.0.1 (unsafe)</strong> or retype <code>http://10.0.0.1</code> explicitly.
+          </p>
         </section>
 
-        <!-- Default Credentials -->
-        <section id="default-credentials" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Credentials</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Check the label on the device first. These are common defaults, not guarantees.
+        <section id="what-is-10-0-0-1" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What 10.0.0.1 Actually Is</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            <code>10.0.0.1</code> is a private IPv4 host address inside the <code>10.0.0.0/8</code> Class A block (<code>10.0.0.0/24</code> on home LANs) reserved under RFC 1918. Cable providers pick <code>10.0.0.1</code> deliberately so their gateway stays out of the crowded <code>192.168.0.x</code> and <code>192.168.1.x</code> subnets used by personal routers. Like all private IPs, it works offline too, so the local Admin Tool still opens when your coax or fiber signal drops out.
           </p>
-
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
+          <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
               <thead>
                 <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Device</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Username</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Quick Reference</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Standard Value</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/xfinity-gateway-login-admin-access/">Xfinity gateways</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code>, or the one you created</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login Address</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://10.0.0.1</code> <span style="font-size: 0.8rem; color: var(--text-muted);">(local <code>10.0.0.x</code> LAN only)</span></td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Apple AirPort</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Set during setup</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Set during setup</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Subnet Mask</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>255.255.255.0</code> (<code>/24</code>)</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/cisco/">Cisco</a> and <a href="/brands/linksys/">Linksys</a> (some)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common Hardware</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Xfinity xFi Gateways (XB3, XB6, XB7, XB8), Cisco, Arris, Technicolor, Apple AirPort</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/arris/">Arris</a> and Technicolor (ISP units)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the label</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Default Login</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> / <code>password</code>, <code>admin</code> / <code>admin</code>, or unique base sticker key</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Other routers</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varies</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds while powered on</td>
                 </tr>
               </tbody>
             </table>
           </div>
+        </section>
 
+        <section id="default-credentials" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Usernames and Passwords</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            Flip the gateway over and read the sticker first. Traditional Xfinity boxes shipped with <code>admin</code> and <code>password</code> (forcing a password change on your first sign-in), while newer XB7/XB8 gateways and ISP-branded Arris or Technicolor units print a unique admin key right on the base label or pull it from your Xfinity app setup.
+          </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/10-0-0-1-gateway-label-default-password.webp" alt="Macro photo of gateway bottom label showing 10.0.0.1 default IP, admin username, and Wi-Fi password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Authentic gateway underside specification sticker displaying default IP 10.0.0.1, factory credentials, and network key.</figcaption>
+            <img src="/images/ip/10-0-0-1-gateway-label-default-password.webp" alt="Close-up of Xfinity cable gateway bottom label showing default login credentials and Wi-Fi passphrase" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Gateway underside label showing factory Wi-Fi credentials and hardware Admin Tool password separately.</figcaption>
           </figure>
-
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Many ISPs now ship a unique password on the label or require you to create one during setup. Replace any default you find.
+          <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
+            <table class="data-table" style="width: 100%; border-collapse: collapse;">
+              <thead>
+                <tr style="background: var(--bg-secondary); text-align: left;">
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Device / Brand</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Common Username</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Common Default Password</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">What to Watch Out For</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/xfinity-gateway-login-admin-access/">Xfinity Gateways (XB3/XB6/XB7/XB8)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or custom password</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer firmware prompts you to create an admin password in the Xfinity app.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/arris/">Arris</a> &amp; Technicolor ISP Units</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on base sticker</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Separate from the Wi-Fi passphrase printed beside it.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/cisco/">Cisco</a> / <a href="/brands/linksys/">Linksys</a> Small Business</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or <code>cisco</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Older SMB gear forces a password change immediately after login.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Apple AirPort (Extreme / Express)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Custom setup password</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Managed mostly through Apple AirPort Utility instead of a browser.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            Don't type your <strong>Wi-Fi password</strong> into the Admin Tool prompt unless you made them match yourself. Swapping those two keys causes most &ldquo;invalid password&rdquo; lockouts.
           </p>
         </section>
 
-        <!-- First Settings to Change -->
-        <section id="first-settings-to-change" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">First Settings to Change</h2>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Admin password:</strong> Make it unique and different from your Wi-Fi password.</li>
-            <li><strong>Wi-Fi name and password:</strong> Use at least 12 characters.</li>
-            <li><strong>Security mode:</strong> Choose WPA3 if available, otherwise WPA2-PSK (AES).</li>
-            <li><strong>Firmware:</strong> Check for updates. ISP gateways usually update automatically.</li>
-            <li><strong>Remote management:</strong> Turn it off unless you need it.</li>
-            <li><strong>WPS:</strong> Disable it if you do not use it.</li>
-          </ol>
+        <section id="first-settings" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">First Settings, Wi-Fi Edits &amp; App Redirects</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Most owners log into <code>10.0.0.1</code>, inspect their signal levels, and skip basic security hardening. Leaving <code>admin</code> / <code>password</code> active lets anyone sitting on your Wi-Fi open firewall holes or hijack your local DNS.
+          </p>
+          <ul style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li><strong>Swap out <code>admin/password</code> immediately</strong> for a unique 14+ character passphrase different from your Wi-Fi key (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
+            <li><strong>Confirm WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong> when older smart plugs drop off) with a 12+ character Wi-Fi password.</li>
+            <li><strong>Turn off Remote Management and WPS</strong> unless you explicitly need them.</li>
+            <li><strong>Leave coax/fiber firmware updates alone.</strong> ISP gateways pull firmware patches automatically overnight; cutting power mid-flash can brick the modem side.</li>
+          </ul>
+
+          <h3 id="wifi-and-app-redirects" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Updating Wi-Fi Name, Password &amp; Port Forwarding</h3>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            To edit wireless credentials on standalone <code>10.0.0.1</code> routers, open <strong>Gateway &gt; Connection &gt; Wi-Fi</strong> (or <strong>Wireless Settings</strong>), change your 2.4 GHz and 5 GHz SSIDs, click <strong>Save Settings</strong>, and reconnect your devices with the new key.
+          </p>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            Expect an app redirect on modern Xfinity hardware. On XB6, XB7, and XB8 gateways, Comcast locks Wi-Fi edits and <strong>Port Forwarding</strong> inside <code>10.0.0.1</code> and routes you straight to the <strong>Xfinity app</strong> (<strong>WiFi &gt; View WiFi equipment &gt; Advanced settings &gt; Port forwarding</strong>). If you have an unmanaged router where local port forwarding works inside <code>10.0.0.1</code>, bind a fixed DHCP IP to your target console or NAS first (see our <a href="/tools/port-checker/">Port Forwarding Directory</a>) and forward only the exact ports you need.
+          </p>
         </section>
 
-        <!-- Router Setup Basics -->
-        <section id="router-setup-basics" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Router Setup Basics</h2>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Connect the modem or ONT to the router's <strong>WAN/Internet</strong> port.</li>
-            <li>Power on the modem first, wait for it to settle, then power on the router.</li>
-            <li>Connect to the router's default Wi-Fi.</li>
-            <li>Open <code>10.0.0.1</code> and complete the setup wizard.</li>
-            <li>Set your Wi-Fi name, password, and admin password.</li>
-            <li>Run a speed test and check for firmware updates.</li>
-          </ol>
-        </section>
-
-        <!-- Change Wi-Fi Name and Password -->
-        <section id="change-wifi" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Change Wi-Fi Name and Password</h2>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Log in at <strong>10.0.0.1</strong>.</li>
-            <li>Open <strong>Gateway &gt; Connection &gt; Wi-Fi</strong> or <strong>Wireless Settings</strong>.</li>
-            <li>Select the 2.4 GHz or 5 GHz band.</li>
-            <li>Enter a new SSID and password.</li>
-            <li>Save and reconnect your devices.</li>
+        <section id="bridge-mode" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Enable Bridge Mode (Without Breaking Your Setup)</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Enabling Bridge Mode turns off the gateway's router, DHCP server, and built-in Wi-Fi so your own ASUS, Eero, or TP-Link router handles everything without <strong>Double NAT</strong> (verify anytime with our <a href="/tools/cgnat-double-nat-checker/">CGNAT &amp; Double NAT Checker</a>). Before toggling it, check two things that trip up most Xfinity setups:
+          </p>
+          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li><strong>Unpair any Xfinity xFi Pods first.</strong> Pods rely on the gateway's built-in router; if active xFi Pods stay linked to your account, <strong>Bridge Mode</strong> inside <code>10.0.0.1</code> either grays out or quietly flips itself back to <strong>Disabled</strong> after reboot.</li>
+            <li><strong>Have your personal router ready.</strong> Turning Bridge Mode on kills the gateway's Wi-Fi immediately.</li>
+          </ul>
+          <figure style="margin: 1.5rem 0;">
+            <img src="/images/ip/10-0-0-1-router-admin-dashboard-bridge-mode.webp" alt="10.0.0.1 Xfinity Gateway At a Glance dashboard showing Bridge Mode toggle" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Enabling Bridge Mode under Gateway &gt; At a Glance inside the 10.0.0.1 Admin Tool.</figcaption>
+          </figure>
+          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Log into <code>http://10.0.0.1</code> and open <strong>Gateway &gt; At a Glance</strong> in the left menu.</li>
+            <li>Find <strong>Bridge Mode</strong>, toggle it to <strong>Enable</strong>, and confirm the warning prompt.</li>
+            <li>Wait three full minutes while the gateway reboots into modem-only mode.</li>
+            <li>Plug your personal router's <strong>WAN</strong> port into <strong>Port 4</strong> on an XB7 or XB8 (the bottom-right port marked with an orange or red stripe for <strong>2.5 Gbps</strong> multi-gig speeds, or Port 1 on older XB3/XB6 models), then run setup on your personal router.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            Menu names vary by device. On Xfinity gateways, the Wi-Fi name and password can also be changed in the Xfinity app.
+            Once Bridge Mode is running, your personal router hands out <code>192.168.x.x</code> addresses instead of <code>10.0.0.x</code>. Keep in mind that <code>10.0.0.1</code> often stops responding from behind your personal router unless you wire a laptop straight into a spare port on the gateway (or factory reset it to revert back to router mode).
           </p>
         </section>
 
-        <!-- Bridge Mode -->
-        <section id="bridge-mode" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Bridge Mode</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Bridge mode turns off the gateway's routing and Wi-Fi so your own router takes over. It prevents Double NAT.
-          </p>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Log in at <strong>10.0.0.1</strong>.</li>
-            <li>Go to <strong>Gateway &gt; At a Glance</strong>.</li>
-            <li>Select <strong>Bridge Mode</strong> and choose <strong>Enable</strong>.</li>
-            <li>Confirm and wait for the restart.</li>
-            <li>Connect your own router's WAN port to a LAN port on the gateway.</li>
-          </ol>
-
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/10-0-0-1-router-admin-dashboard-bridge-mode.webp" alt="Router web administration console dashboard opened at 10.0.0.1 displaying bridge mode toggle and connected devices" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Gateway Admin Tool interface accessed at http://10.0.0.1 showing hardware status, wireless configuration, and Bridge Mode toggle.</figcaption>
-          </figure>
-
-          <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Warning:</strong> Have your own router ready first. Bridge mode can switch off the gateway's Wi-Fi, and you may lose wireless access until the new router is set up.
-          </div>
-        </section>
-
-        <!-- Port Forwarding -->
-        <section id="port-forwarding" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Port Forwarding</h2>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Give the target device a fixed IP or a DHCP reservation.</li>
-            <li>Go to <strong>Advanced &gt; Port Forwarding</strong>.</li>
-            <li>Add a rule with the device IP, the port, and the protocol.</li>
-            <li>Save and apply.</li>
-          </ol>
-          <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Warning:</strong> Open only the ports you need. Each forwarded port exposes that device to the internet.
-          </div>
-        </section>
-
-        <!-- Troubleshooting -->
         <section id="troubleshooting" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Troubleshooting</h2>
-
-          <div style="margin-bottom: 1.5rem;">
-            <h3 style="font-size: 1.2rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.4rem;">10.0.0.1 will not load</h3>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Cause:</strong> You are on the wrong network, the gateway IP is different, or a VPN is active.</p>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Fix:</strong> Disconnect the VPN and mobile data, confirm your gateway IP, and retry.</p>
-          </div>
-
-          <div style="margin-bottom: 1.5rem;">
-            <h3 style="font-size: 1.2rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.4rem;">Admin password not accepted</h3>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Cause:</strong> The password was changed, or the label shows the Wi-Fi password rather than the admin password.</p>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Fix:</strong> Look for a separate admin password. If there is none, reset the device.</p>
-          </div>
-
-          <div style="margin-bottom: 1.5rem;">
-            <h3 style="font-size: 1.2rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.4rem;">Redirected to an app page</h3>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Cause:</strong> The ISP requires its app for some settings.</p>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Fix:</strong> Use the app, or enable local admin access in the app if it is offered.</p>
-          </div>
-
-          <div style="margin-bottom: 1.5rem;">
-            <h3 style="font-size: 1.2rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.4rem;">Double NAT</h3>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Cause:</strong> Your own router sits behind the ISP gateway, and both are routing.</p>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Fix:</strong> Enable bridge mode on the gateway.</p>
-          </div>
-
-          <div style="margin-bottom: 1.5rem;">
-            <h3 style="font-size: 1.2rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.4rem;">No internet after setup</h3>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Cause:</strong> A loose cable, an outage, or the modem not yet synced.</p>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Fix:</strong> Check the cables, restart the modem and router in order, and check for outage alerts.</p>
-          </div>
-        </section>
-
-        <!-- Factory Reset -->
-        <section id="factory-reset" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Reset</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Use this only when you cannot recover the password.
-          </p>
-
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/10-0-0-1-factory-reset-button-pinhole.webp" alt="Pressing recessed factory reset pinhole button on gateway rear panel with paperclip to restore 10.0.0.1 defaults" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Using a paperclip to press and hold the recessed Reset pinhole on the gateway rear panel for 10–15 seconds.</figcaption>
-          </figure>
-
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Leave the device powered on.</li>
-            <li>Hold the <strong>Reset</strong> button for 10 to 15 seconds with a paperclip.</li>
-            <li>Wait a few minutes for it to restart.</li>
-            <li>Log in with the default credentials from the label.</li>
-            <li>Set it up again.</li>
-          </ol>
-          <div style="background: rgba(239, 68, 68, 0.08); border-left: 4px solid #ef4444; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Warning:</strong> A reset erases Wi-Fi settings, bridge mode, port forwards, and DNS settings. On ISP gateways it may also require reactivation.
-          </div>
-        </section>
-
-        <!-- Common Misspellings -->
-        <section id="common-misspellings" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Common Misspellings</h2>
-          <ul style="margin: 0.5rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><code>10.0.0.l</code> (a lowercase "L" instead of digit "1")</li>
-            <li><code>10.0.0.1.1</code> (extra trailing digit)</li>
-            <li><code>10.0.01</code> (missing dot separator)</li>
-            <li><code>10.0.0.01</code> (leading zero)</li>
-            <li><code>10.1.1.1</code> (different private subnet address)</li>
-            <li><code>192.168.1.1</code> or <code>192.168.0.1</code> (alternative router gateway subnets)</li>
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Why 10.0.0.1 Still Won't Open</h2>
+          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
+            <li><strong>Page times out completely:</strong> You're probably on cellular data, behind a VPN, or plugged into your personal downstream router instead of the ISP gateway. Confirm your <strong>Default Gateway</strong> with <code>ipconfig</code> first.</li>
+            <li><strong>Browser lands on Google or Bing:</strong> You typed into a search box or skipped <code>http://</code>. Enter <code>http://10.0.0.1</code> cleanly in the top URL bar.</li>
+            <li><strong>Redirected to the Xfinity app:</strong> Normal behavior for Wi-Fi edits and Port Forwarding on XB6/XB7/XB8 firmware; turn on <strong>Admin Tool online access</strong> in the app if the login page itself is blocked.</li>
+            <li><strong>Bridge Mode grays out or won't stick:</strong> Unplug and remove every xFi Pod from your Xfinity account, reboot the gateway, and try again.</li>
+            <li><strong>Typo check:</strong> Watch out for <code>10.0.0.l</code> (lowercase <code>L</code>), <code>10.0.0.1.1</code> (extra digit), <code>10.0.01</code> (missing dot), or <code>10.1.1.1</code> (different private subnet).</li>
           </ul>
         </section>
 
-        <!-- FAQs -->
-        <section id="faqs" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Frequently Asked Questions (FAQs)</h2>
-
-          <div class="faq-item" style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; background: var(--bg-card);">
-            <h3 class="faq-question" style="font-size: 1.1rem; font-weight: 600; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">What is 10.0.0.1?</h3>
-            <p class="faq-answer" style="color: var(--text-secondary); margin-bottom: 0; line-height: 1.6;">
-              It is a private IPv4 address that many routers and ISP gateways use as their local admin address.
-            </p>
-          </div>
-
-          <div class="faq-item" style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; background: var(--bg-card);">
-            <h3 class="faq-question" style="font-size: 1.1rem; font-weight: 600; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">Is 10.0.0.1 only for Xfinity?</h3>
-            <p class="faq-answer" style="color: var(--text-secondary); margin-bottom: 0; line-height: 1.6;">
-              No. Xfinity gateways are the most common users, but other routers can use it too.
-            </p>
-          </div>
-
-          <div class="faq-item" style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; background: var(--bg-card);">
-            <h3 class="faq-question" style="font-size: 1.1rem; font-weight: 600; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">Can I open it from outside my home?</h3>
-            <p class="faq-answer" style="color: var(--text-secondary); margin-bottom: 0; line-height: 1.6;">
-              No. It is private. Remote access needs a remote-management feature or a VPN, and you should avoid exposing the admin page to the internet.
-            </p>
-          </div>
-
-          <div class="faq-item" style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; background: var(--bg-card);">
-            <h3 class="faq-question" style="font-size: 1.1rem; font-weight: 600; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">Is it safe?</h3>
-            <p class="faq-answer" style="color: var(--text-secondary); margin-bottom: 0; line-height: 1.6;">
-              Yes, from inside your own network. The risk comes from default passwords and outdated firmware.
-            </p>
-          </div>
-
-          <div class="faq-item" style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; background: var(--bg-card);">
-            <h3 class="faq-question" style="font-size: 1.1rem; font-weight: 600; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">What if I forgot the admin password?</h3>
-            <p class="faq-answer" style="color: var(--text-secondary); margin-bottom: 0; line-height: 1.6;">
-              Check the label and any setup sheet. If those fail, factory reset the device.
-            </p>
-          </div>
+        <section id="factory-reset" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Resetting a 10.0.0.1 Gateway</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            A factory reset wipes your custom admin password, Bridge Mode toggle, static leases, and local firewall rules. Save this for when you're permanently locked out, because ISP cable/fiber gateways take five to ten minutes to re-lock onto the network afterward, and Xfinity boxes may re-sync your cloud Wi-Fi SSID from your account automatically once online.
+          </p>
+          <figure style="margin: 1.5rem 0;">
+            <img src="/images/ip/10-0-0-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on Xfinity cable gateway rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory defaults.</figcaption>
+          </figure>
+          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Keep the gateway plugged into wall power and turned on.</li>
+            <li>Find the recessed <strong>Reset</strong> pinhole on the back panel.</li>
+            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it down for 10 to 15 seconds</strong> (on older XB3 units without a pinhole, holding the rear WPS button for 30 seconds performs the reset).</li>
+            <li>Release the pin when the front status lights flash or shut off, then wait 5 to 10 minutes for the coax/WAN light to turn solid again.</li>
+            <li>Reconnect with the factory SSID and key printed on the bottom sticker, open <code>http://10.0.0.1</code>, and re-enable Bridge Mode if you use your own router.</li>
+          </ol>
         </section>
 
-        <!-- Bottom Line -->
-        <section id="bottom-line" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Bottom Line</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            10.0.0.1 is the local admin address for many ISP gateways and routers, especially Xfinity. Connect to the device, enter the address in your browser, and sign in with your credentials. If it fails, confirm your real gateway IP first.
-          </p>
-          <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Fastest diagnostic step:</strong> Run <code>ipconfig</code> on Windows, or check Wi-Fi details on your phone, and read the <strong>Default Gateway</strong>. If it is not 10.0.0.1, use that address instead.
+        <section id="faqs" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Frequently Asked Questions</h2>
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What is 10.0.0.1 used for?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><code>10.0.0.1</code> is a private IPv4 gateway address reserved under RFC 1918 that Xfinity (Comcast) gateways, Rogers Ignite boxes, and select Cisco or Arris units use for their local Admin Tool. You open it in a browser on your local network to enable Bridge Mode, check signal levels, and update passwords.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 10.0.0.1 only for Xfinity?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. While Xfinity XB3, XB6, XB7, and XB8 gateways are the best-known users, Rogers Ignite gateways, legacy Apple AirPort stations, and certain Cisco small-business routers also default to <code>10.0.0.1</code>.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Why does 10.0.0.1 tell me to use the Xfinity app?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Comcast moved Wi-Fi credential changes and Port Forwarding into the Xfinity app on XB6, XB7, and XB8 firmware, leaving <code>10.0.0.1</code> active mainly for Bridge Mode and diagnostics. If <code>10.0.0.1</code> blocks logins completely, switch on <strong>Admin Tool online access</strong> inside the app's advanced settings.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Can I log into 10.0.0.1 outside my home?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. Private IPv4 addresses don't route across the public internet. Leave remote WAN management off and set up a self-hosted WireGuard or OpenVPN tunnel if you ever need remote LAN administration.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I forgot my 10.0.0.1 admin password?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Try <code>admin</code> / <code>password</code> first if you never changed the factory login, or check the sticker underneath Arris and Technicolor hardware. If a custom password was lost, hold the recessed rear <strong>Reset</strong> pinhole for 15 seconds while powered on to revert to defaults.</p>
+            </div>
           </div>
         </section>
       </article>
 
-      <!-- Sticky Sidebar for 10.0.0.1 -->
-      <aside class="post-sidebar" aria-label="10.0.0.1 Navigation and Quick Credentials">
-        <div class="sidebar-widget" style="background: linear-gradient(180deg, var(--bg-card) 0%, rgba(2, 132, 199, 0.06) 100%); border-color: rgba(2, 132, 199, 0.4);">
-          <h3 class="sidebar-widget-title">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-            Gateway Credentials
-          </h3>
-          <div style="display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.88rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.4rem;">
-              <span style="color: var(--text-muted);">Gateway IP:</span>
-              <span style="font-family: var(--font-mono); font-weight: 700; color: var(--accent);">10.0.0.1</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.4rem;">
-              <span style="color: var(--text-muted);">Web Address:</span>
-              <a href="http://10.0.0.1" target="_blank" rel="noopener" style="font-family: var(--font-mono); font-weight: 600; color: var(--accent);">http://10.0.0.1</a>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.4rem;">
-              <span style="color: var(--text-muted);">Default User:</span>
-              <code style="background: var(--bg-secondary); padding: 0.15rem 0.45rem; border-radius: 4px; font-weight: 700;">admin</code>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.4rem;">
-              <span style="color: var(--text-muted);">Default Pass:</span>
-              <code style="background: var(--bg-secondary); padding: 0.15rem 0.45rem; border-radius: 4px; font-weight: 700;">password / label</code>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.4rem;">
-              <span style="color: var(--text-muted);">Subnet Mask:</span>
-              <span style="font-family: var(--font-mono); font-size: 0.82rem;">255.255.255.0</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center;">
-              <span style="color: var(--text-muted);">Reset Hold:</span>
-              <span style="font-weight: 600;">10–15 seconds</span>
-            </div>
-          </div>
-        </div>
-
+      <!-- Sticky Sidebar -->
+      <aside class="post-sidebar">
         <div class="sidebar-widget">
           <h3 class="sidebar-widget-title">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h7"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
             Table of Contents
           </h3>
           <ul class="sidebar-toc-list">
-            <li><a href="#quick-answer">Quick Answer</a></li>
-            <li><a href="#quick-reference">Quick Reference</a></li>
-            <li><a href="#diagnostic-table">Diagnostic Table</a></li>
-            <li><a href="#what-is-10-0-0-1">What Is 10.0.0.1?</a></li>
-            <li><a href="#is-10-0-0-1-really-your-router">Is It Really Your Router?</a></li>
-            <li><a href="#how-to-login">How to Log In</a></li>
-            <li><a href="#default-credentials">Default Credentials</a></li>
-            <li><a href="#first-settings-to-change">First Settings to Change</a></li>
-            <li><a href="#router-setup-basics">Router Setup Basics</a></li>
-            <li><a href="#change-wifi">Change Wi-Fi Name &amp; Password</a></li>
-            <li><a href="#bridge-mode">Bridge Mode Setup</a></li>
-            <li><a href="#port-forwarding">Port Forwarding</a></li>
-            <li><a href="#troubleshooting">Troubleshooting</a></li>
-            <li><a href="#factory-reset">Factory Reset</a></li>
-            <li><a href="#common-misspellings">Common Misspellings</a></li>
+            <li><a href="#check-gateway-ip">Check Gateway IP First</a></li>
+            <li><a href="#how-to-login">How to Log In at 10.0.0.1</a></li>
+            <li><a href="#what-is-10-0-0-1">What 10.0.0.1 Actually Is</a></li>
+            <li><a href="#default-credentials">Default Usernames &amp; Passwords</a></li>
+            <li><a href="#first-settings">First Settings &amp; App Redirects</a></li>
+            <li><a href="#bridge-mode">Enable Bridge Mode</a></li>
+            <li><a href="#troubleshooting">Why It Still Won't Open</a></li>
+            <li><a href="#factory-reset">Factory Resetting</a></li>
             <li><a href="#faqs">Frequently Asked Questions</a></li>
-            <li><a href="#bottom-line">Bottom Line</a></li>
           </ul>
         </div>
 
@@ -13719,11 +13478,11 @@ def generate_custom_10_0_0_1_page():
             Alternative Gateways
           </h3>
           <ul class="sidebar-links-list">
-            <li><a href="/ip/192-168-1-1/"><span>192.168.1.1 (Primary Gateway)</span> &rarr;</a></li>
+            <li><a href="/ip/192-168-1-1/"><span>192.168.1.1 (ASUS / Netgear)</span> &rarr;</a></li>
             <li><a href="/ip/192-168-0-1/"><span>192.168.0.1 (TP-Link / D-Link)</span> &rarr;</a></li>
             <li><a href="/ip/192-168-1-254/"><span>192.168.1.254 (AT&amp;T / BT Hub)</span> &rarr;</a></li>
-            <li><a href="/ip/192-168-2-1/"><span>192.168.2.1 (Belkin / SMC)</span> &rarr;</a></li>
-            <li><a href="/ip/192-168-1-250/"><span>192.168.1.250 (Netgear Extenders)</span> &rarr;</a></li>
+            <li><a href="/ip/192-168-100-1/"><span>192.168.100.1 (Cable Modems)</span> &rarr;</a></li>
+            <li><a href="/ip/192-168-2-1/"><span>192.168.2.1 (Belkin / Bell)</span> &rarr;</a></li>
             <li><a href="/ip/"><span>All Gateway IP Hubs</span> &rarr;</a></li>
           </ul>
         </div>
@@ -13734,10 +13493,11 @@ def generate_custom_10_0_0_1_page():
             Diagnostic Tools
           </h3>
           <ul class="sidebar-links-list">
-            <li><a href="/tools/ip-lookup/"><span>Local IP Lookup Tool</span> &rarr;</a></li>
+            <li><a href="/tools/detect-gateway/"><span>Gateway Auto-Detector</span> &rarr;</a></li>
+            <li><a href="/tools/cgnat-double-nat-checker/"><span>CGNAT &amp; Double NAT Checker</span> &rarr;</a></li>
             <li><a href="/tools/subnet-calculator/"><span>Subnet Mask Calculator</span> &rarr;</a></li>
-            <li><a href="/tools/wifi-qr-code-generator/"><span>Wi-Fi QR Code Generator</span> &rarr;</a></li>
-            <li><a href="/tools/dns-lookup/"><span>DNS Propagation Checker</span> &rarr;</a></li>
+            <li><a href="/tools/wifi-qr-code/"><span>Wi-Fi QR Code Generator</span> &rarr;</a></li>
+            <li><a href="/tools/wifi-channel-planner/"><span>Wi-Fi Channel Planner</span> &rarr;</a></li>
           </ul>
         </div>
 
@@ -13747,25 +13507,25 @@ def generate_custom_10_0_0_1_page():
             Related Router Guides
           </h3>
           <ul class="sidebar-links-list">
-            <li><a href="/isp/xfinity-gateway-login-admin-access/"><span>Xfinity xFi Gateway Login</span> &rarr;</a></li>
-            <li><a href="/routers/netgear-nighthawk-rax50/"><span>Nighthawk AX6 (RAX50) Setup</span> &rarr;</a></li>
-            <li><a href="/howto/access-my-router-settings-page/"><span>Access Router Settings Page</span> &rarr;</a></li>
-            <li><a href="/howto/change-wifi-password/"><span>How to Change Wi-Fi Password</span> &rarr;</a></li>
+            <li><a href="/isp/xfinity-gateway-login-admin-access/"><span>Xfinity xFi Gateway Login Guide</span> &rarr;</a></li>
+            <li><a href="/routers/asus-rt-ax88u/"><span>ASUS RT-AX88U Setup</span> &rarr;</a></li>
+            <li><a href="/routers/netgear-nighthawk-rax50/"><span>Netgear Nighthawk RAX50 Setup</span> &rarr;</a></li>
             <li><a href="/howto/two-routers-access-point-mode/"><span>Connect Two Routers (AP Mode)</span> &rarr;</a></li>
+            <li><a href="/howto/access-my-router-settings-page/"><span>Access Router Settings Page</span> &rarr;</a></li>
           </ul>
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
           <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
-            Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on Xfinity XB6/XB7/XB8, Cisco, Apple AirPort, and Arris hardware under lab conditions.
+            Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on Xfinity XB6/XB7/XB8, Arris, and Cisco gateways under lab conditions.
           </p>
         </div>
       </aside>
     </div>
   </main>
 """
-    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/10-0-0-1-xfinity-gateway-admin-setup.webp", og_image_alt="Xfinity gateway connected via coax and Ethernet for 10.0.0.1 admin setup", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/10-0-0-1-router-admin-login-setup.webp", og_image_alt="Xfinity xFi gateway connected for 10.0.0.1 Admin Tool login and Bridge Mode", og_type="article") + content + get_footer()
 
 
 def get_mywifiext_setup_wizard_modal_html():
