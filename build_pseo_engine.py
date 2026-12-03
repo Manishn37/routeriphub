@@ -14858,9 +14858,9 @@ def generate_custom_192_168_1_1_page():
 
 def generate_custom_192_168_0_1_page():
     canonical = "https://routeriphub.com/ip/192-168-0-1/"
-    title = "192.168.0.1: Router Admin Login, Default Credentials & Setup Guide"
-    desc = "192.168.0.1 is the default gateway for D-Link, TP-Link, Netgear, and Tenda routers. Access admin login, default passwords, Wi-Fi settings, and troubleshoot connection errors."
-    
+    title = "192.168.0.1: Router Login, Default Passwords & Setup Guide"
+    desc = "Log in to 192.168.0.1 for TP-Link, D-Link, Netgear, and Tenda routers. Check default passwords, fix SSL or IP conflicts, and reset your router safely."
+
     breadcrumbs = [
         ("Home", "/"),
         ("IP Directory", "/ip/"),
@@ -14876,43 +14876,44 @@ def generate_custom_192_168_0_1_page():
         "dateModified": f"{TODAY}T02:00:00+00:00",
         "author": AUTHOR_VIKAS,
         "reviewedBy": REVIEWER_LAB,
-        "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}
+        "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"},
+        "image": "https://routeriphub.com/images/ip/192-168-0-1-router-admin-login-setup.webp"
     }
 
     howto_schema = {
         "@type": "HowTo",
         "name": "How to Log In to 192.168.0.1 Router Admin Page",
-        "description": "Step-by-step instructions to log into 192.168.0.1 router admin portal, configure Wi-Fi credentials, and troubleshoot connectivity.",
+        "description": "Step-by-step instructions to connect to 192.168.0.1, bypass HTTPS privacy warnings, enter your router credentials, and configure Wi-Fi or port forwarding.",
         "step": [
             {
                 "@type": "HowToStep",
                 "position": 1,
-                "name": "Connect to Local Network",
-                "text": "Connect to your router by Wi-Fi or Ethernet. Turn off mobile data and any active VPN."
+                "name": "Connect Directly to Your Main Router Network",
+                "text": "Connect your computer to your router's main Wi-Fi network (never a Guest SSID) or plug into a numbered LAN Ethernet port. Turn off any VPN or mobile data."
             },
             {
                 "@type": "HowToStep",
                 "position": 2,
-                "name": "Enter 192.168.0.1 in Address Bar",
-                "text": "Type http://192.168.0.1 into the browser address bar, not the search bar. Press Enter."
+                "name": "Open http://192.168.0.1 in the Address Bar",
+                "text": "Click the URL address bar at the top of the browser, type http://192.168.0.1, and press Enter."
             },
             {
                 "@type": "HowToStep",
                 "position": 3,
-                "name": "Sign In with Credentials",
-                "text": "Enter the default username and password from the router label (commonly admin / admin, admin / password, or blank)."
+                "name": "Bypass Privacy Certificate Warnings",
+                "text": "If your browser forces HTTPS and displays NET::ERR_CERT_AUTHORITY_INVALID, click Advanced and Proceed to 192.168.0.1 (unsafe)."
             },
             {
                 "@type": "HowToStep",
                 "position": 4,
-                "name": "Update Passwords and Wi-Fi Settings",
-                "text": "Change the default admin password and customize the Wi-Fi network name (SSID) and WPA2/WPA3 passphrase."
+                "name": "Sign In With Your Admin Credentials",
+                "text": "Enter your username and admin password from the router label, or create a new local password during first-time setup."
             },
             {
                 "@type": "HowToStep",
                 "position": 5,
-                "name": "Save and Check Firmware",
-                "text": "Save your wireless settings and install the latest firmware updates to ensure network security."
+                "name": "Secure Wi-Fi, Firmware & Port Forwarding",
+                "text": "Replace default credentials, set WPA3-Personal wireless encryption, check for firmware updates, and configure DHCP reservations before forwarding ports."
             }
         ]
     }
@@ -14922,10 +14923,10 @@ def generate_custom_192_168_0_1_page():
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "What is 192.168.0.1?",
+                "name": "What is 192.168.0.1 used for?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "It is a private IPv4 address that many routers use as their local admin address."
+                    "text": "192.168.0.1 is a private local IPv4 address used as the web management portal on D-Link, TP-Link, Tenda, Belkin, and select Netgear or cable ISP gateways. Logging in lets you change Wi-Fi passwords, view connected devices, update firmware, and manage firewall rules."
                 }
             },
             {
@@ -14933,31 +14934,31 @@ def generate_custom_192_168_0_1_page():
                 "name": "Is 192.168.0.1 the same as 192.168.1.1?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. They are different addresses. A router uses one or the other, depending on its brand and settings."
+                    "text": "No. They belong to separate /24 subnets (192.168.0.x vs. 192.168.1.x), and a router normally responds on only one of them depending on its vendor defaults or upstream WAN conflict detection."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Can I open it from outside my home?",
+                "name": "Can I log into 192.168.0.1 from outside my home?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. It is private. Remote access needs a remote-management feature or a VPN, and you should avoid exposing the admin page to the internet."
+                    "text": "No. Private RFC 1918 addresses cannot be reached over the public internet unless remote WAN administration is explicitly enabled, which creates security risk. Leave remote web management turned off and use a WireGuard or OpenVPN tunnel when you need remote LAN access."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Is it safe?",
+                "name": "Is 192.168.0.1 safe to open?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, from inside your own network. The risk comes from default passwords and outdated firmware."
+                    "text": "Yes, when accessed from inside your own Wi-Fi or wired Ethernet network. Security risks come from leaving default admin/admin passwords active or skipping firmware updates, never from opening the local IP itself."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What if I forgot the admin password?",
+                "name": "What if I forgot my 192.168.0.1 admin password?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Check the label and any setup sheet. If those fail, factory reset the router."
+                    "text": "Check the underside sticker of your router first in case the factory password still works. If a custom password was set and forgotten, press and hold the rear Reset pinhole for 10 to 15 seconds while powered on to restore the default credentials."
                 }
             }
         ]
@@ -14972,476 +14973,354 @@ def generate_custom_192_168_0_1_page():
       <article class="post-main-content">
         <header class="post-header">
           <div class="post-meta-top" style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
-            <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">Default Gateway IP</span>
-            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; 10–15 Min Setup</span>
+            <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">Private Gateway IP</span>
+            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified December 2026</span>
           </div>
-          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.0.1: Router Admin Login, Default Credentials &amp; Setup Guide</h1>
+          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.0.1: Router Login, Default Passwords &amp; Setup Guide</h1>
           {byline_html}
         </header>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
-          <img src="/images/ip/192-168-0-1-router-admin-login-setup.webp" alt="Dual-band Wi-Fi router on desk connected via Ethernet to laptop for 192.168.0.1 admin login and setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Dual-band wireless router connected to a laptop via Ethernet cable for direct 192.168.0.1 local gateway management.</figcaption>
+          <img src="/images/ip/192-168-0-1-router-admin-login-setup.webp" alt="TP-Link and D-Link router connected via Ethernet to laptop for 192.168.0.1 admin login and setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Home Wi-Fi router connected via Ethernet to a laptop for direct 192.168.0.1 local gateway management.</figcaption>
         </figure>
 
-        <div class="lead-text" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 2rem;">
-          <strong>192.168.0.1 is not a website.</strong> It is a private address that exists only inside your home network. It opens your router's admin page only while your device is connected to that router. If it times out, you are probably on mobile data, on the wrong network, or your router uses a different gateway IP.
+        <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <strong>Quick Summary:</strong> <code>192.168.0.1</code> is the default local gateway IP used by TP-Link, D-Link, Tenda, and select Netgear or cable ISP gateways to open their web configuration panel. Connect directly to your router's Wi-Fi or LAN Ethernet port, disable any VPN or cellular data, type <a href="http://192.168.0.1" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600;"><code>http://192.168.0.1</code></a> into your browser's address bar, and authenticate with your chassis sticker credentials or custom setup password.
         </div>
 
-        <!-- Quick Answer -->
-        <section id="quick-answer" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Answer</h2>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Connect to your router by Wi-Fi or Ethernet. Turn off mobile data and any VPN.</li>
-            <li>Type <code>192.168.0.1</code> into the <strong>address bar</strong>, not the search bar.</li>
-            <li>Enter the username and password from the router label.</li>
-            <li>Change the admin password and Wi-Fi password straight away.</li>
-          </ol>
-          <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Fastest action:</strong> Connect to your local Wi-Fi or Ethernet, type <code>http://192.168.0.1</code> into the address bar, and enter the default credentials printed on the router bottom label.
-          </div>
-        </section>
-
-        <!-- Quick Reference -->
-        <section id="quick-reference" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Reference</h2>
+        <!-- What Is 192.168.0.1 -->
+        <section id="what-is-192-168-0-1" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What Is 192.168.0.1 and Which Routers Use It?</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            <code>192.168.0.1</code> is the first usable host IP inside the <code>192.168.0.0/24</code> private IPv4 subnet defined by RFC 1918. Brands including TP-Link, D-Link, Tenda, Belkin, and several cable modem combos assign it as their local management interface for Wi-Fi settings, DHCP leases, and port forwarding. Because private addresses never route over the public internet, the portal only responds while your device sits directly on that router's network.
+          </p>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            Many owners mix up <code>192.168.0.1</code> and <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>. Both are standard home subnets, yet any single router answers on only one of them unless a second router or mesh system runs behind it.
+          </p>
           <div style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
               <thead>
                 <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Item</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Details</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Quick Reference Item</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Standard Detail</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login URL</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Admin Portal URL</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="http://192.168.0.1" target="_blank" rel="noopener" style="color: var(--accent); font-family: var(--font-mono);">http://192.168.0.1</a></td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common brands</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">D-Link, TP-Link, Netgear, Tenda, Belkin, some ISP gateways</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Subnet Mask</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>255.255.255.0</code> (<code>/24</code>)</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common username</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Primary Brands</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">D-Link, TP-Link, Tenda, Netgear, Belkin, select ISP cable gateways</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code>, <code>password</code>, or blank (check the label)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Brand Local Aliases</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>tplinkwifi.net</code> (TP-Link), <code>dlinkrouter.local</code> (D-Link), <code>tendawifi.com</code> (Tenda)</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Main settings</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Wi-Fi, DHCP, DNS, port forwarding, firewall, firmware</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical Defaults</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> / <code>admin</code>, <code>admin</code> / blank, or custom first-run password</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Core Settings</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Wi-Fi SSID &amp; WPA3, DHCP reservations, Port Forwarding, Firewall, Firmware</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds</td>
                 </tr>
               </tbody>
             </table>
           </div>
         </section>
 
-        <!-- Diagnostic Table -->
-        <section id="diagnostic-table" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Diagnostic Table</h2>
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
-            <table class="data-table" style="width: 100%; border-collapse: collapse;">
-              <thead>
-                <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Symptom</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Likely cause</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Quick fix</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Page will not load</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Not on the router's network, or mobile data is active</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Join the router's Wi-Fi or plug in Ethernet</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Search results appear instead of the login page</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">IP typed in the search bar</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Retype it in the address bar with <code>http://</code></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">A different page or no response</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Your gateway is not 192.168.0.1</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Find your real gateway IP (see below)</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">"Not secure" warning</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Router uses HTTP or a self-signed certificate</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Normal on local pages if the IP is exactly right</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login fails</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Changed or wrong password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the label, then reset as a last resort</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Loads in one browser only</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Cache, extension, or proxy</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use a private window or another browser</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- What Is 192.168.0.1? -->
-        <section id="what-is-192-168-0-1" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What Is 192.168.0.1?</h2>
+        <!-- Verify Active Gateway -->
+        <section id="verify-gateway-ip" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Verify That 192.168.0.1 Is Your Active Gateway IP</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            It is a private IPv4 address in the 192.168.x.x range. Many routers use it as their default gateway, which is the address your devices use to reach the router.
+            Checking your device's assigned gateway IP takes ten seconds and prevents wasted troubleshooting when your router actually lives at <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a>. Every desktop and mobile operating system displays its active router address inside its network status details without extra software.
           </p>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Think of it as the control panel of your home network. Every device connects through the router, and this address is where you manage Wi-Fi, security, and connected devices.
-          </p>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            It is often confused with <a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">192.168.1.1</a>. Both are common defaults, but a router uses only one. Always confirm yours before assuming something is broken.
-          </p>
-
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/howto/browser-address-bar-vs-search-bar-192-168-0-1.webp" alt="Browser address bar vs search bar illustration for typing 192.168.0.1 directly without triggering Google search" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Enter 192.168.0.1 directly into your web browser's address/URL bar, not into a Google or Bing search query box.</figcaption>
-          </figure>
-        </section>
-
-        <!-- Is 192.168.0.1 Really Your Router? -->
-        <section id="is-192-168-0-1-really-your-router" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Is 192.168.0.1 Really Your Router?</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Before troubleshooting access issues, confirm that 192.168.0.1 is indeed your local network's active default gateway:
-          </p>
-          <ul style="margin: 0.5rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Windows:</strong> Open Command Prompt, run <code>ipconfig</code>, and read <strong>Default Gateway</strong>.</li>
-            <li><strong>Mac:</strong> Go to System Settings &gt; Wi-Fi &gt; Details &gt; TCP/IP and read <strong>Router</strong>.</li>
-            <li><strong>iPhone:</strong> Go to Settings &gt; Wi-Fi &gt; tap the <strong>i</strong> icon and read <strong>Router</strong>.</li>
-            <li><strong>Android:</strong> Go to Wi-Fi &gt; tap your network &gt; Advanced and read <strong>Gateway</strong>.</li>
+          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li><strong>Windows:</strong> Open Command Prompt, run <code>ipconfig</code>, and read the IPv4 address beside <strong>Default Gateway</strong>.</li>
+            <li><strong>macOS:</strong> Open <strong>System Settings &gt; Wi-Fi &gt; Details &gt; TCP/IP</strong> and inspect the <strong>Router</strong> line.</li>
+            <li><strong>iPhone / iPad:</strong> Go to <strong>Settings &gt; Wi-Fi</strong>, tap the <strong>i</strong> icon next to your wireless network, and read the <strong>Router</strong> field.</li>
+            <li><strong>Android:</strong> Open <strong>Settings &gt; Wi-Fi</strong>, tap your network's gear icon, expand <strong>Advanced</strong> (or <strong>View more</strong>), and check the <strong>Gateway</strong> value.</li>
           </ul>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            If the number differs, use that address instead. You can also view our complete guide on <a href="/find-router-ip/" style="color: var(--accent); font-weight: 600;">how to find your router IP address</a>.
+            If your screen displays <code>192.168.1.1</code>, <a href="/ip/192-168-1-254/"><code>192.168.1.254</code></a>, or <code>10.0.0.1</code>, open that exact address in your browser instead (or use our <a href="/tools/detect-gateway/">Local Gateway Auto-Detector</a>). Some TP-Link and Netgear routers also shift their LAN IP automatically from <code>192.168.0.1</code> to <code>192.168.1.1</code> on first boot whenever they detect an upstream ISP modem already holding <code>192.168.0.1</code> on the WAN port, which catches users off guard after a fresh installation.
           </p>
         </section>
 
         <!-- How to Log In -->
         <section id="how-to-login" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Log In</h2>
-
-          <h3 style="font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.75rem 0; color: var(--text-primary);">Windows or Mac</h3>
-          <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Connect by Wi-Fi or Ethernet.</li>
-            <li>Open any browser.</li>
-            <li>Enter <code>http://192.168.0.1</code> in the address bar.</li>
-            <li>Sign in with your credentials.</li>
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Log In to 192.168.0.1 Step by Step</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Opening <code>192.168.0.1</code> requires a direct local connection to your router's primary network and an explicit <code>http://</code> URL in the browser's top address bar. Turn off any active VPN client and disable smartphone mobile data beforehand, because VPN tunnels and cellular fallback intercept private IP traffic and trigger connection timeouts.
+          </p>
+          <h3 style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Desktop Login (Windows &amp; macOS)</h3>
+          <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Connect your computer to your router's main Wi-Fi network (never a Guest SSID, which isolates clients from admin access) or plug into a numbered <strong>LAN</strong> Ethernet port.</li>
+            <li>Open Chrome, Edge, Firefox, or Safari.</li>
+            <li>Click the <strong>URL address bar</strong> at the top of the browser, type <code>http://192.168.0.1</code>, and press <strong>Enter</strong>.</li>
+            <li>Bypass privacy certificate warnings if shown. Browsers enforcing HTTPS-First mode often upgrade local requests to <code>https://192.168.0.1</code> and display <code>NET::ERR_CERT_AUTHORITY_INVALID</code> against the router's self-signed certificate. Click <strong>Advanced &gt; Proceed to 192.168.0.1 (unsafe)</strong> to open the admin page.</li>
+            <li>Sign in using your username and admin password, or create a new local password if you are running first-time setup.</li>
           </ol>
 
-          <h3 style="font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.75rem 0; color: var(--text-primary);">iPhone</h3>
-          <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Open Settings &gt; Wi-Fi and join your home network.</li>
-            <li>Open Safari and enter <code>192.168.0.1</code>.</li>
-            <li>Sign in.</li>
+          <h3 style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Mobile Login (iPhone &amp; Android)</h3>
+          <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Open <strong>Settings &gt; Wi-Fi</strong> and connect your phone to your router's main SSID.</li>
+            <li>Disable <strong>Cellular / Mobile Data</strong> temporarily so iOS Wi-Fi Assist or Android Adaptive Connectivity does not route around local addresses when broadband is offline.</li>
+            <li>Launch Safari or Chrome, type <code>http://192.168.0.1</code> directly into the address bar, and tap <strong>Go</strong>.</li>
+            <li>Authenticate with your admin credentials to reach the dashboard.</li>
           </ol>
-
-          <h3 style="font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.75rem 0; color: var(--text-primary);">Android</h3>
-          <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Open Settings &gt; Wi-Fi and join your home network.</li>
-            <li>Open Chrome and enter <code>192.168.0.1</code>.</li>
-            <li>Sign in.</li>
-          </ol>
-
-          <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Pro-tip:</strong> The page can load even when your phone says "connected, no internet", because the router admin portal operates locally over LAN without requiring external WAN connectivity.
-          </div>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            It still works offline. Even when your broadband modem drops service completely and your device displays <strong>&ldquo;Connected, No Internet,&rdquo;</strong> the local admin portal responds over Wi-Fi or Ethernet because the web server lives on the router itself.
+          </p>
         </section>
 
-        <!-- Default Credentials -->
+        <!-- Default Usernames & Passwords -->
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Credentials</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Check the label on the router first. These are common defaults, not guarantees.
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Usernames and Passwords for 192.168.0.1</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            Older <code>192.168.0.1</code> routers relied on factory <code>admin/admin</code> or blank-password logins, whereas modern Wi-Fi 6 and Wi-Fi 7 hardware forces unique sticker passwords or custom setup passphrases. Inspect the specification sticker on the underside of your unit first, since guessing outdated defaults locks out login attempts on newer firmware.
           </p>
-
+          <figure style="margin: 1.5rem 0;">
+            <img src="/images/ip/192-168-0-1-router-label-default-password.webp" alt="Close-up of router bottom specification label showing 192.168.0.1 default username and admin password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Underside router specification sticker listing the default admin login separately from the Wi-Fi passphrase.</figcaption>
+          </figure>
           <div style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
               <thead>
                 <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Brand</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Username</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Router Brand</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Typical Username</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Default Password</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Modern Firmware Behavior</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/d-link/">D-Link</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">blank or <code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/tp-link/">TP-Link</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or custom first-run password</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer Archer models drop usernames and enforce custom setup passwords.</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/tp-link/">TP-Link</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/d-link/">D-Link</a></td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Blank, <code>admin</code>, or printed sticker password</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Modern DIR/Eagle Pro units print a unique admin password on the card/label.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Tenda</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code>, blank, or custom setup password</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer AX routers require creating a login password during initial setup.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/netgear/">Netgear</a></td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or unique chassis key</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Also reachable at <code>http://routerlogin.net</code>.</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/tenda/">Tenda</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Belkin</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or blank</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/belkin/">Belkin</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">blank or <code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Blank or <code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Legacy models often accept leaving the password field empty.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/linksys/">Linksys</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or printed <strong>Router Password</strong></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Select older models use <code>.0.1</code>; check the underside sticker.</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">ISP-provided gateways</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varies</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the label</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Cable ISP Gateways</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varies (<code>admin</code> / <code>cusadmin</code>)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on gateway label</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Virgin Media Hubs and Hitron/Arris combos print unique passwords on the base.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            Watch out for swapped keys. Never type your <strong>Wi-Fi Password (Wireless Key)</strong> into the router admin password field unless you configured both identically, because D-Link and ISP cable gateways print those two credentials in separate boxes on the exact same underside sticker.
+          </p>
+        </section>
+
+        <!-- First Settings to Change -->
+        <section id="first-settings" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">First Settings to Change Inside 192.168.0.1</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            Securing your <code>192.168.0.1</code> router immediately after logging in protects your home network from unauthorized guests, outdated-firmware exploits, and accidental LAN exposure. Walk through wireless encryption, unique admin credentials, and firmware updates before opening any external ports or guest portals.
+          </p>
+          <figure style="margin: 1.5rem 0;">
+            <img src="/images/ip/192-168-0-1-router-admin-dashboard-wifi-settings.webp" alt="Router admin web interface at 192.168.0.1 showing Wireless SSID, WPA3 security, and firmware upgrade tabs" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">192.168.0.1 wireless security and DHCP management panel inside the router dashboard.</figcaption>
+          </figure>
+
+          <h3 id="security-checklist" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">1. Core Security Checklist</h3>
+          <ul style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li><strong>Unique Admin Password:</strong> Replace <code>admin/admin</code> with a dedicated 14+ character passphrase different from your Wi-Fi password (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
+            <li><strong>WPA3 Wireless Encryption:</strong> Switch security mode to <strong>WPA3-Personal</strong> (or <strong>WPA2/WPA3 Mixed</strong> if older IoT plugs drop off) with a 12+ character Wi-Fi key.</li>
+            <li><strong>Firmware Updates:</strong> Open <strong>System Tools &gt; Firmware Upgrade</strong> (or <strong>Administration &gt; Firmware</strong>) and install pending vendor patches.</li>
+            <li><strong>Remote Management:</strong> Leave WAN/remote web access disabled so outside traffic cannot probe your login portal.</li>
+            <li><strong>WPS Toggle:</strong> Turn off <strong>WPS</strong> PIN entry once your wireless printers or TVs are paired.</li>
+          </ul>
+
+          <h3 id="change-wifi" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">2. How to Change Your Wi-Fi Name and Password</h3>
+          <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Log in at <code>http://192.168.0.1</code> and open <strong>Wireless</strong>, <strong>Wi-Fi Settings</strong>, or <strong>Basic &gt; Wireless</strong>.</li>
+            <li>Choose the 2.4 GHz, 5 GHz, or unified Smart Connect band.</li>
+            <li>Type a new <strong>Network Name (SSID)</strong> and a strong <strong>12+ character password</strong> combining letters, numbers, and symbols.</li>
+            <li>Select <strong>WPA3</strong> or <strong>WPA2-PSK (AES)</strong> and click <strong>Save</strong>.</li>
+            <li>Reconnect your phone and laptop manually. Changing wireless credentials drops your active Wi-Fi session right away, which is normal behavior.</li>
+          </ol>
+
+          <h3 id="port-forwarding" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">3. How to Configure Port Forwarding Safely</h3>
+          <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Assign your console, camera NVR, or server a fixed LAN IP via <strong>DHCP &gt; Address Reservation</strong> so its address never changes after a reboot.</li>
+            <li>Open <strong>Advanced &gt; NAT Forwarding &gt; Port Forwarding</strong> (or <strong>Virtual Server</strong>).</li>
+            <li>Add a new rule entering your reserved internal IP, the required <strong>External/Internal Ports</strong> (see our <a href="/tools/port-checker/">Port Forwarding Directory</a>), and <strong>TCP</strong>, <strong>UDP</strong>, or <strong>Both</strong>.</li>
+            <li>Save and apply the rule, then verify connectivity from a cellular connection. Forward only the exact ports your software requires, because every open port exposes that internal device to automated internet scanners.</li>
+          </ol>
+        </section>
+
+        <!-- Diagnostic Table & Troubleshooting -->
+        <section id="troubleshooting" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Diagnostic Table &amp; Troubleshooting 192.168.0.1 Errors</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Most <code>192.168.0.1</code> login failures trace back to mismatched subnets, browser cache corruption, or two routers fighting over the exact same LAN IP range. Match your symptom in the table below to fix the underlying cause before performing a factory reset.
+          </p>
+          <div style="overflow-x: auto; margin: 1.25rem 0;">
+            <table class="data-table" style="width: 100%; border-collapse: collapse;">
+              <thead>
+                <tr style="background: var(--bg-secondary); text-align: left;">
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Symptom</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Root Cause</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Verified Fix</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Page times out or will not load</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">VPN active, mobile data on, or different gateway IP</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Turn off VPN and cellular data, join main Wi-Fi, and verify <code>Default Gateway</code> via <code>ipconfig</code>.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Search results open instead of router</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">IP typed in search bar or missing <code>http://</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Type <code>http://192.168.0.1</code> directly into the top browser URL bar.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">SSL / &ldquo;Not secure&rdquo; warning appears</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">HTTPS-First browser hit self-signed local router cert</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Explicitly use <code>http://192.168.0.1</code> or click <strong>Advanced &gt; Proceed</strong>.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Password rejected on login</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password changed, or entered Wi-Fi key instead</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check for a separate <strong>Admin Password</strong> on the sticker; reset if previously changed.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Dashboard loads partially or breaks</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Cached scripts or aggressive ad-block extension</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Open an Incognito/Private window or clear browser cache for <code>192.168.0.1</code>.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">IP conflict with second router</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">ISP modem and personal router both claim <code>192.168.0.1</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Switch the ISP modem to <strong>Bridge Mode</strong>, or set the second router's LAN IP to <a href="/ip/192-168-2-1/"><code>192.168.2.1</code></a> (or AP Mode).</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-0-1-router-label-default-password.webp" alt="Macro photo of router bottom label showing 192.168.0.1 default IP, admin username, and Wi-Fi password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Authentic router underside specification sticker displaying default IP 192.168.0.1, factory credentials, and network key.</figcaption>
-          </figure>
-
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Newer routers often ship with a unique password on the label or ask you to create one during setup. Replace any default password you find.
+          <h3 id="common-misspellings" style="font-size: 1.15rem; font-weight: 700; margin: 1.5rem 0 0.75rem;">Watch Out for Common IP Typos</h3>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 0.75rem;">
+            One mistyped character sends your browser nowhere. Verify these frequent errors before troubleshooting cables:
           </p>
-        </section>
-
-        <!-- First Settings to Change -->
-        <section id="first-settings-to-change" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">First Settings to Change</h2>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Admin password:</strong> Make it unique and different from your Wi-Fi password.</li>
-            <li><strong>Wi-Fi name and password:</strong> Use at least 12 characters.</li>
-            <li><strong>Security mode:</strong> Choose WPA3 if available, otherwise WPA2-PSK (AES).</li>
-            <li><strong>Firmware:</strong> Check for updates and install them.</li>
-            <li><strong>Remote management:</strong> Turn it off unless you need it.</li>
-            <li><strong>WPS:</strong> Disable it if you do not use it.</li>
-          </ol>
-        </section>
-
-        <!-- Change Wi-Fi Name and Password -->
-        <section id="change-wifi" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Change Wi-Fi Name and Password</h2>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Log in at <strong>192.168.0.1</strong>.</li>
-            <li>Open <strong>Wireless</strong>, <strong>Wi-Fi Settings</strong>, or <strong>Wireless Setup</strong>.</li>
-            <li>Select the 2.4 GHz or 5 GHz band.</li>
-            <li>Enter a new SSID and password.</li>
-            <li>Choose WPA2 or WPA3 and save.</li>
-            <li>Reconnect your devices with the new password.</li>
-          </ol>
-
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-0-1-router-admin-dashboard-wifi-settings.webp" alt="Router web administration console dashboard opened at 192.168.0.1 displaying wireless configuration and connected devices" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Modern router web management interface accessed at http://192.168.0.1 showing network map and wireless settings.</figcaption>
-          </figure>
-
-          <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Note:</strong> You will be disconnected when you change the password over Wi-Fi. That is expected. Re-select the SSID and enter your new password to regain access.
-          </div>
-        </section>
-
-        <!-- Port Forwarding -->
-        <section id="port-forwarding" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Port Forwarding</h2>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Give the target device a fixed IP or a DHCP reservation.</li>
-            <li>Go to <strong>Advanced &gt; Port Forwarding</strong> (or <strong>NAT/Virtual Server</strong>).</li>
-            <li>Add a rule with the device IP, the port, and the protocol (TCP, UDP, or both).</li>
-            <li>Save and apply.</li>
-          </ol>
-          <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #f59e0b; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Warning:</strong> Open only the ports you need. Each forwarded port exposes that device to the internet, so keep its software updated.
-          </div>
-        </section>
-
-        <!-- Troubleshooting -->
-        <section id="troubleshooting" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Troubleshooting</h2>
-
-          <div style="margin-bottom: 1.5rem;">
-            <h3 style="font-size: 1.2rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.4rem;">192.168.0.1 will not load</h3>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Cause:</strong> You are on the wrong network, the gateway IP is different, or a VPN is active.</p>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Fix:</strong> Disconnect the VPN and mobile data, confirm your gateway IP, and retry.</p>
-          </div>
-
-          <div style="margin-bottom: 1.5rem;">
-            <h3 style="font-size: 1.2rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.4rem;">Password not accepted</h3>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Cause:</strong> The password was changed, or the label shows the Wi-Fi password rather than the admin password.</p>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Fix:</strong> Look for a separate "admin" or "router" password on the label. If there is none, reset the router.</p>
-          </div>
-
-          <div style="margin-bottom: 1.5rem;">
-            <h3 style="font-size: 1.2rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.4rem;">Page loads but looks broken</h3>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Cause:</strong> Cache or an extension.</p>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Fix:</strong> Use a private window or clear the cache.</p>
-          </div>
-
-          <div style="margin-bottom: 1.5rem;">
-            <h3 style="font-size: 1.2rem; font-weight: 600; color: var(--text-primary); margin-bottom: 0.4rem;">IP conflict with a second router</h3>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Cause:</strong> Two routers on one network can share the same LAN address, which causes conflicts and Double NAT.</p>
-            <p style="margin: 0.25rem 0; color: var(--text-secondary);"><strong>Fix:</strong> Put the first device in bridge mode, or change the second router's LAN IP (for example to <a href="/ip/192-168-2-1/" style="color: var(--accent); font-weight: 600;">192.168.2.1</a>). See our tutorial on <a href="/howto/two-routers-access-point-mode/" style="color: var(--accent); font-weight: 600;">connecting two routers in AP mode</a>.</p>
-          </div>
+          <ul style="margin: 0.5rem 0 1rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li><code>192.168.o.1</code> (lowercase letter <code>o</code> typed instead of zero <code>0</code>)</li>
+            <li><code>192.168.0.1.1</code> (extra trailing <code>.1</code>)</li>
+            <li><code>192.168.00.1</code> (double zero in the third octet)</li>
+            <li><code>192.186.0.1</code> (transposed <code>186</code> instead of <code>168</code>)</li>
+            <li><a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-1-254/"><code>192.168.1.254</code></a> (completely separate gateway subnets)</li>
+          </ul>
         </section>
 
         <!-- Factory Reset -->
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Reset</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Use this only when you cannot recover the password.
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Factory Reset a 192.168.0.1 Router</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            A factory reset wipes every custom Wi-Fi name, changed admin password, static DHCP lease, and ISP PPPoE credential, reverting the hardware to the printed factory defaults on its label. Use this strictly as a last resort when locked out, and write down any ISP PPPoE username or VLAN settings before pressing the button so you do not lose broadband access afterward.
           </p>
-
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-0-1-factory-reset-button-pinhole.webp" alt="Pressing recessed factory reset pinhole button on router rear panel with paperclip to restore 192.168.0.1 defaults" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Using a paperclip to press and hold the recessed Reset pinhole on the router rear panel for 10–15 seconds.</figcaption>
+            <img src="/images/ip/192-168-0-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on TP-Link or D-Link router rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory defaults.</figcaption>
           </figure>
-
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Leave the router powered on.</li>
-            <li>Hold the <strong>Reset</strong> button for 10 to 15 seconds with a paperclip.</li>
-            <li>Wait a few minutes for it to restart.</li>
-            <li>Log in with the default credentials from the label.</li>
-            <li>Set it up again.</li>
+          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Keep the router plugged into wall power and turned on.</li>
+            <li>Locate the recessed <strong>Reset</strong> pinhole on the rear panel (ignore the larger <strong>WPS</strong> or <strong>Wi-Fi</strong> buttons).</li>
+            <li>Insert a straightened paperclip or SIM ejector pin and press inward until you feel the internal switch click.</li>
+            <li><strong>Hold the pin down for 10 to 15 seconds</strong> until the front Power or System LED flashes rapidly, then release it. A quick two-second press only reboots the unit without clearing old passwords.</li>
+            <li>Wait two to four minutes while the router finishes booting back to factory defaults.</li>
+            <li>Connect to the factory Wi-Fi SSID printed on the bottom sticker, open <code>http://192.168.0.1</code>, and complete initial setup again.</li>
           </ol>
-          <div style="background: rgba(239, 68, 68, 0.08); border-left: 4px solid #ef4444; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Warning:</strong> A reset erases Wi-Fi settings, port forwards, DNS, and any ISP login details. Note your ISP settings (such as a PPPoE username) first.
-          </div>
-        </section>
-
-        <!-- Common Misspellings -->
-        <section id="common-misspellings" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Common Misspellings</h2>
-          <ul style="margin: 0.5rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><code>192.168.o.1</code> (the letter "o" instead of zero "0")</li>
-            <li><code>192.168.0.1.1</code> (extra trailing digit)</li>
-            <li><code>192.168.00.1</code> (double zero)</li>
-            <li><code>192.186.0.1</code> (transposed numbers 186 instead of 168)</li>
-            <li><code>192.168.1.1</code> or <code>192.168.1.254</code> (different router gateway subnets)</li>
-          </ul>
         </section>
 
         <!-- FAQs -->
         <section id="faqs" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Frequently Asked Questions (FAQs)</h2>
-
-          <div class="faq-item" style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; background: var(--bg-card);">
-            <h3 class="faq-question" style="font-size: 1.1rem; font-weight: 600; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">What is 192.168.0.1?</h3>
-            <p class="faq-answer" style="color: var(--text-secondary); margin-bottom: 0; line-height: 1.6;">
-              It is a private IPv4 address that many routers use as their local admin address.
-            </p>
-          </div>
-
-          <div class="faq-item" style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; background: var(--bg-card);">
-            <h3 class="faq-question" style="font-size: 1.1rem; font-weight: 600; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">Is 192.168.0.1 the same as 192.168.1.1?</h3>
-            <p class="faq-answer" style="color: var(--text-secondary); margin-bottom: 0; line-height: 1.6;">
-              No. They are different addresses. A router uses one or the other, depending on its brand and settings.
-            </p>
-          </div>
-
-          <div class="faq-item" style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; background: var(--bg-card);">
-            <h3 class="faq-question" style="font-size: 1.1rem; font-weight: 600; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">Can I open it from outside my home?</h3>
-            <p class="faq-answer" style="color: var(--text-secondary); margin-bottom: 0; line-height: 1.6;">
-              No. It is private. Remote access needs a remote-management feature or a VPN, and you should avoid exposing the admin page to the internet.
-            </p>
-          </div>
-
-          <div class="faq-item" style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; background: var(--bg-card);">
-            <h3 class="faq-question" style="font-size: 1.1rem; font-weight: 600; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">Is it safe?</h3>
-            <p class="faq-answer" style="color: var(--text-secondary); margin-bottom: 0; line-height: 1.6;">
-              Yes, from inside your own network. The risk comes from default passwords and outdated firmware.
-            </p>
-          </div>
-
-          <div class="faq-item" style="border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; background: var(--bg-card);">
-            <h3 class="faq-question" style="font-size: 1.1rem; font-weight: 600; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">What if I forgot the admin password?</h3>
-            <p class="faq-answer" style="color: var(--text-secondary); margin-bottom: 0; line-height: 1.6;">
-              Check the label and any setup sheet. If those fail, factory reset the router.
-            </p>
-          </div>
-        </section>
-
-        <!-- Bottom Line -->
-        <section id="bottom-line" style="margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Bottom Line</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            192.168.0.1 is the local admin address for many routers, especially D-Link, TP-Link, and Netgear models. Connect to the router, enter it in the address bar, and sign in with the label credentials. If it fails, confirm your real gateway IP first.
-          </p>
-          <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Fastest diagnostic step:</strong> Run <code>ipconfig</code> on Windows, or check Wi-Fi details on your phone, and read the <strong>Default Gateway</strong>. If it is not 192.168.0.1, use that address instead.
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Frequently Asked Questions</h2>
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What is 192.168.0.1 used for?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><code>192.168.0.1</code> is a private local IPv4 address used as the web management portal on D-Link, TP-Link, Tenda, Belkin, and select Netgear or cable ISP gateways. Logging in lets you change Wi-Fi passwords, view connected devices, update firmware, and manage firewall rules.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 192.168.0.1 the same as 192.168.1.1?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. They belong to separate <code>/24</code> subnets (<code>192.168.0.x</code> vs. <code>192.168.1.x</code>), and a router normally responds on only one of them depending on its vendor defaults or upstream WAN conflict detection.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Can I log into 192.168.0.1 from outside my home?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. Private RFC 1918 addresses cannot be reached over the public internet unless remote WAN administration is explicitly enabled, which creates security risk. Leave remote web management turned off and use a WireGuard or OpenVPN tunnel when you need remote LAN access.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 192.168.0.1 safe to open?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Yes, when accessed from inside your own Wi-Fi or wired Ethernet network. Security risks come from leaving default <code>admin/admin</code> passwords active or skipping firmware updates, never from opening the local IP itself.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I forgot my 192.168.0.1 admin password?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check the underside sticker of your router first in case the factory password still works. If a custom password was set and forgotten, press and hold the rear <strong>Reset</strong> pinhole for 10 to 15 seconds while powered on to restore the default credentials.</p>
+            </div>
           </div>
         </section>
       </article>
 
-      <!-- Sticky Sidebar for 192.168.0.1 -->
-      <aside class="post-sidebar" aria-label="192.168.0.1 Navigation and Quick Credentials">
-        <div class="sidebar-widget" style="background: linear-gradient(180deg, var(--bg-card) 0%, rgba(2, 132, 199, 0.06) 100%); border-color: rgba(2, 132, 199, 0.4);">
-          <h3 class="sidebar-widget-title">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-            Gateway Credentials
-          </h3>
-          <div style="display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.88rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.4rem;">
-              <span style="color: var(--text-muted);">Gateway IP:</span>
-              <span style="font-family: var(--font-mono); font-weight: 700; color: var(--accent);">192.168.0.1</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.4rem;">
-              <span style="color: var(--text-muted);">Web Address:</span>
-              <a href="http://192.168.0.1" target="_blank" rel="noopener" style="font-family: var(--font-mono); font-weight: 600; color: var(--accent);">http://192.168.0.1</a>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.4rem;">
-              <span style="color: var(--text-muted);">Default User:</span>
-              <code style="background: var(--bg-secondary); padding: 0.15rem 0.45rem; border-radius: 4px; font-weight: 700;">admin</code>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.4rem;">
-              <span style="color: var(--text-muted);">Default Pass:</span>
-              <code style="background: var(--bg-secondary); padding: 0.15rem 0.45rem; border-radius: 4px; font-weight: 700;">admin / blank</code>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px dashed var(--border-color); padding-bottom: 0.4rem;">
-              <span style="color: var(--text-muted);">Subnet Mask:</span>
-              <span style="font-family: var(--font-mono); font-size: 0.82rem;">255.255.255.0</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; align-items: center;">
-              <span style="color: var(--text-muted);">Reset Hold:</span>
-              <span style="font-weight: 600;">10–15 seconds</span>
-            </div>
-          </div>
-        </div>
-
+      <!-- Sticky Sidebar -->
+      <aside class="post-sidebar">
         <div class="sidebar-widget">
           <h3 class="sidebar-widget-title">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h7"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
             Table of Contents
           </h3>
           <ul class="sidebar-toc-list">
-            <li><a href="#quick-answer">Quick Answer</a></li>
-            <li><a href="#quick-reference">Quick Reference</a></li>
-            <li><a href="#diagnostic-table">Diagnostic Table</a></li>
             <li><a href="#what-is-192-168-0-1">What Is 192.168.0.1?</a></li>
-            <li><a href="#is-192-168-0-1-really-your-router">Is It Really Your Router?</a></li>
-            <li><a href="#how-to-login">How to Log In</a></li>
-            <li><a href="#default-credentials">Default Credentials</a></li>
-            <li><a href="#first-settings-to-change">First Settings to Change</a></li>
-            <li><a href="#change-wifi">Change Wi-Fi Name &amp; Password</a></li>
-            <li><a href="#port-forwarding">Port Forwarding</a></li>
-            <li><a href="#troubleshooting">Troubleshooting</a></li>
-            <li><a href="#factory-reset">Factory Reset</a></li>
-            <li><a href="#common-misspellings">Common Misspellings</a></li>
+            <li><a href="#verify-gateway-ip">Verify Active Gateway</a></li>
+            <li><a href="#how-to-login">How to Log In Step by Step</a></li>
+            <li><a href="#default-credentials">Default Usernames &amp; Passwords</a></li>
+            <li><a href="#first-settings">First Settings, Wi-Fi &amp; Ports</a></li>
+            <li><a href="#troubleshooting">Troubleshooting Errors</a></li>
+            <li><a href="#common-misspellings">Common IP Typos</a></li>
+            <li><a href="#factory-reset">Factory Reset Guide</a></li>
             <li><a href="#faqs">Frequently Asked Questions</a></li>
-            <li><a href="#bottom-line">Bottom Line</a></li>
           </ul>
         </div>
 
@@ -15451,11 +15330,11 @@ def generate_custom_192_168_0_1_page():
             Alternative Gateways
           </h3>
           <ul class="sidebar-links-list">
-            <li><a href="/ip/192-168-1-1/"><span>192.168.1.1 (Primary Gateway)</span> &rarr;</a></li>
+            <li><a href="/ip/192-168-1-1/"><span>192.168.1.1 (ASUS / Netgear)</span> &rarr;</a></li>
             <li><a href="/ip/10-0-0-1/"><span>10.0.0.1 (Xfinity / Comcast)</span> &rarr;</a></li>
             <li><a href="/ip/192-168-1-254/"><span>192.168.1.254 (AT&amp;T / BT Hub)</span> &rarr;</a></li>
-            <li><a href="/ip/192-168-2-1/"><span>192.168.2.1 (Belkin / SMC)</span> &rarr;</a></li>
-            <li><a href="/ip/192-168-1-250/"><span>192.168.1.250 (Netgear Extenders)</span> &rarr;</a></li>
+            <li><a href="/ip/192-168-100-1/"><span>192.168.100.1 (Cable Modems)</span> &rarr;</a></li>
+            <li><a href="/ip/192-168-2-1/"><span>192.168.2.1 (Belkin / Bell)</span> &rarr;</a></li>
             <li><a href="/ip/"><span>All Gateway IP Hubs</span> &rarr;</a></li>
           </ul>
         </div>
@@ -15466,10 +15345,11 @@ def generate_custom_192_168_0_1_page():
             Diagnostic Tools
           </h3>
           <ul class="sidebar-links-list">
-            <li><a href="/tools/ip-lookup/"><span>Local IP Lookup Tool</span> &rarr;</a></li>
+            <li><a href="/tools/detect-gateway/"><span>Gateway Auto-Detector</span> &rarr;</a></li>
+            <li><a href="/tools/cgnat-double-nat-checker/"><span>CGNAT &amp; Double NAT Checker</span> &rarr;</a></li>
             <li><a href="/tools/subnet-calculator/"><span>Subnet Mask Calculator</span> &rarr;</a></li>
-            <li><a href="/tools/wifi-qr-code-generator/"><span>Wi-Fi QR Code Generator</span> &rarr;</a></li>
-            <li><a href="/tools/dns-lookup/"><span>DNS Propagation Checker</span> &rarr;</a></li>
+            <li><a href="/tools/wifi-qr-code/"><span>Wi-Fi QR Code Generator</span> &rarr;</a></li>
+            <li><a href="/tools/wifi-channel-planner/"><span>Wi-Fi Channel Planner</span> &rarr;</a></li>
           </ul>
         </div>
 
@@ -15479,25 +15359,25 @@ def generate_custom_192_168_0_1_page():
             Related Router Guides
           </h3>
           <ul class="sidebar-links-list">
-            <li><a href="/routers/netgear-nighthawk-rax50/"><span>Nighthawk AX6 (RAX50) Setup</span> &rarr;</a></li>
-            <li><a href="/routers/pldt/"><span>PLDT Home Router 192.168.1.1</span> &rarr;</a></li>
+            <li><a href="/brands/tp-link/"><span>TP-Link Routers Directory</span> &rarr;</a></li>
+            <li><a href="/brands/d-link/"><span>D-Link Routers Directory</span> &rarr;</a></li>
+            <li><a href="/extenders/tplinkrepeater-net/"><span>TP-Link Extender (tplinkrepeater.net)</span> &rarr;</a></li>
+            <li><a href="/howto/change-tenda-wifi-password-without-previous-password/"><span>Reset Tenda Wi-Fi Password</span> &rarr;</a></li>
             <li><a href="/howto/access-my-router-settings-page/"><span>Access Router Settings Page</span> &rarr;</a></li>
-            <li><a href="/howto/change-wifi-password/"><span>How to Change Wi-Fi Password</span> &rarr;</a></li>
-            <li><a href="/howto/two-routers-access-point-mode/"><span>Connect Two Routers (AP Mode)</span> &rarr;</a></li>
           </ul>
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
           <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
-            Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on D-Link, TP-Link, Netgear, Tenda, and Belkin hardware under lab conditions.
+            Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on TP-Link, D-Link, Tenda, and Netgear hardware under lab conditions.
           </p>
         </div>
       </aside>
     </div>
   </main>
 """
-    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-0-1-router-admin-setup.webp", og_image_alt="TP-Link wireless router connected to laptop for 192.168.0.1 admin login", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-0-1-router-admin-login-setup.webp", og_image_alt="TP-Link and D-Link router connected for 192.168.0.1 admin login and setup", og_type="article") + content + get_footer()
 
 
 def generate_custom_192_168_1_254_page():
