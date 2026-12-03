@@ -75,7 +75,9 @@ REVIEWER_LAB = {
     "logo": LOGO_SCHEMA
 }
 
-def get_byline_html(updated_date="November 2026"):
+def get_byline_html(updated_date=None):
+    if not updated_date:
+        updated_date = datetime.strptime(TODAY, "%Y-%m-%d").strftime("%B %Y")
     return f"""
       <div class="byline-meta-card">
         <div class="byline-author-group">
@@ -665,7 +667,6 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
         })
     
     bc_schema = {
-        "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": breadcrumb_schema_items
     }
@@ -14448,7 +14449,7 @@ def generate_custom_192_168_1_1_page():
         </figure>
 
         <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.1.1</code> is a private gateway IP used by routers from ASUS, Linksys, Netgear, and older TP-Link or D-Link lines to host their local admin dashboard. Join your home Wi-Fi or plug in an Ethernet cable, type <a href="http://192.168.1.1" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600;"><code>http://192.168.1.1</code></a> straight into your browser's address bar, and sign in with the credentials on your router's underside label. If it times out, your network isn't using <code>.1.1</code>.</p>
+          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.1.1</code> is a private gateway IP used by routers from ASUS, Linksys, Netgear, and older TP-Link or D-Link lines to host their local admin dashboard. Join your home Wi-Fi or plug in an Ethernet cable, type <code>http://192.168.1.1</code> straight into your browser's address bar (it only resolves on a <code>192.168.1.x</code> LAN), and sign in with the credentials on your router's underside label. If it times out, your network isn't using <code>.1.1</code>.</p>
         </aside>
 
         <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
@@ -14500,7 +14501,7 @@ def generate_custom_192_168_1_1_page():
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login Address</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="http://192.168.1.1" target="_blank" rel="noopener" style="color: var(--accent); font-family: var(--font-mono);">http://192.168.1.1</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://192.168.1.1</code> <span style="font-size: 0.8rem; color: var(--text-muted);">(local <code>192.168.1.x</code> LAN only)</span></td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Subnet Mask</td>
@@ -14734,7 +14735,7 @@ def generate_custom_192_168_1_1_page():
         </div>
 
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
-          <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h4>
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
             Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on ASUS, Linksys, Netgear, TP-Link, and D-Link hardware under lab conditions.
           </p>
