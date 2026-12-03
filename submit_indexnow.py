@@ -1,24 +1,65 @@
 # -*- coding: utf-8 -*-
 """
 RouterIPHub - IndexNow Automated Submitter
-Notifies Bing, Yandex, Naver, and Seznam instantly when URLs are published or updated.
+Notifies Bing, Yandex, Naver, and Seznam via the shared IndexNow endpoint
+ONLY for URLs that actually changed (saving daily IndexNow quota).
 Spec: https://www.indexnow.org/documentation
 """
 
+import argparse
 import os
 import json
+import subprocess
 import urllib.request
 import xml.etree.ElementTree as ET
 
 HOST = "routeriphub.com"
 KEY = "8ca24a1b5a684ded9cbeb9910e7bf389"
 KEY_LOCATION = f"https://{HOST}/{KEY}.txt"
-PUBLIC_DIR = os.path.join(os.path.dirname(__file__), "public")
+REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+PUBLIC_DIR = os.path.join(REPO_ROOT, "public")
 SITEMAP_INDEX = os.path.join(PUBLIC_DIR, "sitemap.xml")
+
+
+def _rel_html_to_url(rel_path):
+    norm = rel_path.replace("\\", "/").lstrip("./")
+    if not norm.startswith("public/") or not norm.endswith("/index.html") and norm != "public/index.html":
+        return None
+    sub = norm[len("public/"):]
+    if sub == "index.html":
+        return f"https://{HOST}/"
+    slug_path = sub[:-len("index.html")]
+    return f"https://{HOST}/{slug_path}"
+
+
+def collect_changed_urls():
+    """Return only URLs whose HTML files are modified or untracked in git working tree."""
+    urls = []
+    try:
+        res = subprocess.run(
+            ["git", "status", "--porcelain", "public/"],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        for line in res.stdout.splitlines():
+            if not line.strip():
+                continue
+            path_part = line[3:].strip()
+            if " -> " in path_part:
+                path_part = path_part.split(" -> ", 1)[1].strip()
+            path_part = path_part.strip('"')
+            url = _rel_html_to_url(path_part)
+            if url and url not in urls:
+                urls.append(url)
+    except Exception as e:
+        print(f"Git status check failed ({e}); skipping automatic IndexNow push.")
+    return urls
+
 
 def collect_all_urls():
     urls = []
-    # If sitemap index exists, read all sub-sitemaps
     if os.path.exists(SITEMAP_INDEX):
         try:
             tree = ET.parse(SITEMAP_INDEX)
@@ -37,46 +78,18 @@ def collect_all_urls():
                             urls.append(u_loc)
         except Exception as e:
             print(f"Error parsing sitemaps: {e}")
-
-    # Ensure key URLs are definitely included
-    priority_urls = [
-        "https://routeriphub.com/",
-        "https://routeriphub.com/extenders/",
-        "https://routeriphub.com/extenders/mywifiext-net/",
-        "https://routeriphub.com/extenders/tplinkrepeater-net/",
-        "https://routeriphub.com/extenders/extender-linksys-com/",
-        "https://routeriphub.com/extenders/dlinkap-local/",
-        "https://routeriphub.com/extenders/myrepeater-net/",
-        "https://routeriphub.com/extenders/ap-setup/",
-        "https://routeriphub.com/extenders/topvision-extender/",
-        "https://routeriphub.com/extenders/sewot-sw-01/",
-        "https://routeriphub.com/extenders/rangextd-extender/",
-        "https://routeriphub.com/ip/192-168-1-250/",
-        "https://routeriphub.com/ip/192-168-1-1/",
-        "https://routeriphub.com/ip/192-168-0-1/",
-        "https://routeriphub.com/ip/10-0-0-1/",
-        "https://routeriphub.com/ip/192-168-1-254/",
-        "https://routeriphub.com/tools/",
-        "https://routeriphub.com/howto/",
-        "https://routeriphub.com/find-router-ip/",
-        "https://routeriphub.com/developers/",
-        "https://routeriphub.com/about/",
-        "https://routeriphub.com/authors/vikas-behl/"
-    ]
-    for pu in priority_urls:
-        if pu not in urls:
-            urls.append(pu)
-
     return urls
 
-def submit_to_indexnow(urls):
-    print(f"Found {len(urls)} URLs to submit to IndexNow...")
-    endpoints = [
-        "https://api.indexnow.org/indexnow",
-        "https://www.bing.com/indexnow"
-    ]
 
-    # IndexNow accepts up to 10,000 URLs per batch
+def submit_to_indexnow(urls):
+    if not urls:
+        print("No changed URLs to submit to IndexNow. Quota saved!")
+        return
+
+    print(f"Submitting {len(urls)} changed URL(s) to IndexNow...")
+    # api.indexnow.org automatically shares submissions across Bing, Yandex, Naver, Seznam
+    endpoint = "https://api.indexnow.org/indexnow"
+
     payload = {
         "host": HOST,
         "key": KEY,
@@ -85,26 +98,34 @@ def submit_to_indexnow(urls):
     }
     data = json.dumps(payload).encode("utf-8")
 
-    for ep in endpoints:
-        print(f"Submitting {len(payload['urlList'])} URLs to {ep}...")
-        req = urllib.request.Request(
-            ep,
-            data=data,
-            headers={
-                "Content-Type": "application/json; charset=utf-8",
-                "User-Agent": "RouterIPHub-IndexNow/1.0"
-            },
-            method="POST"
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                status = resp.getcode()
-                print(f"  -> Response: HTTP {status} (Success / Accepted by search engine)")
-        except urllib.error.HTTPError as e:
-            print(f"  -> HTTP Error {e.code}: {e.read().decode('utf-8', errors='ignore')}")
-        except Exception as e:
-            print(f"  -> Connection error: {e}")
+    req = urllib.request.Request(
+        endpoint,
+        data=data,
+        headers={
+            "Content-Type": "application/json; charset=utf-8",
+            "User-Agent": "RouterIPHub-IndexNow/1.0"
+        },
+        method="POST"
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            status = resp.getcode()
+            print(f"  -> {endpoint}: HTTP {status} (Success / Accepted)")
+    except urllib.error.HTTPError as e:
+        print(f"  -> HTTP Error {e.code}: {e.read().decode('utf-8', errors='ignore')}")
+    except Exception as e:
+        print(f"  -> Connection error: {e}")
+
 
 if __name__ == "__main__":
-    all_urls = collect_all_urls()
-    submit_to_indexnow(all_urls)
+    parser = argparse.ArgumentParser(description="Submit changed or specified URLs to IndexNow.")
+    parser.add_argument("--url", action="append", help="Submit specific URL(s) only")
+    parser.add_argument("--all", action="store_true", help="Submit all sitemap URLs (use sparingly)")
+    args = parser.parse_args()
+
+    if args.url:
+        submit_to_indexnow(args.url)
+    elif args.all:
+        submit_to_indexnow(collect_all_urls())
+    else:
+        submit_to_indexnow(collect_changed_urls())

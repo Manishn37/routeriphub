@@ -26861,10 +26861,10 @@ def main():
     update_vercel_config()
     update_llm_manifests()
 
-    # Automatic IndexNow Push to Bing & Search Engines
+    # Automatic IndexNow Push to Bing & Search Engines (changed pages only to save quota)
     try:
-        from submit_indexnow import collect_all_urls, submit_to_indexnow
-        urls = collect_all_urls()
+        from submit_indexnow import collect_changed_urls, submit_to_indexnow
+        urls = collect_changed_urls()
         submit_to_indexnow(urls)
     except Exception as e:
         print(f"IndexNow submission notification skipped: {e}")
