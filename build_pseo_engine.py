@@ -14320,8 +14320,8 @@ def generate_custom_192_168_1_250_page():
 
 def generate_custom_192_168_1_1_page():
     canonical = "https://routeriphub.com/ip/192-168-1-1/"
-    title = "192.168.1.1 — Router Admin Login, Default Credentials & Setup Guide"
-    desc = "Log in to 192.168.1.1 for ASUS, Linksys, Netgear, TP-Link, and D-Link routers. Check default passwords, fix SSL or Guest Wi-Fi blocks, set up port forwarding, and factory reset safely."
+    title = "192.168.1.1: Router Login, Default Passwords & Setup Guide"
+    desc = "Log in to 192.168.1.1 for ASUS, Linksys, Netgear, and TP-Link routers. Find default passwords, fix SSL or Guest Wi-Fi blocks, and reset your router."
 
     breadcrumbs = [
         ("Home", "/"),
@@ -14438,7 +14438,7 @@ def generate_custom_192_168_1_1_page():
             <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">Private Gateway IP</span>
             <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified December 2026</span>
           </div>
-          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.1.1: Router Admin Login, Default Credentials &amp; Setup Guide</h1>
+          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.1.1: Router Login, Default Passwords &amp; Setup Guide</h1>
           {byline_html}
         </header>
 
