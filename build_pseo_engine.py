@@ -3745,7 +3745,7 @@ def generate_custom_netgear_nighthawk_rax120_page(m):
             <li><a href="/routers/netgear-nighthawk-rax50/"><span>Nighthawk AX6 (RAX50) Setup</span> &rarr;</a></li>
             <li><a href="/brands/netgear/"><span>Netgear Router Directory</span> &rarr;</a></li>
             <li><a href="/ip/192-168-1-1/"><span>192.168.1.1 Gateway Guide</span> &rarr;</a></li>
-            <li><a href="/tools/password-generator/"><span>Wi-Fi Password Generator</span> &rarr;</a></li>
+            <li><a href="/tools/router-password-generator/"><span>Wi-Fi Password Generator</span> &rarr;</a></li>
             <li><a href="/find-router-ip/"><span>Find Your Gateway IP Tool</span> &rarr;</a></li>
           </ul>
         </div>
@@ -12308,10 +12308,10 @@ IP_HARDWARE_CATALOG = {
         {"model": "NETGEAR EXS25 Nighthawk BE9300 Wi-Fi 7 Extender", "user": "admin", "pass": "password", "wifi": "Wi-Fi 7 (802.11be)", "link": "/extenders/mywifiext-net/", "link_text": "Extender Guide &rarr;"}
     ],
     "192.168.2.1": [
-        {"model": "Belkin N300 Wireless Router (F9K1002)", "user": "admin", "pass": "[Leave Blank]", "wifi": "Wi-Fi 4 (802.11n)", "link": "/brands/belkin/", "link_text": "Belkin Hub &rarr;"},
-        {"model": "Belkin N600 Dual-Band Router (F9K1102)", "user": "admin", "pass": "[Leave Blank]", "wifi": "Wi-Fi 4 (802.11n)", "link": "/brands/belkin/", "link_text": "Belkin Hub &rarr;"},
-        {"model": "Belkin RT3200 Wi-Fi 6 Router (E8450)", "user": "admin", "pass": "admin", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/belkin/", "link_text": "Belkin Hub &rarr;"},
-        {"model": "Belkin AC1200 Dual-Band Wi-Fi 5 Router", "user": "admin", "pass": "password", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/brands/belkin/", "link_text": "Belkin Hub &rarr;"},
+        {"model": "Belkin N300 Wireless Router (F9K1002)", "user": "admin", "pass": "[Leave Blank]", "wifi": "Wi-Fi 4 (802.11n)", "link": "/ip/192-168-2-1/", "link_text": "Belkin Setup &rarr;"},
+        {"model": "Belkin N600 Dual-Band Router (F9K1102)", "user": "admin", "pass": "[Leave Blank]", "wifi": "Wi-Fi 4 (802.11n)", "link": "/ip/192-168-2-1/", "link_text": "Belkin Setup &rarr;"},
+        {"model": "Belkin RT3200 Wi-Fi 6 Router (E8450)", "user": "admin", "pass": "admin", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/ip/192-168-2-1/", "link_text": "Belkin Setup &rarr;"},
+        {"model": "Belkin AC1200 Dual-Band Wi-Fi 5 Router", "user": "admin", "pass": "password", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/192-168-2-1/", "link_text": "Belkin Setup &rarr;"},
         {"model": "Bell Canada Home Hub 3000 (Sagemcom FAST 5566)", "user": "admin", "pass": "admin", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/isp/", "link_text": "ISP Hub &rarr;"},
         {"model": "Bell Canada Giga Hub (Wi-Fi 6E Optical Gateway)", "user": "admin", "pass": "Printed on Label", "wifi": "Wi-Fi 6E (802.11axe)", "link": "/isp/", "link_text": "ISP Hub &rarr;"},
         {"model": "SMC Barricade Broadband Router (SMC7004VBR)", "user": "admin", "pass": "smcadmin", "wifi": "Fast Ethernet / 802.11g", "link": "/ip/192-168-2-1/", "link_text": "Setup Guide &rarr;"},
@@ -25492,6 +25492,18 @@ def update_vercel_config():
         ("/howto/Access-My-Router-Settings-Page/", "/howto/access-my-router-settings-page/"),
         ("/howto/Access%20My%20Router%20Settings%20Page", "/howto/access-my-router-settings-page/"),
         ("/howto/Access%20My%20Router%20Settings%20Page/", "/howto/access-my-router-settings-page/"),
+        ("/ip/192-168-0-254", "/extenders/tplinkrepeater-net/"),
+        ("/ip/192-168-0-254/", "/extenders/tplinkrepeater-net/"),
+        ("/ip/192-168-188-1", "/extenders/topvision-extender/"),
+        ("/ip/192-168-188-1/", "/extenders/topvision-extender/"),
+        ("/ip/192-168-0-50", "/extenders/dlinkap-local/"),
+        ("/ip/192-168-0-50/", "/extenders/dlinkap-local/"),
+        ("/tools/password-generator", "/tools/router-password-generator/"),
+        ("/tools/password-generator/", "/tools/router-password-generator/"),
+        ("/brands/belkin", "/ip/192-168-2-1/"),
+        ("/brands/belkin/", "/ip/192-168-2-1/"),
+        ("/howto/find-router-ip", "/find-router-ip/"),
+        ("/howto/find-router-ip/", "/find-router-ip/"),
     ]
     for src, dst in other_redirects:
         add_redirect(src, dst)

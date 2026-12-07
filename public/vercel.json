@@ -898,6 +898,66 @@
       "source": "/howto/Access%20My%20Router%20Settings%20Page/",
       "destination": "/howto/access-my-router-settings-page/",
       "permanent": true
+    },
+    {
+      "source": "/ip/192-168-0-254",
+      "destination": "/extenders/tplinkrepeater-net/",
+      "permanent": true
+    },
+    {
+      "source": "/ip/192-168-0-254/",
+      "destination": "/extenders/tplinkrepeater-net/",
+      "permanent": true
+    },
+    {
+      "source": "/ip/192-168-188-1",
+      "destination": "/extenders/topvision-extender/",
+      "permanent": true
+    },
+    {
+      "source": "/ip/192-168-188-1/",
+      "destination": "/extenders/topvision-extender/",
+      "permanent": true
+    },
+    {
+      "source": "/ip/192-168-0-50",
+      "destination": "/extenders/dlinkap-local/",
+      "permanent": true
+    },
+    {
+      "source": "/ip/192-168-0-50/",
+      "destination": "/extenders/dlinkap-local/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/password-generator",
+      "destination": "/tools/router-password-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/password-generator/",
+      "destination": "/tools/router-password-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/brands/belkin",
+      "destination": "/ip/192-168-2-1/",
+      "permanent": true
+    },
+    {
+      "source": "/brands/belkin/",
+      "destination": "/ip/192-168-2-1/",
+      "permanent": true
+    },
+    {
+      "source": "/howto/find-router-ip",
+      "destination": "/find-router-ip/",
+      "permanent": true
+    },
+    {
+      "source": "/howto/find-router-ip/",
+      "destination": "/find-router-ip/",
+      "permanent": true
     }
   ],
   "headers": [

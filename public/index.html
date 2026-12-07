@@ -335,6 +335,30 @@
     }
   </script>
 
+  <!-- Canonical Vercel Preview Redirect (Bounces *.vercel.app visits to production domain) -->
+  <script>
+    if (location.hostname.indexOf('vercel.app') !== -1) {
+      location.replace('https://routeriphub.com' + location.pathname + location.search + location.hash);
+    }
+  </script>
+
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
   <!-- Google Tag Manager (Production Only) -->
   <script>
     if (isProdDomain && !isBotOrHeadless) {
@@ -346,6 +370,17 @@
     }
   </script>
   <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
 
   <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
   <script type="text/javascript">
@@ -814,7 +849,7 @@
           <span class="tool-card-btn">Generate Passphrase &rarr;</span>
         </a>
 
-        <a href="/howto/find-router-ip/" class="tool-card">
+        <a href="/find-router-ip/" class="tool-card">
           <div class="tool-card-icon" aria-hidden="true">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
           </div>

@@ -108,7 +108,7 @@
       "description": "Open 192.168.100.1 for Arris SURFboard, Motorola, and Huawei ONT diagnostics. Check default passwords, read DOCSIS signal levels, and fix timeouts.",
       "mainEntityOfPage": "https://routeriphub.com/ip/192-168-100-1/",
       "datePublished": "2026-01-15T08:00:00+00:00",
-      "dateModified": "2026-12-04T02:00:00+00:00",
+      "dateModified": "2026-12-08T02:00:00+00:00",
       "author": {
         "@type": "Person",
         "name": "Vikas Behl",
@@ -482,7 +482,7 @@
         <div class="byline-divider"></div>
         <div class="byline-date-group">
           <span class="byline-role">Last Updated</span>
-          <time datetime="2026-12-04" class="byline-date">December 2026</time>
+          <time datetime="2026-12-08" class="byline-date">December 2026</time>
         </div>
       </div>
 
@@ -503,7 +503,7 @@
             Stop looking for Wi-Fi settings here if you have a standalone cable modem. Before troubleshooting a missing menu, check what actually loads when you open <code>http://192.168.100.1</code> (local <code>192.168.100.x</code> LAN only):
           </p>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Signal tables, bonded channels, and startup logs appear:</strong> You reached a standalone cable modem (like an <a href="/routers/arris-surfboard-sbg8300/">Arris</a> or Motorola MB8600). Use <code>192.168.100.1</code> strictly for coax diagnostics, then open <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a> to change your Wi-Fi password on your router.</li>
+            <li><strong>Signal tables, bonded channels, and startup logs appear:</strong> You reached a standalone cable modem (like an <a href="/routers/arris-surfboard-sbg8300/">Arris</a> or Motorola MB8600). Use <code>192.168.100.1</code> strictly for coax diagnostics, then open <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a> to <a href="/howto/change-wifi-password/">change your Wi-Fi password</a> on your router.</li>
             <li><strong>A username and password prompt loads:</strong> You reached a combined ISP gateway, a <strong>Huawei ONT</strong> (<code>HG8245H</code>, <code>EG8145V5</code>), a bridged <a href="/isp/virgin-media-hub-login-admin-access/">Virgin Media Hub</a>, or an <strong>Arris SB8200</strong> running newer security firmware.</li>
             <li><strong>Nothing loads at all:</strong> Your wireless router is blocking RFC 1918 requests toward its WAN port, or the coax line is down and the modem stopped issuing local DHCP leases.</li>
           </ul>
