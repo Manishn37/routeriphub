@@ -8,7 +8,10 @@ Builds the exact sidebar requested:
 4. Editorial Verification (Vikas Behl & RouterIPHub Technical Testing Lab)
 """
 import re
+from generate_pseo_data import IP_GATEWAYS
 from site_templates import inject_heading_ids, smart_model_name
+
+VALID_IP_SLUGS = {g["slug"] for g in IP_GATEWAYS}
 
 def build_standard_post_sidebar(toc_items, specs_title, specs_rows, related_title, related_links, verification_entity):
     """
@@ -144,9 +147,10 @@ def wrap_extender_content(content_html, ext, all_extenders=None):
         ("Hardware Series:", series)
     ]
 
+    fb_ip_slug = fb_ip.replace('.', '-')
     related_links = [
         ("All Wi-Fi Extenders", "/extenders/"),
-        (f"{fb_ip} Login Guide", f"/ip/{fb_ip.replace('.', '-')}/"),
+        (f"{fb_ip} Login Guide", f"/ip/{fb_ip_slug}/") if fb_ip_slug in VALID_IP_SLUGS else ("All Gateway IP Hubs", "/ip/"),
         ("Detect Gateway IP", "/tools/detect-gateway/"),
         ("Subnet Calculator", "/tools/subnet-calculator/"),
     ]
@@ -265,12 +269,17 @@ def wrap_router_content(content_html, m, all_models=None):
     ]
 
     brand_slug = m.get("brand_slug", brand.lower())
+    default_ip_slug = default_ip.replace('.', '-')
     related_links = [
         (f"All {brand} Routers", f"/brands/{brand_slug}/"),
-        (f"{default_ip} Login Guide", f"/ip/{default_ip.replace('.', '-')}/"),
+        (f"{default_ip} Login Guide", f"/ip/{default_ip_slug}/") if default_ip_slug in VALID_IP_SLUGS else ("All Gateway IP Hubs", "/ip/"),
     ]
     if fb_ip and fb_ip != default_ip:
-        related_links.append((f"{fb_ip} Fallback Guide", f"/ip/{fb_ip.replace('.', '-')}/"))
+        fb_ip_slug = fb_ip.replace('.', '-')
+        if fb_ip_slug in VALID_IP_SLUGS:
+            related_links.append((f"{fb_ip} Fallback Guide", f"/ip/{fb_ip_slug}/"))
+        elif ("All Gateway IP Hubs", "/ip/") not in related_links:
+            related_links.append(("All Gateway IP Hubs", "/ip/"))
     related_links.append(("Detect Gateway IP", "/tools/detect-gateway/"))
     related_links.append(("Wi-Fi Extender Setup", "/extenders/"))
 
