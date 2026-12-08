@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time &amp; Portal Fix</title>
+  <meta name="description" content="Open LPB Piso Wifi at 10.0.0.1 for Pause Time and Insert Coin, or log in at 10.0.0.1/admin with default credentials. Fix captive portal and MAC drops.">
+  <link rel="canonical" href="https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+
+  <!-- LLM / AI Manifest Discovery -->
+  <link rel="describedby" type="text/markdown" href="/llms.txt">
+  <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full LLM Context">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/">
+  <meta property="og:title" content="LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time &amp; Portal Fix">
+  <meta property="og:description" content="Open LPB Piso Wifi at 10.0.0.1 for Pause Time and Insert Coin, or log in at 10.0.0.1/admin with default credentials. Fix captive portal and MAC drops.">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:image" content="https://routeriphub.com/images/howto/lpb-piso-wifi-10-0-0-1-insert-coin-pause-time.webp">
+  <meta property="og:image:secure_url" content="https://routeriphub.com/images/howto/lpb-piso-wifi-10-0-0-1-insert-coin-pause-time.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:alt" content="LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time &amp; Portal Fix">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@RouterIPHub">
+  <meta name="twitter:creator" content="@RouterIPHub">
+  <meta name="twitter:title" content="LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time &amp; Portal Fix">
+  <meta name="twitter:description" content="Open LPB Piso Wifi at 10.0.0.1 for Pause Time and Insert Coin, or log in at 10.0.0.1/admin with default credentials. Fix captive portal and MAC drops.">
+  <meta name="twitter:image" content="https://routeriphub.com/images/howto/lpb-piso-wifi-10-0-0-1-insert-coin-pause-time.webp">
+  <meta name="twitter:image:alt" content="LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time &amp; Portal Fix">
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=8dc1dbfb">
+  <script src="/js/app.js?v=42ecab06" defer></script>
+
+  <script type="speculationrules">
+  {
+    "prefetch": [
+      {
+        "where": {
+          "and": [
+            {"href_matches": "/*"},
+            {"not": {"href_matches": "/data/*"}}
+          ]
+        },
+        "eagerness": "moderate"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Structured Data / JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://routeriphub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How-To Guides",
+          "item": "https://routeriphub.com/howto/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "LPB Piso Wifi 10.0.0.1",
+          "item": "https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time & Portal Fix",
+      "description": "Open LPB Piso Wifi at 10.0.0.1 for Pause Time and Insert Coin, or log in at 10.0.0.1/admin with default credentials. Fix captive portal and MAC drops.",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/",
+      "datePublished": "2026-12-09T08:00:00+00:00",
+      "dateModified": "2026-12-09T08:00:00+00:00",
+      "author": {
+        "@type": "Person",
+        "name": "Vikas Behl",
+        "url": "https://routeriphub.com/authors/vikas-behl/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "RouterIPHub",
+        "url": "https://routeriphub.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://routeriphub.com/android-chrome-512x512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://www.trustpilot.com/review/routeriphub.com"
+        ]
+      },
+      "image": "https://routeriphub.com/images/howto/lpb-piso-wifi-10-0-0-1-insert-coin-pause-time.webp"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the default admin login and password for LPB Piso Wifi 10.0.0.1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The default operator portal lives at http://10.0.0.1/admin with username admin and password 123456789. Change that default password right after initial setup so customers connected to your hotspot can't access your rates or sales logs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why won't 10.0.0.1 open on my phone when connected to Piso Wifi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mobile data, active VPNs, or Android Private DNS block local 10.0.0.1 captive redirects. Turn off cellular data and VPNs, disable Private DNS, and open http://10.0.0.1 or http://neverssl.com directly in your browser's address bar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did my Pause Time button or remaining minutes disappear?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Either the machine owner turned Pause Time off under Portal Settings, or your phone rotated its Randomized MAC Address. Switch Wi-Fi privacy for that Piso Wifi network to Device MAC / Phone MAC so the portal recognizes your session."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is 10.0.0.1 the same for customers and vendo owners?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both use the same 10.0.0.1 gateway IP, yet they open different pages: http://10.0.0.1 opens the customer Insert Coin / Pause Time page, whereas http://10.0.0.1/admin opens the owner login panel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I reset LPB Piso Wifi by pressing a reset pinhole on the Wi-Fi antenna?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Pressing the reset button on an external access point (like a Comfast or TP-Link unit) only wipes the AP's bridge configuration. Resetting LPB software requires SSH recovery or reflashing the LPB OS image on the Orange Pi or Raspberry Pi's MicroSD card."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <!-- Canonical Vercel Preview Redirect (Bounces *.vercel.app visits to production domain) -->
+  <script>
+    if (location.hostname.indexOf('vercel.app') !== -1) {
+      location.replace('https://routeriphub.com' + location.pathname + location.search + location.hash);
+    }
+  </script>
+
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="RouterIPHub Home">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Main Navigation" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Router Brands">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Hardware Brand Categories</span>
+                <a href="/routers/" class="dropdown-all-link">All 252 Models &rarr;</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Explore all 20 Brand Directories</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">ISP Gateways</a></li>
+          <li><a href="/extenders/" class="">Extenders</a></li>
+          <li><a href="/tools/" class="">Tools</a></li>
+          <li><a href="/brands/" class="">Brands</a></li>
+          <li><a href="/ip/" class="">IP Directory</a></li>
+          <li><a href="/howto/" class="active">Guides</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Search entire website" title="Search site (Press / or Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Search site...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Search 252+ models, IPs, tools...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/"><span>Router Models Directory</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-expanded="false" aria-label="Toggle brand categories list">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-brands-chips">
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/eero/">Eero</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/">+ All Brands &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/"><span>ISP Gateway Portals</span><span>&rarr;</span></a></li>
+          <li><a href="/extenders/"><span>Wi-Fi Extenders &amp; Repeaters</span><span>&rarr;</span></a></li>
+          <li><a href="/tools/"><span>Interactive Networking Tools</span><span>&rarr;</span></a></li>
+          <li><a href="/brands/"><span>Brand Directories</span><span>&rarr;</span></a></li>
+          <li><a href="/ip/"><span>Gateway IP Directory</span><span>&rarr;</span></a></li>
+          <li><a href="/howto/"><span>Setup &amp; Troubleshooting Guides</span><span>&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Switch Theme</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Toggle</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumbs Bar -->
+  <div class="breadcrumbs-bar">
+    <div class="container">
+      <nav aria-label="Breadcrumb" class="breadcrumbs">
+        <a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/howto/">How-To Guides</a> <span class="sep">&rsaquo;</span> <span aria-current="page">LPB Piso Wifi 10.0.0.1</span>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container" style="padding-top: 2.25rem; padding-bottom: 4rem;">
+    <div class="post-layout">
+      <article class="prose post-main-content">
+        <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.75rem;">
+          <span class="guide-category-badge">Login &amp; Access</span>
+          <span style="font-size: 0.85rem; color: var(--text-muted);">6 min read &bull; <a href="/howto/">All Setup Guides</a></span>
+        </div>
+
+        <h1>LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time &amp; Portal Fix</h1>
+
+        
+      <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
+        <strong>Quick Summary:</strong> LPB Piso Wifi isn&rsquo;t a typical home router. It&rsquo;s coin-operated captive-portal software running on an Orange Pi or Raspberry Pi board at <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a>. Customers open <code>http://10.0.0.1</code> to tap <strong>Insert Coin</strong> or <strong>Pause Time</strong>, while vendo owners sign in at <code>http://10.0.0.1/admin</code> using the default username <code>admin</code> and password <code>123456789</code>.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="/images/howto/lpb-piso-wifi-10-0-0-1-insert-coin-pause-time.webp" width="1264" height="848" fetchpriority="high" alt="LPB Piso Wifi 10.0.0.1 customer captive portal showing Insert Coin and Pause Time buttons">
+        <figcaption>The LPB Piso Wifi customer portal at <code>http://10.0.0.1</code> showing Insert Coin, voucher entry, and Pause Time controls.</figcaption>
+      </figure>
+
+      <h2 id="customer-portal-vs-vendo-admin-know-which-url-you-need">Customer Portal vs. Vendo Admin: Know Which URL You Need</h2>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        Don&rsquo;t type <code>/admin</code> if you just dropped a five-peso coin into a machine at a sari-sari store. LPB splits user billing and machine management onto two separate paths on the same local IP:
+      </p>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Who You Are</th>
+              <th>Exact URL to Open</th>
+              <th>Default Login</th>
+              <th>What It Lets You Do</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Wi-Fi User / Customer</strong></td>
+              <td><code>http://10.0.0.1</code></td>
+              <td>None required</td>
+              <td>Tap <strong>Insert Coin</strong>, enter voucher codes, view remaining minutes, or click <strong>Pause Time</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Machine Owner / Admin</strong></td>
+              <td><code>http://10.0.0.1/admin</code></td>
+              <td><code>admin</code> / <code>123456789</code></td>
+              <td>Set peso-to-minute rates, enable/disable <strong>Pause Time</strong>, manage bandwidth limits, and check sales logs.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        If the page shows a big <strong>Insert Coin</strong> button instead of a password box, you&rsquo;re on the customer portal. Add <code>/admin</code> to the end of the address (<code>http://10.0.0.1/admin</code>) to reach the operator dashboard.
+      </p>
+
+      <h2 id="how-to-use-10-0-0-1-for-pause-time-and-insert-coin-customers">How to Use <code>10.0.0.1</code> for Pause Time &amp; Insert Coin (Customers)</h2>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        Connect to the Piso Wifi hotspot first, ignoring any &ldquo;Sign in to network&rdquo; or &ldquo;No Internet&rdquo; popup until you&rsquo;re ready to open a browser. If the captive portal doesn&rsquo;t pop up automatically after joining the SSID:
+      </p>
+      <ol>
+        <li>Turn off <strong>Mobile / Cellular Data</strong> completely. Phones routinely try loading <code>10.0.0.1</code> over 4G/5G instead of the local Wi-Fi, which fails immediately.</li>
+        <li>Disable any active VPN, iCloud Private Relay, or Android <strong>Private DNS</strong> (<strong>Settings &gt; Network &amp; internet &gt; Private DNS &gt; Off</strong>). Encrypted DNS blocks the local captive-portal redirect.</li>
+        <li>Open Chrome or Safari, click the top <strong>address bar</strong>, and type <code>http://10.0.0.1</code> explicitly. Don&rsquo;t use <code>https://10.0.0.1</code> or Google search.</li>
+        <li>Still stuck on a blank page? Visit a plain unencrypted site like <code>http://neverssl.com</code> or <code>http://captive.apple.com</code> to force the LPB redirect engine to throw <code>10.0.0.1</code> onto your screen.</li>
+        <li>Tap <strong>Pause Time</strong> when you want to freeze your remaining minutes before walking away, or tap <strong>Resume Time</strong> when you return.</li>
+      </ol>
+
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        <strong>Don&rsquo;t see a Pause Time button?</strong> Either the vendo owner disabled session pausing in the admin dashboard, or your phone changed its MAC address. Modern iPhones and Android phones turn on <strong>Randomized MAC Address</strong> by default; if that rotates while you&rsquo;re away, LPB treats your phone as a brand-new stranger and hides your saved time. Open your Wi-Fi settings for that Piso Wifi SSID and switch <strong>Privacy / MAC Address Type</strong> from <strong>Randomized</strong> to <strong>Phone MAC / Device MAC</strong>.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="/images/howto/lpb-piso-wifi-disable-randomized-mac-address.webp" width="1264" height="848" loading="lazy" alt="Phone Wi-Fi privacy settings showing how to switch from Randomized MAC Address to Phone or Device MAC for LPB Piso Wifi">
+        <figcaption>Switching Wi-Fi privacy from Randomized MAC to Phone/Device MAC keeps LPB Piso Wifi from losing your Pause Time session.</figcaption>
+      </figure>
+
+      <h2 id="how-to-log-in-at-10-0-0-1-admin-machine-owners">How to Log In at <code>10.0.0.1/admin</code> (Machine Owners)</h2>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        Operator access lives on the <code>/admin</code> subpath, never on the root <code>10.0.0.1</code> screen. Join your own Piso Wifi SSID (or plug a laptop straight into the Ethernet switch wired to your Orange Pi or Raspberry Pi) before opening the browser.
+      </p>
+      <ol>
+        <li>Open Chrome or Edge and type <code>http://10.0.0.1/admin</code> straight into the URL bar.</li>
+        <li>Enter the factory username <code>admin</code> and default password <code>123456789</code>.</li>
+        <li>Verify you land on the LPB Operator Dashboard showing active users and income logs, then change <code>123456789</code> immediately under <strong>Account / Admin Settings</strong> so customers can&rsquo;t log into your machine.</li>
+      </ol>
+
+      <h3>Enabling or Disabling Pause Time in LPB Admin</h3>
+      <ol>
+        <li>Sign in at <code>http://10.0.0.1/admin</code>.</li>
+        <li>Open the sidebar menu and click <strong>Portal Settings</strong>.</li>
+        <li>Scroll to <strong>Insert Coin Mode</strong> (or <strong>Voucher Code Mode</strong>) and toggle <strong>Pause Time</strong> on or off, plus set any cooldown or minimum-minute rules.</li>
+        <li>Save your changes and test on a phone to confirm the <strong>Pause Time</strong> button updates on <code>10.0.0.1</code>.</li>
+      </ol>
+
+      <figure class="guide-figure">
+        <img src="/images/howto/lpb-piso-wifi-10-0-0-1-admin-portal-settings.webp" width="1264" height="848" loading="lazy" alt="LPB Piso Wifi 10.0.0.1/admin Portal Settings screen showing the Pause Time toggle and Insert Coin options">
+        <figcaption>Enabling or disabling Pause Time inside the LPB Operator Dashboard under Portal Settings at <code>10.0.0.1/admin</code>.</figcaption>
+      </figure>
+
+      <h2 id="why-10-0-0-1-wont-load-on-lpb-piso-wifi-client-vs-hardware-fixes">Why <code>10.0.0.1</code> Won&rsquo;t Load on LPB Piso Wifi (Client vs. Hardware Fixes)</h2>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        Most &ldquo;site can&rsquo;t be reached&rdquo; errors trace back to phone settings, though coin-operated Orange Pi and Raspberry Pi builds suffer hardware hiccups too. Check your phone&rsquo;s Wi-Fi details first: your phone should show an assigned IP like <code>10.0.0.x</code> and <strong>Router / Gateway</strong> <code>10.0.0.1</code>. If it shows <code>169.254.x.x</code> or <code>192.168.1.x</code>, your vendo machine&rsquo;s DHCP server stopped talking to the access point.
+      </p>
+      <ul>
+        <li><strong>Phone stuck on &ldquo;Obtaining IP address&rdquo;:</strong> Your external AP (like a Comfast or TP-Link EAP outdoor access point) lost its LAN link to the Orange Pi, or the LPB <code>hostapd</code> / network service froze. Power-cycle the vendo box for 30 seconds.</li>
+        <li><strong>Vendo machine boots, yet <code>10.0.0.1</code> stays dead:</strong> Sudden neighborhood brownouts frequently corrupt the <strong>MicroSD card</strong> inside Raspberry Pi and Orange Pi units. If the board&rsquo;s power LED stays solid while the activity LED never blinks, reflash your LPB OS image onto a fresh, high-endurance MicroSD card.</li>
+        <li><strong>Random Wi-Fi drops under heavy user load:</strong> Cheap 5V phone chargers cause under-voltage throttling on Raspberry Pi and Orange Pi boards, silently dropping USB Wi-Fi adapters or Ethernet links. Swap to a regulated 5V 3A+ power supply.</li>
+        <li><strong>Typo check:</strong> Watch out for <code>https://10.0.0.1</code> (forcing HTTPS breaks local captive redirects), <code>10.0.0.l</code> (lowercase <code>L</code>), or <code>10.0.01</code> (missing dot).</li>
+      </ul>
+
+      <h2 id="wait-before-resetting-lpb-has-no-ldquo-router-reset-button-rdquo">Wait Before Resetting: LPB Has No &ldquo;Router Reset Button&rdquo;</h2>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        Forget generic guides telling you to poke a tiny black reset button on the back for ten seconds. Because LPB Piso Wifi runs as custom software on an <strong>Orange Pi</strong>, <strong>Raspberry Pi</strong>, or x86 mini-PC wired to an external access point, holding a pinhole button on your <em>access point</em> only wipes your AP&rsquo;s bridge settings and breaks the whole vendo hotspot without resetting your LPB admin password.
+      </p>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        If you changed <code>123456789</code> and lost your <code>/admin</code> login:
+      </p>
+      <ul>
+        <li>Check whether you saved SSH access or an LPB cloud backup license linked to your machine ID first.</li>
+        <li>If SSH (<code>22</code>) is reachable over Ethernet, inspect your LPB service status (<code>sudo systemctl status lpb</code>) or check your local gateway interface (<code>ip addr show</code>) before wiping anything.</li>
+        <li>Otherwise, pull the <strong>MicroSD card</strong> from the Orange Pi or Raspberry Pi and reflash a clean LPB OS image, remembering to re-enter your LPB license key and coin-slot GPIO pins afterward.</li>
+      </ul>
+
+
+        <h2 id="faqs">FAQs</h2>
+        <div style="margin-top: 1rem;">
+          
+        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
+          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">What is the default admin login and password for LPB Piso Wifi 10.0.0.1?</h3>
+          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">The default operator portal lives at http://10.0.0.1/admin with username admin and password 123456789. Change that default password right after initial setup so customers connected to your hotspot can&#x27;t access your rates or sales logs.</p>
+        </div>
+        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
+          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Why won&#x27;t 10.0.0.1 open on my phone when connected to Piso Wifi?</h3>
+          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">Mobile data, active VPNs, or Android Private DNS block local 10.0.0.1 captive redirects. Turn off cellular data and VPNs, disable Private DNS, and open http://10.0.0.1 or http://neverssl.com directly in your browser&#x27;s address bar.</p>
+        </div>
+        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
+          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Why did my Pause Time button or remaining minutes disappear?</h3>
+          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">Either the machine owner turned Pause Time off under Portal Settings, or your phone rotated its Randomized MAC Address. Switch Wi-Fi privacy for that Piso Wifi network to Device MAC / Phone MAC so the portal recognizes your session.</p>
+        </div>
+        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
+          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Is 10.0.0.1 the same for customers and vendo owners?</h3>
+          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">Both use the same 10.0.0.1 gateway IP, yet they open different pages: http://10.0.0.1 opens the customer Insert Coin / Pause Time page, whereas http://10.0.0.1/admin opens the owner login panel.</p>
+        </div>
+        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
+          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Can I reset LPB Piso Wifi by pressing a reset pinhole on the Wi-Fi antenna?</h3>
+          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">No. Pressing the reset button on an external access point (like a Comfast or TP-Link unit) only wipes the AP&#x27;s bridge configuration. Resetting LPB software requires SSH recovery or reflashing the LPB OS image on the Orange Pi or Raspberry Pi&#x27;s MicroSD card.</p>
+        </div>
+        </div>
+
+        <h2 id="bottom-line">The Bottom Line</h2>
+        <div class="bottom-line-callout">
+          <p style="font-size: 1.025rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
+            Use http://10.0.0.1 for customer Insert Coin and Pause Time controls, and http://10.0.0.1/admin (default admin / 123456789) for machine management. If Pause Time vanishes, disable Randomized MAC on your phone; if the portal won't load, turn off mobile data and Private DNS before testing http://neverssl.com.
+          </p>
+        </div>
+
+        <div class="byline-meta-card">
+          <div class="byline-author-group">
+            <div class="byline-avatar">VB</div>
+            <div class="byline-text">
+              <div class="byline-line-1">
+                <span class="byline-role">Written &amp; Tested by</span>
+                <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
+                <span class="byline-badge">12+ Yrs Exp</span>
+              </div>
+              <div class="byline-line-2">Senior Technical Support &amp; Network Engineer</div>
+            </div>
+          </div>
+          <div class="byline-divider"></div>
+          <div class="byline-review-group">
+            <span class="byline-role">Reviewed by</span>
+            <a href="/about/" class="byline-name">RouterIPHub Technical Lab</a>
+            <span class="byline-status">&#10003; Hardware Verified</span>
+          </div>
+          <div class="byline-divider"></div>
+          <div class="byline-date-group">
+            <span class="byline-role">Updated</span>
+            <time datetime="2026-12-09" class="byline-date">Dec 9, 2026</time>
+          </div>
+        </div>
+
+        <nav class="guide-post-nav" aria-label="Guide Post Navigation">
+          
+          
+        <a href="/howto/install-wifi-extender/" class="guide-nav-card" style="text-align: right;">
+          <span class="guide-nav-label">Next Guide &rarr;</span>
+          <span class="guide-nav-title">How to Install a WiFi Extender: A Step-by-Step Guide</span>
+        </a>
+        </nav>
+
+        
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      <div style="margin-top: 3rem; padding-top: 1.75rem; border-top: 1px solid var(--border-color);">
+        <div style="margin-bottom: 1.5rem;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem;">
+            Default Gateway Directories &amp; Subnets
+          </h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+            Access login sheets and diagnostic consoles for major RFC 1918 private gateway subnets:
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a href="/ip/192-168-1-1/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.1.1 Gateway Hub &rarr;</a><a href="/ip/192-168-0-1/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.0.1 Gateway Hub &rarr;</a><a href="/ip/10-0-0-1/" class="btn btn-secondary" style="font-size: 0.85rem;">10.0.0.1 Gateway Hub &rarr;</a><a href="/ip/192-168-1-254/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.1.254 Gateway Hub &rarr;</a><a href="/ip/" class="btn btn-secondary" style="font-size: 0.85rem;">All Gateway IPs Directory &rarr;</a>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 1.5rem;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem;">
+            Router Manufacturer Portals
+          </h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+            Browse factory default credentials, setup guides, and model databases by brand:
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a href="/brands/netgear/" class="btn btn-secondary" style="font-size: 0.85rem;">Netgear Routers &rarr;</a><a href="/brands/tp-link/" class="btn btn-secondary" style="font-size: 0.85rem;">TP-Link Routers &rarr;</a><a href="/brands/asus/" class="btn btn-secondary" style="font-size: 0.85rem;">ASUS Routers &rarr;</a><a href="/brands/linksys/" class="btn btn-secondary" style="font-size: 0.85rem;">Linksys Routers &rarr;</a><a href="/brands/cisco/" class="btn btn-secondary" style="font-size: 0.85rem;">Cisco Routers &rarr;</a><a href="/brands/d-link/" class="btn btn-secondary" style="font-size: 0.85rem;">D-Link Routers &rarr;</a><a href="/brands/" class="btn btn-secondary" style="font-size: 0.85rem;">All Brand Hubs &rarr;</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem;">
+            Free Networking Diagnostics &amp; Tools
+          </h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a href="/tools/detect-gateway/" class="btn btn-secondary" style="font-size: 0.85rem;">Auto-Detect Gateway &rarr;</a><a href="/tools/subnet-calculator/" class="btn btn-secondary" style="font-size: 0.85rem;">Subnet Calculator &rarr;</a><a href="/tools/wifi-qr-code/" class="btn btn-secondary" style="font-size: 0.85rem;">Wi-Fi QR Code Generator &rarr;</a><a href="/find-router-ip/" class="btn btn-secondary" style="font-size: 0.85rem;">Find Router IP &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      </article>
+
+      <aside class="post-sidebar" aria-label="Article Sidebar and Quick Navigation">
+        
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h7"/></svg>
+            Table of Contents
+          </h3>
+          <ul class="sidebar-toc-list">
+            <li><a href="#customer-portal-vs-vendo-admin-know-which-url-you-need">Customer Portal vs. Vendo Admin: K&amp;hellip;</a></li><li><a href="#how-to-use-10-0-0-1-for-pause-time-and-insert-coin-customers">How to Use 10.0.0.1 for Pause Time&amp;hellip;</a></li><li><a href="#how-to-log-in-at-10-0-0-1-admin-machine-owners">How to Log In at 10.0.0.1/admin (M&amp;hellip;</a></li><li><a href="#why-10-0-0-1-wont-load-on-lpb-piso-wifi-client-vs-hardware-fixes">Why 10.0.0.1 Won&#x27;t Load on LPB Pis&amp;hellip;</a></li><li><a href="#wait-before-resetting-lpb-has-no-ldquo-router-reset-button-rdquo">Wait Before Resetting: LPB Has No&amp;hellip;</a></li><li><a href="#faqs">Frequently Asked Questions</a></li><li><a href="#bottom-line">The Bottom Line</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+            Top Gateway Logins
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/ip/192-168-1-1/"><span>Netgear / Asus / Linksys</span> <span class="sidebar-gateway-pill">192.168.1.1</span></a></li>
+            <li><a href="/ip/192-168-0-1/"><span>TP-Link / D-Link</span> <span class="sidebar-gateway-pill">192.168.0.1</span></a></li>
+            <li><a href="/ip/10-0-0-1/"><span>Xfinity xFi / Comcast</span> <span class="sidebar-gateway-pill">10.0.0.1</span></a></li>
+            <li><a href="/ip/192-168-1-254/"><span>AT&amp;T Fiber (BGW)</span> <span class="sidebar-gateway-pill">192.168.1.254</span></a></li>
+            <li><a href="/ip/192-168-2-1/"><span>Sagemcom / Bell</span> <span class="sidebar-gateway-pill">192.168.2.1</span></a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            Diagnostic Tools
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/tools/wifi-qr-code/"><span>Wi-Fi QR Code Generator</span> &rarr;</a></li>
+            <li><a href="/tools/subnet-calculator/"><span>CIDR Subnet Calculator</span> &rarr;</a></li>
+            <li><a href="/find-router-ip/"><span>Find My Router Gateway IP</span> &rarr;</a></li>
+            <li><a href="/tools/dns-lookup/"><span>DNS Propagation Checker</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            Related Guides
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/howto/access-my-router-settings-page/"><span>Access Router Settings Page</span> &rarr;</a></li><li><a href="/howto/why-is-192-168-1-1-not-working/"><span>192.168.1.1 Not Working</span> &rarr;</a></li><li><a href="/howto/why-cant-i-access-my-bt-hub-manager/"><span>BT Hub Manager Fixes</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget" style="background: linear-gradient(180deg, var(--bg-card) 0%, rgba(2, 132, 199, 0.05) 100%);">
+          <div class="sidebar-author-box">
+            <div class="sidebar-author-avatar">VB</div>
+            <div class="sidebar-author-info">
+              <a href="/authors/vikas-behl/" class="sidebar-author-name">Vikas Behl</a>
+              <span class="sidebar-author-role">Network Support Engineer &bull; 12+ Yrs</span>
+            </div>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.5; margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color);">
+            Verified against physical gateway hardware in the <strong>RouterIPHub Engineering Lab</strong>.
+          </div>
+        </div>
+        
+      </aside>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="RouterIPHub Home">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Open reference platform for router default gateway IPs, factory credentials, LED diagnostics, and networking utilities.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Router Directory (252 Models)</a></li>
+          <li><a href="/extenders/">Wi-Fi Extenders &amp; Repeaters</a></li>
+          <li><a href="/brands/">Hardware Brands (20)</a></li>
+          <li><a href="/isp/">ISP Gateway Portals</a></li>
+          <li><a href="/tools/">Interactive Tools</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Review RouterIPHub on Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Review us on <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Popular Gateway IPs</p>
+        <ul class="footer-links">
+          <li><a href="/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/ip/192-168-1-250/">192.168.1.250 (Netgear Extenders)</a></li>
+          <li><a href="/ip/">All Gateway IPs &rarr;</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnostics &amp; Guides</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Find Router IP on Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Find Router IP on macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Find Router IP on Mobile</a></li>
+          <li><a href="/howto/">How-To Setup Guides</a></li>
+          <li><a href="/tools/subnet-calculator/">Subnet Calculator</a></li>
+          <li><a href="/tools/router-password-generator/">Password Generator</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Open Data &amp; Developers</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Open-Source Router Dataset (GitHub)</a></li>
+          <li><a href="/developers/">Developer API &amp; Datasets</a></li>
+          <li><a href="/data/routers.json" download>routers.json (REST API)</a></li>
+          <li><a href="/llms.txt">llms.txt (AI Directory)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (Direct Dataset)</a></li>
+          <li><a href="/sitemap.xml">XML Sitemap Index</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">About &amp; Test Lab</a>
+      <a href="/authors/">Editorial Team</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Editorial Policy</a>
+      <a href="/contact/">Contact &amp; Corrections</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Trustpilot Reviews
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 RouterIPHub. All rights reserved. Open data licensed under CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Independent technical reference. All trademarks belong to their respective owners.</div>
+    </div>
+  </footer>
+
+  <!-- Interaction-Deferred Support Chat Widget (Zero Initial CORS/TBT Impact) -->
+  <script type="text/javascript">
+  (function(){
+    var loaded = false;
+    function loadTawk() {
+      if (loaded) return;
+      loaded = true;
+      window.Tawk_API = window.Tawk_API || {};
+      window.Tawk_LoadStart = new Date();
+      var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+      s1.async = true;
+      s1.src = 'https://embed.tawk.to/6af46cbb33168a3c42864ac2/1k75chg69';
+      s1.charset = 'UTF-8';
+      s0.parentNode.insertBefore(s1, s0);
+    }
+    ['pointerdown', 'keydown', 'scroll'].forEach(function(evt) {
+      window.addEventListener(evt, loadTawk, { once: true, passive: true });
+    });
+  })();
+  </script>
+</body>
+</html>

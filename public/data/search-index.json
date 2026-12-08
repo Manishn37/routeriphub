@@ -2600,6 +2600,14 @@
     "keywords": "mtu / mss calculator mtu-mss-calculator tool utility networking"
   },
   {
+    "title": "LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time & Portal Fix",
+    "category": "Setup Guide",
+    "badge": "Piso Wifi",
+    "url": "/howto/lpb-piso-wifi-10-0-0-1/",
+    "snippet": "Open LPB Piso Wifi at 10.0.0.1 for Insert Coin and Pause Time, or log into 10.0.0.1/admin with default credentials. Fix captive portal loading errors and randomized MAC drops.",
+    "keywords": "lpb piso wifi 10.0.0.1: admin login, pause time & portal fix lpb piso wifi 10 0 0 1 10.0.0.1 lpb piso wifi pause time captive portal"
+  },
+  {
     "title": "How to Install a WiFi Extender: A Step-by-Step Guide",
     "category": "Setup Guide",
     "badge": "Wi-Fi Extenders",

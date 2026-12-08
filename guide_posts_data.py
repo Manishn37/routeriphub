@@ -1409,7 +1409,165 @@ INSTALL_WIFI_EXTENDER_BODY = """
       </ul>
 """
 
+LPB_PISO_WIFI_BODY = """
+      <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
+        <strong>Quick Summary:</strong> LPB Piso Wifi isn&rsquo;t a typical home router. It&rsquo;s coin-operated captive-portal software running on an Orange Pi or Raspberry Pi board at <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a>. Customers open <code>http://10.0.0.1</code> to tap <strong>Insert Coin</strong> or <strong>Pause Time</strong>, while vendo owners sign in at <code>http://10.0.0.1/admin</code> using the default username <code>admin</code> and password <code>123456789</code>.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="/images/howto/lpb-piso-wifi-10-0-0-1-insert-coin-pause-time.webp" width="1264" height="848" fetchpriority="high" alt="LPB Piso Wifi 10.0.0.1 customer captive portal showing Insert Coin and Pause Time buttons">
+        <figcaption>The LPB Piso Wifi customer portal at <code>http://10.0.0.1</code> showing Insert Coin, voucher entry, and Pause Time controls.</figcaption>
+      </figure>
+
+      <h2>Customer Portal vs. Vendo Admin: Know Which URL You Need</h2>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        Don&rsquo;t type <code>/admin</code> if you just dropped a five-peso coin into a machine at a sari-sari store. LPB splits user billing and machine management onto two separate paths on the same local IP:
+      </p>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Who You Are</th>
+              <th>Exact URL to Open</th>
+              <th>Default Login</th>
+              <th>What It Lets You Do</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Wi-Fi User / Customer</strong></td>
+              <td><code>http://10.0.0.1</code></td>
+              <td>None required</td>
+              <td>Tap <strong>Insert Coin</strong>, enter voucher codes, view remaining minutes, or click <strong>Pause Time</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Machine Owner / Admin</strong></td>
+              <td><code>http://10.0.0.1/admin</code></td>
+              <td><code>admin</code> / <code>123456789</code></td>
+              <td>Set peso-to-minute rates, enable/disable <strong>Pause Time</strong>, manage bandwidth limits, and check sales logs.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        If the page shows a big <strong>Insert Coin</strong> button instead of a password box, you&rsquo;re on the customer portal. Add <code>/admin</code> to the end of the address (<code>http://10.0.0.1/admin</code>) to reach the operator dashboard.
+      </p>
+
+      <h2>How to Use <code>10.0.0.1</code> for Pause Time &amp; Insert Coin (Customers)</h2>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        Connect to the Piso Wifi hotspot first, ignoring any &ldquo;Sign in to network&rdquo; or &ldquo;No Internet&rdquo; popup until you&rsquo;re ready to open a browser. If the captive portal doesn&rsquo;t pop up automatically after joining the SSID:
+      </p>
+      <ol>
+        <li>Turn off <strong>Mobile / Cellular Data</strong> completely. Phones routinely try loading <code>10.0.0.1</code> over 4G/5G instead of the local Wi-Fi, which fails immediately.</li>
+        <li>Disable any active VPN, iCloud Private Relay, or Android <strong>Private DNS</strong> (<strong>Settings &gt; Network &amp; internet &gt; Private DNS &gt; Off</strong>). Encrypted DNS blocks the local captive-portal redirect.</li>
+        <li>Open Chrome or Safari, click the top <strong>address bar</strong>, and type <code>http://10.0.0.1</code> explicitly. Don&rsquo;t use <code>https://10.0.0.1</code> or Google search.</li>
+        <li>Still stuck on a blank page? Visit a plain unencrypted site like <code>http://neverssl.com</code> or <code>http://captive.apple.com</code> to force the LPB redirect engine to throw <code>10.0.0.1</code> onto your screen.</li>
+        <li>Tap <strong>Pause Time</strong> when you want to freeze your remaining minutes before walking away, or tap <strong>Resume Time</strong> when you return.</li>
+      </ol>
+
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        <strong>Don&rsquo;t see a Pause Time button?</strong> Either the vendo owner disabled session pausing in the admin dashboard, or your phone changed its MAC address. Modern iPhones and Android phones turn on <strong>Randomized MAC Address</strong> by default; if that rotates while you&rsquo;re away, LPB treats your phone as a brand-new stranger and hides your saved time. Open your Wi-Fi settings for that Piso Wifi SSID and switch <strong>Privacy / MAC Address Type</strong> from <strong>Randomized</strong> to <strong>Phone MAC / Device MAC</strong>.
+      </p>
+
+      <figure class="guide-figure">
+        <img src="/images/howto/lpb-piso-wifi-disable-randomized-mac-address.webp" width="1264" height="848" loading="lazy" alt="Phone Wi-Fi privacy settings showing how to switch from Randomized MAC Address to Phone or Device MAC for LPB Piso Wifi">
+        <figcaption>Switching Wi-Fi privacy from Randomized MAC to Phone/Device MAC keeps LPB Piso Wifi from losing your Pause Time session.</figcaption>
+      </figure>
+
+      <h2>How to Log In at <code>10.0.0.1/admin</code> (Machine Owners)</h2>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        Operator access lives on the <code>/admin</code> subpath, never on the root <code>10.0.0.1</code> screen. Join your own Piso Wifi SSID (or plug a laptop straight into the Ethernet switch wired to your Orange Pi or Raspberry Pi) before opening the browser.
+      </p>
+      <ol>
+        <li>Open Chrome or Edge and type <code>http://10.0.0.1/admin</code> straight into the URL bar.</li>
+        <li>Enter the factory username <code>admin</code> and default password <code>123456789</code>.</li>
+        <li>Verify you land on the LPB Operator Dashboard showing active users and income logs, then change <code>123456789</code> immediately under <strong>Account / Admin Settings</strong> so customers can&rsquo;t log into your machine.</li>
+      </ol>
+
+      <h3>Enabling or Disabling Pause Time in LPB Admin</h3>
+      <ol>
+        <li>Sign in at <code>http://10.0.0.1/admin</code>.</li>
+        <li>Open the sidebar menu and click <strong>Portal Settings</strong>.</li>
+        <li>Scroll to <strong>Insert Coin Mode</strong> (or <strong>Voucher Code Mode</strong>) and toggle <strong>Pause Time</strong> on or off, plus set any cooldown or minimum-minute rules.</li>
+        <li>Save your changes and test on a phone to confirm the <strong>Pause Time</strong> button updates on <code>10.0.0.1</code>.</li>
+      </ol>
+
+      <figure class="guide-figure">
+        <img src="/images/howto/lpb-piso-wifi-10-0-0-1-admin-portal-settings.webp" width="1264" height="848" loading="lazy" alt="LPB Piso Wifi 10.0.0.1/admin Portal Settings screen showing the Pause Time toggle and Insert Coin options">
+        <figcaption>Enabling or disabling Pause Time inside the LPB Operator Dashboard under Portal Settings at <code>10.0.0.1/admin</code>.</figcaption>
+      </figure>
+
+      <h2>Why <code>10.0.0.1</code> Won&rsquo;t Load on LPB Piso Wifi (Client vs. Hardware Fixes)</h2>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        Most &ldquo;site can&rsquo;t be reached&rdquo; errors trace back to phone settings, though coin-operated Orange Pi and Raspberry Pi builds suffer hardware hiccups too. Check your phone&rsquo;s Wi-Fi details first: your phone should show an assigned IP like <code>10.0.0.x</code> and <strong>Router / Gateway</strong> <code>10.0.0.1</code>. If it shows <code>169.254.x.x</code> or <code>192.168.1.x</code>, your vendo machine&rsquo;s DHCP server stopped talking to the access point.
+      </p>
+      <ul>
+        <li><strong>Phone stuck on &ldquo;Obtaining IP address&rdquo;:</strong> Your external AP (like a Comfast or TP-Link EAP outdoor access point) lost its LAN link to the Orange Pi, or the LPB <code>hostapd</code> / network service froze. Power-cycle the vendo box for 30 seconds.</li>
+        <li><strong>Vendo machine boots, yet <code>10.0.0.1</code> stays dead:</strong> Sudden neighborhood brownouts frequently corrupt the <strong>MicroSD card</strong> inside Raspberry Pi and Orange Pi units. If the board&rsquo;s power LED stays solid while the activity LED never blinks, reflash your LPB OS image onto a fresh, high-endurance MicroSD card.</li>
+        <li><strong>Random Wi-Fi drops under heavy user load:</strong> Cheap 5V phone chargers cause under-voltage throttling on Raspberry Pi and Orange Pi boards, silently dropping USB Wi-Fi adapters or Ethernet links. Swap to a regulated 5V 3A+ power supply.</li>
+        <li><strong>Typo check:</strong> Watch out for <code>https://10.0.0.1</code> (forcing HTTPS breaks local captive redirects), <code>10.0.0.l</code> (lowercase <code>L</code>), or <code>10.0.01</code> (missing dot).</li>
+      </ul>
+
+      <h2>Wait Before Resetting: LPB Has No &ldquo;Router Reset Button&rdquo;</h2>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        Forget generic guides telling you to poke a tiny black reset button on the back for ten seconds. Because LPB Piso Wifi runs as custom software on an <strong>Orange Pi</strong>, <strong>Raspberry Pi</strong>, or x86 mini-PC wired to an external access point, holding a pinhole button on your <em>access point</em> only wipes your AP&rsquo;s bridge settings and breaks the whole vendo hotspot without resetting your LPB admin password.
+      </p>
+      <p style="color: var(--text-secondary); line-height: 1.75;">
+        If you changed <code>123456789</code> and lost your <code>/admin</code> login:
+      </p>
+      <ul>
+        <li>Check whether you saved SSH access or an LPB cloud backup license linked to your machine ID first.</li>
+        <li>If SSH (<code>22</code>) is reachable over Ethernet, inspect your LPB service status (<code>sudo systemctl status lpb</code>) or check your local gateway interface (<code>ip addr show</code>) before wiping anything.</li>
+        <li>Otherwise, pull the <strong>MicroSD card</strong> from the Orange Pi or Raspberry Pi and reflash a clean LPB OS image, remembering to re-enter your LPB license key and coin-slot GPIO pins afterward.</li>
+      </ul>
+"""
+
 GUIDE_POSTS = [
+    {
+        "slug": "lpb-piso-wifi-10-0-0-1",
+        "url": "/howto/lpb-piso-wifi-10-0-0-1/",
+        "anchor_id": "lpb-piso-wifi-10-0-0-1",
+        "featured": True,
+        "badge": "Piso Wifi",
+        "category": "Login & Access",
+        "category_key": "login",
+        "meta_title": "LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time & Portal Fix",
+        "meta_desc": "Open LPB Piso Wifi at 10.0.0.1 for Pause Time and Insert Coin, or log in at 10.0.0.1/admin with default credentials. Fix captive portal and MAC drops.",
+        "headline": "LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time & Portal Fix",
+        "short_title": "LPB Piso Wifi 10.0.0.1",
+        "excerpt": "Open LPB Piso Wifi at 10.0.0.1 for Insert Coin and Pause Time, or log into 10.0.0.1/admin with default credentials. Fix captive portal loading errors and randomized MAC drops.",
+        "date_published": "2026-12-09",
+        "date_modified": "2026-12-09",
+        "read_time": "6 min read",
+        "tags": ["10.0.0.1", "LPB Piso Wifi", "Pause Time", "Captive Portal"],
+        "image": "/images/howto/lpb-piso-wifi-10-0-0-1-insert-coin-pause-time.webp",
+        "body_html": LPB_PISO_WIFI_BODY,
+        "faqs": [
+            (
+                "What is the default admin login and password for LPB Piso Wifi 10.0.0.1?",
+                "The default operator portal lives at http://10.0.0.1/admin with username admin and password 123456789. Change that default password right after initial setup so customers connected to your hotspot can't access your rates or sales logs.",
+            ),
+            (
+                "Why won't 10.0.0.1 open on my phone when connected to Piso Wifi?",
+                "Mobile data, active VPNs, or Android Private DNS block local 10.0.0.1 captive redirects. Turn off cellular data and VPNs, disable Private DNS, and open http://10.0.0.1 or http://neverssl.com directly in your browser's address bar.",
+            ),
+            (
+                "Why did my Pause Time button or remaining minutes disappear?",
+                "Either the machine owner turned Pause Time off under Portal Settings, or your phone rotated its Randomized MAC Address. Switch Wi-Fi privacy for that Piso Wifi network to Device MAC / Phone MAC so the portal recognizes your session.",
+            ),
+            (
+                "Is 10.0.0.1 the same for customers and vendo owners?",
+                "Both use the same 10.0.0.1 gateway IP, yet they open different pages: http://10.0.0.1 opens the customer Insert Coin / Pause Time page, whereas http://10.0.0.1/admin opens the owner login panel.",
+            ),
+            (
+                "Can I reset LPB Piso Wifi by pressing a reset pinhole on the Wi-Fi antenna?",
+                "No. Pressing the reset button on an external access point (like a Comfast or TP-Link unit) only wipes the AP's bridge configuration. Resetting LPB software requires SSH recovery or reflashing the LPB OS image on the Orange Pi or Raspberry Pi's MicroSD card.",
+            ),
+        ],
+        "bottom_line": "Use http://10.0.0.1 for customer Insert Coin and Pause Time controls, and http://10.0.0.1/admin (default admin / 123456789) for machine management. If Pause Time vanishes, disable Randomized MAC on your phone; if the portal won't load, turn off mobile data and Private DNS before testing http://neverssl.com.",
+    },
     {
         "slug": "install-wifi-extender",
         "url": "/howto/install-wifi-extender/",
