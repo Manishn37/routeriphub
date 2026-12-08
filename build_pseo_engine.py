@@ -643,7 +643,7 @@ def _sanitize_schema_node(node):
 
 
 # Common Header & Nav
-def get_header(title, description, canonical_url, active_nav="", breadcrumbs=None, schemas_json_ld=None, include_tools=False, og_image=None, og_image_alt=None, og_type="website"):
+def get_header(title, description, canonical_url, active_nav="", breadcrumbs=None, schemas_json_ld=None, include_tools=False, og_image=None, og_image_alt=None, og_type="website", robots=None):
     normalized_b_items = []
     if breadcrumbs:
         for item in breadcrumbs:
@@ -696,6 +696,7 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
     app_ver = _asset_hash(os.path.join("js", "app.js"))
     tools_ver = _asset_hash(os.path.join("js", "tools.js"))
     tools_script_tag = f'\n  <script src="/js/tools.js?v={tools_ver}" defer></script>' if (include_tools or active_nav == "tools") else ""
+    robots_meta_tag = f'\n  <meta name="robots" content="{escape(robots)}">' if robots else ""
 
     # Breadcrumbs HTML
     bc_html_parts = []
@@ -712,7 +713,7 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{escape(title)}</title>
-  <meta name="description" content="{escape(description)}">
+  <meta name="description" content="{escape(description)}">{robots_meta_tag}
   <link rel="canonical" href="{escape(canonical_url)}">
 
   <!-- Favicon Suite -->
@@ -4731,6 +4732,17 @@ def generate_custom_asus_rt_ax88u_page(m):
     return get_header(title, desc, canonical, active_nav="routers", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/routers/asus-rt-ax88u-setup-hero.webp", og_image_alt="ASUS RT-AX88U AX6000 dual-band Wi-Fi 6 router hardware setup with 4 external beamforming antennas") + content + get_footer()
 
 
+INDEXED_ROUTER_SLUGS = {
+    "asus-rt-ax88u",
+    "synology-rt6600ax",
+    "synology-rt2600ac",
+    "pldt",
+    "netgear-nighthawk-rax50",
+    "netgear-nighthawk-rax120",
+    "netgear-nighthawk-xr1000",
+}
+
+
 def generate_router_model_pages():
     print(f"Generating {len(ROUTER_MODELS)} router model pages...")
     for m in ROUTER_MODELS:
@@ -4992,7 +5004,8 @@ def generate_router_model_pages():
   </main>
 """
         content = wrap_router_content(content, m, ROUTER_MODELS)
-        full_html = get_header(title, desc, canonical, active_nav="routers", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, faq_schema]) + content + get_footer()
+        robots_directive = None if slug in INDEXED_ROUTER_SLUGS else "noindex, follow"
+        full_html = get_header(title, desc, canonical, active_nav="routers", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, faq_schema], robots=robots_directive) + content + get_footer()
         with open(os.path.join(model_dir, "index.html"), "w", encoding="utf-8") as f:
             f.write(full_html)
 
@@ -24923,6 +24936,8 @@ def generate_sitemaps():
     # 3. routers.xml
     router_urls = [("https://routeriphub.com/routers/", "0.9", "weekly", TODAY)]
     for m in ROUTER_MODELS:
+        if m["slug"] not in INDEXED_ROUTER_SLUGS:
+            continue
         router_urls.append((f"https://routeriphub.com/routers/{m['slug']}/", "0.8", "monthly", get_sitemap_lastmod("router", m["slug"])))
     routers_lastmod = write_sub_sitemap("routers.xml", router_urls)
 
