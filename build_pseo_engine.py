@@ -25653,6 +25653,10 @@ def update_llm_manifests():
     isp_count = len(ISP_GATEWAYS)
     ip_count = len(IP_GATEWAYS)
     ext_count = len(EXTENDER_PROFILES)
+    guides_llms_section = "\n".join(
+        f"- [{gp['headline']}](https://routeriphub.com{gp['url']}): {gp['excerpt']}"
+        for gp in GUIDE_POSTS
+    )
     llms_txt = f"""# RouterIPHub
 > The open, authoritative technical reference platform and diagnostic knowledgebase for RFC 1918 private gateway IP addresses, hardware setup sheets, default credentials, and interactive networking tools.
 
@@ -25687,10 +25691,9 @@ RouterIPHub indexes {model_count} specific router models, {brand_count} major ha
 - [Spectrum Router Admin Guide](https://routeriphub.com/isp/spectrum-router-login-admin-access/): 192.168.1.1 login, My Spectrum app pairing, and Wi-Fi management.
 - [mywifiext.net Netgear Extender Guide](https://routeriphub.com/extenders/mywifiext-net/): Official login and fallback IP guide for Netgear EX, EAX, and EXS series extenders.
 - [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link range extender quick setup, 192.168.0.254 fallback, and Tether app pairing.
-- [How Do I Access My Router Settings Page?](https://routeriphub.com/howto/access-my-router-settings-page/): Step-by-step tutorial on finding management IPs, admin logins, and troubleshooting access errors.
-- [Why Is 192.168.1.1 Not Working in My Browser?](https://routeriphub.com/howto/why-is-192-168-1-1-not-working/): Step-by-step browser, VPN, proxy, private DNS, and gateway troubleshooting fixes for 192.168.1.1.
-- [Why Can't I Access My BT Hub Manager?](https://routeriphub.com/howto/why-cant-i-access-my-bt-hub-manager/): Fixes for 192.168.1.254, bthomehub.home, browser HTTPS warnings, and BT settings card admin password errors.
-- [How to Change Password of Tenda WiFi Without Entering the Previous Password](https://routeriphub.com/howto/change-tenda-wifi-password-without-previous-password/): Recovery via the Tenda WiFi app, web Forgot password?, and safe factory reset steps for tendawifi.com / 192.168.0.1.
+
+## Network Setup & Troubleshooting Guides
+{guides_llms_section}
 
 ## Machine-Readable Datasets & APIs
 - [Open-Source Router Dataset (GitHub)](https://github.com/routeriphub/default-router-ip-database): Official public GitHub repository containing raw router IP mappings, default passwords, and schema dumps.
