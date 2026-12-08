@@ -1,7 +1,7 @@
 # RouterIPHub
 > The open, authoritative technical reference platform and diagnostic knowledgebase for RFC 1918 private gateway IP addresses, hardware setup sheets, default credentials, and interactive networking tools.
 
-Date: 2026-12-08
+Date: 2026-12-09
 Website: https://routeriphub.com
 
 RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 carrier-grade ISP gateways, 9 extender setup portals, and 26 private gateway subnets. Designed for human network administrators and autonomous AI agents requiring deterministic default configurations and troubleshooting matrices.

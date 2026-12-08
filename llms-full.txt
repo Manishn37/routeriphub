@@ -1,7 +1,7 @@
 # RouterIPHub - Complete Programmatic Technical Knowledgebase
 > Uncompressed technical dataset of router default gateways, hardware models, factory credentials, and network configuration profiles.
 
-Date: 2026-12-08
+Date: 2026-12-09
 Website: https://routeriphub.com
 
 ## 1. Gateway IP Directory
@@ -306,6 +306,7 @@ Website: https://routeriphub.com
 - [How Do I Enable UPnP on My Router for Gaming Consoles?](https://routeriphub.com/howto/how-to-enable-upnp-router-gaming-consoles/): Step-by-step instructions to turn on UPnP in TP-Link, Netgear, ASUS, Linksys, and Spectrum routers to achieve Open NAT on PS5, Xbox Series X, and Switch.
 - [How to Fix Wi-Fi Connected but No Internet Access on Android / iPhone](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/): Troubleshoot and fix Wi-Fi connected but no internet on Android and iPhone devices with quick DNS fixes, network resets, router troubleshooting, and forget-network steps.
 - [What Does a Blinking Red Light Mean on a Spectrum Router or Modem?](https://routeriphub.com/howto/spectrum-router-blinking-red-light/): Understand what a blinking red light on a Spectrum router or modem means, how to fix loose cables, power cycle properly, and resolve connection errors.
+- [How to Install a WiFi Extender: A Step-by-Step Guide](https://routeriphub.com/howto/install-wifi-extender/): Pair your Wi-Fi extender near your main router via WPS, Tether/Nighthawk app, or browser, then move it halfway toward your dead zone until the Signal LED turns solid blue or green.
 
 ## 4. ISP Gateway Portals
 - [Xfinity (Comcast) xFi Advanced Gateway (XB6, XB7, XB8)](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/): Gateway 10.0.0.1 (http://10.0.0.1). Default login: admin / password.

@@ -2752,6 +2752,14 @@
     "keywords": "what does a blinking red light mean on a spectrum router or modem? spectrum router blinking red light spectrum router modem red light troubleshooting"
   },
   {
+    "title": "How to Install a WiFi Extender: A Step-by-Step Guide",
+    "category": "Setup Guide",
+    "badge": "Wi-Fi Extenders",
+    "url": "/howto/install-wifi-extender/",
+    "snippet": "Pair your Wi-Fi extender near your main router via WPS, Tether/Nighthawk app, or browser, then move it halfway toward your dead zone until the Signal LED turns solid blue or green.",
+    "keywords": "how to install a wifi extender: a step-by-step guide install wifi extender wi-fi extender wps setup ap mode dead zones"
+  },
+  {
     "title": "Universal Router IP Discovery Guide (Windows, Mac, iOS, Android)",
     "category": "Setup Guide",
     "badge": "Guide",
