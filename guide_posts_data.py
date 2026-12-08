@@ -1411,6 +1411,49 @@ INSTALL_WIFI_EXTENDER_BODY = """
 
 GUIDE_POSTS = [
     {
+        "slug": "install-wifi-extender",
+        "url": "/howto/install-wifi-extender/",
+        "anchor_id": "install-wifi-extender",
+        "featured": True,
+        "badge": "Wi-Fi Extenders",
+        "category": "Wi-Fi & Mesh",
+        "category_key": "wifi",
+        "meta_title": "How to Install a WiFi Extender: A Step-by-Step Guide",
+        "meta_desc": "Install a WiFi extender in minutes via app, browser (tplinkrepeater.net or mywifiext.net), or WPS. Fix placement dead zones, AP mode, and connection drops.",
+        "headline": "How to Install a WiFi Extender: A Step-by-Step Guide",
+        "short_title": "Install a WiFi Extender",
+        "excerpt": "Pair your Wi-Fi extender near your main router via WPS, Tether/Nighthawk app, or browser, then move it halfway toward your dead zone until the Signal LED turns solid blue or green.",
+        "date_published": "2026-12-09",
+        "date_modified": "2026-12-09",
+        "read_time": "6 min read",
+        "tags": ["Wi-Fi Extender", "WPS Setup", "AP Mode", "Dead Zones"],
+        "image": "/images/howto/wifi-extender-initial-setup-near-router.webp",
+        "body_html": INSTALL_WIFI_EXTENDER_BODY,
+        "faqs": [
+            (
+                "What is a Wi-Fi extender and how does it work?",
+                "A Wi-Fi extender receives the existing wireless signal from your main router and rebroadcasts it to rooms with weak coverage. Placing it roughly halfway between your router and the dead zone extends usable Wi-Fi range without pulling new Ethernet cables through walls.",
+            ),
+            (
+                "Can a Wi-Fi extender increase my internet speed?",
+                "No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If you want full speed in a distant room, wire the extender over Ethernet in Access Point (AP) Mode instead.",
+            ),
+            (
+                "Do I set up a Wi-Fi extender near the router or in the dead zone?",
+                "Set it up in the same room as your main router first so the initial pairing doesn't drop mid-wizard. Once the link succeeds, unplug it and move it to the halfway point until the Signal LED glows solid blue or green.",
+            ),
+            (
+                "Why won't tplinkrepeater.net or mywifiext.net load?",
+                "Your device isn't connected directly to the extender's default setup Wi-Fi, or smartphone cellular data is intercepting the local address. Turn off mobile data and VPNs, join the extender's factory SSID, and reload the URL.",
+            ),
+            (
+                "Should a Wi-Fi extender have the same name as my router?",
+                "Keep the same SSID if both your router and extender support OneMesh or EasyMesh for automatic roaming. On older non-mesh hardware, adding _EXT lets you force stubborn phones onto the stronger extender signal manually.",
+            ),
+        ],
+        "bottom_line": "Always configure a new Wi-Fi extender in the same room as your main router first, then move it halfway to your dead zone until the Signal LED turns solid blue or green. If you have an Ethernet jack in the distant room, switch the extender to Access Point (AP) Mode for full wired Gigabit throughput.",
+    },
+    {
         "slug": "access-my-router-settings-page",
         "url": "/howto/access-my-router-settings-page/",
         "anchor_id": "access-router-settings",
@@ -4164,49 +4207,6 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
         </div>
       </div>
 """
-    },
-    {
-        "slug": "install-wifi-extender",
-        "url": "/howto/install-wifi-extender/",
-        "anchor_id": "install-wifi-extender",
-        "featured": True,
-        "badge": "Wi-Fi Extenders",
-        "category": "Wi-Fi & Mesh",
-        "category_key": "wifi",
-        "meta_title": "How to Install a WiFi Extender: A Step-by-Step Guide",
-        "meta_desc": "Install a WiFi extender in minutes via app, browser (tplinkrepeater.net or mywifiext.net), or WPS. Fix placement dead zones, AP mode, and connection drops.",
-        "headline": "How to Install a WiFi Extender: A Step-by-Step Guide",
-        "short_title": "Install a WiFi Extender",
-        "excerpt": "Pair your Wi-Fi extender near your main router via WPS, Tether/Nighthawk app, or browser, then move it halfway toward your dead zone until the Signal LED turns solid blue or green.",
-        "date_published": "2026-12-09",
-        "date_modified": "2026-12-09",
-        "read_time": "6 min read",
-        "tags": ["Wi-Fi Extender", "WPS Setup", "AP Mode", "Dead Zones"],
-        "image": "/images/howto/wifi-extender-initial-setup-near-router.webp",
-        "body_html": INSTALL_WIFI_EXTENDER_BODY,
-        "faqs": [
-            (
-                "What is a Wi-Fi extender and how does it work?",
-                "A Wi-Fi extender receives the existing wireless signal from your main router and rebroadcasts it to rooms with weak coverage. Placing it roughly halfway between your router and the dead zone extends usable Wi-Fi range without pulling new Ethernet cables through walls.",
-            ),
-            (
-                "Can a Wi-Fi extender increase my internet speed?",
-                "No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If you want full speed in a distant room, wire the extender over Ethernet in Access Point (AP) Mode instead.",
-            ),
-            (
-                "Do I set up a Wi-Fi extender near the router or in the dead zone?",
-                "Set it up in the same room as your main router first so the initial pairing doesn't drop mid-wizard. Once the link succeeds, unplug it and move it to the halfway point until the Signal LED glows solid blue or green.",
-            ),
-            (
-                "Why won't tplinkrepeater.net or mywifiext.net load?",
-                "Your device isn't connected directly to the extender's default setup Wi-Fi, or smartphone cellular data is intercepting the local address. Turn off mobile data and VPNs, join the extender's factory SSID, and reload the URL.",
-            ),
-            (
-                "Should a Wi-Fi extender have the same name as my router?",
-                "Keep the same SSID if both your router and extender support OneMesh or EasyMesh for automatic roaming. On older non-mesh hardware, adding _EXT lets you force stubborn phones onto the stronger extender signal manually.",
-            ),
-        ],
-        "bottom_line": "Always configure a new Wi-Fi extender in the same room as your main router first, then move it halfway to your dead zone until the Signal LED turns solid blue or green. If you have an Ethernet jack in the distant room, switch the extender to Access Point (AP) Mode for full wired Gigabit throughput.",
     },
 
 ]
