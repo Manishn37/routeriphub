@@ -1349,7 +1349,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
         """
 
         byline_html = (
-            '<div class="byline-meta-card">RouterIPHub · Based on official support documentation</div>'
+            ('<div class="byline-meta-card"><div class="byline-author-group"><div class="byline-avatar" aria-hidden="true">VB</div><div class="byline-text"><div class="byline-line-1"><span class="byline-role">Site owner:</span> <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a></div><div class="byline-line-2">RouterIPHub · Based on official support documentation</div></div></div></div>' if p.get('slug') == 'wifi-connected-no-internet-windows' else '<div class="byline-meta-card">RouterIPHub · Based on official support documentation</div>')
             if reference_only else f"""
         <div class="byline-meta-card">
           <div class="byline-author-group">
