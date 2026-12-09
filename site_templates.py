@@ -1117,6 +1117,8 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             extra_anchor = '<span id="ont-setup"></span>'
         tags_html = "".join(f'<span class="guide-tag">{escape(t)}</span>' for t in p.get("tags", []))
         pub_str = fmt_display_date(p.get("date_modified") or p.get("date_published", "2026-11-11"))
+        author_credit = ('<span>RouterIPHub</span>' if p.get("reference_only")
+                         else '<span>By <a href="/authors/vikas-behl/">Vikas Behl</a></span>')
         cards_html.append(f"""
         <article id="{escape(p['anchor_id'])}" class="guide-post-card{feat_cls}" data-category="{escape(p['category_key'])}">
           {extra_anchor}
@@ -1128,7 +1130,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             <span>&bull;</span>
             <span>{escape(p['read_time'])}</span>
             <span>&bull;</span>
-            <span>By <a href="/authors/vikas-behl/">Vikas Behl</a></span>
+            {author_credit}
           </div>
           <h2 class="guide-post-title">
             <a href="{escape(p['url'])}">{escape(p['headline'])}</a>
@@ -1145,7 +1147,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             "url": f"https://routeriphub.com{p['url']}",
             "datePublished": f"{p.get('date_published', '2026-11-11')}T08:00:00+00:00",
             "dateModified": f"{p.get('date_modified', p.get('date_published', '2026-11-11'))}T08:00:00+00:00",
-            "author": {"@type": "Person", "name": "Vikas Behl", "url": "https://routeriphub.com/authors/vikas-behl/"},
+            "author": (ORG_PUBLISHER if p.get("reference_only") else {"@type": "Person", "name": "Vikas Behl", "url": "https://routeriphub.com/authors/vikas-behl/"}),
             "publisher": ORG_PUBLISHER,
         }
         if p.get("image"):
@@ -1280,6 +1282,21 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             rel_title = rel.get("short_title", rel["headline"])
             related_guides_html.append(f'<li><a href="{escape(rel["url"])}"><span>{escape(rel_title)}</span> &rarr;</a></li>')
 
+        reference_only = p.get("reference_only", False)
+        sidebar_review_html = "" if reference_only else """
+        <div class="sidebar-widget" style="background: linear-gradient(180deg, var(--bg-card) 0%, rgba(2, 132, 199, 0.05) 100%);">
+          <div class="sidebar-author-box">
+            <div class="sidebar-author-avatar">VB</div>
+            <div class="sidebar-author-info">
+              <a href="/authors/vikas-behl/" class="sidebar-author-name">Vikas Behl</a>
+              <span class="sidebar-author-role">Network Support Engineer &bull; 12+ Yrs</span>
+            </div>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.5; margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color);">
+            Verified against physical gateway hardware in the <strong>RouterIPHub Engineering Lab</strong>.
+          </div>
+        </div>
+        """
         sidebar_html = f"""
         <div class="sidebar-widget">
           <h3 class="sidebar-widget-title">
@@ -1328,45 +1345,12 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
           </ul>
         </div>
 
-        <div class="sidebar-widget" style="background: linear-gradient(180deg, var(--bg-card) 0%, rgba(2, 132, 199, 0.05) 100%);">
-          <div class="sidebar-author-box">
-            <div class="sidebar-author-avatar">VB</div>
-            <div class="sidebar-author-info">
-              <a href="/authors/vikas-behl/" class="sidebar-author-name">Vikas Behl</a>
-              <span class="sidebar-author-role">Network Support Engineer &bull; 12+ Yrs</span>
-            </div>
-          </div>
-          <div style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.5; margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color);">
-            Verified against physical gateway hardware in the <strong>RouterIPHub Engineering Lab</strong>.
-          </div>
-        </div>
+        {sidebar_review_html}
         """
 
-        post_body = f"""
-  <main class="container" style="padding-top: 2.25rem; padding-bottom: 4rem;">
-    <div class="post-layout">
-      <article class="prose post-main-content">
-        <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.75rem;">
-          <span class="guide-category-badge">{escape(p['category'])}</span>
-          <span style="font-size: 0.85rem; color: var(--text-muted);">{escape(p['read_time'])} &bull; <a href="/howto/">All Setup Guides</a></span>
-        </div>
-
-        <h1>{escape(p['headline'])}</h1>
-
-        {body_with_ids}
-
-        <h2 id="faqs">FAQs</h2>
-        <div style="margin-top: 1rem;">
-          {"".join(faq_cards)}
-        </div>
-
-        <h2 id="bottom-line">The Bottom Line</h2>
-        <div class="bottom-line-callout">
-          <p style="font-size: 1.025rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
-            {p['bottom_line']}
-          </p>
-        </div>
-
+        byline_html = (
+            '<div class="byline-meta-card">RouterIPHub · Based on official support documentation</div>'
+            if reference_only else f"""
         <div class="byline-meta-card">
           <div class="byline-author-group">
             <div class="byline-avatar">VB</div>
@@ -1392,6 +1376,42 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
           </div>
         </div>
 
+        """
+        )
+        hero_html = (
+            f'<figure><img src="{escape(p["image"])}" '
+            'alt="A man at a wooden desk rests his head in his hand while looking at a laptop with a connection error. A Wi-Fi router sits behind it." '
+            'width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>'
+            if reference_only and p.get("image") else ""
+        )
+        post_body = f"""
+  <main class="container" style="padding-top: 2.25rem; padding-bottom: 4rem;">
+    <div class="post-layout">
+      <article class="prose post-main-content">
+        <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.75rem;">
+          <span class="guide-category-badge">{escape(p['category'])}</span>
+          <span style="font-size: 0.85rem; color: var(--text-muted);">{escape(p['read_time'])} &bull; <a href="/howto/">All Setup Guides</a></span>
+        </div>
+
+        <h1>{escape(p['headline'])}</h1>
+
+        {hero_html}
+        {body_with_ids}
+
+        <h2 id="faqs">FAQs</h2>
+        <div style="margin-top: 1rem;">
+          {"".join(faq_cards)}
+        </div>
+
+        <h2 id="bottom-line">The Bottom Line</h2>
+        <div class="bottom-line-callout">
+          <p style="font-size: 1.025rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
+            {p['bottom_line']}
+          </p>
+        </div>
+
+        {byline_html}
+
         <nav class="guide-post-nav" aria-label="Guide Post Navigation">
           {prev_card}
           {next_card}
@@ -1414,7 +1434,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             "mainEntityOfPage": canonical_post,
             "datePublished": f"{p['date_published']}T08:00:00+00:00",
             "dateModified": f"{p['date_modified']}T08:00:00+00:00",
-            "author": {"@type": "Person", "name": "Vikas Behl", "url": "https://routeriphub.com/authors/vikas-behl/"},
+            "author": (ORG_PUBLISHER if p.get("reference_only") else {"@type": "Person", "name": "Vikas Behl", "url": "https://routeriphub.com/authors/vikas-behl/"}),
             "publisher": ORG_PUBLISHER,
         }
         if p.get("image"):

@@ -34,6 +34,7 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link range extender quick setup, 192.168.0.254 fallback, and Tether app pairing.
 
 ## Network Setup & Troubleshooting Guides
+- [Wi-Fi Connected but No Internet: Windows 11 Fixes](https://routeriphub.com/howto/wifi-connected-no-internet-windows/): Use Windows commands and one comparison device to pinpoint where the connection fails. Each result points to a concrete next step.
 - [LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time & Portal Fix](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/): Open LPB Piso Wifi at 10.0.0.1 for Insert Coin and Pause Time, or log into 10.0.0.1/admin with default credentials. Fix captive portal loading errors and randomized MAC drops.
 - [How to Install a WiFi Extender: A Step-by-Step Guide](https://routeriphub.com/howto/install-wifi-extender/): Pair your Wi-Fi extender near your main router via WPS, Tether/Nighthawk app, or browser, then move it halfway toward your dead zone until the Signal LED turns solid blue or green.
 - [How Do I Access My Router Settings Page?](https://routeriphub.com/howto/access-my-router-settings-page/): Connect to your home Wi-Fi or LAN, enter your router management IP (192.168.1.1, 192.168.0.1, or 10.0.0.1), find credentials on your label, and resolve rejected logins.

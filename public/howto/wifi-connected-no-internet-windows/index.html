@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wi-Fi Connected but No Internet: Windows 11 Fixes</title>
+  <meta name="description" content="Wi-Fi connected but no internet on Windows 11? Check your router gateway, public IP access, and DNS to see where the connection fails before resetting.">
+  <link rel="canonical" href="https://routeriphub.com/howto/wifi-connected-no-internet-windows/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+
+  <!-- LLM / AI Manifest Discovery -->
+  <link rel="describedby" type="text/markdown" href="/llms.txt">
+  <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full LLM Context">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://routeriphub.com/howto/wifi-connected-no-internet-windows/">
+  <meta property="og:title" content="Wi-Fi Connected but No Internet: Windows 11 Fixes">
+  <meta property="og:description" content="Wi-Fi connected but no internet on Windows 11? Check your router gateway, public IP access, and DNS to see where the connection fails before resetting.">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:image" content="https://routeriphub.com/images/howto/wifi-connected-no-internet-windows.webp">
+  <meta property="og:image:secure_url" content="https://routeriphub.com/images/howto/wifi-connected-no-internet-windows.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:alt" content="Wi-Fi Connected but No Internet: Windows 11 Fixes">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@RouterIPHub">
+  <meta name="twitter:creator" content="@RouterIPHub">
+  <meta name="twitter:title" content="Wi-Fi Connected but No Internet: Windows 11 Fixes">
+  <meta name="twitter:description" content="Wi-Fi connected but no internet on Windows 11? Check your router gateway, public IP access, and DNS to see where the connection fails before resetting.">
+  <meta name="twitter:image" content="https://routeriphub.com/images/howto/wifi-connected-no-internet-windows.webp">
+  <meta name="twitter:image:alt" content="Wi-Fi Connected but No Internet: Windows 11 Fixes">
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=a6fd2097">
+  <script src="/js/app.js?v=7c9ce322" defer></script>
+
+  <script type="speculationrules">
+  {
+    "prefetch": [
+      {
+        "where": {
+          "and": [
+            {"href_matches": "/*"},
+            {"not": {"href_matches": "/data/*"}}
+          ]
+        },
+        "eagerness": "moderate"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Structured Data / JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://routeriphub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How-To Guides",
+          "item": "https://routeriphub.com/howto/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Windows Wi-Fi: No Internet",
+          "item": "https://routeriphub.com/howto/wifi-connected-no-internet-windows/"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Wi-Fi Connected but No Internet: Windows 11 Fixes",
+      "description": "Wi-Fi connected but no internet on Windows 11? Check your router gateway, public IP access, and DNS to see where the connection fails before resetting.",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://routeriphub.com/howto/wifi-connected-no-internet-windows/",
+      "datePublished": "2026-12-09T08:00:00+00:00",
+      "dateModified": "2026-12-09T08:00:00+00:00",
+      "author": {
+        "@type": "Organization",
+        "name": "RouterIPHub",
+        "url": "https://routeriphub.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://routeriphub.com/android-chrome-512x512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://www.trustpilot.com/review/routeriphub.com"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "RouterIPHub",
+        "url": "https://routeriphub.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://routeriphub.com/android-chrome-512x512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://www.trustpilot.com/review/routeriphub.com"
+        ]
+      },
+      "image": "https://routeriphub.com/images/howto/wifi-connected-no-internet-windows.webp"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does my phone have internet when my Windows 11 PC doesn\u2019t?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If mobile data is off and your phone can load two websites on the same Wi-Fi, the router\u2019s internet connection is working for that phone. On the PC, check its Wi-Fi address and gateway first. If those are fine, check which adapter Windows used and whether DNS resolves."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a 169.254 address mean my internet provider is down?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 169.254 IPv4 address usually means the PC couldn\u2019t get an IPv4 lease on its local network. A home router can still hand out local addresses during an internet outage. Rejoin Wi-Fi near the main router and compare the PC\u2019s default gateway and address with another connected device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will switching to 1.1.1.1 fix Wi-Fi with no internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can help when the PC can reach an internet IP but its configured DNS resolver fails. Compare answers from both resolvers first. A different DNS server won\u2019t give the PC a missing gateway, restore a lost broadband connection, or complete a hotel Wi-Fi sign-in."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <!-- Canonical Vercel Preview Redirect (Bounces *.vercel.app visits to production domain) -->
+  <script>
+    if (location.hostname.indexOf('vercel.app') !== -1) {
+      location.replace('https://routeriphub.com' + location.pathname + location.search + location.hash);
+    }
+  </script>
+
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="RouterIPHub Home">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Main Navigation" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Router Brands">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Hardware Brand Categories</span>
+                <a href="/routers/" class="dropdown-all-link">All 252 Models &rarr;</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Explore all 20 Brand Directories</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">ISP Gateways</a></li>
+          <li><a href="/extenders/" class="">Extenders</a></li>
+          <li><a href="/tools/" class="">Tools</a></li>
+          <li><a href="/brands/" class="">Brands</a></li>
+          <li><a href="/ip/" class="">IP Directory</a></li>
+          <li><a href="/howto/" class="active">Guides</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Search entire website" title="Search site (Press / or Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Search site...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Search 252+ models, IPs, tools...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/"><span>Router Models Directory</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-expanded="false" aria-label="Toggle brand categories list">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-brands-chips">
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/eero/">Eero</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/">+ All Brands &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/"><span>ISP Gateway Portals</span><span>&rarr;</span></a></li>
+          <li><a href="/extenders/"><span>Wi-Fi Extenders &amp; Repeaters</span><span>&rarr;</span></a></li>
+          <li><a href="/tools/"><span>Interactive Networking Tools</span><span>&rarr;</span></a></li>
+          <li><a href="/brands/"><span>Brand Directories</span><span>&rarr;</span></a></li>
+          <li><a href="/ip/"><span>Gateway IP Directory</span><span>&rarr;</span></a></li>
+          <li><a href="/howto/"><span>Setup &amp; Troubleshooting Guides</span><span>&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Switch Theme</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Toggle</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumbs Bar -->
+  <div class="breadcrumbs-bar">
+    <div class="container">
+      <nav aria-label="Breadcrumb" class="breadcrumbs">
+        <a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/howto/">How-To Guides</a> <span class="sep">&rsaquo;</span> <span aria-current="page">Windows Wi-Fi: No Internet</span>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container" style="padding-top: 2.25rem; padding-bottom: 4rem;">
+    <div class="post-layout">
+      <article class="prose post-main-content">
+        <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.75rem;">
+          <span class="guide-category-badge">Wi-Fi &amp; Mesh</span>
+          <span style="font-size: 0.85rem; color: var(--text-muted);">7 min read &bull; <a href="/howto/">All Setup Guides</a></span>
+        </div>
+
+        <h1>Wi-Fi Connected but No Internet: Windows 11 Fixes</h1>
+
+        <figure><img src="/images/howto/wifi-connected-no-internet-windows.webp" alt="A man at a wooden desk rests his head in his hand while looking at a laptop with a connection error. A Wi-Fi router sits behind it." width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>
+        <div class="answer-box">
+<p><strong>Quick answer:</strong> If Windows 11 says Wi-Fi is connected but nothing loads, try the same site on a phone connected to the same Wi-Fi with mobile data off. If the phone works, test the PC’s default gateway, then a public IP address, then DNS. If both devices fail, check the router and your internet provider first.</p>
+</div>
+<p>Leave the reset button alone. These checks don’t change your settings.</p>
+
+<h2  id="quick-diagnostic-table">What does “No internet, secured” mean?</h2>
+<p>Windows has joined a protected Wi-Fi network, but its internet check hasn’t passed. The PC can still be connected to the router while the router has lost its upstream connection. A guest network waiting for sign-in or a work proxy blocking the Windows check can show the same warning, so see whether two unrelated websites actually fail.</p>
+
+<h3 id="quick-triage-reference">Quick triage reference</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Connection checks and next steps" style="overflow-x:auto">
+<table>
+  <thead><tr><th scope="col">What You See</th><th scope="col">What to Check Next</th></tr></thead>
+  <tbody>
+    <tr><td>Phone works on the same Wi-Fi; PC does not.</td><td>Start with <a href="#check-gateway">the PC’s address and gateway</a>.</td></tr>
+    <tr><td>Phone fails on Wi-Fi but works on mobile data.</td><td><a href="#all-devices-offline">Test Ethernet on the main router</a> before calling the provider.</td></tr>
+    <tr><td>Wi-Fi IPv4 starts with <code>169.254.</code> and has no IPv4 gateway.</td><td>Start with the local address lease. Changing DNS won’t give the PC a route.</td></tr>
+    <tr><td>A numeric IP accepts TCP on port 443, but DNS queries time out.</td><td><a href="#check-dns">Compare DNS resolvers</a> before touching Windows network reset.</td></tr>
+    <tr><td>Two websites work despite the warning icon.</td><td><a href="#status-only">Check for a captive portal or a blocked Windows probe</a>.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2  id="check-gateway">1. Check whether the PC can reach its router</h2>
+<p>Open <strong>Windows Terminal</strong> and choose a <strong>PowerShell</strong> tab. Run <a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"><code>ipconfig</code></a>. Read the section for your active Wi-Fi adapter; ignore adapter blocks marked disconnected and don’t use the gateway from an Ethernet or VPN adapter.</p>
+<pre><code>ipconfig</code></pre>
+<ul>
+  <li><strong><code>169.254.x.x</code> with no IPv4 default gateway:</strong> Windows normally assigns itself this fallback when it can’t obtain an IPv4 lease. Rejoin the right Wi-Fi near the main router. If the network uses automatic addressing, try <code>ipconfig /renew "Wi-Fi"</code> (replace <code>Wi-Fi</code> with your adapter name if different). <strong>Verify:</strong> Run <code>ipconfig</code> again. The Wi-Fi adapter should show an IPv4 address outside <code>169.254.x.x</code> and a populated IPv4 Default Gateway. If either is missing, stay on this step.</li>
+  <li><strong>A local IPv4 address and a gateway:</strong> Ping the listed gateway. The example below uses <code>192.168.1.1</code>; substitute the address Windows actually shows.</li>
+</ul>
+<pre><code>ping -n 4 192.168.1.1</code></pre>
+<p>Replies confirm that this PC can reach the router over the local network. A timeout alone doesn’t prove your Wi-Fi is broken; a router can ignore pings. Try the usual local management page on a router you own. If that also fails, see whether another device can reach it from the same Wi-Fi.</p>
+<p>If reconnecting doesn’t help and only this PC is affected, save the Wi-Fi password, then open <strong>Settings → Network &amp; internet → Wi-Fi → Manage known networks</strong>. Forget the network and rejoin it. <strong>Verify:</strong> Confirm Windows shows <strong>Connected</strong> on the intended network. Rerun <code>ipconfig</code> to check the Wi-Fi IPv4 address and Default Gateway, then retry the gateway test.</p>
+
+<h2  id="check-internet-route">2. Test an internet address without DNS</h2>
+<p>Run the following <a href="https://learn.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection">PowerShell connectivity test</a>. It opens a TCP connection to <a href="https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/">Cloudflare’s public resolver on port 443</a> using its numeric address. It doesn’t perform a DNS query or prove your browser can load a page.</p>
+<pre><code>Test-NetConnection 1.1.1.1 -Port 443</code></pre>
+<h3 id="verify-the-wifi-interface">Verify the test actually used Wi-Fi</h3>
+<p>On a PC with more than one connection, list the physical adapters first. Compare the wireless adapter’s <code>Name</code> with the TCP test’s <code>InterfaceAlias</code>. A laptop may use a label such as <code>Wi-Fi 2</code>.</p>
+<pre><code>Get-NetAdapter -Physical | Format-Table Name, InterfaceDescription, Status</code></pre>
+<p>If the result shows Ethernet or a VPN path, it doesn’t confirm Wi-Fi. On a personal device, unplug Ethernet and temporarily disconnect a personal VPN if it’s safe to do so. Repeat the TCP test, confirm the wireless <code>InterfaceAlias</code> and compare the reported <code>SourceAddress</code> with the Wi-Fi IPv4 address from <code>ipconfig</code>. Reconnect the VPN afterward. Leave managed VPN settings alone.</p>
+<p><code>-InterfaceAlias</code> isn’t an input to this TCP test. Microsoft documents <code>-ConstrainInterface</code> for <a href="https://learn.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=windowsserver2025-ps">route diagnostics</a>, a separate mode that can’t be combined with <code>-Port</code>.</p>
+<ul>
+  <li><strong><code>TcpTestSucceeded : True</code>:</strong> This PC reached at least one internet endpoint over IPv4. Interpret that success only for the adapter shown in <code>InterfaceAlias</code>.</li>
+  <li><strong><code>TcpTestSucceeded : False</code>:</strong> This endpoint didn’t respond over that path. It could be blocked on a managed or captive network, so treat a failed test as a clue. On home Wi-Fi, compare another device or a wired connection. If only the PC fails even on a trusted phone hotspot, focus on Windows or the adapter.</li>
+</ul>
+
+<h2  id="check-dns">3. Compare DNS without changing any settings</h2>
+<p>On your own home network, look up the same public name twice. The first <a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup"><code>nslookup</code></a> uses the default DNS server shown in its output. The second queries Cloudflare at <code>1.1.1.1</code> for that lookup only. Skip the second query on a managed network that requires its own DNS.</p>
+<pre><code>nslookup www.microsoft.com
+nslookup www.microsoft.com 1.1.1.1</code></pre>
+<p><strong>Example:</strong> The TCP test passes, the first lookup repeatedly reports <code>DNS request timed out</code>, and the second returns addresses. That points to the configured resolver or the path to it. Check the <code>Server</code> and <code>Address</code> lines before making a change; <code>Server: Unknown</code> alone isn’t a DNS failure if the requested name resolves.</p>
+<p>If the PC has an old manual DNS entry and your home network normally supplies DNS automatically, restore <strong>Automatic (DHCP)</strong> under <strong>DNS server assignment</strong> in the Wi-Fi network’s properties. Retest the first lookup. If several devices fail through the same router-provided resolver, check the router’s DNS settings or ask the provider before changing every device.</p>
+<p>If both queries resolve but only your browser fails, try another browser or app. A browser’s Secure DNS, an extension, a proxy, or a VPN can use a different path. If the second lookup times out, the network may block direct public DNS; that result alone doesn’t justify changing the resolver.</p>
+
+<h2  id="all-devices-offline">If every device is offline, try Ethernet before calling the ISP</h2>
+<p>Plug a computer into a <strong>LAN</strong> port on the main router, switch Wi-Fi off on that computer, and try two websites. If they load, the router still has an internet path. Reconnect close to the main router and, if your router or app shows the connected mesh node, confirm you’re testing the main unit instead of the extender that keeps dropping.</p>
+<p>If Ethernet fails too, use mobile data to check the provider’s outage page. On your router, look for the Internet or WAN status, and check the WAN cable if you have a separate modem or fiber ONT. A private WAN address can be normal behind another router or on a provider’s shared network. A WAN status of disconnected, or no WAN address on a connection that normally has one, is stronger evidence.</p>
+<p>Restart the equipment using the provider’s instructions. With a separate modem and router, power on the modem first. <strong>Verify:</strong> Wait for the modem’s Online/Internet indicator to reach its normal steady state, as described by the provider, before powering the router back on. Once the router reports its WAN connection is up, retry the same two websites from Ethernet and Wi-Fi. If both connections still fail, give support the outage start time, the wired-test result, and the WAN status. Don’t factory-reset the equipment.</p>
+
+<h2  id="status-only">If websites work but Windows still says “No internet”</h2>
+<p>Check for a sign-in or terms page on hotel or public Wi-Fi. Use the network name and sign-in instructions provided by the venue. Otherwise, test another browser and a couple of unrelated sites; if they work, the warning may reflect a failed <a href="https://learn.microsoft.com/en-us/windows-server/networking/ncsi/ncsi-troubleshooting-guide">Windows connectivity probe</a> instead of an outage.</p>
+<p>On a work or school PC, send the result to IT. Don’t disable the probe or bypass security controls to clear an icon. On a personal PC that fails on several known-good networks, use <strong>Get Help</strong> and the Windows network troubleshooter. Save <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows">Network reset</a> for last; it removes and reinstalls adapters and can require reinstalling VPN software or virtual adapters.</p>
+
+<p>Related guides: <a href="/find-router-ip/">Find your router’s IP address</a> · <a href="/howto/wifi-connected-no-internet-android-iphone/">Troubleshoot Wi-Fi on Android or iPhone</a>.</p>
+
+
+        <h2 id="faqs">FAQs</h2>
+        <div style="margin-top: 1rem;">
+
+        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
+          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Why does my phone have internet when my Windows 11 PC doesn’t?</h3>
+          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">If mobile data is off and your phone can load two websites on the same Wi-Fi, the router’s internet connection is working for that phone. On the PC, check its Wi-Fi address and gateway first. If those are fine, check which adapter Windows used and whether DNS resolves.</p>
+        </div>
+        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
+          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Does a 169.254 address mean my internet provider is down?</h3>
+          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">A 169.254 IPv4 address usually means the PC couldn’t get an IPv4 lease on its local network. A home router can still hand out local addresses during an internet outage. Rejoin Wi-Fi near the main router and compare the PC’s default gateway and address with another connected device.</p>
+        </div>
+        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
+          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Will switching to 1.1.1.1 fix Wi-Fi with no internet?</h3>
+          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">It can help when the PC can reach an internet IP but its configured DNS resolver fails. Compare answers from both resolvers first. A different DNS server won’t give the PC a missing gateway, restore a lost broadband connection, or complete a hotel Wi-Fi sign-in.</p>
+        </div>
+        </div>
+
+        <h2 id="bottom-line">The Bottom Line</h2>
+        <div class="bottom-line-callout">
+          <p style="font-size: 1.025rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
+            Verify the local gateway before testing a public IP, then compare DNS only if the public IP test passes. If two devices fail and Ethernet fails too, check WAN status and call your provider with the results.
+          </p>
+        </div>
+
+        <div class="byline-meta-card">RouterIPHub · Based on official support documentation</div>
+
+        <nav class="guide-post-nav" aria-label="Guide Post Navigation">
+
+
+        <a href="/howto/lpb-piso-wifi-10-0-0-1/" class="guide-nav-card" style="text-align: right;">
+          <span class="guide-nav-label">Next Guide &rarr;</span>
+          <span class="guide-nav-title">LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time &amp; Portal Fix</span>
+        </a>
+        </nav>
+
+
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      <div style="margin-top: 3rem; padding-top: 1.75rem; border-top: 1px solid var(--border-color);">
+        <div style="margin-bottom: 1.5rem;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem;">
+            Default Gateway Directories &amp; Subnets
+          </h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+            Access login sheets and diagnostic consoles for major RFC 1918 private gateway subnets:
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a href="/ip/192-168-1-1/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.1.1 Gateway Hub &rarr;</a><a href="/ip/192-168-0-1/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.0.1 Gateway Hub &rarr;</a><a href="/ip/10-0-0-1/" class="btn btn-secondary" style="font-size: 0.85rem;">10.0.0.1 Gateway Hub &rarr;</a><a href="/ip/192-168-1-254/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.1.254 Gateway Hub &rarr;</a><a href="/ip/" class="btn btn-secondary" style="font-size: 0.85rem;">All Gateway IPs Directory &rarr;</a>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 1.5rem;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem;">
+            Router Manufacturer Portals
+          </h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+            Browse factory default credentials, setup guides, and model databases by brand:
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a href="/brands/netgear/" class="btn btn-secondary" style="font-size: 0.85rem;">Netgear Routers &rarr;</a><a href="/brands/tp-link/" class="btn btn-secondary" style="font-size: 0.85rem;">TP-Link Routers &rarr;</a><a href="/brands/asus/" class="btn btn-secondary" style="font-size: 0.85rem;">ASUS Routers &rarr;</a><a href="/brands/linksys/" class="btn btn-secondary" style="font-size: 0.85rem;">Linksys Routers &rarr;</a><a href="/brands/cisco/" class="btn btn-secondary" style="font-size: 0.85rem;">Cisco Routers &rarr;</a><a href="/brands/d-link/" class="btn btn-secondary" style="font-size: 0.85rem;">D-Link Routers &rarr;</a><a href="/brands/" class="btn btn-secondary" style="font-size: 0.85rem;">All Brand Hubs &rarr;</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem;">
+            Free Networking Diagnostics &amp; Tools
+          </h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a href="/tools/detect-gateway/" class="btn btn-secondary" style="font-size: 0.85rem;">Auto-Detect Gateway &rarr;</a><a href="/tools/subnet-calculator/" class="btn btn-secondary" style="font-size: 0.85rem;">Subnet Calculator &rarr;</a><a href="/tools/wifi-qr-code/" class="btn btn-secondary" style="font-size: 0.85rem;">Wi-Fi QR Code Generator &rarr;</a><a href="/find-router-ip/" class="btn btn-secondary" style="font-size: 0.85rem;">Find Router IP &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      </article>
+
+      <aside class="post-sidebar" aria-label="Article Sidebar and Quick Navigation">
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h7"/></svg>
+            Table of Contents
+          </h3>
+          <ul class="sidebar-toc-list">
+            <li><a href="#quick-diagnostic-table">What does “No internet, secured” m&amp;hellip;</a></li><li><a href="#check-gateway">1. Check whether the PC can reach&amp;hellip;</a></li><li><a href="#check-internet-route">2. Test an internet address withou&amp;hellip;</a></li><li><a href="#check-dns">3. Compare DNS without changing an&amp;hellip;</a></li><li><a href="#all-devices-offline">If every device is offline, try Et&amp;hellip;</a></li><li><a href="#status-only">If websites work but Windows still&amp;hellip;</a></li><li><a href="#faqs">Frequently Asked Questions</a></li><li><a href="#bottom-line">The Bottom Line</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+            Top Gateway Logins
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/ip/192-168-1-1/"><span>Netgear / Asus / Linksys</span> <span class="sidebar-gateway-pill">192.168.1.1</span></a></li>
+            <li><a href="/ip/192-168-0-1/"><span>TP-Link / D-Link</span> <span class="sidebar-gateway-pill">192.168.0.1</span></a></li>
+            <li><a href="/ip/10-0-0-1/"><span>Xfinity xFi / Comcast</span> <span class="sidebar-gateway-pill">10.0.0.1</span></a></li>
+            <li><a href="/ip/192-168-1-254/"><span>AT&amp;T Fiber (BGW)</span> <span class="sidebar-gateway-pill">192.168.1.254</span></a></li>
+            <li><a href="/ip/192-168-2-1/"><span>Sagemcom / Bell</span> <span class="sidebar-gateway-pill">192.168.2.1</span></a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            Diagnostic Tools
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/tools/wifi-qr-code/"><span>Wi-Fi QR Code Generator</span> &rarr;</a></li>
+            <li><a href="/tools/subnet-calculator/"><span>CIDR Subnet Calculator</span> &rarr;</a></li>
+            <li><a href="/find-router-ip/"><span>Find My Router Gateway IP</span> &rarr;</a></li>
+            <li><a href="/tools/dns-lookup/"><span>DNS Propagation Checker</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            Related Guides
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/howto/install-wifi-extender/"><span>Install a WiFi Extender</span> &rarr;</a></li><li><a href="/howto/change-tenda-wifi-password-without-previous-password/"><span>Change Tenda WiFi Password</span> &rarr;</a></li><li><a href="/howto/change-wifi-password/"><span>Change Wi-Fi Password</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+
+
+      </aside>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="RouterIPHub Home">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Open reference platform for router default gateway IPs, factory credentials, LED diagnostics, and networking utilities.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Router Directory (252 Models)</a></li>
+          <li><a href="/extenders/">Wi-Fi Extenders &amp; Repeaters</a></li>
+          <li><a href="/brands/">Hardware Brands (20)</a></li>
+          <li><a href="/isp/">ISP Gateway Portals</a></li>
+          <li><a href="/tools/">Interactive Tools</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Review RouterIPHub on Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Review us on <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Popular Gateway IPs</p>
+        <ul class="footer-links">
+          <li><a href="/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/ip/192-168-1-250/">192.168.1.250 (Netgear Extenders)</a></li>
+          <li><a href="/ip/">All Gateway IPs &rarr;</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnostics &amp; Guides</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Find Router IP on Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Find Router IP on macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Find Router IP on Mobile</a></li>
+          <li><a href="/howto/">How-To Setup Guides</a></li>
+          <li><a href="/tools/subnet-calculator/">Subnet Calculator</a></li>
+          <li><a href="/tools/router-password-generator/">Password Generator</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Open Data &amp; Developers</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Open-Source Router Dataset (GitHub)</a></li>
+          <li><a href="/developers/">Developer API &amp; Datasets</a></li>
+          <li><a href="/data/routers.json" download>routers.json (REST API)</a></li>
+          <li><a href="/llms.txt">llms.txt (AI Directory)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (Direct Dataset)</a></li>
+          <li><a href="/sitemap.xml">XML Sitemap Index</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">About &amp; Test Lab</a>
+      <a href="/authors/">Editorial Team</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Editorial Policy</a>
+      <a href="/contact/">Contact &amp; Corrections</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Trustpilot Reviews
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 RouterIPHub. All rights reserved. Open data licensed under CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Independent technical reference. All trademarks belong to their respective owners.</div>
+    </div>
+  </footer>
+
+  <!-- Interaction-Deferred Support Chat Widget (Zero Initial CORS/TBT Impact) -->
+  <script type="text/javascript">
+  (function(){
+    var loaded = false;
+    function loadTawk() {
+      if (loaded) return;
+      loaded = true;
+      window.Tawk_API = window.Tawk_API || {};
+      window.Tawk_LoadStart = new Date();
+      var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+      s1.async = true;
+      s1.src = 'https://embed.tawk.to/6af46cbb33168a3c42864ac2/1k75chg69';
+      s1.charset = 'UTF-8';
+      s0.parentNode.insertBefore(s1, s0);
+    }
+    ['pointerdown', 'keydown', 'scroll'].forEach(function(evt) {
+      window.addEventListener(evt, loadTawk, { once: true, passive: true });
+    });
+  })();
+  </script>
+</body>
+</html>

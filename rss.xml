@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:07:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:53:14 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Wi-Fi Connected but No Internet: Windows 11 Fixes</title>
+      <link>https://routeriphub.com/howto/wifi-connected-no-internet-windows/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/wifi-connected-no-internet-windows/</guid>
+      <description>Use Windows commands and one comparison device to pinpoint where the connection fails. Each result points to a concrete next step.</description>
+      <pubDate>Wed, 09 Dec 2026 15:53:14 GMT</pubDate>
+    </item>
     <item>
       <title>LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time &amp; Portal Fix</title>
       <link>https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/</link>

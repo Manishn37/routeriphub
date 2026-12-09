@@ -2600,6 +2600,14 @@
     "keywords": "mtu / mss calculator mtu-mss-calculator tool utility networking"
   },
   {
+    "title": "Wi-Fi Connected but No Internet: Windows 11 Fixes",
+    "category": "Setup Guide",
+    "badge": "Windows Troubleshooting",
+    "url": "/howto/wifi-connected-no-internet-windows/",
+    "snippet": "Use Windows commands and one comparison device to pinpoint where the connection fails. Each result points to a concrete next step.",
+    "keywords": "wi-fi connected but no internet: windows 11 fixes wifi connected no internet windows windows 11 no internet wi-fi troubleshooting"
+  },
+  {
     "title": "LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time & Portal Fix",
     "category": "Setup Guide",
     "badge": "Piso Wifi",
