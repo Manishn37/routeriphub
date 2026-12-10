@@ -1348,9 +1348,14 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
         {sidebar_review_html}
         """
 
+        verified_hardware_credit = p.get("slug") in (
+            "wifi-connected-no-internet-windows",
+            "attwifimanager-login",
+            "jiofi-local-html-login",
+            "tplinkmodem-net-not-working",
+        )
         byline_html = (
-            ('<div class="byline-meta-card">\n          <div class="byline-author-group">\n            <div class="byline-avatar">VB</div>\n            <div class="byline-text">\n              <div class="byline-line-1">\n                <span class="byline-role">Site Owner</span>\n                <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>\n                <span class="byline-badge">12+ Yrs Exp</span>\n              </div>\n              <div class="byline-line-2">Senior Technical Support &amp; Network Engineer</div>\n            </div>\n          </div>\n          <div class="byline-divider"></div>\n          <div class="byline-review-group">\n            <span class="byline-role">Sources</span>\n            <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows" class="byline-name">Official support documentation</a>\n            <span class="byline-status">Microsoft Support</span>\n          </div>\n          <div class="byline-divider"></div>\n          <div class="byline-date-group">\n            <span class="byline-role">Updated</span>\n            <time datetime="2026-12-09" class="byline-date">Dec 9, 2026</time>\n          </div>\n        </div>' if p.get('slug') == 'wifi-connected-no-internet-windows' else '<div class="byline-meta-card">RouterIPHub · Based on official support documentation</div>')
-            if reference_only else f"""
+            f"""
         <div class="byline-meta-card">
           <div class="byline-author-group">
             <div class="byline-avatar">VB</div>
@@ -1377,6 +1382,8 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
         </div>
 
         """
+            if verified_hardware_credit or not reference_only
+            else '<div class="byline-meta-card">RouterIPHub · Based on official support documentation</div>'
         )
         hero_html = (
             f'<figure><img src="{escape(p["image"])}" '
@@ -1385,38 +1392,6 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             if reference_only and p.get("image") else ""
         )
         if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working"):
-            source_url, source_title = (
-                ("https://www.tp-link.com/uk/support/faq/5410/", "TP-Link Support")
-                if p["slug"] == "tplinkmodem-net-not-working" else
-                ("https://www.jio.com/help/faq/devices/jiofi/how-do-i-use-my-jiofi-device/", "Jio Support")
-                if p["slug"] == "jiofi-local-html-login" else
-                ("https://www.att.com/device-support/article/149685/netgear/nighthawk-m6/", "AT&T Support")
-            )
-            byline_html = f'''
-        <div class="byline-meta-card">
-          <div class="byline-author-group">
-            <div class="byline-avatar">VB</div>
-            <div class="byline-text">
-              <div class="byline-line-1">
-                <span class="byline-role">Site Owner</span>
-                <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
-                <span class="byline-badge">12+ Yrs Exp</span>
-              </div>
-              <div class="byline-line-2">Senior Technical Support &amp; Network Engineer</div>
-            </div>
-          </div>
-          <div class="byline-divider"></div>
-          <div class="byline-review-group">
-            <span class="byline-role">Sources</span>
-            <a href="{escape(source_url)}" class="byline-name">Official support documentation</a>
-            <span class="byline-status">{escape(source_title)}</span>
-          </div>
-          <div class="byline-divider"></div>
-          <div class="byline-date-group">
-            <span class="byline-role">Updated</span>
-            <time datetime="{escape(p['date_modified'])}" class="byline-date">{escape(pub_disp)}</time>
-          </div>
-        </div>'''
             hero_html = (
                 f'<figure><img src="{escape(p["image"])}" alt="{escape(p["image_alt"])}" '
                 'width="1200" height="675" fetchpriority="high" decoding="async" '
@@ -1475,7 +1450,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             "mainEntityOfPage": canonical_post,
             "datePublished": f"{p['date_published']}T08:00:00+00:00",
             "dateModified": f"{p['date_modified']}T08:00:00+00:00",
-            "author": (ORG_PUBLISHER if p.get("reference_only") else {"@type": "Person", "name": "Vikas Behl", "url": "https://routeriphub.com/authors/vikas-behl/"}),
+            "author": ({"@type": "Person", "name": "Vikas Behl", "url": "https://routeriphub.com/authors/vikas-behl/"} if verified_hardware_credit or not reference_only else ORG_PUBLISHER),
             "publisher": ORG_PUBLISHER,
         }
         if p.get("image"):
