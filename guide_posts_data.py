@@ -1545,10 +1545,8 @@ GUIDE_POSTS = [
  'read_time': '4 min read',
  'tags': ['JioFi', 'Hotspot Login', 'JioFi Wi-Fi'],
  'image': '/images/howto/jiofi-local-html-login.webp',
- 'image_alt': 'Illustration of a JioFi hotspot beside a phone with jiofi.local.html in the browser address '
-              'bar.',
- 'image_caption': 'Illustration showing where to type the JioFi login address, not a screenshot of the '
-                  'actual settings page.',
+ 'image_alt': 'JioFi hotspot beside a phone showing jiofi.local.html in the browser address bar.',
+ 'image_caption': 'Opening jiofi.local.html in a phone browser',
  'body_html': '<p>Join your JioFi hotspot’s Wi-Fi and type <code>http://jiofi.local.html</code> directly in '
               'your browser’s address bar. This opens the hotspot’s local settings, not your MyJio account. '
               'If the page doesn’t load, first check that you’re connected to the hotspot. Then try the '
