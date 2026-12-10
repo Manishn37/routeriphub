@@ -1414,7 +1414,8 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
                 f'<figure><img src="{escape(p["image"])}" alt="{escape(p["image_alt"])}" '
                 'width="1200" height="675" fetchpriority="high" decoding="async" '
                 'style="width:100%;height:auto;border-radius:var(--radius-md)">'
-                f'<figcaption>{escape(p["image_caption"])}</figcaption></figure>'
+                + (f'<figcaption>{escape(p["image_caption"])}</figcaption>' if p.get("image_caption") else '')
+                + '</figure>'
             )
 
         post_body = f"""
