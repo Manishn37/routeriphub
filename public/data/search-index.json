@@ -2600,6 +2600,14 @@
     "keywords": "mtu / mss calculator mtu-mss-calculator tool utility networking"
   },
   {
+    "title": "jiofi.local.html Login: What to Do if It Won\u2019t Open",
+    "category": "Setup Guide",
+    "badge": "Hotspot Login",
+    "url": "/howto/jiofi-local-html-login/",
+    "snippet": "Open the JioFi local settings, find its current router address if the page fails, and change the Wi-Fi password without resetting.",
+    "keywords": "jiofi.local.html login: what to do if it won\u2019t open jiofi local html login jiofi hotspot login jiofi wi-fi"
+  },
+  {
     "title": "ATTWiFiManager Login: Open Your AT&T Hotspot Settings",
     "category": "Setup Guide",
     "badge": "Hotspot Login",

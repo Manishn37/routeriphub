@@ -24978,7 +24978,7 @@ def generate_sitemaps():
     ]
     for gp in GUIDE_POSTS:
         prio = "0.9" if gp.get("featured") else "0.8"
-        guide_urls.append((f"https://routeriphub.com{gp['url']}", prio, "monthly", (gp["date_modified"] if gp["slug"] == "attwifimanager-login" else get_sitemap_lastmod("guide", gp["slug"]))))
+        guide_urls.append((f"https://routeriphub.com{gp['url']}", prio, "monthly", (gp["date_modified"] if gp["slug"] in ("attwifimanager-login", "jiofi-local-html-login") else get_sitemap_lastmod("guide", gp["slug"]))))
     guides_lastmod = write_sub_sitemap("guides.xml", guide_urls)
 
     # Master sitemap.xml (<sitemapindex>)

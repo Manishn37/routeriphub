@@ -1384,7 +1384,12 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             'width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>'
             if reference_only and p.get("image") else ""
         )
-        if p.get("slug") == "attwifimanager-login":
+        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login"):
+            source_url, source_title = (
+                ("https://www.jio.com/help/faq/devices/jiofi/how-do-i-use-my-jiofi-device/", "Jio device support")
+                if p["slug"] == "jiofi-local-html-login" else
+                ("https://www.att.com/device-support/article/149685/netgear/nighthawk-m6/", "AT&T device support")
+            )
             byline_html = f'''
         <div class="byline-meta-card">
           <div class="byline-author-group">
@@ -1397,7 +1402,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
           <div class="byline-divider"></div>
           <div class="byline-review-group">
             <span class="byline-role">Sources</span>
-            <a href="https://www.att.com/device-support/article/149685/netgear/nighthawk-m6/" class="byline-name">AT&amp;T device support</a>
+            <a href="{escape(source_url)}" class="byline-name">{escape(source_title)}</a>
           </div>
           <div class="byline-divider"></div>
           <div class="byline-date-group">
