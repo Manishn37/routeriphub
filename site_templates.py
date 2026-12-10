@@ -1386,25 +1386,30 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
         )
         if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working"):
             source_url, source_title = (
-                ("https://www.tp-link.com/uk/support/faq/5410/", "TP-Link device support")
+                ("https://www.tp-link.com/uk/support/faq/5410/", "TP-Link Support")
                 if p["slug"] == "tplinkmodem-net-not-working" else
-                ("https://www.jio.com/help/faq/devices/jiofi/how-do-i-use-my-jiofi-device/", "Jio device support")
+                ("https://www.jio.com/help/faq/devices/jiofi/how-do-i-use-my-jiofi-device/", "Jio Support")
                 if p["slug"] == "jiofi-local-html-login" else
-                ("https://www.att.com/device-support/article/149685/netgear/nighthawk-m6/", "AT&T device support")
+                ("https://www.att.com/device-support/article/149685/netgear/nighthawk-m6/", "AT&T Support")
             )
             byline_html = f'''
         <div class="byline-meta-card">
           <div class="byline-author-group">
             <div class="byline-avatar">VB</div>
-            <div class="byline-text"><div class="byline-line-1">
-              <span class="byline-role">Site Owner</span>
-              <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
-            </div></div>
+            <div class="byline-text">
+              <div class="byline-line-1">
+                <span class="byline-role">Site Owner</span>
+                <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
+                <span class="byline-badge">12+ Yrs Exp</span>
+              </div>
+              <div class="byline-line-2">Senior Technical Support &amp; Network Engineer</div>
+            </div>
           </div>
           <div class="byline-divider"></div>
           <div class="byline-review-group">
             <span class="byline-role">Sources</span>
-            <a href="{escape(source_url)}" class="byline-name">{escape(source_title)}</a>
+            <a href="{escape(source_url)}" class="byline-name">Official support documentation</a>
+            <span class="byline-status">{escape(source_title)}</span>
           </div>
           <div class="byline-divider"></div>
           <div class="byline-date-group">
