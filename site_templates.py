@@ -1384,6 +1384,34 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             'width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>'
             if reference_only and p.get("image") else ""
         )
+        if p.get("slug") == "attwifimanager-login":
+            byline_html = f'''
+        <div class="byline-meta-card">
+          <div class="byline-author-group">
+            <div class="byline-avatar">VB</div>
+            <div class="byline-text"><div class="byline-line-1">
+              <span class="byline-role">Site Owner</span>
+              <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
+            </div></div>
+          </div>
+          <div class="byline-divider"></div>
+          <div class="byline-review-group">
+            <span class="byline-role">Sources</span>
+            <a href="https://www.att.com/device-support/article/149685/netgear/nighthawk-m6/" class="byline-name">AT&amp;T device support</a>
+          </div>
+          <div class="byline-divider"></div>
+          <div class="byline-date-group">
+            <span class="byline-role">Updated</span>
+            <time datetime="{escape(p['date_modified'])}" class="byline-date">{escape(pub_disp)}</time>
+          </div>
+        </div>'''
+            hero_html = (
+                f'<figure><img src="{escape(p["image"])}" alt="{escape(p["image_alt"])}" '
+                'width="1200" height="675" fetchpriority="high" decoding="async" '
+                'style="width:100%;height:auto;border-radius:var(--radius-md)">'
+                f'<figcaption>{escape(p["image_caption"])}</figcaption></figure>'
+            )
+
         post_body = f"""
   <main class="container" style="padding-top: 2.25rem; padding-bottom: 4rem;">
     <div class="post-layout">
@@ -1453,7 +1481,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
                 breadcrumbs=[("Home", "/"), ("How-To Guides", "/howto/"), (p["short_title"], p["url"])],
                 schemas_json_ld=[article_schema, faq_schema],
                 og_image=post_og_img,
-                og_image_alt=p["headline"] if post_og_img else None,
+                og_image_alt=p.get("image_alt", p["headline"]) if post_og_img else None,
                 og_type="article",
             )
             + post_body

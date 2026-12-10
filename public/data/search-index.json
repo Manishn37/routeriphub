@@ -2600,6 +2600,14 @@
     "keywords": "mtu / mss calculator mtu-mss-calculator tool utility networking"
   },
   {
+    "title": "ATTWiFiManager Login: Open Your AT&T Hotspot Settings",
+    "category": "Setup Guide",
+    "badge": "Hotspot Login",
+    "url": "/howto/attwifimanager-login/",
+    "snippet": "Open the local settings page on a compatible AT&T Nighthawk hotspot, find the current address, and troubleshoot before resetting.",
+    "keywords": "attwifimanager login: open your at&t hotspot settings attwifimanager login attwifimanager at&t mobile hotspot"
+  },
+  {
     "title": "Wi-Fi Connected but No Internet: Windows 11 Fixes",
     "category": "Setup Guide",
     "badge": "Windows Troubleshooting",
