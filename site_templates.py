@@ -1384,8 +1384,10 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             'width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>'
             if reference_only and p.get("image") else ""
         )
-        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login"):
+        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working"):
             source_url, source_title = (
+                ("https://www.tp-link.com/uk/support/faq/5410/", "TP-Link device support")
+                if p["slug"] == "tplinkmodem-net-not-working" else
                 ("https://www.jio.com/help/faq/devices/jiofi/how-do-i-use-my-jiofi-device/", "Jio device support")
                 if p["slug"] == "jiofi-local-html-login" else
                 ("https://www.att.com/device-support/article/149685/netgear/nighthawk-m6/", "AT&T device support")

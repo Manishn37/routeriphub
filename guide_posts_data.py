@@ -1525,6 +1525,126 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'tplinkmodem-net-not-working',
+ 'reference_only': True,
+ 'url': '/howto/tplinkmodem-net-not-working/',
+ 'anchor_id': 'tplinkmodem-net-not-working',
+ 'featured': False,
+ 'badge': 'Modem Login',
+ 'category': 'Login & Access',
+ 'category_key': 'login',
+ 'meta_title': 'tplinkmodem.net Not Working? Fix the TP-Link Modem Login',
+ 'meta_desc': 'Fix tplinkmodem.net when it won’t load. Check your TP-Link model, find its current local IP, '
+              'and reopen the modem settings without a factory reset.',
+ 'headline': 'tplinkmodem.net Not Working? Fix the TP-Link Modem Login',
+ 'short_title': 'Fix the TP-Link Modem Login',
+ 'excerpt': 'Find the right TP-Link modem address, fix a login page that will not open, and troubleshoot '
+            'without a factory reset.',
+ 'date_published': '2026-12-10',
+ 'date_modified': '2026-12-10',
+ 'read_time': '5 min read',
+ 'tags': ['TP-Link', 'Modem Login', 'Troubleshooting'],
+ 'image': '/images/howto/tplinkmodem-net-not-working.webp',
+ 'image_alt': 'Laptop showing a tplinkmodem.net connection error beside a TP-Link router.',
+ 'image_caption': '',
+ 'body_html': '<p>If <code>tplinkmodem.net</code> won’t open, connect directly to your TP-Link modem router '
+              'and try the management address listed on its label or in its manual. <a '
+              'href="https://routeriphub.com/ip/192-168-1-1/">192.168.1.1</a> is a common default for '
+              'TP-Link modem routers, but it isn’t the right address for every setup. If the IP opens the '
+              'right dashboard and the hostname doesn’t, use the IP. You don’t need to reset the modem just '
+              'to restore the shortcut.</p>\n'
+              '<h2>Check which TP-Link device you have</h2>\n'
+              '<ul>\n'
+              '<li><strong>DSL modem router:</strong> TP-Link documents <code>tplinkmodem.net</code> for '
+              'models such as the Archer VR400 V4 and Archer VX1800v. Check the hardware version on the '
+              'label as well as the model name. The screens and sign-in steps can differ across versions. '
+              'See <a href="https://www.tp-link.com/uk/support/faq/5410/">TP-Link’s DSL setup '
+              'guide</a>.</li>\n'
+              '<li><strong>4G or 5G modem router:</strong> The same hostname appears in TP-Link’s <a '
+              'href="https://service-provider.tp-link.com/faq/164/">5G/4G router login guide</a>. This '
+              'applies to supported modem routers, not every TP-Link device that takes a SIM. For a pocket '
+              'hotspot, check the specific model instructions rather than assuming it uses the modem '
+              'hostname.</li>\n'
+              '<li><strong>Standalone Archer router, Deco or range extender:</strong> For a standalone '
+              'Archer, start with <code>tplinkwifi.net</code> or the address in its manual. For Deco, start '
+              'with the Deco app; TP-Link lists <code>tplinkdeco.net</code> for compatible web management. '
+              'Supported extenders use <code>tplinkrepeater.net</code>. The <a '
+              'href="https://www.tp-link.com/us/support/faq/2394/">TP-Link login address list</a> separates '
+              'these device families. An Archer name on its own doesn’t tell you which address to use.</li>\n'
+              '</ul>\n'
+              '<h2>Open the modem’s local login</h2>\n'
+              '<ol>\n'
+              '<li><strong>Connect to the device itself.</strong> Join the modem’s main Wi-Fi network or '
+              'plug a computer into one of its LAN ports. Avoid mobile data and guest Wi-Fi for this test. '
+              'If your usual Wi-Fi comes from a separate router or mesh, use a spare LAN port on the modem '
+              'if available and turn off Wi-Fi on that computer temporarily so it tests only the '
+              'cable.</li>\n'
+              '<li><strong>Use the browser address bar.</strong> Type <code>tplinkmodem.net</code> there '
+              'rather than following a search result. Use the scheme shown in your exact model’s '
+              'instructions if the browser doesn’t open it correctly. If the name fails, type the documented '
+              'management IP instead. If the modem is your active router and its address was changed, use <a '
+              'href="https://routeriphub.com/find-router-ip/">the default gateway lookup guide</a> and read '
+              'the gateway for the connection you just joined.</li>\n'
+              '<li><strong>Make sure it’s your device before entering a password.</strong> Check whether the '
+              'page matches your modem’s model or familiar dashboard. Use the local administrator password '
+              'you created or follow the model’s sign-in instructions. The password that connects you to '
+              'Wi-Fi is not necessarily the one that opens the settings page. Stop if you land on a public '
+              'sign-in form or another router’s dashboard.</li>\n'
+              '</ol>\n'
+              '<h2>Match the fix to what you see</h2>\n'
+              '<ul>\n'
+              '<li><strong>The IP works but the hostname fails.</strong> Stay on the same connection and use '
+              'the working IP. If you want to restore the hostname, try a different browser first. Some '
+              'browsers use Secure DNS that can bypass the router’s local name lookup. There’s no need to '
+              'turn off browser protections if the correct IP already works.</li>\n'
+              '<li><strong>Both addresses time out.</strong> Check whether the modem actually shows up as '
+              'your connected Wi-Fi network or whether the Ethernet connection is active. Try one connection '
+              'at a time. If you’re using a personal VPN and can disconnect it, retry briefly without it, '
+              'then reconnect. Test the same address from a second device on the modem’s network. If it '
+              'opens there, focus on the first device’s connection or browser rather than resetting the '
+              'modem.</li>\n'
+              '<li><strong>The address opens your mesh or ISP router instead.</strong> A gateway lookup '
+              'tells you which device is routing your current connection, not the location of every device '
+              'in your home. In bridge mode the modem may not be your gateway at all. Use its documented '
+              'management method or ask the ISP if it manages the unit. Don’t turn off bridge mode just to '
+              'open a settings page.</li>\n'
+              '</ul>\n'
+              '<h2>Common setup mistakes that cost time</h2>\n'
+              '<ul>\n'
+              '<li><strong>Using a WAN port instead of a LAN port for the test.</strong> For a direct test, '
+              'the computer goes into the modem’s LAN port. Leave the DSL, fiber or internet-side connection '
+              'in place. You don’t need to rewire your internet service to check your local login.</li>\n'
+              '<li><strong>Changing internet settings to fix a login problem.</strong> PPPoE credentials, '
+              'VLAN tags, DNS and DSL mode won’t correct a password rejected by the local admin page. Note '
+              'whether the error is a timeout or an actual password prompt before changing anything.</li>\n'
+              '<li><strong>Resetting before checking what you would lose.</strong> A restart and a factory '
+              'reset are different. A restart can help if the dashboard stops responding; a factory reset '
+              'can erase custom Wi-Fi and provider settings. If your ISP supplied the modem, ask whether it '
+              'needs to reprovision the unit before considering a reset.</li>\n'
+              '</ul>',
+ 'faqs': [('Can I open tplinkmodem.net if my internet is down?',
+           'Yes, the settings are local. Your device still needs a working connection to the modem by Wi-Fi '
+           'or Ethernet. A broken DSL line or mobile internet connection doesn’t by itself prevent access to '
+           'the local dashboard.'),
+          ('What if 192.168.1.1 opens a different router?',
+           'Close the page without signing in. Connect to the TP-Link modem directly and confirm its '
+           'documented address. If it is bridged, follow the model or provider’s management instructions '
+           'rather than using the other router’s gateway.'),
+          ('Is tplinkmodem.net the same as tplinkwifi.net?',
+           'No. TP-Link documents tplinkmodem.net for supported DSL, 4G and 5G modem routers and '
+           'tplinkwifi.net for standalone Archer and other supported routers. Look up the exact model if you '
+           'are unsure.'),
+          ('Why does the browser show a privacy warning?',
+           'Some local management interfaces use certificates a browser doesn’t recognize. Verify your '
+           'network, the exact address and the model instructions before entering credentials. If you can’t '
+           'establish the page is your modem, stop there.'),
+          ('What if the correct page opens but my password is rejected?',
+           'Check that you’re using the local administrator login, not the Wi-Fi key or ISP account '
+           'password. Follow the recovery instructions for that model. For an ISP-managed modem, contact the '
+           'provider before you reset anything.')],
+ 'bottom_line': 'Connect directly to the modem router, check the address for your model, and use the working '
+                'local IP if the hostname fails. Save a factory reset for problems you cannot resolve '
+                'through the model’s recovery instructions.'},
     {'slug': 'jiofi-local-html-login',
  'reference_only': True,
  'url': '/howto/jiofi-local-html-login/',
