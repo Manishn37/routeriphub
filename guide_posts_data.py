@@ -1525,6 +1525,113 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'fritz-repeater-not-working',
+ 'url': '/extenders/fritz-repeater-not-working/',
+ 'anchor_id': 'fritz-repeater-not-working',
+ 'reference_only': True,
+ 'featured': False,
+ 'badge': 'Extender Login',
+ 'category': 'Login & Access',
+ 'category_key': 'login',
+ 'meta_title': 'fritz.repeater Not Working? Find Your FRITZ!Repeater’s IP',
+ 'meta_desc': 'Fix fritz.repeater when it won’t open. Use the FRITZ!Box Mesh Overview or find your repeater’s '
+              'current IP without resetting it.',
+ 'headline': 'fritz.repeater Not Working? Find Your FRITZ!Repeater’s IP',
+ 'short_title': 'Fix fritz.repeater',
+ 'excerpt': 'Open your FRITZ!Repeater settings from the FRITZ!Box Mesh Overview or find the repeater’s '
+            'current IP on another router.',
+ 'date_published': '2026-12-11',
+ 'date_modified': '2026-12-11',
+ 'read_time': '5 min read',
+ 'tags': ['FRITZ!Repeater', 'Wi-Fi Extender', 'Troubleshooting'],
+ 'image': '/images/extenders/fritz-repeater-not-working.webp',
+ 'image_alt': 'FRITZ!Repeater beside a laptop showing a connection error while opening the settings page.',
+ 'image_caption': '',
+ 'body_html': '<p>If <code>fritz.repeater</code> won’t open after setup, start with the address the repeater '
+              'uses now. On a FRITZ!Box mesh, open the repeater from <strong>Home Network → Mesh</strong>. On '
+              'another router, find the repeater in the connected-device list and open the IP shown there. If '
+              'devices connected through the repeater still have internet, the shortcut can be the only thing '
+              'that’s broken. You shouldn’t have to reset the repeater to get its settings back.</p>\n'
+              '<h2>Check your connection and the browser address</h2>\n'
+              '<p>Join the main home Wi-Fi or connect by Ethernet to the home network. Guest Wi-Fi may let '
+              'you browse the web while blocking local settings pages. On a phone, double-check which Wi-Fi '
+              'network you joined. Then type <code>http://fritz.repeater</code> in the browser’s address bar. '
+              'Include <code>http://</code> so the browser opens an address instead of starting a search. Use '
+              'the address only on your own network; a public search result asking for your device password '
+              'isn’t the repeater.</p>\n'
+              '<p>If the name still doesn’t load, go straight to the Mesh Overview or assigned-IP check '
+              'below. If the right device page opens but comes up blank or only partly loads, try a private '
+              'window or a different browser before clearing your usual browser data. See <a '
+              'href="https://uk.fritz.com/service/knowledge-base/dok/FRITZ-Mesh-Set-4200/420_User-interface-of-FRITZ-Repeater-cannot-be-opened/">FRITZ’s '
+              'interface troubleshooting guide</a> for more checks.</p>\n'
+              '<h2>Using a FRITZ!Box? Open the repeater from Mesh Overview</h2>\n'
+              '<ol><li>Open <code>http://fritz.box</code> or your FRITZ!Box’s current local IP. If your setup '
+              'uses a different FRITZ! device as the Mesh Master, start with that device.</li>\n'
+              '<li>Go to <strong>Home Network → Mesh</strong> and find your repeater. If you have more than '
+              'one, check the model and device label before choosing an entry.</li>\n'
+              '<li>Select the repeater’s name or link to open its settings. If it’s marked offline, check the '
+              'connection first rather than repeatedly trying the link.</li></ol>\n'
+              '<p>If the screen says FRITZ!Box after you open it, you’re still on the router. Follow the '
+              'repeater’s entry from Mesh Overview to get to the right device. A router IP copied from your '
+              'phone’s Wi-Fi details will generally take you to the router, too. It’s a starting point for '
+              'finding the repeater, not the repeater’s own address. See the <a '
+              'href="https://fritz.com/en/apps/knowledge-base/FRITZ-Box-7583-VDSL/412_Opening-the-user-interface-of-FRITZ-Repeater/">official '
+              'Mesh Overview steps</a>.</p>\n'
+              '<h2>Using another router? Find the repeater’s assigned IP</h2>\n'
+              '<p>Open the main router’s management page and look for <strong>Connected Devices</strong>, '
+              '<strong>Attached Devices</strong>, or <strong>DHCP Clients</strong>. Find the repeater by name '
+              'or match the device identifier against its label if the name is unclear. Enter the repeater’s '
+              'listed IPv4 address in your browser with <code>http://</code> in front. For instance, if your '
+              'router lists the repeater at <code>192.168.10.23</code>, enter '
+              '<code>http://192.168.10.23</code>. Use the address on your own device list, not the '
+              'example.</p>\n'
+              '<p>Some routers don’t turn device names into local addresses, so <code>fritz.repeater</code> '
+              'can fail even while the IP opens normally. Use the assigned IP in that case. If you saved a '
+              'bookmark before replacing the router or changing its network, look up the current IP again '
+              'rather than assuming the bookmark still points to the repeater. Need to find the main router '
+              'first? Start with <a href="/find-router-ip/">how to find your router’s IP address</a>.</p>\n'
+              '<h2>Use 192.168.178.2 only when your model and setup match</h2>\n'
+              '<p><a '
+              'href="https://fritz.com/en/apps/knowledge-base/fritz-wlan-repeater-n-g-int/412_Opening-the-user-interface-of-FRITZ-Repeater">FRITZ '
+              'lists 192.168.178.2 as a factory-settings address</a> for documented models including the 1200 '
+              'AX and 2400. If yours is new or already at factory settings, follow the setup instructions for '
+              'that exact model, join its setup network, and try the factory address if documented. Once it’s '
+              'paired, use the address shown by the router. There’s no reason to reset a working unit just to '
+              'make the factory address usable again.</p>\n'
+              '<h2>If the repeater is offline, fix the connection first</h2>\n'
+              '<p>If neither Mesh Overview nor the router’s device list shows the repeater as online, check '
+              'power and the link back to the router. For a wireless setup, try a socket nearer the router '
+              'and check the connection indicator using the model’s manual. If it’s wired, check that the '
+              'Ethernet cable is seated at both ends. Then refresh the device list and try its updated IP or '
+              'Mesh link. If the repeater still doesn’t come online, use FRITZ’s setup instructions for your '
+              'model and connection type. A factory reset erases the setup, so leave it until you’re ready to '
+              'configure the repeater again.</p>\n'
+              '<h2>Common setup mistakes to avoid</h2>\n'
+              '<ul><li><strong>Opening the router instead:</strong> <code>fritz.box</code> opens the '
+              'FRITZ!Box, not the repeater. Choose the repeater from Mesh Overview.</li><li><strong>Reusing '
+              'an old bookmark:</strong> A router replacement or a different DHCP assignment can make the '
+              'saved address stale. Look up the current IP first.</li><li><strong>Resetting when only the '
+              'shortcut fails:</strong> If the assigned IP still opens settings, keep your current '
+              'configuration. For other models, see the <a href="/extenders/">Wi-Fi extender setup '
+              'directory</a>.</li></ul>',
+ 'faqs': [['Why does typing fritz.repeater send me to a search engine?',
+           'Type the complete address http://fritz.repeater into the browser’s address bar while connected to '
+           'your home network. If it still doesn’t open, try the repeater’s current IP.'],
+          ['Why is my Wi-Fi working if fritz.repeater won’t open?',
+           'The repeater can keep passing traffic when the shortcut name fails. If its IP opens directly, you '
+           'don’t need to change the Wi-Fi setup.'],
+          ['Why did 192.168.178.2 stop working after I paired my repeater?',
+           'That’s a factory-settings address on certain models. Once paired, your network may assign the '
+           'repeater a different address. Check the Mesh Overview or device list.'],
+          ['Why does the default gateway open my router instead of my repeater?',
+           'The gateway is normally the router on your network. The repeater has a separate management '
+           'address; look it up in the router interface.'],
+          ['Should I reset my FRITZ!Repeater if it doesn’t appear online?',
+           'Check power and its wireless or Ethernet connection first. Follow the model-specific reconnect '
+           'instructions. Reset only as a last resort, because you’ll need to set it up again.']],
+ 'bottom_line': 'Use the FRITZ!Box Mesh Overview or the repeater’s listed IP after pairing. Keep the factory '
+                'address for supported devices in factory settings.',
+ 'publish_timestamp': '2026-12-11T20:36:48+00:00'},
     {'slug': 'tplinkmodem-net-not-working',
  'reference_only': True,
  'url': '/howto/tplinkmodem-net-not-working/',

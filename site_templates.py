@@ -1221,7 +1221,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
 
     # 2b. Individual /howto/<slug>/ Guide Post Pages
     for i, p in enumerate(GUIDE_POSTS):
-        post_dir = os.path.join(public_dir, "howto", p["slug"])
+        post_dir = os.path.join(public_dir, *p["url"].strip("/").split("/"))
         os.makedirs(post_dir, exist_ok=True)
         canonical_post = f"https://routeriphub.com{p['url']}"
         pub_disp = fmt_display_date(p["date_modified"])
@@ -1391,7 +1391,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             'width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>'
             if reference_only and p.get("image") else ""
         )
-        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working"):
+        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working", "fritz-repeater-not-working"):
             hero_html = (
                 f'<figure><img src="{escape(p["image"])}" alt="{escape(p["image_alt"])}" '
                 'width="1200" height="675" fetchpriority="high" decoding="async" '
@@ -1448,8 +1448,8 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             "description": p["meta_desc"],
             "inLanguage": "en",
             "mainEntityOfPage": canonical_post,
-            "datePublished": f"{p['date_published']}T08:00:00+00:00",
-            "dateModified": f"{p['date_modified']}T08:00:00+00:00",
+            "datePublished": p.get("publish_timestamp") or f"{p['date_published']}T08:00:00+00:00",
+            "dateModified": p.get("publish_timestamp") or f"{p['date_modified']}T08:00:00+00:00",
             "author": ({"@type": "Person", "name": "Vikas Behl", "url": "https://routeriphub.com/authors/vikas-behl/"} if verified_hardware_credit or not reference_only else ORG_PUBLISHER),
             "publisher": ORG_PUBLISHER,
         }

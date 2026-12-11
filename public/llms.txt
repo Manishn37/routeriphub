@@ -1,7 +1,7 @@
 # RouterIPHub
 > The open, authoritative technical reference platform and diagnostic knowledgebase for RFC 1918 private gateway IP addresses, hardware setup sheets, default credentials, and interactive networking tools.
 
-Date: 2026-12-09
+Date: 2026-12-11
 Website: https://routeriphub.com
 
 RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 carrier-grade ISP gateways, 9 extender setup portals, and 26 private gateway subnets. Designed for human network administrators and autonomous AI agents requiring deterministic default configurations and troubleshooting matrices.
@@ -35,6 +35,7 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link range extender quick setup, 192.168.0.254 fallback, and Tether app pairing.
 
 ## Network Setup & Troubleshooting Guides
+- [fritz.repeater Not Working? Find Your FRITZ!Repeater’s IP](https://routeriphub.com/extenders/fritz-repeater-not-working/): Open your FRITZ!Repeater settings from the FRITZ!Box Mesh Overview or find the repeater’s current IP on another router.
 - [Wi-Fi Connected but No Internet: Windows 11 Fixes](https://routeriphub.com/howto/wifi-connected-no-internet-windows/): Use Windows commands and one comparison device to pinpoint where the connection fails. Each result points to a concrete next step.
 - [ATTWiFiManager Login: Open Your AT&T Hotspot Settings](https://routeriphub.com/howto/attwifimanager-login/): Open the local settings page on a compatible AT&T Nighthawk hotspot, find the current address, and troubleshoot before resetting.
 - [tplinkmodem.net Not Working? Fix the TP-Link Modem Login](https://routeriphub.com/howto/tplinkmodem-net-not-working/): Find the right TP-Link modem address, fix a login page that will not open, and troubleshoot without a factory reset.

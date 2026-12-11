@@ -2600,6 +2600,14 @@
     "keywords": "mtu / mss calculator mtu-mss-calculator tool utility networking"
   },
   {
+    "title": "fritz.repeater Not Working? Find Your FRITZ!Repeater\u2019s IP",
+    "category": "Setup Guide",
+    "badge": "Extender Login",
+    "url": "/extenders/fritz-repeater-not-working/",
+    "snippet": "Open your FRITZ!Repeater settings from the FRITZ!Box Mesh Overview or find the repeater\u2019s current IP on another router.",
+    "keywords": "fritz.repeater not working? find your fritz!repeater\u2019s ip fritz repeater not working fritz!repeater wi-fi extender troubleshooting"
+  },
+  {
     "title": "tplinkmodem.net Not Working? Fix the TP-Link Modem Login",
     "category": "Setup Guide",
     "badge": "Modem Login",
