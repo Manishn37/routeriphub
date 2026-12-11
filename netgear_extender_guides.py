@@ -26,13 +26,14 @@ IP_BODY = f"""
 <h2>What if the extender doesn’t appear in the device list?</h2>
 <p>Check whether the extender is paired and has a working link to the router. If the link indicator shows a weak or missing connection, temporarily move the extender closer and refresh the router’s device list after it reconnects. If it isn’t paired, join its setup Wi-Fi as described in the manual and start there. A timeout alone doesn’t mean its password is wrong.</p>
 <h2>Recover access before a factory reset</h2>
-<p>If the settings page loads but won’t accept your credentials, use the recovery option documented for your model before resetting it. The Wi-Fi password is not necessarily the extender’s admin password. A factory reset can erase pairing and settings; keep the router’s Wi-Fi details handy and use the model’s reset instructions only if recovery isn’t available or fails.</p>
+<p>If the settings page opens but sign-in fails, use the extender admin credentials you created during setup. The username may be an email address. Do not use the Wi-Fi password unless you deliberately made them the same. On models covered by <a href="{LOGIN_KB}">NETGEAR's extender login instructions</a>, select <strong>Username &amp; Password Help</strong> on the local sign-in screen and follow the prompts. Some models ask for the security answers you set during setup. If the link is missing or recovery fails, check the reset steps for your exact model. A factory reset erases pairing and settings, so use it only as a last resort.</p>
 """
 IP_FAQ = (
     ("Is 192.168.1.250 my router’s default gateway?", "Not necessarily. Check your device’s gateway setting for the router address and the router’s connected-device list for the extender."),
     ("Why did the address stop working after setup?", "The router may have assigned the extender another address. Check the current device list rather than relying on a bookmark."),
     ("Can another device use 192.168.1.250?", "Yes. It is a private address, not a permanent identifier for NETGEAR devices. Confirm which device owns it before signing in."),
     ("Do I need to change my computer to a static IP?", "Usually not. Start with the router-assigned address. Use a temporary static IP only if your model’s documented recovery instructions call for it."),
+    ("What if I forgot my extender admin login?", "If your model shows Username & Password Help on the local sign-in page, try that first. Your username may be the email address used during setup. Check your model manual if the link is missing. Reset only if recovery is unavailable or fails."),
     ("Can I keep the extender address from changing?", "If your router supports DHCP reservations, you can reserve the extender’s verified device address there. Make sure the reservation is for the extender, not another device."),
 )
 
@@ -47,7 +48,7 @@ PORTAL_BODY = f"""
 <h2>If the extender is already paired</h2>
 <p>Don’t look for <code>NETGEAR_EXT</code> if you previously changed the network name or enabled One WiFi Name. NETGEAR’s <a href="{MESH_KB}">mesh extender instructions</a> distinguish platforms and configurations: on supported models with One WiFi Name, Android users are directed to the extender’s assigned IP. If the hostname is unreliable, use the <a href="{IP_URL}">extender IP lookup guide</a> to find the address your router assigned.</p>
 <h2>If the page opens but sign-in fails</h2>
-<p>The extender admin login is separate from the Wi-Fi password. Some models ask for the email address and password created during setup. Others use different credentials; check your exact model instead of assuming <code>admin</code> and <code>password</code> are universal. If you see a recovery option, try the steps in <a href="{LOGIN_KB}">NETGEAR’s sign-in help</a> before erasing a working setup.</p>
+<p>Use the extender admin credentials you created during setup; on some models the username is an email address. The router's Wi-Fi password is used for pairing, not for the extender admin sign-in. Do not assume <code>admin</code> and <code>password</code> work on your model. If the sign-in page offers <strong>Username &amp; Password Help</strong>, follow <a href="{LOGIN_KB}">NETGEAR's recovery instructions</a>. Check the manual for your exact model if the option is missing. Try recovery before a factory reset, which erases the setup.</p>
 <h2>If mywifiext.net shows “not connected”</h2>
 <p>Confirm the device is joined to the setup network, not a guest network or mobile hotspot. Temporarily disconnect a VPN if it blocks local traffic, then retry the model’s setup address. If the extender is paired and both devices are already on your home network, use the router-assigned address instead of repeatedly trying a hostname.</p>
 """
@@ -56,6 +57,7 @@ PORTAL_FAQ = (
     ("Does every NETGEAR extender use the same setup hostname?", "No. Check the guide for the exact model and device you are using. Some instructions use mywifiext.local instead."),
     ("Why does my phone say the extender Wi-Fi has no internet?", "An unpaired extender can broadcast its setup Wi-Fi before it has an upstream connection. Stay connected long enough to finish setup."),
     ("Should I sign in with my home Wi-Fi password?", "Not at the extender admin sign-in unless you deliberately set them to match. The setup wizard may ask separately for your router’s Wi-Fi password when pairing."),
+    ("What if I forgot my extender admin login?", "If your model shows Username & Password Help on the local sign-in page, try that first. Your username may be the email address used during setup. Check your model manual if the link is missing. Reset only if recovery is unavailable or fails."),
     ("Do I need a factory reset if the hostname fails?", "Not usually. Check the network first, try the documented local hostname, or look up the extender’s assigned IP if it is already paired."),
 )
 

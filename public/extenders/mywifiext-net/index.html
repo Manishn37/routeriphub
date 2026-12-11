@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/css/style.css?v=a6fd2097">
-  <script src="/js/app.js?v=7c9ce322" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=8dc1dbfb">
+  <script src="/js/app.js?v=42ecab06" defer></script>
 
   <script type="speculationrules">
   {
@@ -165,6 +165,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Not at the extender admin sign-in unless you deliberately set them to match. The setup wizard may ask separately for your router\u2019s Wi-Fi password when pairing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I forgot my extender admin login?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If your model shows Username & Password Help on the local sign-in page, try that first. Your username may be the email address used during setup. Check your model manual if the link is missing. Reset only if recovery is unavailable or fails."
           }
         },
         {
@@ -424,7 +432,7 @@
 <h2>If the extender is already paired</h2>
 <p>Don’t look for <code>NETGEAR_EXT</code> if you previously changed the network name or enabled One WiFi Name. NETGEAR’s <a href="https://kb.netgear.com/000044735/Log-in-to-a-WiFi-Mesh-Extender-or-Nighthawk-Mesh-Extender">mesh extender instructions</a> distinguish platforms and configurations: on supported models with One WiFi Name, Android users are directed to the extender’s assigned IP. If the hostname is unreliable, use the <a href="/ip/192-168-1-250/">extender IP lookup guide</a> to find the address your router assigned.</p>
 <h2>If the page opens but sign-in fails</h2>
-<p>The extender admin login is separate from the Wi-Fi password. Some models ask for the email address and password created during setup. Others use different credentials; check your exact model instead of assuming <code>admin</code> and <code>password</code> are universal. If you see a recovery option, try the steps in <a href="https://kb.netgear.com/000060588/">NETGEAR’s sign-in help</a> before erasing a working setup.</p>
+<p>Use the extender admin credentials you created during setup; on some models the username is an email address. The router's Wi-Fi password is used for pairing, not for the extender admin sign-in. Do not assume <code>admin</code> and <code>password</code> work on your model. If the sign-in page offers <strong>Username &amp; Password Help</strong>, follow <a href="https://kb.netgear.com/000060588/">NETGEAR's recovery instructions</a>. Check the manual for your exact model if the option is missing. Try recovery before a factory reset, which erases the setup.</p>
 <h2>If mywifiext.net shows “not connected”</h2>
 <p>Confirm the device is joined to the setup network, not a guest network or mobile hotspot. Temporarily disconnect a VPN if it blocks local traffic, then retry the model’s setup address. If the extender is paired and both devices are already on your home network, use the router-assigned address instead of repeatedly trying a hostname.</p>
 
@@ -655,7 +663,7 @@
         </div>
       </div>
     </div>
-        <h2>Frequently asked questions</h2><h3>Is mywifiext.net an internet login portal?</h3><p>No. The setup address is meant for local extender access; you need a path to the extender from your device.</p><h3>Does every NETGEAR extender use the same setup hostname?</h3><p>No. Check the guide for the exact model and device you are using. Some instructions use mywifiext.local instead.</p><h3>Why does my phone say the extender Wi-Fi has no internet?</h3><p>An unpaired extender can broadcast its setup Wi-Fi before it has an upstream connection. Stay connected long enough to finish setup.</p><h3>Should I sign in with my home Wi-Fi password?</h3><p>Not at the extender admin sign-in unless you deliberately set them to match. The setup wizard may ask separately for your router’s Wi-Fi password when pairing.</p><h3>Do I need a factory reset if the hostname fails?</h3><p>Not usually. Check the network first, try the documented local hostname, or look up the extender’s assigned IP if it is already paired.</p>
+        <h2>Frequently asked questions</h2><h3>Is mywifiext.net an internet login portal?</h3><p>No. The setup address is meant for local extender access; you need a path to the extender from your device.</p><h3>Does every NETGEAR extender use the same setup hostname?</h3><p>No. Check the guide for the exact model and device you are using. Some instructions use mywifiext.local instead.</p><h3>Why does my phone say the extender Wi-Fi has no internet?</h3><p>An unpaired extender can broadcast its setup Wi-Fi before it has an upstream connection. Stay connected long enough to finish setup.</p><h3>Should I sign in with my home Wi-Fi password?</h3><p>Not at the extender admin sign-in unless you deliberately set them to match. The setup wizard may ask separately for your router’s Wi-Fi password when pairing.</p><h3>What if I forgot my extender admin login?</h3><p>If your model shows Username &amp; Password Help on the local sign-in page, try that first. Your username may be the email address used during setup. Check your model manual if the link is missing. Reset only if recovery is unavailable or fails.</p><h3>Do I need a factory reset if the hostname fails?</h3><p>Not usually. Check the network first, try the documented local hostname, or look up the extender’s assigned IP if it is already paired.</p>
         <p>RouterIPHub is an independent reference and is not affiliated with NETGEAR.</p>
       </div>
     </main>

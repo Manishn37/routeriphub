@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/css/style.css?v=a6fd2097">
-  <script src="/js/app.js?v=7c9ce322" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=8dc1dbfb">
+  <script src="/js/app.js?v=42ecab06" defer></script>
 
   <script type="speculationrules">
   {
@@ -165,6 +165,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Usually not. Start with the router-assigned address. Use a temporary static IP only if your model\u2019s documented recovery instructions call for it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I forgot my extender admin login?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If your model shows Username & Password Help on the local sign-in page, try that first. Your username may be the email address used during setup. Check your model manual if the link is missing. Reset only if recovery is unavailable or fails."
           }
         },
         {
@@ -427,10 +435,10 @@
 <h2>What if the extender doesn’t appear in the device list?</h2>
 <p>Check whether the extender is paired and has a working link to the router. If the link indicator shows a weak or missing connection, temporarily move the extender closer and refresh the router’s device list after it reconnects. If it isn’t paired, join its setup Wi-Fi as described in the manual and start there. A timeout alone doesn’t mean its password is wrong.</p>
 <h2>Recover access before a factory reset</h2>
-<p>If the settings page loads but won’t accept your credentials, use the recovery option documented for your model before resetting it. The Wi-Fi password is not necessarily the extender’s admin password. A factory reset can erase pairing and settings; keep the router’s Wi-Fi details handy and use the model’s reset instructions only if recovery isn’t available or fails.</p>
+<p>If the settings page opens but sign-in fails, use the extender admin credentials you created during setup. The username may be an email address. Do not use the Wi-Fi password unless you deliberately made them the same. On models covered by <a href="https://kb.netgear.com/000060588/">NETGEAR's extender login instructions</a>, select <strong>Username &amp; Password Help</strong> on the local sign-in screen and follow the prompts. Some models ask for the security answers you set during setup. If the link is missing or recovery fails, check the reset steps for your exact model. A factory reset erases pairing and settings, so use it only as a last resort.</p>
 
 
-        <h2>Frequently asked questions</h2><h3>Is 192.168.1.250 my router’s default gateway?</h3><p>Not necessarily. Check your device’s gateway setting for the router address and the router’s connected-device list for the extender.</p><h3>Why did the address stop working after setup?</h3><p>The router may have assigned the extender another address. Check the current device list rather than relying on a bookmark.</p><h3>Can another device use 192.168.1.250?</h3><p>Yes. It is a private address, not a permanent identifier for NETGEAR devices. Confirm which device owns it before signing in.</p><h3>Do I need to change my computer to a static IP?</h3><p>Usually not. Start with the router-assigned address. Use a temporary static IP only if your model’s documented recovery instructions call for it.</p><h3>Can I keep the extender address from changing?</h3><p>If your router supports DHCP reservations, you can reserve the extender’s verified device address there. Make sure the reservation is for the extender, not another device.</p>
+        <h2>Frequently asked questions</h2><h3>Is 192.168.1.250 my router’s default gateway?</h3><p>Not necessarily. Check your device’s gateway setting for the router address and the router’s connected-device list for the extender.</p><h3>Why did the address stop working after setup?</h3><p>The router may have assigned the extender another address. Check the current device list rather than relying on a bookmark.</p><h3>Can another device use 192.168.1.250?</h3><p>Yes. It is a private address, not a permanent identifier for NETGEAR devices. Confirm which device owns it before signing in.</p><h3>Do I need to change my computer to a static IP?</h3><p>Usually not. Start with the router-assigned address. Use a temporary static IP only if your model’s documented recovery instructions call for it.</p><h3>What if I forgot my extender admin login?</h3><p>If your model shows Username &amp; Password Help on the local sign-in page, try that first. Your username may be the email address used during setup. Check your model manual if the link is missing. Reset only if recovery is unavailable or fails.</p><h3>Can I keep the extender address from changing?</h3><p>If your router supports DHCP reservations, you can reserve the extender’s verified device address there. Make sure the reservation is for the extender, not another device.</p>
         <p>RouterIPHub is an independent reference and is not affiliated with NETGEAR.</p>
       </div>
     </main>
