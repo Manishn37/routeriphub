@@ -30,7 +30,8 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [AT&T Fiber BGW Gateway Admin Guide](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/): 192.168.1.254 access, IP Passthrough configuration, and Device Access Code setup.
 - [Verizon Fios Gateway Admin Guide](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/): 192.168.1.1 login, CR1000A / G3100 setup, and admin password recovery.
 - [Spectrum Router Admin Guide](https://routeriphub.com/isp/spectrum-router-login-admin-access/): 192.168.1.1 login, My Spectrum app pairing, and Wi-Fi management.
-- [mywifiext.net Netgear Extender Guide](https://routeriphub.com/extenders/mywifiext-net/): Official login and fallback IP guide for Netgear EX, EAX, and EXS series extenders.
+- [mywifiext.net Netgear Extender Guide](https://routeriphub.com/extenders/mywifiext-net/): Independent NETGEAR setup guide: choose the local hostname for your exact model.
+- [192.168.1.250 Extender IP Guide](https://routeriphub.com/ip/192-168-1-250/): Find the extender’s current address in your router’s device list after pairing.
 - [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link range extender quick setup, 192.168.0.254 fallback, and Tether app pairing.
 
 ## Network Setup & Troubleshooting Guides

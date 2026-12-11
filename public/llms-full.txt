@@ -22,7 +22,7 @@ Website: https://routeriphub.com
 - [10.0.1.1 Guide](https://routeriphub.com/ip/10-0-1-1/): Subnet 255.255.255.0 (/24). Brands: Apple AirPort Extreme, AirPort Time Capsule, Cisco. Default credentials: admin / admin (or configured via AirPort Utility).
 - [10.0.0.138 Guide](https://routeriphub.com/ip/10-0-0-138/): Subnet 255.255.255.0 (/24). Brands: Telstra (Australia), Thomson / SpeedTouch, Technicolor. Default credentials: admin / admin.
 - [192.168.1.2 Guide](https://routeriphub.com/ip/192-168-1-2/): Subnet 255.255.255.0 (/24). Brands: Wi-Fi Range Extenders, Secondary Access Points, Repeater Hubs. Default credentials: admin / admin.
-- [192.168.1.250 Guide](https://routeriphub.com/ip/192-168-1-250/): Subnet 255.255.255.0 (/24). Brands: NETGEAR Wi-Fi Range Extenders (EX, EAX, EXS Series). Default credentials: admin / password.
+- [192.168.1.250 Not Working? Find Your NETGEAR Extender’s IP](https://routeriphub.com/ip/192-168-1-250/): Find your NETGEAR extender’s current IP after setup, identify it in your router’s device list, and check when 192.168.1.250 applies before resetting.
 - [192.168.50.1 Guide](https://routeriphub.com/ip/192-168-50-1/): Subnet 255.255.255.0 (/24). Brands: ASUS, ASUS ROG, TUF Gaming. Default credentials: admin / admin (or set in AsusWRT).
 - [192.168.4.1 Guide](https://routeriphub.com/ip/192-168-4-1/): Subnet 255.255.252.0 (/22 default eero DHCP pool). Brands: Amazon eero Mesh Wi-Fi (eero 6, Pro 6E, Max 7). Default credentials: Managed via Amazon eero Mobile App.
 - [192.168.86.1 Guide](https://routeriphub.com/ip/192-168-86-1/): Subnet 255.255.255.0 (/24). Brands: Google Nest Wifi, Google Wifi. Default credentials: Managed via Google Home App.
@@ -326,7 +326,7 @@ Website: https://routeriphub.com
 - [Telstra (Australia) Telstra Smart Modem Gen 2 / Gen 3 (Technicolor/Arcadyan)](https://routeriphub.com/isp/telstra-smart-modem-login-admin-access/): Gateway 192.168.0.1 (http://192.168.0.1). Default login: admin / admin (or Telstra printed password).
 
 ## 5. Wi-Fi Range Extenders
-- [NETGEAR Extender (mywifiext.net)](https://routeriphub.com/extenders/mywifiext-net/): Fallback IP 192.168.1.250 (http://www.mywifiext.net / http://mywifiext.local). Default credentials: admin / password.
+- [mywifiext.net Not Working? Open NETGEAR Extender Setup](https://routeriphub.com/extenders/mywifiext-net/): Open the NETGEAR extender setup portal on the correct Wi-Fi network. Fix mywifiext.net errors and find the right login or recovery option for your model.
 - [TP-Link Extender (tplinkrepeater.net)](https://routeriphub.com/extenders/tplinkrepeater-net/): Fallback IP 192.168.0.254 (http://tplinkrepeater.net / http://tplinkrepeater.net). Default credentials: admin (or user-created) / admin (or user-created).
 - [Linksys Extender (extender.linksys.com)](https://routeriphub.com/extenders/extender-linksys-com/): Fallback IP 192.168.1.1 (http://extender.linksys.com / http://extender.linksys.com). Default credentials: Leave blank / admin.
 - [D-Link Extender (dlinkap.local)](https://routeriphub.com/extenders/dlinkap-local/): Fallback IP 192.168.0.50 (http://dlinkap.local / http://dlinkap.local). Default credentials: Admin / Leave blank (older) or label-printed (Wi-Fi 6).

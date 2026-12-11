@@ -53,8 +53,10 @@ from site_templates import (
 from guide_posts_data import GUIDE_POSTS
 from internal_linking_engine import apply_contextual_internal_links
 
-ROOT_DIR = r"C:\Users\acer\.gemini\antigravity\scratch\routeriphub"
+ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 PUBLIC_DIR = os.path.join(ROOT_DIR, "public")
+import netgear_extender_guides as netgear_guides
+
 TODAY = datetime.now().strftime("%Y-%m-%d")
 CURRENT_MONTH_YEAR = datetime.strptime(TODAY, "%Y-%m-%d").strftime("%B %Y")
 
@@ -13639,9 +13641,9 @@ def get_mywifiext_setup_wizard_modal_html():
                   </div>
                   <div class="ext-browser-content">
                     <div class="ext-url-matrix">
-                      <div class="ext-url-pill"><strong>Windows / Android:</strong> <code>http://www.mywifiext.net</code></div>
-                      <div class="ext-url-pill"><strong>Apple Mac / iOS:</strong> <code>http://mywifiext.local</code></div>
-                      <div class="ext-url-pill"><strong>Direct Static IP:</strong> <code>http://192.168.1.250</code></div>
+                      <div class="ext-url-pill"><strong>Hostname on supported models:</strong> <code>http://www.mywifiext.net</code></div>
+                      <div class="ext-url-pill"><strong>Local hostname on supported models:</strong> <code>http://mywifiext.local</code></div>
+                      <div class="ext-url-pill"><strong>Already paired?</strong> Check the extender IP in your router’s device list.</div>
                     </div>
                     <p class="ext-url-caution">&excl; Type in the <strong>top URL address bar</strong> &mdash; never in Google or Bing search bars.</p>
                   </div>
@@ -13666,7 +13668,7 @@ def get_mywifiext_setup_wizard_modal_html():
                       </div>
                       <div class="ext-login-option" style="margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px dashed #cbd5e1;">
                         <div class="ext-login-hdr"><strong>2. Previously Configured:</strong></div>
-                        <div class="ext-creds-preview">Username: <code>admin</code> | Password: <code>password</code></div>
+                        <div class="ext-creds-preview">Use the admin sign-in documented for your exact model.</div>
                       </div>
                     </div>
                   </div>
@@ -13771,327 +13773,56 @@ def get_mywifiext_setup_wizard_modal_html():
     </div>"""
 
 
-def generate_custom_192_168_1_250_page():
-    canonical = "https://routeriphub.com/ip/192-168-1-250/"
-    title = "192.168.1.250: Netgear Extender Login & Setup (2026)"
-    desc = "192.168.1.250 is Netgear's default Wi-Fi extender fallback IP. Access admin portal, default login admin/password, mywifiext.net, and DHCP fixes."
-
-    breadcrumbs = [
-        ("Home", "/"),
-        ("IP Directory", "/ip/"),
-        ("192.168.1.250", canonical)
-    ]
-
+def render_netgear_extender_guide(*, portal):
+    title, desc, route, body, faqs = (
+        (netgear_guides.PORTAL_TITLE, netgear_guides.PORTAL_DESC, netgear_guides.PORTAL_URL,
+         netgear_guides.PORTAL_BODY, netgear_guides.PORTAL_FAQ) if portal else
+        (netgear_guides.IP_TITLE, netgear_guides.IP_DESC, netgear_guides.IP_URL,
+         netgear_guides.IP_BODY, netgear_guides.IP_FAQ)
+    )
+    canonical = "https://routeriphub.com" + route
+    date = netgear_guides.UPDATED
+    faq_html, faq_schema = netgear_guides.render_faqs(faqs)
+    category, category_url = ("Wi-Fi Extenders", "/extenders/") if portal else ("IP Directory", "/ip/")
+    breadcrumbs = [("Home", "/"), (category, category_url),
+                   ("mywifiext.net" if portal else "192.168.1.250", route)]
     tech_schema = {
-        "@type": "TechArticle",
-        "headline": title,
-        "description": desc,
-        "mainEntityOfPage": canonical,
-        "datePublished": "2026-01-15T08:00:00+00:00",
-        "dateModified": f"{TODAY}T02:00:00+00:00",
-        "author": AUTHOR_VIKAS,
-        "reviewedBy": REVIEWER_LAB,
-        "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}
+        "@type": "TechArticle", "headline": title, "description": desc,
+        "mainEntityOfPage": canonical, "datePublished": "2026-01-15",
+        "dateModified": date, "author": AUTHOR_VIKAS,
+        "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"},
     }
-
-    howto_schema = {
-        "@type": "HowTo",
-        "name": "How to Log In to a NETGEAR Extender via 192.168.1.250",
-        "description": "Step-by-step technical instructions to connect to your NETGEAR range extender using fallback IP 192.168.1.250 and mywifiext.net.",
-        "step": [
-            {
-                "@type": "HowToStep",
-                "position": 1,
-                "name": "Connect Directly to the Extender",
-                "text": "Join the NETGEAR_EXT default Wi-Fi SSID from your phone or laptop, or plug an Ethernet patch cord into the extender LAN port. Disconnect VPNs and turn off cellular mobile data."
-            },
-            {
-                "@type": "HowToStep",
-                "position": 2,
-                "name": "Open 192.168.1.250 in Your Browser",
-                "text": "Type http://192.168.1.250 or http://www.mywifiext.net directly into the browser URL address bar over unencrypted HTTP, not a Google or Bing search box."
-            },
-            {
-                "@type": "HowToStep",
-                "position": 3,
-                "name": "Authenticate with Default Credentials",
-                "text": "Enter username 'admin' and password 'password' (or the personalized administrative password created during initial setup)."
-            },
-            {
-                "@type": "HowToStep",
-                "position": 4,
-                "name": "Complete Wi-Fi Setup Wizard",
-                "text": "Select your existing home 2.4 GHz and 5 GHz Wi-Fi networks, input the security passphrases, and allow the extender to link to your primary router."
-            }
-        ]
-    }
-
-    faq_schema = {
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Is 192.168.1.250 a router IP or an extender IP?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "It is almost always a range extender fallback IP, specifically used by NETGEAR for its EX, EAX, and EXS series. Most home routers use 192.168.1.1, 192.168.0.1, or 10.0.0.1."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I access 192.168.1.250 from anywhere on my network?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Usually only before the extender is paired with your router, or when your computer is connected directly to the extender's Wi-Fi network (NETGEAR_EXT) or Ethernet port. Once paired, the extender takes a new dynamic IP from your main router."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What is the default login for 192.168.1.250?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The default username is admin and the default password is password. On newer models, setup requires you to create a personalized password during first-time configuration."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Why does mywifiext.net say I am not connected to your extender's network?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "mywifiext.net is a local redirect address handled by the extender's internal DNS. If your computer or phone is connected to your main router, cellular data, or a guest network instead of the extender, the request goes to the public internet where the domain cannot reach your local device."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Why does 192.168.1.250 stop working after initial setup?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "After pairing with your router, the extender disables its fallback DHCP server and obtains a dynamic local IP from your main router. Look up the extender in your router's Attached Devices list at 192.168.1.1 or 192.168.0.1 to find its new IP."
-                }
-            }
-        ]
-    }
-
+    simulator = (
+        '<p><button type="button" id="launch-extender-wizard-btn" class="btn btn-primary" '
+        'aria-haspopup="dialog" aria-controls="mywifiext-setup-wizard">Launch setup simulator</button></p>'
+        + get_mywifiext_setup_wizard_modal_html()
+    ) if portal else ""
     content = f"""
-  <main class="container" style="padding-top: 1.5rem; padding-bottom: 4rem;">
-    <div class="content-container">
-      <div class="silo-badge silo-badge-ip">Technical Guide</div>
-
-      <h1 style="font-size: 2.15rem; font-weight: 800; margin-bottom: 0.75rem; letter-spacing: -0.02em;">
-        192.168.1.250 &mdash; Netgear Extender Login: What This IP Is and How to Access It
-      </h1>
-
-      <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.25rem;">
-        If you searched <code>192.168.1.250</code> expecting your main router&rsquo;s login page, you are trying to reach a <strong>NETGEAR Wi-Fi range extender</strong>. This address is NETGEAR&rsquo;s factory-default management fallback IP for its EX, EAX, and EXS extender families&mdash;not the usual address for your router or modem. It acts as the direct numerical gateway alternative to the <a href="/extenders/mywifiext-net/" style="color: var(--text-accent); text-decoration: underline; font-weight: 700;">mywifiext.net setup portal</a>.
-      </p>
-
-      <div style="margin: 0.5rem 0 1.75rem 0;">
-        <button type="button" id="launch-extender-wizard-btn" class="btn btn-primary" aria-haspopup="dialog" aria-controls="mywifiext-setup-wizard" style="font-size: 1.05rem; padding: 0.75rem 1.4rem; display: inline-flex; align-items: center; gap: 0.55rem; box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35);">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-          <span>Netgear Extender SETUP Simulator- Mywifiext.net &rarr;</span>
-        </button>
+    <main class="container" style="padding-top:1.5rem;padding-bottom:4rem">
+      <div class="content-container">
+        <div class="silo-badge silo-badge-ip">Technical Guide</div>
+        <h1>{html.escape(title)}</h1>
+        <p>By <a href="/authors/vikas-behl/">Vikas Behl</a> · Updated <time datetime="{date}">{date}</time></p>
+        {body}
+        {simulator}
+        {faq_html}
+        <p>RouterIPHub is an independent reference and is not affiliated with NETGEAR.</p>
       </div>
+    </main>
+    """
+    og_slug = "extenders/mywifiext-net-before-after-pairing-ip.webp"
+    og_file = os.path.join(PUBLIC_DIR, "images", og_slug)
+    og_url = f"https://routeriphub.com/images/{og_slug}" if os.path.isfile(og_file) else None
+    if og_url:
+        tech_schema["image"] = og_url
+    return (get_header(title, desc, canonical, active_nav="extenders" if portal else "ip",
+                       breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, faq_schema],
+                       og_image=og_url, og_type="article")
+            + content + get_footer())
 
-      <div class="verdict-box" style="margin-bottom: 2rem;">
-        <div class="verdict-tag">Quick Answer &amp; Fallback IP Role</div>
-        <p style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem; line-height: 1.6;">
-          192.168.1.250 is the default fallback IP address for most NETGEAR Wi-Fi range extenders before they are paired with your home router.
-        </p>
-        <p style="color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.6;">
-          If you want to set up the extender instead, NETGEAR also provides <strong><a href="/extenders/mywifiext-net/" style="color: var(--text-accent); text-decoration: underline; font-weight: 600;">http://www.mywifiext.net</a></strong> for Windows and Android, while macOS and iOS devices can use <code>http://mywifiext.local</code>.
-        </p>
-        <div class="action-btn-group">
-          <button type="button" class="btn btn-primary launch-extender-wizard-btn" aria-haspopup="dialog" aria-controls="mywifiext-setup-wizard">
-            Netgear Extender SETUP Simulator- Mywifiext.net &rarr;
-          </button>
-          <a href="/extenders/mywifiext-net/" class="btn btn-secondary">
-            mywifiext.net Setup Guide &rarr;
-          </a>
-          <a href="http://192.168.1.250" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-            Open http://192.168.1.250 &rarr;
-          </a>
-          <button class="btn btn-secondary copy-btn" data-copy="192.168.1.250">Copy Fallback IP (192.168.1.250)</button>
-        </div>
-      </div>
 
-      {get_mywifiext_setup_wizard_modal_html()}
-
-      <div class="callout callout-info" style="margin: 2rem 0;">
-        <strong>Comprehensive Setup Portal:</strong> For model-by-model pairing instructions, WPS push-button setup, and browser troubleshooting, explore our full <a href="/extenders/mywifiext-net/">NETGEAR Extender Setup Guide (mywifiext.net)</a> or discover all brands in our <a href="/extenders/">Wi-Fi Extenders Hub</a>. If you were actually searching for your primary home router gateway, visit <a href="/ip/192-168-1-1/">192.168.1.1</a> or <a href="/ip/192-168-0-1/">192.168.0.1</a>.
-      </div>
-
-      <figure class="guide-figure">
-        <img src="/images/extenders/mywifiext-net-before-after-pairing-ip.webp" width="1200" height="675" loading="lazy" alt="Network diagram comparing NETGEAR extender fallback IP 192.168.1.250 before pairing versus router-assigned DHCP IP after pairing">
-        <figcaption>IP Routing Transition: Why 192.168.1.250 works during factory unconfigured state, but hands off DHCP addressing to your main router after Wi-Fi pairing.</figcaption>
-      </figure>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Which NETGEAR Extenders Use 192.168.1.250?
-      </h2>
-      <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-        NETGEAR uses <code>192.168.1.250</code> across most of its current consumer extender lineup, including Wi-Fi 5, Wi-Fi 6, and Wi-Fi 7 models:
-      </p>
-      <div class="table-container">
-        <table class="table">
-          <thead>
-            <tr>
-              <th style="min-width: 220px;">NETGEAR Extender Family</th>
-              <th style="min-width: 280px;">Example Models</th>
-              <th style="min-width: 140px;">Default IP</th>
-              <th style="min-width: 200px;">Setup URL</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Wi-Fi 5 / Essentials EX series</strong></td>
-              <td>EX2800, EX3110, EX3700, EX3800, EX6100, EX6120, EX6150, EX6200, EX6400, EX7000</td>
-              <td><code>192.168.1.250</code></td>
-              <td><a href="/extenders/mywifiext-net/">http://www.mywifiext.net</a></td>
-            </tr>
-            <tr>
-              <td><strong>Wi-Fi 6 / Nighthawk EAX series</strong></td>
-              <td>EAX12, EAX15, EAX20, EAX80</td>
-              <td><code>192.168.1.250</code></td>
-              <td><a href="/extenders/mywifiext-net/">http://www.mywifiext.net</a></td>
-            </tr>
-            <tr>
-              <td><strong>Wi-Fi 7 / EXS series</strong></td>
-              <td>EXS18, EXS25, EXS27</td>
-              <td><code>192.168.1.250</code></td>
-              <td><a href="/extenders/mywifiext-net/">http://www.mywifiext.net</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Why 192.168.1.250 Stops Working After Setup
-      </h2>
-      <div style="background: var(--bg-secondary); border-radius: var(--radius-md); border: 1px solid var(--border-color); padding: 1.25rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.7;">
-        <p style="margin-bottom: 1rem;">
-          The most common reason <code>192.168.1.250</code> stops working is that the extender is no longer using its factory default address. After it joins your router, NETGEAR&rsquo;s extender receives a new IP address from the router&rsquo;s DHCP server.
-        </p>
-        <p style="margin: 0;">
-          That means the extender may now appear in your router&rsquo;s client list under a different local IP, such as <code>192.168.1.x</code> or <code>192.168.0.x</code>, depending on your router&rsquo;s subnet. To access it again, log into your main router at <a href="/ip/192-168-1-1/" style="color: var(--text-accent); font-weight: 700; text-decoration: underline;">192.168.1.1</a> and look for the NETGEAR extender in the <strong>Attached Devices</strong>, <strong>Connected Devices</strong>, or <strong>DHCP Client List</strong> section.
-        </p>
-      </div>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Step-by-Step: Log In to a NETGEAR Extender
-      </h2>
-      <ol style="margin-left: 1.5rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.75;">
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Connect directly to the extender:</strong> Connect your computer or phone to the extender&rsquo;s Wi-Fi network (e.g. <code>NETGEAR_EXT</code>), or plug an Ethernet cable into the extender&rsquo;s LAN port. Do not stay connected to cellular data or your main router&rsquo;s Wi-Fi.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Open the correct address:</strong> Type one of these into the browser <strong>address bar</strong> over plain HTTP:
-          <ul style="margin-top: 0.25rem;">
-            <li><code>http://192.168.1.250</code></li>
-            <li><code>http://www.mywifiext.net</code> &mdash; see our <a href="/extenders/mywifiext-net/">mywifiext.net setup walkthrough</a></li>
-            <li><code>http://mywifiext.local</code> &mdash; mainly for macOS and iOS</li>
-          </ul>
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Enter the default login:</strong> Use these credentials only if you have not previously changed them:
-          <ul style="margin-top: 0.25rem;">
-            <li><strong>Username:</strong> <code>admin</code></li>
-            <li><strong>Password:</strong> <code>password</code></li>
-          </ul>
-          If the extender was configured before, use the admin password you created during setup. If you cannot remember it, a factory reset is required.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Complete setup:</strong> From the extender dashboard, select your home Wi-Fi network name, enter the password, and let the extender finish linking. For an interactive visual preview, use our simulator above.
-        </li>
-      </ol>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        What If You Forgot the Extender&rsquo;s Admin Password?
-      </h2>
-      <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.75rem;">
-        If the default credentials do not work and you forgot the custom password, follow our <a href="/howto/30-second-hard-factory-reset/" style="color: var(--text-accent); text-decoration: underline; font-weight: 600;">hard factory reset procedure</a>:
-      </p>
-      <ol style="margin-left: 1.5rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.75;">
-        <li>Locate the <strong>Reset</strong> pinhole on the back or side of the extender.</li>
-        <li>Use a paperclip to press and hold the button for about <strong>7 to 10 seconds</strong> (or until the Power LED blinks amber).</li>
-        <li>Release the button and wait for the extender to reboot.</li>
-        <li>Once the Power LED turns solid, reconnect to the default Wi-Fi network and start setup again using <code>192.168.1.250</code> or <code>mywifiext.net</code>.</li>
-      </ol>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Common Mistakes and Typos
-      </h2>
-      <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-        When trying to reach this IP, avoid these common search mistakes:
-      </p>
-      <div class="typo-tag-list" style="margin-bottom: 2rem;">
-        <div class="typo-chip"><span class="typo-wrong">192.168.l.250</span> &rarr; <span class="typo-correct">http://192.168.1.250</span></div>
-        <div class="typo-chip"><span class="typo-wrong">192.168.1.25</span> &rarr; <span class="typo-correct">http://192.168.1.250</span></div>
-        <div class="typo-chip"><span class="typo-wrong">192.168.1.254</span> &rarr; <span class="typo-correct">http://192.168.1.250</span></div>
-        <div class="typo-chip"><span class="typo-wrong">http//192.168.1.250</span> &rarr; <span class="typo-correct">http://192.168.1.250</span></div>
-        <div class="typo-chip"><span class="typo-wrong">https://192.168.1.250</span> &rarr; <span class="typo-correct">http://192.168.1.250 (Use HTTP)</span></div>
-      </div>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Frequently Asked Questions
-      </h2>
-      <div class="faq-list" style="margin-top: 1rem;">
-        <div class="faq-item">
-          <div class="faq-question">Is 192.168.1.250 a router IP or an extender IP?</div>
-          <p class="faq-answer">
-            It is almost always a <strong>range extender fallback IP</strong>, specifically used by NETGEAR. Most home routers use <code>192.168.1.1</code>, <code>192.168.0.1</code>, or <code>10.0.0.1</code>.
-          </p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question">Can I access 192.168.1.250 from anywhere on my network?</div>
-          <p class="faq-answer">
-            Usually only before the extender is paired with your router, or when your computer is connected directly to the extender&rsquo;s Wi-Fi network or Ethernet port. Once paired, the extender takes a new IP from your main router.
-          </p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question">What is the default login for 192.168.1.250?</div>
-          <p class="faq-answer">
-            The default username is <code>admin</code> and the default password is <code>password</code>. On newer models, setup requires you to create a personalized password during first-time configuration.
-          </p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question">Why does mywifiext.net say I am not connected to your extender&rsquo;s network?</div>
-          <p class="faq-answer">
-            <code>mywifiext.net</code> is a local redirect address handled by the extender&rsquo;s internal DNS. If your computer or phone is connected to your main router, cellular data, or a guest network instead of the extender, the request goes to the public internet where the domain cannot reach your local device.
-          </p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question">Why does 192.168.1.250 stop working after initial setup?</div>
-          <p class="faq-answer">
-            After pairing with your router, the extender disables its fallback DHCP server and obtains a dynamic local IP from your main router. Look up the extender in your router&rsquo;s Attached Devices list at <a href="/ip/192-168-1-1/">192.168.1.1</a> or <a href="/ip/192-168-0-1/">192.168.0.1</a> to find its new IP.
-          </p>
-        </div>
-      </div>
-
-      <div class="bottom-line-callout" style="margin-top: 2.5rem;">
-        <h3 style="font-size: 1.2rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.5rem;">
-          The Bottom Line: Fastest Extender Setup
-        </h3>
-        <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.65; margin: 0;">
-          To access <code>192.168.1.250</code>, ensure your phone or laptop is connected directly to the extender&rsquo;s default Wi-Fi network (<code>NETGEAR_EXT</code>) with mobile cellular data turned off. Alternatively, launch our <a href="#launch-extender-wizard-btn" style="color: var(--text-accent); font-weight: 700; text-decoration: underline;">interactive Netgear extender setup simulator</a> or read the dedicated <a href="/extenders/mywifiext-net/" style="color: var(--text-accent); font-weight: 700; text-decoration: underline;">mywifiext.net setup guide</a>.
-        </p>
-      </div>
-
-      {get_byline_html()}
-
-      <div style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color);">
-        <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.75rem;">Explore Related Hardware Hubs &amp; Gateways</h3>
-        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
-          <a href="/extenders/mywifiext-net/" class="btn btn-secondary" style="font-size: 0.85rem;">mywifiext.net Guide &rarr;</a>
-          <a href="/extenders/" class="btn btn-secondary" style="font-size: 0.85rem;">Wi-Fi Extenders Hub &rarr;</a>
-          <a href="/ip/192-168-1-1/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.1.1 Router Gateway &rarr;</a>
-          <a href="/ip/192-168-0-1/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.0.1 Router Gateway &rarr;</a>
-          <a href="/tools/detect-gateway/" class="btn btn-secondary" style="font-size: 0.85rem;">Auto-Detect Gateway &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </main>
-"""
-    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-1-250-netgear-extender-setup.webp", og_image_alt="Netgear WiFi range extender plugged into wall outlet for 192.168.1.250 setup", og_type="article") + content + get_footer()
+def generate_custom_192_168_1_250_page():
+    return render_netgear_extender_guide(portal=False)
 
 
 def generate_custom_192_168_1_1_page():
@@ -19126,396 +18857,8 @@ def generate_extender_pages():
         ]
 
         if slug == "mywifiext-net":
-            # Exact content specified by user!
-            tech_schema = {
-                "@type": "TechArticle",
-                "headline": title,
-                "description": desc,
-                "mainEntityOfPage": canonical,
-                "datePublished": "2026-01-15T08:00:00+00:00",
-                "dateModified": f"{TODAY}T02:00:00+00:00",
-                "author": AUTHOR_VIKAS,
-            "reviewedBy": REVIEWER_LAB,
-                "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}
-            }
-
-            howto_schema = {
-                "@type": "HowTo",
-                "name": "How to Log In to a NETGEAR Wi-Fi Range Extender",
-                "description": "Step-by-step technical guide to connect and log into NETGEAR Wi-Fi extenders using 192.168.1.250 and mywifiext.net.",
-                "step": [
-                    {
-                        "@type": "HowToStep",
-                        "position": 1,
-                        "name": "Connect directly to the extender",
-                        "text": "Connect your computer or phone to the extender's Wi-Fi network, or plug an Ethernet cable into the extender's LAN port."
-                    },
-                    {
-                        "@type": "HowToStep",
-                        "position": 2,
-                        "name": "Open the correct address",
-                        "text": "Type http://192.168.1.250, http://www.mywifiext.net, or http://mywifiext.local directly into the browser address bar."
-                    },
-                    {
-                        "@type": "HowToStep",
-                        "position": 3,
-                        "name": "Enter the default login",
-                        "text": "Authenticate with username 'admin' and password 'password' if never previously changed."
-                    },
-                    {
-                        "@type": "HowToStep",
-                        "position": 4,
-                        "name": "Complete or adjust the setup",
-                        "text": "Follow the on-screen NETGEAR setup wizard to link the extender to your home Wi-Fi network."
-                    }
-                ]
-            }
-
-            faq_schema = {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Is 192.168.1.250 a router IP or an extender IP?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It is almost always a range extender IP, specifically used by NETGEAR. Most home routers use 192.168.1.1, 192.168.0.1, or 10.0.0.1."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I access 192.168.1.250 from anywhere on my network?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Usually only before the extender is paired with your router, or when your computer is connected directly to the extender's Wi-Fi network or Ethernet port. Once paired, the extender takes a new IP from your main router."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the default login for 192.168.1.250?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The default username is admin and the default password is password. On newer models, setup requires you to create a personalized password during first-time configuration."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Why does mywifiext.net say I am not connected to your extender's network?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "mywifiext.net is a local redirect address handled by the extender's internal DNS. If your computer or phone is connected to your main router, cellular data, or a guest network instead of the extender, the request goes to the public internet where the domain cannot reach your local device."
-                        }
-                    }
-                ]
-            }
-
-            guide_content = f"""
-  <main class="container" style="padding-top: 1.5rem; padding-bottom: 4rem;">
-    <div class="content-container">
-      <div class="silo-badge silo-badge-ip">Technical Guide</div>
-
-      <h1 style="font-size: 2.15rem; font-weight: 800; margin-bottom: 0.75rem; letter-spacing: -0.02em;">
-        192.168.1.250 — Netgear Extender Login: What This IP Is and How to Access It
-      </h1>
-
-      <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.25rem;">
-        If you searched <code>192.168.1.250</code> expecting your main router’s login page, you are probably trying to reach a <strong>NETGEAR Wi-Fi range extender</strong>. This address is NETGEAR’s factory-default management IP for its EX, EAX, and EXS extender families—not the usual address for your router or modem.
-      </p>
-
-      <div style="margin: 0.5rem 0 1.75rem 0;">
-        <button type="button" id="launch-extender-wizard-btn" class="btn btn-primary" aria-haspopup="dialog" aria-controls="mywifiext-setup-wizard" style="font-size: 1.05rem; padding: 0.75rem 1.4rem; display: inline-flex; align-items: center; gap: 0.55rem; box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35);">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-          <span>Netgear Extender SETUP Simulator- Mywifiext.net &rarr;</span>
-        </button>
-      </div>
-
-<div class="verdict-box" style="margin-bottom: 2rem;">
-        <div class="verdict-tag">Quick Answer</div>
-        <p style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem; line-height: 1.6;">
-          192.168.1.250 is the default fallback IP address for most NETGEAR Wi-Fi range extenders before they are paired with your home router.
-        </p>
-        <p style="color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6;">
-          It is commonly used to open the extender’s setup or admin page when the extender is in its factory state or cannot find a DHCP server. To log in, connect directly to the extender’s Wi-Fi network or Ethernet port, enter <code>http://192.168.1.250</code> in your browser’s address bar, and use:
-        </p>
-        <ul style="margin-left: 1.25rem; margin-bottom: 1.25rem; color: var(--text-primary); line-height: 1.6;">
-          <li><strong>Username:</strong> <code>admin</code></li>
-          <li><strong>Password:</strong> <code>password</code></li>
-        </ul>
-        <p style="color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.6;">
-          If you want to set up the extender instead, NETGEAR also provides <code>http://www.mywifiext.net</code> for Windows and Android, while macOS and iOS devices can use <code>http://mywifiext.local</code>.
-        </p>
-        <div class="action-btn-group">
-          <button type="button" class="btn btn-primary launch-extender-wizard-btn" aria-haspopup="dialog" aria-controls="mywifiext-setup-wizard">
-            Launch Interactive Setup Simulator &rarr;
-          </button>
-          <a href="http://192.168.1.250" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-            Open http://192.168.1.250 &rarr;
-          </a>
-          <a href="http://www.mywifiext.net" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-            Open http://www.mywifiext.net
-          </a>
-          <button type="button" class="btn btn-secondary copy-btn" data-copy="192.168.1.250">Copy Fallback IP (192.168.1.250)</button>
-          <a href="/ip/192-168-1-250/" class="btn btn-secondary">192.168.1.250 IP Hub</a>
-        </div>
-      </div>
-
-            {get_mywifiext_setup_wizard_modal_html()}
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Which NETGEAR Extenders Use 192.168.1.250?
-      </h2>
-      <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-        NETGEAR uses <code>192.168.1.250</code> across most of its current consumer extender lineup, including Wi-Fi 5, Wi-Fi 6, and Wi-Fi 7 models.
-      </p>
-      <div class="table-container">
-        <table class="table">
-          <thead>
-            <tr>
-              <th style="min-width: 220px;">NETGEAR Extender Family</th>
-              <th style="min-width: 280px;">Example Models</th>
-              <th style="min-width: 140px;">Default IP</th>
-              <th style="min-width: 200px;">Setup URL</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Wi-Fi 5 / Essentials EX series</strong></td>
-              <td>EX2800, EX3110, EX3700, EX3800, EX6100, EX6120, EX6150, EX6200, EX6400, EX7000</td>
-              <td><code>192.168.1.250</code></td>
-              <td><a href="http://www.mywifiext.net" target="_blank" rel="noopener">http://www.mywifiext.net</a></td>
-            </tr>
-            <tr>
-              <td><strong>Wi-Fi 6 / Nighthawk EAX series</strong></td>
-              <td>EAX12, EAX15, EAX20, EAX80</td>
-              <td><code>192.168.1.250</code></td>
-              <td><a href="http://www.mywifiext.net" target="_blank" rel="noopener">http://www.mywifiext.net</a></td>
-            </tr>
-            <tr>
-              <td><strong>Wi-Fi 7 / EXS series</strong></td>
-              <td>EXS18, EXS25, EXS27</td>
-              <td><code>192.168.1.250</code></td>
-              <td><a href="http://www.mywifiext.net" target="_blank" rel="noopener">http://www.mywifiext.net</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 2rem;">
-        This IP is a <strong>fallback address</strong>, not a permanent address. Once the extender successfully connects to your router in Repeater or <a href="/howto/two-routers-access-point-mode/" style="color: var(--text-accent); text-decoration: underline; font-weight: 600;">Access Point (AP) mode</a>, your router assigns it a new dynamic LAN IP through DHCP.
-      </p>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Network Role: Extender vs. Router
-      </h2>
-      <div style="overflow-x: auto; margin-bottom: 2rem;">
-        <table class="table">
-          <thead>
-            <tr>
-              <th style="min-width: 200px;">Device</th>
-              <th style="min-width: 200px;">Typical Address</th>
-              <th style="min-width: 280px;">What It Controls</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Main router / gateway</strong></td>
-              <td>Often <code>192.168.1.1</code> or <code>192.168.0.1</code></td>
-              <td>Internet connection, DHCP, firewall, primary Wi-Fi</td>
-            </tr>
-            <tr>
-              <td><strong>NETGEAR extender</strong></td>
-              <td><code>192.168.1.250</code> before pairing</td>
-              <td>Extender setup, Wi-Fi extension, firmware, local settings</td>
-            </tr>
-            <tr>
-              <td><strong>Phone, laptop, or smart TV</strong></td>
-              <td>Assigned by router after connection</td>
-              <td>Ordinary client device on your network</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 2rem;">
-        So, if <code>192.168.1.250</code> does not open your router’s admin page, that is expected: it is designed to reach the <strong>NETGEAR extender</strong>, not the router itself.
-      </p>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Diagnostic: What Are You Trying to Do?
-      </h2>
-      <div style="overflow-x: auto; margin-bottom: 2rem;">
-        <table class="table">
-          <thead>
-            <tr>
-              <th style="min-width: 220px;">Your Situation</th>
-              <th style="min-width: 200px;">What You Actually Need</th>
-              <th style="min-width: 280px;">What to Do</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>You want to set up a new NETGEAR extender</strong></td>
-              <td>Extender setup wizard</td>
-              <td>Connect to the extender, then open <code>http://www.mywifiext.net</code> or <code>192.168.1.250</code></td>
-            </tr>
-            <tr>
-              <td><strong>You want to change extender settings</strong></td>
-              <td>NETGEAR extender admin page</td>
-              <td>Connect directly to the extender and log in with <code>admin</code> / <code>password</code> if never changed</td>
-            </tr>
-            <tr>
-              <td><strong>You want to log into your main router</strong></td>
-              <td>Router gateway address</td>
-              <td>Use <a href="/ip/192-168-1-1/">192.168.1.1</a>, <a href="/ip/192-168-0-1/">192.168.0.1</a>, or the address printed on your router</td>
-            </tr>
-            <tr>
-              <td><strong>The extender was already set up</strong></td>
-              <td>Its new DHCP-assigned IP</td>
-              <td>Check the router’s Attached Devices / DHCP client list</td>
-            </tr>
-            <tr>
-              <td><strong>You forgot the extender password</strong></td>
-              <td>Factory reset</td>
-              <td>Hold the Reset pinhole until the Power LED blinks, then set it up again</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Why 192.168.1.250 Stops Working After Setup
-      </h2>
-      <div style="background: var(--bg-secondary); border-radius: var(--radius-md); border: 1px solid var(--border-color); padding: 1.25rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.7;">
-        <p style="margin-bottom: 1rem;">
-          The most common reason <code>192.168.1.250</code> stops working is that the extender is no longer using its factory default address. After it joins your router, NETGEAR’s extender receives a new IP address from the router’s DHCP server.
-        </p>
-        <p style="margin: 0;">
-          That means the extender may now appear in your router’s client list under a different local IP, such as <code>192.168.1.x</code> or <code>192.168.0.x</code>, depending on your router’s subnet. To access it again, log into your main router and look for the NETGEAR extender in the <strong>Attached Devices</strong>, <strong>Connected Devices</strong>, or <strong>DHCP Client List</strong> section.
-        </p>
-      </div>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Step-by-Step: Log In to a NETGEAR Extender
-      </h2>
-      <ol style="margin-left: 1.5rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.75;">
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Connect directly to the extender:</strong> Connect your computer or phone to the extender’s Wi-Fi network, or plug an Ethernet cable from your computer into the extender’s LAN port. Do not stay connected only to your main router’s Wi-Fi, because the extender’s local setup address may not resolve from that network.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Open the correct address:</strong> Type one of these into the browser <strong>address bar</strong>, not the search box:
-          <ul style="margin-top: 0.25rem;">
-            <li><code>http://192.168.1.250</code></li>
-            <li><code>http://www.mywifiext.net</code></li>
-            <li><code>http://mywifiext.local</code> — mainly for macOS and iOS</li>
-          </ul>
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Enter the default login:</strong> Use these credentials only if you have not previously changed them:
-          <ul style="margin-top: 0.25rem;">
-            <li><strong>Username:</strong> <code>admin</code></li>
-            <li><strong>Password:</strong> <code>password</code></li>
-          </ul>
-          If the extender was configured before, use the admin password you created during setup. If you cannot remember it, a factory reset is required.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Complete or adjust the setup:</strong> From the extender dashboard, you can connect it to your home Wi-Fi, change the extender’s admin password, update firmware, and manage the extended network. For the most reliable setup, use the NETGEAR setup wizard rather than manually assigning network settings.
-        </li>
-      </ol>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        If 192.168.1.250 Will Not Load
-      </h2>
-      <ol style="margin-left: 1.5rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.75;">
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Turn off mobile data and VPN:</strong> On a phone, disable mobile data, VPNs, and proxies. When the extender’s Wi-Fi has no internet access, your phone may route browser traffic over cellular data, causing local addresses such as <code>192.168.1.250</code> to fail.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Use the address bar, not Google:</strong> Enter <code>http://192.168.1.250</code> directly into the browser address bar. Searching for the IP in Google or Bing can redirect you to a search results page instead of the extender login screen.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Try the NETGEAR setup URL:</strong> Use <code>http://www.mywifiext.net</code> on Windows or Android, or <code>http://mywifiext.local</code> on macOS or iOS. These local management domains rely on the extender itself, so they work only while you are connected to the extender’s network or Ethernet port.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Check the extender’s new IP:</strong> If the extender is already paired, open your main router’s admin page and find the extender in the DHCP client list. Then enter its assigned IP address directly into your browser.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Check your computer’s IP address:</strong> Make sure your computer or phone is receiving an IP in the <code>192.168.1.x</code> range while connected to the unconfigured extender. If your device has a self-assigned IP (such as <code>169.254.x.x</code>), the extender’s DHCP server may not have responded yet.
-        </li>
-      </ol>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        What If You Forgot the Extender’s Admin Password?
-      </h2>
-      <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 0.75rem;">
-        If the default credentials do not work and you forgot the custom password:
-      </p>
-      <ol style="margin-left: 1.5rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.75;">
-        <li>Locate the <strong>Reset</strong> button or pinhole on the back or side of the extender.</li>
-        <li>Use a paperclip to press and hold the button for about <strong>7 to 10 seconds</strong> (or until the Power LED blinks amber).</li>
-        <li>Release the button and wait for the extender to reboot.</li>
-        <li>Once the Power LED turns solid, reconnect to the default Wi-Fi network and start setup again using <code>192.168.1.250</code> or <code>mywifiext.net</code>.</li>
-      </ol>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Common Mistakes and Typos
-      </h2>
-      <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-        When trying to reach this IP, avoid these common search mistakes:
-      </p>
-      <div class="typo-tag-list" style="margin-bottom: 2rem;">
-        <div class="typo-chip"><span class="typo-wrong">192.168.l.250</span> &rarr; <span class="typo-correct">http://192.168.1.250</span></div>
-        <div class="typo-chip"><span class="typo-wrong">192.168.1.25</span> &rarr; <span class="typo-correct">http://192.168.1.250</span></div>
-        <div class="typo-chip"><span class="typo-wrong">192.168.1.254</span> &rarr; <span class="typo-correct">http://192.168.1.250</span></div>
-        <div class="typo-chip"><span class="typo-wrong">http//192.168.1.250</span> &rarr; <span class="typo-correct">http://192.168.1.250</span></div>
-        <div class="typo-chip"><span class="typo-wrong">https://192.168.1.250</span> &rarr; <span class="typo-correct">http://192.168.1.250 (Use HTTP)</span></div>
-      </div>
-
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
-        Frequently Asked Questions
-      </h2>
-      <div class="faq-list" style="margin-top: 1rem;">
-        <div class="faq-item">
-          <div class="faq-question">Is 192.168.1.250 a router IP or an extender IP?</div>
-          <p class="faq-answer">
-            It is almost always a <strong>range extender IP</strong>, specifically used by NETGEAR. Most home routers use <code>192.168.1.1</code>, <code>192.168.0.1</code>, or <code>10.0.0.1</code>.
-          </p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question">Can I access 192.168.1.250 from anywhere on my network?</div>
-          <p class="faq-answer">
-            Usually only before the extender is paired with your router, or when your computer is connected directly to the extender’s Wi-Fi network or Ethernet port. Once paired, the extender takes a new IP from your main router.
-          </p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question">What is the default login for 192.168.1.250?</div>
-          <p class="faq-answer">
-            The default username is <code>admin</code> and the default password is <code>password</code>. On newer models, setup requires you to create a personalized password during first-time configuration.
-          </p>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question">Why does mywifiext.net say I am not connected to your extender’s network?</div>
-          <p class="faq-answer">
-            <code>mywifiext.net</code> is a local redirect address handled by the extender’s internal DNS. If your computer or phone is connected to your main router, cellular data, or a guest network instead of the extender, the request goes to the public internet where the domain cannot reach your local device.
-          </p>
-        </div>
-      </div>
-
-      <div class="bottom-line-callout" style="margin-top: 2.5rem;">
-        <h3 style="font-size: 1.2rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.5rem;">
-          The Bottom Line
-        </h3>
-        <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.65; margin: 0;">
-          <strong>192.168.1.250 is the initial setup address for NETGEAR Wi-Fi extenders, not your main router.</strong> If it does not load, you are either not connected directly to the extender, or the extender has already joined your router and received a new local IP through DHCP.
-        </p>
-      </div>
-
-      {get_byline_html()}
-
-      {build_extender_internal_links_html(slug)}
-    </div>
-  </main>
-"""
-            full_html = finalize_extender_page(slug, title, desc, canonical, breadcrumbs, tech_schema, howto_schema, faq_schema, guide_content)
             with open(os.path.join(ext_dir, "index.html"), "w", encoding="utf-8") as f:
-                f.write(full_html)
+                f.write(render_netgear_extender_guide(portal=True))
         elif slug == "tplinkrepeater-net":
             # Exact content specified by user for TP-Link Extender
             tech_schema = {
@@ -24922,7 +24265,7 @@ def generate_sitemaps():
     # 1. ips.xml
     ip_urls = [("https://routeriphub.com/ip/", "0.9", "weekly", get_sitemap_lastmod("ip", "index"))]
     for ip_item in IP_GATEWAYS:
-        ip_urls.append((f"https://routeriphub.com/ip/{ip_item['slug']}/", "0.9", "monthly", get_sitemap_lastmod("ip", ip_item["slug"])))
+        ip_urls.append((f"https://routeriphub.com/ip/{ip_item['slug']}/", "0.9", "monthly", (netgear_guides.UPDATED if ip_item["slug"] == "192-168-1-250" else get_sitemap_lastmod("ip", ip_item["slug"]))))
     ips_lastmod = write_sub_sitemap("ips.xml", ip_urls)
 
     # 2. brands.xml
@@ -24959,13 +24302,13 @@ def generate_sitemaps():
     ]
     for ext in EXTENDER_PROFILES:
         prio = "0.9" if ext["slug"] == "mywifiext-net" else "0.8"
-        extender_urls.append((f"https://routeriphub.com/extenders/{ext['slug']}/", prio, "monthly", get_sitemap_lastmod("extender", ext["slug"])))
+        extender_urls.append((f"https://routeriphub.com/extenders/{ext['slug']}/", prio, "monthly", (netgear_guides.UPDATED if ext["slug"] == "mywifiext-net" else get_sitemap_lastmod("extender", ext["slug"]))))
     extenders_lastmod = write_sub_sitemap("extenders.xml", extender_urls)
 
     # 6. guides.xml
     guide_urls = [
         ("https://routeriphub.com/", "1.0", "daily", get_sitemap_lastmod("index")),
-        ("https://routeriphub.com/howto/", "0.9", "weekly", get_sitemap_lastmod("guide", "howto")),
+        ("https://routeriphub.com/howto/", "0.9", "weekly", max(gp["date_published"] for gp in GUIDE_POSTS)),
         ("https://routeriphub.com/about/", "0.9", "monthly", get_sitemap_lastmod("legal", "about")),
         ("https://routeriphub.com/authors/", "0.9", "monthly", get_sitemap_lastmod("legal", "authors")),
         ("https://routeriphub.com/authors/vikas-behl/", "0.9", "monthly", get_sitemap_lastmod("legal", "vikas-behl")),
@@ -24978,7 +24321,7 @@ def generate_sitemaps():
     ]
     for gp in GUIDE_POSTS:
         prio = "0.9" if gp.get("featured") else "0.8"
-        guide_urls.append((f"https://routeriphub.com{gp['url']}", prio, "monthly", (gp["date_modified"] if gp["slug"] in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working") else get_sitemap_lastmod("guide", gp["slug"]))))
+        guide_urls.append((f"https://routeriphub.com{gp['url']}", prio, "monthly", gp["date_modified"]))
     guides_lastmod = write_sub_sitemap("guides.xml", guide_urls)
 
     # Master sitemap.xml (<sitemapindex>)
@@ -25058,7 +24401,7 @@ def generate_rss_feed():
         ("192.168.100.1 Setup & Status Guide", "https://routeriphub.com/ip/192-168-100-1/", "Cable modem status page and gateway login for Arris SURFboard, Motorola, Netgear, and Huawei ONTs. Downstream/upstream signal diagnostic levels."),
         ("192.168.1.1 Default Router Login", "https://routeriphub.com/ip/192-168-1-1/", "Default gateway guide for Netgear, ASUS, Linksys, and Cisco routers with troubleshooting fixes."),
         ("10.0.0.1 Comcast Xfinity Gateway Guide", "https://routeriphub.com/ip/10-0-0-1/", "Default gateway for Xfinity xFi Gateways and Apple AirPort with bridge mode instructions."),
-        ("mywifiext.net Netgear Extender Setup", "https://routeriphub.com/extenders/mywifiext-net/", "Official login portal and fallback IP guide for Netgear range extenders.")
+        ("mywifiext.net Netgear Extender Setup", "https://routeriphub.com/extenders/mywifiext-net/", "Independent NETGEAR setup guide: choose a documented hostname and recover admin access.")
     ]
     for ititle, ilink, idesc in key_ips:
         items.append(f"""    <item>
@@ -25229,11 +24572,11 @@ def update_search_index():
 
     # 2b. Wi-Fi Extenders
     search_index.append({
-        "title": "mywifiext.net Netgear Extender Setup (192.168.1.250)",
+        "title": netgear_guides.PORTAL_TITLE,
         "category": "Wi-Fi Extender",
         "badge": "NETGEAR",
         "url": "/extenders/mywifiext-net/",
-        "snippet": "Netgear EX, EAX, and EXS extender setup guide, default admin login, and 192.168.1.250 fallback IP.",
+        "snippet": netgear_guides.PORTAL_DESC,
         "keywords": "mywifiext net mywifiext 192.168.1.250 netgear extender setup eax ex ex3700 ex6120"
     })
     search_index.append({
@@ -25476,6 +24819,18 @@ def update_vercel_config():
     for src, dst in extender_redirects:
         add_redirect(src, dst)
 
+    # Former internal links with equivalent destinations.
+    for src, dst in (
+        ("/tools/dns-lookup", "/tools/dns-propagation/"),
+        ("/192.168.1.1", "/ip/192-168-1-1/"),
+        ("/192.168.0.1", "/ip/192-168-0-1/"),
+        ("/tp-link", "/brands/tp-link/"),
+        ("/netgear", "/brands/netgear/"),
+        ("/asus", "/brands/asus/"),
+    ):
+        add_redirect(src, dst)
+        add_redirect(src + "/", dst)
+
     # Legacy .html pages, singular /brand/ routes, legal aliases & removed orphan slugs
     other_redirects = [
         ("/brands.html", "/brands/"),
@@ -25689,7 +25044,8 @@ RouterIPHub indexes {model_count} specific router models, {brand_count} major ha
 - [AT&T Fiber BGW Gateway Admin Guide](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/): 192.168.1.254 access, IP Passthrough configuration, and Device Access Code setup.
 - [Verizon Fios Gateway Admin Guide](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/): 192.168.1.1 login, CR1000A / G3100 setup, and admin password recovery.
 - [Spectrum Router Admin Guide](https://routeriphub.com/isp/spectrum-router-login-admin-access/): 192.168.1.1 login, My Spectrum app pairing, and Wi-Fi management.
-- [mywifiext.net Netgear Extender Guide](https://routeriphub.com/extenders/mywifiext-net/): Official login and fallback IP guide for Netgear EX, EAX, and EXS series extenders.
+- [mywifiext.net Netgear Extender Guide](https://routeriphub.com/extenders/mywifiext-net/): Independent NETGEAR setup guide: choose the local hostname for your exact model.
+- [192.168.1.250 Extender IP Guide](https://routeriphub.com/ip/192-168-1-250/): Find the extender’s current address in your router’s device list after pairing.
 - [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link range extender quick setup, 192.168.0.254 fallback, and Tether app pairing.
 
 ## Network Setup & Troubleshooting Guides
@@ -25734,6 +25090,9 @@ Website: https://routeriphub.com
 ## 1. Gateway IP Directory
 """
     for ip_item in IP_GATEWAYS:
+        if ip_item["slug"] == "192-168-1-250":
+            llms_full_txt += f"- [{netgear_guides.IP_TITLE}](https://routeriphub.com{netgear_guides.IP_URL}): {netgear_guides.IP_DESC}\n"
+            continue
         llms_full_txt += f"- [{ip_item['ip']} Guide](https://routeriphub.com/ip/{ip_item['slug']}/): Subnet {ip_item['subnet_mask']}. Brands: {ip_item['brands']}. Default credentials: {ip_item['default_creds']}.\n"
 
     llms_full_txt += "\n## 2. Hardware Models Database\n"
@@ -25751,6 +25110,9 @@ Website: https://routeriphub.com
 
     llms_full_txt += "\n## 5. Wi-Fi Range Extenders\n"
     for ext in EXTENDER_PROFILES:
+        if ext["slug"] == "mywifiext-net":
+            llms_full_txt += f"- [{netgear_guides.PORTAL_TITLE}](https://routeriphub.com{netgear_guides.PORTAL_URL}): {netgear_guides.PORTAL_DESC}\n"
+            continue
         llms_full_txt += f"- [{ext['brand']} Extender ({ext['domain']})](https://routeriphub.com/extenders/{ext['slug']}/): Fallback IP {ext['fallback_ip']} ({ext['local_domain_win']} / {ext['local_domain_mac']}). Default credentials: {ext['default_user']} / {ext['default_pass']}.\n"
 
     llms_full_txt += "\n## 6. Interactive Network Utilities\n"
@@ -25776,8 +25138,9 @@ def sync_homepage():
         content = header_pattern.sub(m_header.group(0), content)
 
     # 1b. Update tracking scripts in <head>
-    tracking_pattern = re.compile(r"<!-- Google Tag Manager.*?<!-- End Google Tag Manager -->", re.DOTALL)
-    old_track_pattern = re.compile(r"<!-- Google Tag Manager / gtag\.js -->.*?<script>.*?gtag\('js', new Date\(\)\);\s*</script>", re.DOTALL)
+    tracking_start = "<!-- RouterIPHub Analytics Start -->"
+    tracking_end = "<!-- RouterIPHub Analytics End -->"
+    tracking_pattern = re.compile(re.escape(tracking_start) + r".*?" + re.escape(tracking_end), re.DOTALL)
     new_track_block = """<!-- Canonical Vercel Preview Redirect (Bounces *.vercel.app visits to production domain) -->
   <script>
     if (location.hostname.indexOf('vercel.app') !== -1) {
@@ -25824,10 +25187,9 @@ def sync_homepage():
       })(window, document, "clarity", "script", "zbfhxripke");
     }
   </script>"""
-    if old_track_pattern.search(content):
-        content = old_track_pattern.sub(new_track_block, content)
-    elif tracking_pattern.search(content):
-        content = tracking_pattern.sub(new_track_block, content)
+    owned_block = tracking_start + "\n  " + new_track_block + "\n  " + tracking_end
+    if tracking_pattern.search(content):
+        content = tracking_pattern.sub(lambda _: owned_block, content, count=1)
 
     # 1c. Update body noscript
     if '<!-- Google Tag Manager (noscript) -->' not in content and '<body>' in content:
@@ -25881,13 +25243,8 @@ def main():
     update_vercel_config()
     update_llm_manifests()
 
-    # Automatic IndexNow Push to Bing & Search Engines (changed pages only to save quota)
-    try:
-        from submit_indexnow import collect_changed_urls, submit_to_indexnow
-        urls = collect_changed_urls()
-        submit_to_indexnow(urls)
-    except Exception as e:
-        print(f"IndexNow submission notification skipped: {e}")
+    # IndexNow is a release step: submit explicit changed URLs only after
+    # verifying those URLs serve the deployed release. Never ping on local builds.
 
     print("=" * 60)
     print("PSEO PIPELINE COMPLETE! 100% PRODUCTION READY.")

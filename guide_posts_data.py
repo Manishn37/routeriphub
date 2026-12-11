@@ -3969,7 +3969,7 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
             <tr>
               <td><strong>No internet after changing router settings</strong></td>
               <td>Incorrect DNS, static IP subnet mask, or DHCP pool allocation</td>
-              <td>Reset phone network settings or restore router defaults via <a href="/192.168.1.1/">192.168.1.1</a></td>
+              <td>Reset phone network settings or restore router defaults via <a href="/ip/192-168-1-1/">192.168.1.1</a></td>
             </tr>
           </tbody>
         </table>
@@ -4031,7 +4031,7 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
         <li>Reconnect your phone to Wi-Fi and open a fresh web browser tab to test the connection.</li>
       </ol>
       <div class="callout callout-info">
-        <strong>Separate Modem and Router Setup:</strong> If your internet provider supplies a standalone modem or ONT (Optical Network Terminal) paired with a separate Wi-Fi router (such as an <a href="/att/">AT&amp;T gateway</a> or <a href="/spectrum/">Spectrum router</a>), always power on the modem/ONT first. Wait for its WAN connection light to turn solid, and only then power on your Wi-Fi router.
+        <strong>Separate Modem and Router Setup:</strong> If your internet provider supplies a standalone modem or ONT (Optical Network Terminal) paired with a separate Wi-Fi router (such as an <a href="/isp/att-fiber-gateway-login-admin-access/">AT&amp;T gateway</a> or <a href="/isp/spectrum-router-login-admin-access/">Spectrum router</a>), always power on the modem/ONT first. Wait for its WAN connection light to turn solid, and only then power on your Wi-Fi router.
       </div>
 
       <h2>Forget and Reconnect to Wi-Fi</h2>
@@ -4103,7 +4103,7 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
             <tr>
               <td><strong>Ethernet works, but Wi-Fi fails on all devices</strong></td>
               <td>Router wireless radio crash, band steering bug, or severe channel interference</td>
-              <td>Access router admin at <a href="/192.168.1.1/">192.168.1.1</a> or <a href="/192.168.0.1/">192.168.0.1</a> and update Wi-Fi channel</td>
+              <td>Access router admin at <a href="/ip/192-168-1-1/">192.168.1.1</a> or <a href="/ip/192-168-0-1/">192.168.0.1</a> and update Wi-Fi channel</td>
             </tr>
             <tr>
               <td><strong>Phone works on cellular data, fails only on Wi-Fi</strong></td>
@@ -4207,9 +4207,9 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
         <li><strong>Verify Power and WAN LEDs:</strong> Check that the router power light and Internet/Globe LED show continuous green or white illumination.</li>
         <li><strong>Inspect Physical Cabling:</strong> Ensure the Ethernet patch cord connecting your modem to the router&rsquo;s WAN/Internet port is firmly seated (listen for an audible click).</li>
         <li><strong>Verify Active Service Plan:</strong> Log in to your ISP customer portal to rule out account suspensions or regional billing holds.</li>
-        <li><strong>Check for Regional ISP Outages:</strong> Check Downdetector or your provider&rsquo;s status app (<a href="/spectrum/">Spectrum</a>, <a href="/att/">AT&amp;T Smart Home Manager</a>, or <a href="/verizon/">Verizon My Fios</a>).</li>
+        <li><strong>Check for Regional ISP Outages:</strong> Check Downdetector or your provider&rsquo;s outage page (<a href="https://www.spectrum.net/support/internet/troubleshooting-your-spectrum-services-after-outage">Spectrum</a>, <a href="https://www.att.com/outages/">AT&amp;T outage status</a>, or <a href="https://www.verizon.com/support/residential/service-outage">Verizon outage status</a>).</li>
         <li><strong>Disable Parental Controls &amp; MAC Filtering:</strong> Inspect whether access scheduling, bedtime pauses, or MAC address access control lists are mistakenly blocking your smartphone.</li>
-        <li><strong>Update Router Firmware:</strong> Outdated router software can crash under high concurrent Wi-Fi 6 / 6E traffic. Update firmware via the manufacturer portal (<a href="/tp-link/">TP-Link</a>, <a href="/netgear/">Netgear</a>, or <a href="/asus/">ASUS</a>).</li>
+        <li><strong>Update Router Firmware:</strong> Outdated router software can crash under high concurrent Wi-Fi 6 / 6E traffic. Update firmware via the manufacturer&rsquo;s support site for your exact model and hardware revision.</li>
         <li><strong>Verify DHCP Scope Exhaustion:</strong> Ensure your router&rsquo;s DHCP server has spare available IP addresses in its allocation pool (e.g., <code>192.168.1.100</code> to <code>192.168.1.250</code>).</li>
       </ul>
 
@@ -4713,7 +4713,7 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
 
       <h2>Wait for the Device to Reconnect</h2>
       <p>
-        Modern Spectrum Wi-Fi 6 gateways (<a href="/spectrum/">SAC2V1K and SAX1V1K</a>) perform multiple handshakes during boot, including channel bonding, security certificate exchanges, and cloud provisioning checks.
+        Modern Spectrum Wi-Fi 6 gateways (<a href="/isp/spectrum-router-login-admin-access/">SAC2V1K and SAX1V1K</a>) perform multiple handshakes during boot, including channel bonding, security certificate exchanges, and cloud provisioning checks.
       </p>
       <ul style="line-height: 1.8; margin-left: 1.25rem;">
         <li>Do not unplug the device repeatedly within a few minutes; repeated power cycles can corrupt firmware installation.</li>
@@ -4776,7 +4776,7 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
       <ul style="line-height: 1.75; margin-left: 1.25rem;">
         <li>The red indicator continues blinking after following all cabling and power cycle steps.</li>
         <li>The light turns <strong>solid red</strong>, indicating a persistent hardware or upstream signal rejection.</li>
-        <li>No connected device can access the internet or resolve default gateway addresses at <a href="/192.168.1.1/">192.168.1.1</a>.</li>
+        <li>No connected device can access the internet or resolve default gateway addresses at <a href="/ip/192-168-1-1/">192.168.1.1</a>.</li>
         <li>The My Spectrum app displays an unresolved line signal alert on your specific address.</li>
         <li>The equipment emits an unusual burning odor, excessive fan noise, or shows visible casing warping.</li>
         <li>The connection failed immediately following severe weather, lightning storms, or utility pole work.</li>

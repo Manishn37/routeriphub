@@ -80,3 +80,13 @@ Once DNS resolves:
 | **Client-Side SPA Speed** | Heavy Next.js React hydration bundle (~300KB JS) | **Zero-bloat static HTML + micro SPA router (< 9KB JS) with sub-30ms instant prefetch page transitions** |
 | **Modern Hardware Topics** | Legacy Wi-Fi 5/6 focus | **Wi-Fi 7 (320 MHz / MLO), Mesh Backhaul optimization, Fiber ONT bridging, and IPv6 Link-Local (`fe80::1`) guides** |
 | **Search Functionality** | None or basic filter | **Global CmdK / Spotlight search modal indexing 112 topics with category filters and keyboard navigation** |
+
+### IndexNow after production deployment
+
+Build locally without notifying search engines. Once Vercel production serves the new release, verify the changed public pages and submit their canonical URLs explicitly, for example:
+
+```sh
+python submit_indexnow.py --url https://routeriphub.com/howto/example-guide/
+```
+
+Pass one `--url` per changed canonical page. A successful submission is not an indexing confirmation; check status in Bing Webmaster Tools.

@@ -1331,7 +1331,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             <li><a href="/tools/wifi-qr-code/"><span>Wi-Fi QR Code Generator</span> &rarr;</a></li>
             <li><a href="/tools/subnet-calculator/"><span>CIDR Subnet Calculator</span> &rarr;</a></li>
             <li><a href="/find-router-ip/"><span>Find My Router Gateway IP</span> &rarr;</a></li>
-            <li><a href="/tools/dns-lookup/"><span>DNS Propagation Checker</span> &rarr;</a></li>
+            <li><a href="/tools/dns-propagation/"><span>DNS Propagation Checker</span> &rarr;</a></li>
           </ul>
         </div>
 
