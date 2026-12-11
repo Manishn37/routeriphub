@@ -1216,6 +1216,5607 @@
           "value": "public, max-age=86400"
         }
       ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/home.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/about",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/about",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/about.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/about/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/authors",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/authors",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/authors.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/authors/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/authors/vikas-behl",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/authors/vikas-behl",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/authors/vikas-behl.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/authors/vikas-behl/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/arris",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/arris",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/arris.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/arris/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/asus",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/asus",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/asus.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/asus/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/avm-fritzbox",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/avm-fritzbox",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/avm-fritzbox.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/avm-fritzbox/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/cisco",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/cisco",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/cisco.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/cisco/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/d-link",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/d-link",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/d-link.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/d-link/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/draytek",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/draytek",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/draytek.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/draytek/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/eero",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/eero",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/eero.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/eero/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/gl-inet",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/gl-inet",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/gl-inet.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/gl-inet/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/google-nest",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/google-nest",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/google-nest.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/google-nest/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/huawei",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/huawei",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/huawei.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/huawei/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/linksys",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/linksys",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/linksys.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/linksys/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/mikrotik",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/mikrotik",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/mikrotik.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/mikrotik/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/motorola",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/motorola",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/motorola.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/motorola/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/netgear",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/netgear",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/netgear.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/netgear/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/synology",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/synology",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/synology.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/synology/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/tp-link",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/tp-link",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/tp-link.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/tp-link/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/ubiquiti",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/ubiquiti",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/ubiquiti.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/ubiquiti/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/xfinity",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/xfinity",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/xfinity.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/xfinity/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/brands/zyxel",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/brands/zyxel",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/brands/zyxel.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/brands/zyxel/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/contact",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/contact",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/contact.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/contact/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/developers",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/developers",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/developers.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/developers/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/editorial-policy",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/editorial-policy",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/editorial-policy.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/editorial-policy/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders/ap-setup",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders/ap-setup",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders/ap-setup.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/ap-setup/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders/dlinkap-local",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders/dlinkap-local",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders/dlinkap-local.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/dlinkap-local/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders/extender-linksys-com",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders/extender-linksys-com",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders/extender-linksys-com.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/extender-linksys-com/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders/fritz-repeater-not-working",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders/fritz-repeater-not-working",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders/fritz-repeater-not-working.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/fritz-repeater-not-working/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders/myrepeater-net",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders/myrepeater-net",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders/myrepeater-net.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/myrepeater-net/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders/mywifiext-net",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders/mywifiext-net",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders/mywifiext-net.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/mywifiext-net/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders/rangextd-extender",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders/rangextd-extender",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders/rangextd-extender.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/rangextd-extender/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders/sewot-sw-01",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders/sewot-sw-01",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders/sewot-sw-01.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/sewot-sw-01/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders/topvision-extender",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders/topvision-extender",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders/topvision-extender.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/topvision-extender/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/extenders/tplinkrepeater-net",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/extenders/tplinkrepeater-net",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/extenders/tplinkrepeater-net.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/extenders/tplinkrepeater-net/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/find-router-ip",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/find-router-ip",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/find-router-ip.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/find-router-ip/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/30-second-hard-factory-reset",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/30-second-hard-factory-reset",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/30-second-hard-factory-reset.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/30-second-hard-factory-reset/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/access-my-router-settings-page",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/access-my-router-settings-page",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/access-my-router-settings-page.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/access-my-router-settings-page/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/attwifimanager-login",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/attwifimanager-login",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/attwifimanager-login.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/attwifimanager-login/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/change-router-dns",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/change-router-dns",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/change-router-dns.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/change-router-dns/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/change-tenda-wifi-password-without-previous-password",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/change-tenda-wifi-password-without-previous-password",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/change-tenda-wifi-password-without-previous-password.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/change-tenda-wifi-password-without-previous-password/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/change-wifi-password",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/change-wifi-password",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/change-wifi-password.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/change-wifi-password/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/fiber-ont-bridge-mode-setup",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/fiber-ont-bridge-mode-setup",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/fiber-ont-bridge-mode-setup.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/guest-wifi-network-setup",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/guest-wifi-network-setup",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/guest-wifi-network-setup.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/guest-wifi-network-setup/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/how-to-enable-upnp-router-gaming-consoles",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/how-to-enable-upnp-router-gaming-consoles",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/how-to-enable-upnp-router-gaming-consoles.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/how-to-enable-upnp-router-gaming-consoles/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/how-to-flush-dns-cache",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/how-to-flush-dns-cache",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/how-to-flush-dns-cache.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/how-to-flush-dns-cache/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/install-wifi-extender",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/install-wifi-extender",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/install-wifi-extender.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/install-wifi-extender/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/ipv6-default-gateway-discovery",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/ipv6-default-gateway-discovery",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/ipv6-default-gateway-discovery.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/ipv6-default-gateway-discovery/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/jiofi-local-html-login",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/jiofi-local-html-login",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/jiofi-local-html-login.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/jiofi-local-html-login/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/lpb-piso-wifi-10-0-0-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/lpb-piso-wifi-10-0-0-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/lpb-piso-wifi-10-0-0-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/mesh-wifi-backhaul-optimization",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/mesh-wifi-backhaul-optimization",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/mesh-wifi-backhaul-optimization.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/port-forwarding-gaming-servers",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/port-forwarding-gaming-servers",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/port-forwarding-gaming-servers.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/port-forwarding-gaming-servers/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/spectrum-router-blinking-red-light",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/spectrum-router-blinking-red-light",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/spectrum-router-blinking-red-light.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/spectrum-router-blinking-red-light/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/tplinkmodem-net-not-working",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/tplinkmodem-net-not-working",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/tplinkmodem-net-not-working.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/tplinkmodem-net-not-working/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/two-routers-access-point-mode",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/two-routers-access-point-mode",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/two-routers-access-point-mode.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/two-routers-access-point-mode/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/which-port-plug-router-att-gateway",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/which-port-plug-router-att-gateway",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/which-port-plug-router-att-gateway.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/which-port-plug-router-att-gateway/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/why-cant-i-access-my-bt-hub-manager",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/why-cant-i-access-my-bt-hub-manager",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/why-cant-i-access-my-bt-hub-manager.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/why-cant-i-access-my-bt-hub-manager/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/why-is-192-168-1-1-not-working",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/why-is-192-168-1-1-not-working",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/why-is-192-168-1-1-not-working.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/why-is-192-168-1-1-not-working/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/wifi-7-6ghz-setup-guide",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/wifi-7-6ghz-setup-guide",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/wifi-7-6ghz-setup-guide.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/wifi-7-6ghz-setup-guide/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/wifi-connected-no-internet-android-iphone",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/wifi-connected-no-internet-android-iphone",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/wifi-connected-no-internet-android-iphone.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/wifi-connected-no-internet-windows",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/howto/wifi-connected-no-internet-windows",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/wifi-connected-no-internet-windows.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/wifi-connected-no-internet-windows/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/10-0-0-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/10-0-0-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/10-0-0-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/10-0-0-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/10-0-0-138",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/10-0-0-138",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/10-0-0-138.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/10-0-0-138/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/10-0-1-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/10-0-1-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/10-0-1-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/10-0-1-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/10-10-10-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/10-10-10-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/10-10-10-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/10-10-10-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-0-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-0-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-0-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-0-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-1-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-1-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-1-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-1-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-1-2",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-1-2",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-1-2.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-1-2/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-1-250",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-1-250",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-1-250.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-1-250/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-1-254",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-1-254",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-1-254.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-1-254/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-10-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-10-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-10-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-10-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-100-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-100-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-100-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-100-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-11-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-11-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-11-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-11-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-112-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-112-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-112-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-112-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-12-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-12-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-12-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-12-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-128-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-128-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-128-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-128-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-178-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-178-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-178-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-178-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-2-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-2-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-2-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-2-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-212-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-212-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-212-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-212-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-3-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-3-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-3-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-3-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-31-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-31-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-31-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-31-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-4-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-4-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-4-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-4-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-50-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-50-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-50-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-50-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-68-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-68-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-68-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-68-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-8-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-8-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-8-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-8-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-86-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-86-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-86-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-86-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-88-1",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-88-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-88-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-88-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp/att-fiber-gateway-login-admin-access",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp/att-fiber-gateway-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp/att-fiber-gateway-login-admin-access.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp/bt-smart-hub-manager-login-admin-access",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp/bt-smart-hub-manager-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp/bt-smart-hub-manager-login-admin-access.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/bt-smart-hub-manager-login-admin-access/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp/centurylink-modem-login-admin-access",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp/centurylink-modem-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp/centurylink-modem-login-admin-access.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/centurylink-modem-login-admin-access/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp/sky-broadband-hub-login-admin-access",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp/sky-broadband-hub-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp/sky-broadband-hub-login-admin-access.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/sky-broadband-hub-login-admin-access/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp/spectrum-router-login-admin-access",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp/spectrum-router-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp/spectrum-router-login-admin-access.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/spectrum-router-login-admin-access/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp/t-mobile-5g-gateway-login-admin-access",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp/t-mobile-5g-gateway-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp/t-mobile-5g-gateway-login-admin-access.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/t-mobile-5g-gateway-login-admin-access/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp/telstra-smart-modem-login-admin-access",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp/telstra-smart-modem-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp/telstra-smart-modem-login-admin-access.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/telstra-smart-modem-login-admin-access/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp/verizon-fios-gateway-login-admin-access",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp/verizon-fios-gateway-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp/verizon-fios-gateway-login-admin-access.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp/virgin-media-hub-login-admin-access",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp/virgin-media-hub-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp/virgin-media-hub-login-admin-access.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/virgin-media-hub-login-admin-access/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/isp/xfinity-gateway-login-admin-access",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/isp/xfinity-gateway-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/isp/xfinity-gateway-login-admin-access.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/isp/xfinity-gateway-login-admin-access/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/privacy",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/privacy",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/privacy.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/privacy/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/routers",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/routers",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/routers.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/routers/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/routers/asus-rt-ax88u",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/routers/asus-rt-ax88u",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/routers/asus-rt-ax88u.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/routers/asus-rt-ax88u/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/routers/netgear-nighthawk-rax120",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/routers/netgear-nighthawk-rax120",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/routers/netgear-nighthawk-rax120.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/routers/netgear-nighthawk-rax120/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/routers/netgear-nighthawk-rax50",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/routers/netgear-nighthawk-rax50",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/routers/netgear-nighthawk-rax50.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/routers/netgear-nighthawk-rax50/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/routers/netgear-nighthawk-xr1000",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/routers/netgear-nighthawk-xr1000",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/routers/netgear-nighthawk-xr1000.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/routers/netgear-nighthawk-xr1000/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/routers/pldt",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/routers/pldt",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/routers/pldt.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/routers/pldt/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/routers/synology-rt2600ac",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/routers/synology-rt2600ac",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/routers/synology-rt2600ac.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/routers/synology-rt2600ac/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/routers/synology-rt6600ax",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/routers/synology-rt6600ax",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/routers/synology-rt6600ax.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/routers/synology-rt6600ax/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/terms",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/terms",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/terms.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/terms/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/tools",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/tools",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/text/tools.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/tools/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/text/index.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/home.md"
+    },
+    {
+      "source": "/about",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/about.md"
+    },
+    {
+      "source": "/authors",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/authors.md"
+    },
+    {
+      "source": "/authors/vikas-behl",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/authors/vikas-behl.md"
+    },
+    {
+      "source": "/brands",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands.md"
+    },
+    {
+      "source": "/brands/arris",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/arris.md"
+    },
+    {
+      "source": "/brands/asus",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/asus.md"
+    },
+    {
+      "source": "/brands/avm-fritzbox",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/avm-fritzbox.md"
+    },
+    {
+      "source": "/brands/cisco",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/cisco.md"
+    },
+    {
+      "source": "/brands/d-link",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/d-link.md"
+    },
+    {
+      "source": "/brands/draytek",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/draytek.md"
+    },
+    {
+      "source": "/brands/eero",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/eero.md"
+    },
+    {
+      "source": "/brands/gl-inet",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/gl-inet.md"
+    },
+    {
+      "source": "/brands/google-nest",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/google-nest.md"
+    },
+    {
+      "source": "/brands/huawei",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/huawei.md"
+    },
+    {
+      "source": "/brands/linksys",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/linksys.md"
+    },
+    {
+      "source": "/brands/mikrotik",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/mikrotik.md"
+    },
+    {
+      "source": "/brands/motorola",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/motorola.md"
+    },
+    {
+      "source": "/brands/netgear",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/netgear.md"
+    },
+    {
+      "source": "/brands/synology",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/synology.md"
+    },
+    {
+      "source": "/brands/tp-link",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/tp-link.md"
+    },
+    {
+      "source": "/brands/ubiquiti",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/ubiquiti.md"
+    },
+    {
+      "source": "/brands/xfinity",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/xfinity.md"
+    },
+    {
+      "source": "/brands/zyxel",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/zyxel.md"
+    },
+    {
+      "source": "/contact",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/contact.md"
+    },
+    {
+      "source": "/developers",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/developers.md"
+    },
+    {
+      "source": "/editorial-policy",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/editorial-policy.md"
+    },
+    {
+      "source": "/extenders",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders.md"
+    },
+    {
+      "source": "/extenders/ap-setup",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/ap-setup.md"
+    },
+    {
+      "source": "/extenders/dlinkap-local",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/dlinkap-local.md"
+    },
+    {
+      "source": "/extenders/extender-linksys-com",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/extender-linksys-com.md"
+    },
+    {
+      "source": "/extenders/fritz-repeater-not-working",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/fritz-repeater-not-working.md"
+    },
+    {
+      "source": "/extenders/myrepeater-net",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/myrepeater-net.md"
+    },
+    {
+      "source": "/extenders/mywifiext-net",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/mywifiext-net.md"
+    },
+    {
+      "source": "/extenders/rangextd-extender",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/rangextd-extender.md"
+    },
+    {
+      "source": "/extenders/sewot-sw-01",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/sewot-sw-01.md"
+    },
+    {
+      "source": "/extenders/topvision-extender",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/topvision-extender.md"
+    },
+    {
+      "source": "/extenders/tplinkrepeater-net",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/tplinkrepeater-net.md"
+    },
+    {
+      "source": "/find-router-ip",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/find-router-ip.md"
+    },
+    {
+      "source": "/howto",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto.md"
+    },
+    {
+      "source": "/howto/30-second-hard-factory-reset",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/30-second-hard-factory-reset.md"
+    },
+    {
+      "source": "/howto/access-my-router-settings-page",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/access-my-router-settings-page.md"
+    },
+    {
+      "source": "/howto/attwifimanager-login",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/attwifimanager-login.md"
+    },
+    {
+      "source": "/howto/change-router-dns",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/change-router-dns.md"
+    },
+    {
+      "source": "/howto/change-tenda-wifi-password-without-previous-password",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/change-tenda-wifi-password-without-previous-password.md"
+    },
+    {
+      "source": "/howto/change-wifi-password",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/change-wifi-password.md"
+    },
+    {
+      "source": "/howto/fiber-ont-bridge-mode-setup",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/fiber-ont-bridge-mode-setup.md"
+    },
+    {
+      "source": "/howto/guest-wifi-network-setup",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/guest-wifi-network-setup.md"
+    },
+    {
+      "source": "/howto/how-to-enable-upnp-router-gaming-consoles",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/how-to-enable-upnp-router-gaming-consoles.md"
+    },
+    {
+      "source": "/howto/how-to-flush-dns-cache",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/how-to-flush-dns-cache.md"
+    },
+    {
+      "source": "/howto/install-wifi-extender",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/install-wifi-extender.md"
+    },
+    {
+      "source": "/howto/ipv6-default-gateway-discovery",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/ipv6-default-gateway-discovery.md"
+    },
+    {
+      "source": "/howto/jiofi-local-html-login",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/jiofi-local-html-login.md"
+    },
+    {
+      "source": "/howto/lpb-piso-wifi-10-0-0-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/lpb-piso-wifi-10-0-0-1.md"
+    },
+    {
+      "source": "/howto/mesh-wifi-backhaul-optimization",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/mesh-wifi-backhaul-optimization.md"
+    },
+    {
+      "source": "/howto/port-forwarding-gaming-servers",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/port-forwarding-gaming-servers.md"
+    },
+    {
+      "source": "/howto/spectrum-router-blinking-red-light",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/spectrum-router-blinking-red-light.md"
+    },
+    {
+      "source": "/howto/tplinkmodem-net-not-working",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/tplinkmodem-net-not-working.md"
+    },
+    {
+      "source": "/howto/two-routers-access-point-mode",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/two-routers-access-point-mode.md"
+    },
+    {
+      "source": "/howto/which-port-plug-router-att-gateway",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/which-port-plug-router-att-gateway.md"
+    },
+    {
+      "source": "/howto/why-cant-i-access-my-bt-hub-manager",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/why-cant-i-access-my-bt-hub-manager.md"
+    },
+    {
+      "source": "/howto/why-is-192-168-1-1-not-working",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/why-is-192-168-1-1-not-working.md"
+    },
+    {
+      "source": "/howto/wifi-7-6ghz-setup-guide",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/wifi-7-6ghz-setup-guide.md"
+    },
+    {
+      "source": "/howto/wifi-connected-no-internet-android-iphone",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/wifi-connected-no-internet-android-iphone.md"
+    },
+    {
+      "source": "/howto/wifi-connected-no-internet-windows",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/wifi-connected-no-internet-windows.md"
+    },
+    {
+      "source": "/ip",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip.md"
+    },
+    {
+      "source": "/ip/10-0-0-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/10-0-0-1.md"
+    },
+    {
+      "source": "/ip/10-0-0-138",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/10-0-0-138.md"
+    },
+    {
+      "source": "/ip/10-0-1-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/10-0-1-1.md"
+    },
+    {
+      "source": "/ip/10-10-10-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/10-10-10-1.md"
+    },
+    {
+      "source": "/ip/192-168-0-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-0-1.md"
+    },
+    {
+      "source": "/ip/192-168-1-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-1-1.md"
+    },
+    {
+      "source": "/ip/192-168-1-2",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-1-2.md"
+    },
+    {
+      "source": "/ip/192-168-1-250",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-1-250.md"
+    },
+    {
+      "source": "/ip/192-168-1-254",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-1-254.md"
+    },
+    {
+      "source": "/ip/192-168-10-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-10-1.md"
+    },
+    {
+      "source": "/ip/192-168-100-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-100-1.md"
+    },
+    {
+      "source": "/ip/192-168-11-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-11-1.md"
+    },
+    {
+      "source": "/ip/192-168-112-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-112-1.md"
+    },
+    {
+      "source": "/ip/192-168-12-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-12-1.md"
+    },
+    {
+      "source": "/ip/192-168-128-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-128-1.md"
+    },
+    {
+      "source": "/ip/192-168-178-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-178-1.md"
+    },
+    {
+      "source": "/ip/192-168-2-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-2-1.md"
+    },
+    {
+      "source": "/ip/192-168-212-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-212-1.md"
+    },
+    {
+      "source": "/ip/192-168-3-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-3-1.md"
+    },
+    {
+      "source": "/ip/192-168-31-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-31-1.md"
+    },
+    {
+      "source": "/ip/192-168-4-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-4-1.md"
+    },
+    {
+      "source": "/ip/192-168-50-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-50-1.md"
+    },
+    {
+      "source": "/ip/192-168-68-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-68-1.md"
+    },
+    {
+      "source": "/ip/192-168-8-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-8-1.md"
+    },
+    {
+      "source": "/ip/192-168-86-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-86-1.md"
+    },
+    {
+      "source": "/ip/192-168-88-1",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-88-1.md"
+    },
+    {
+      "source": "/isp",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp.md"
+    },
+    {
+      "source": "/isp/att-fiber-gateway-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/att-fiber-gateway-login-admin-access.md"
+    },
+    {
+      "source": "/isp/bt-smart-hub-manager-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/bt-smart-hub-manager-login-admin-access.md"
+    },
+    {
+      "source": "/isp/centurylink-modem-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/centurylink-modem-login-admin-access.md"
+    },
+    {
+      "source": "/isp/sky-broadband-hub-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/sky-broadband-hub-login-admin-access.md"
+    },
+    {
+      "source": "/isp/spectrum-router-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/spectrum-router-login-admin-access.md"
+    },
+    {
+      "source": "/isp/t-mobile-5g-gateway-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/t-mobile-5g-gateway-login-admin-access.md"
+    },
+    {
+      "source": "/isp/telstra-smart-modem-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/telstra-smart-modem-login-admin-access.md"
+    },
+    {
+      "source": "/isp/verizon-fios-gateway-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/verizon-fios-gateway-login-admin-access.md"
+    },
+    {
+      "source": "/isp/virgin-media-hub-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/virgin-media-hub-login-admin-access.md"
+    },
+    {
+      "source": "/isp/xfinity-gateway-login-admin-access",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/xfinity-gateway-login-admin-access.md"
+    },
+    {
+      "source": "/privacy",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/privacy.md"
+    },
+    {
+      "source": "/routers",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers.md"
+    },
+    {
+      "source": "/routers/asus-rt-ax88u",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/asus-rt-ax88u.md"
+    },
+    {
+      "source": "/routers/netgear-nighthawk-rax120",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/netgear-nighthawk-rax120.md"
+    },
+    {
+      "source": "/routers/netgear-nighthawk-rax50",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/netgear-nighthawk-rax50.md"
+    },
+    {
+      "source": "/routers/netgear-nighthawk-xr1000",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/netgear-nighthawk-xr1000.md"
+    },
+    {
+      "source": "/routers/pldt",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/pldt.md"
+    },
+    {
+      "source": "/routers/synology-rt2600ac",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/synology-rt2600ac.md"
+    },
+    {
+      "source": "/routers/synology-rt6600ax",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/synology-rt6600ax.md"
+    },
+    {
+      "source": "/terms",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/terms.md"
+    },
+    {
+      "source": "/tools",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/tools.md"
     }
   ]
 }

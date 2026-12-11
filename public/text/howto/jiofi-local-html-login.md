@@ -1,0 +1,120 @@
+# jiofi.local.html Login: What to Do if It Won’t Open
+
+Canonical HTML: https://routeriphub.com/howto/jiofi-local-html-login/
+
+Login & Access 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
+
+
+[Image: JioFi hotspot beside a phone showing jiofi.local.html in the browser address bar.]
+
+Join your JioFi hotspot’s Wi-Fi and type `http://jiofi.local.html` directly in your browser’s address bar. This opens the hotspot’s local settings, not your MyJio account. If the page doesn’t load, first check that you’re connected to the hotspot. Then try the router address shown for that Wi-Fi connection.
+
+**Check which device you have.** This guide is for the pocket JioFi hotspot, including the JMR1140 and M2S. For a home connection, use [MyJio for JioFiber Wi-Fi settings](https://www.jio.com/help/faq/jiofiber/manage-jiofiber/device/how-to-change-jiofiber-router-wifissid-password-received-with-jiofiber-connection/) or [JioHome for JioAirFiber Wi-Fi settings](https://www.jio.com/help/faq/jio-apps/jiohome/mynetwork/how-do-i-change-the-wi-fi-password/).
+
+## Open the JioFi login page
+
+1. Turn the hotspot on and wait for its Wi-Fi network name to appear. Join that network. On supported models with factory settings, [Jio’s connection guide](https://www.jio.com/help/faq/devices/jiofi/how-do-i-use-my-jiofi-device/) shows where to find the initial Wi-Fi password inside the battery cover. If you changed it, use the current password instead.
+2. Type the full local address with http://. Don’t open a search result that asks for your Jio credentials. Jio documents this local hostname in its [JMR1140 quick-start guide](https://jep-asset.akamaized.net/jio/faqs/JioFi%20LED/jmr_1140_qsg-fifth.pdf#page=11) and [M2S quick-start guide](https://jep-asset.akamaized.net/jio/faqs/JioFi%20LED/m2s_qsg-sixth.pdf#page=12).
+3. Choose **Login** on the hotspot page. Use the admin password you set or the instructions for your exact model if it still has factory settings. The password that joins the hotspot’s Wi-Fi, the admin password for its settings, and your MyJio sign-in are separate.
+
+## If the JioFi page won’t open
+
+**The Wi-Fi name is missing:** Check the battery and wake the hotspot. If an M2S is asleep, briefly press the power button to wake its Wi-Fi, then refresh the network list on your phone. If a second nearby device also can’t see the network, focus on the hotspot rather than changing the first phone’s browser or DNS settings.
+
+**The browser searches or times out:** Reopen Wi-Fi settings and confirm the phone hasn’t switched to another saved network. Give the page one more try on JioFi Wi-Fi even if the phone says there’s no internet. If the phone keeps switching to mobile data, briefly turn mobile data off while testing and turn it back on when done.
+
+**The hostname still fails:** Use [the router address lookup guide](https://routeriphub.com/find-router-ip/) while connected to JioFi. On an iPhone, tap the info button beside the Wi-Fi network and read the **Router** field. On Windows, look at **Default Gateway** for the active Wi-Fi adapter, not for Ethernet or a VPN. If the address shown is `192.168.225.1`, type `http://192.168.225.1`. If it shows a different IPv4 address, use that one. Don’t change your phone’s IP to match an example.
+
+**The page opens but websites don’t:** You’ve confirmed the local connection. Now check the hotspot’s mobile signal, SIM activation and available data. Use [Jio’s indicator guide](https://www.jio.com/help/faq/devices/jiofi/what-does-jiofi-led-indicators-signify-details-about-battery-signal-strength-wi-fi-status/) for your model. A reset won’t fix an exhausted plan or poor mobile reception. If another connected device can browse, focus on the first device instead.
+
+## Change the Wi-Fi password without a reset
+
+In the web interface, look for the wireless settings and the security key for your network (SSID). Write down the new key somewhere secure before saving it. Changing the key can disconnect the device you’re using to manage the hotspot. That’s expected: select your JioFi network again and enter the new key, then reopen the settings page to confirm you’re connected. If you changed the network name too, look for the new name.
+
+## Common mistakes to avoid
+
+- **Changing the admin password when you meant to change Wi-Fi.** One protects the settings page; the other controls which devices can join. Check the label beside the field before saving.
+- **Resetting when one device won’t connect.** First try another device on the same hotspot. If it works, forget the JioFi network on the failing device and reconnect with the current key. Don’t wipe the hotspot just to clear one device’s saved password.
+- **Trying a fixed address from an old tutorial.** Use the gateway your connected device reports. If you open another router’s dashboard or an unfamiliar page, stop before entering credentials.
+
+## FAQs
+
+### Can I open jiofi.local.html with no data left?
+
+Yes, the settings page runs on the hotspot. You still need to join its Wi-Fi, but loading the local page doesn’t require a working mobile internet connection.
+
+### Why does my phone disconnect after I save a new Wi-Fi password?
+
+It may still have the old key saved. Select the hotspot and enter the new key. If it won’t ask for one, forget that network first.
+
+### Is the password inside the battery cover my admin password?
+
+Jio’s connection guide uses it to join Wi-Fi on supported models. Follow your exact model’s documentation for the separate web admin sign-in.
+
+### Can I use 192.168.225.1 instead of the hostname?
+
+Use it if it matches the gateway your connected device shows or the address documented for your exact setup. Don’t assume all JioFi hotspots use it.
+
+### What if I’ve forgotten the admin password?
+
+Try the password you set and check your model’s recovery instructions. A factory reset is the last resort: it clears custom settings and you’ll need to reconnect your devices.
+
+## The Bottom Line
+
+Join your JioFi Wi-Fi, type `http://jiofi.local.html`, and sign in with the hotspot’s admin password. If the address won’t load, check your current router address before resetting.
+
+VB
+
+Written & Tested by [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+
+Senior Technical Support & Network Engineer
+
+Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
+
+Updated Dec 10, 2026
+
+### Default Gateway Directories & Subnets
+
+Access login sheets and diagnostic consoles for major RFC 1918 private gateway subnets:
+
+[192.168.1.1 Gateway Hub →](https://routeriphub.com/ip/192-168-1-1/)[192.168.0.1 Gateway Hub →](https://routeriphub.com/ip/192-168-0-1/)[10.0.0.1 Gateway Hub →](https://routeriphub.com/ip/10-0-0-1/)[192.168.1.254 Gateway Hub →](https://routeriphub.com/ip/192-168-1-254/)[All Gateway IPs Directory →](https://routeriphub.com/ip/)
+
+### Router Manufacturer Portals
+
+Browse factory default credentials, setup guides, and model databases by brand:
+
+[Netgear Routers →](https://routeriphub.com/brands/netgear/)[TP-Link Routers →](https://routeriphub.com/brands/tp-link/)[ASUS Routers →](https://routeriphub.com/brands/asus/)[Linksys Routers →](https://routeriphub.com/brands/linksys/)[Cisco Routers →](https://routeriphub.com/brands/cisco/)[D-Link Routers →](https://routeriphub.com/brands/d-link/)[All Brand Hubs →](https://routeriphub.com/brands/)
+
+### Free Networking Diagnostics & Tools
+
+[Auto-Detect Gateway →](https://routeriphub.com/tools/detect-gateway/)[Subnet Calculator →](https://routeriphub.com/tools/subnet-calculator/)[Wi-Fi QR Code Generator →](https://routeriphub.com/tools/wifi-qr-code/)[Find Router IP →](https://routeriphub.com/find-router-ip/)
+
+### Table of Contents
+
+- [Open the JioFi login page](https://routeriphub.com/howto/jiofi-local-html-login/#open-the-jiofi-login-page)
+- [If the JioFi page won’t open](https://routeriphub.com/howto/jiofi-local-html-login/#if-the-jiofi-page-won-t-open)
+- [Change the Wi-Fi password without&hellip;](https://routeriphub.com/howto/jiofi-local-html-login/#change-the-wi-fi-password-without-a-reset)
+- [Common mistakes to avoid](https://routeriphub.com/howto/jiofi-local-html-login/#common-mistakes-to-avoid)
+- [Frequently Asked Questions](https://routeriphub.com/howto/jiofi-local-html-login/#faqs)
+- [The Bottom Line](https://routeriphub.com/howto/jiofi-local-html-login/#bottom-line)
+
+### Top Gateway Logins
+
+- [Netgear / Asus / Linksys 192.168.1.1](https://routeriphub.com/ip/192-168-1-1/)
+- [TP-Link / D-Link 192.168.0.1](https://routeriphub.com/ip/192-168-0-1/)
+- [Xfinity xFi / Comcast 10.0.0.1](https://routeriphub.com/ip/10-0-0-1/)
+- [AT&T Fiber (BGW) 192.168.1.254](https://routeriphub.com/ip/192-168-1-254/)
+- [Sagemcom / Bell 192.168.2.1](https://routeriphub.com/ip/192-168-2-1/)
+
+### Diagnostic Tools
+
+- [Wi-Fi QR Code Generator →](https://routeriphub.com/tools/wifi-qr-code/)
+- [CIDR Subnet Calculator →](https://routeriphub.com/tools/subnet-calculator/)
+- [Find My Router Gateway IP →](https://routeriphub.com/find-router-ip/)
+- [DNS Propagation Checker →](https://routeriphub.com/tools/dns-propagation/)
+
+### Related Guides
+
+- [ATTWiFiManager Login →](https://routeriphub.com/howto/attwifimanager-login/)
+- [LPB Piso Wifi 10.0.0.1 →](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/)
+- [Access Router Settings Page →](https://routeriphub.com/howto/access-my-router-settings-page/)

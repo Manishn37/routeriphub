@@ -86,3 +86,6 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [Developer API Reference](https://routeriphub.com/developers/): Documentation for integrating RouterIPHub JSON/CSV data feeds into third-party network scanners.
 - [Editorial Policy & Hardware Verification](https://routeriphub.com/editorial-policy/): Methodology for hardware credential verification and errata handling.
 - [Authors & Verification Lab](https://routeriphub.com/authors/): Editorial contributors and network engineering verification credentials.
+
+## Text editions
+- [Public Markdown directory](https://routeriphub.com/text/index.md): Text copies of the same canonical pages. Supported page URLs also return Markdown when requested with `Accept: text/markdown`.

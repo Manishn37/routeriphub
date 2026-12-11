@@ -22,6 +22,7 @@ import html
 import re
 import hashlib
 from datetime import datetime
+from pathlib import Path
 from generate_pseo_data import (
     ROUTER_MODELS,
     ISP_GATEWAYS,
@@ -25207,6 +25208,8 @@ def main():
     update_search_index()
     update_vercel_config()
     update_llm_manifests()
+    from generate_text_editions import generate as generate_text_editions
+    generate_text_editions(Path(ROOT_DIR))
 
     # IndexNow is a release step: submit explicit changed URLs only after
     # verifying those URLs serve the deployed release. Never ping on local builds.
