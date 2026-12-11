@@ -26,7 +26,7 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [Synology RT2600ac Router Guide](https://routeriphub.com/routers/synology-rt2600ac/): Dual-WAN setup, Smart Connect Wi-Fi, and factory reset procedures.
 
 ## ISP Gateway Portals & Extenders
-- [Comcast Xfinity xFi Gateway Admin Guide](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/): 10.0.0.1 login, Bridge Mode activation, and default credentials.
+- [Comcast Xfinity xFi Gateway Admin Guide](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/): 10.0.0.1 login, app-set Admin Tool passwords, and Bridge Mode.
 - [AT&T Fiber BGW Gateway Admin Guide](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/): 192.168.1.254 access, IP Passthrough configuration, and Device Access Code setup.
 - [Verizon Fios Gateway Admin Guide](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/): 192.168.1.1 login, CR1000A / G3100 setup, and admin password recovery.
 - [Spectrum Router Admin Guide](https://routeriphub.com/isp/spectrum-router-login-admin-access/): 192.168.1.1 login, My Spectrum app pairing, and Wi-Fi management.
@@ -74,7 +74,7 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 ## Gateway Quick Reference
 - [192.168.1.1 Setup Guide](https://routeriphub.com/ip/192-168-1-1/): Default gateway for Netgear, ASUS, Linksys, and Cisco. Factory default credentials: admin / password or admin / admin.
 - [192.168.0.1 Setup Guide](https://routeriphub.com/ip/192-168-0-1/): Default gateway for TP-Link and D-Link. Factory default credentials: admin / admin.
-- [10.0.0.1 Setup Guide](https://routeriphub.com/ip/10-0-0-1/): Default gateway for Comcast Xfinity xFi Gateways and Apple AirPort. Default credentials: admin / password.
+- [10.0.0.1 Setup Guide](https://routeriphub.com/ip/10-0-0-1/): Local gateway on some routers. On supported Xfinity models, use the Admin Tool password set in the Xfinity app.
 - [192.168.1.254 Setup Guide](https://routeriphub.com/ip/192-168-1-254/): Default gateway for AT&T Fiber BGW gateways and BT Smart Hub. Uses printed Device Access Code.
 - [192.168.100.1 Setup & Status Guide](https://routeriphub.com/ip/192-168-100-1/): Cable modem status page and gateway login for Arris SURFboard, Motorola, Netgear, and Huawei ONTs. Downstream/upstream signal diagnostic levels and default passwords.
 - [192.168.2.1 Setup Guide](https://routeriphub.com/ip/192-168-2-1/): Default gateway for Belkin routers and Bell Canada Home Hub. Factory credentials: admin / [blank].

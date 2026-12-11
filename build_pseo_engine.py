@@ -57,6 +57,7 @@ ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 PUBLIC_DIR = os.path.join(ROOT_DIR, "public")
 import netgear_extender_guides as netgear_guides
 
+XFINITY_GUIDES_UPDATED = "2026-12-11"
 TODAY = datetime.now().strftime("%Y-%m-%d")
 CURRENT_MONTH_YEAR = datetime.strptime(TODAY, "%Y-%m-%d").strftime("%B %Y")
 
@@ -5154,7 +5155,7 @@ def generate_custom_xfinity_xfi_page(isp):
         "description": desc,
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
-        "dateModified": f"{TODAY}T02:00:00+00:00",
+        "dateModified": f"{XFINITY_GUIDES_UPDATED}T02:00:00+00:00",
         "author": AUTHOR_VIKAS,
         "reviewedBy": REVIEWER_LAB,
         "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}
@@ -5193,7 +5194,7 @@ def generate_custom_xfinity_xfi_page(isp):
                 "@type": "HowToStep",
                 "position": 5,
                 "name": "Enter admin username and password",
-                "text": "Enter the admin username (usually admin) and password from the gateway label."
+                "text": "On supported models, use admin and the Admin Tool password set in the Xfinity app."
             },
             {
                 "@type": "HowToStep",
@@ -5228,7 +5229,7 @@ def generate_custom_xfinity_xfi_page(isp):
                 "name": "Where is the Xfinity admin password?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Check the label on the gateway. It may be listed as admin password, router password, or Wi-Fi password, depending on the model."
+                    "text": "Use the Admin Tool password you set in the Xfinity app. If access was enabled before February 2026, the labeled Admin Tool password may still work. Do not use your Wi-Fi password."
                 }
             },
             {
@@ -5244,7 +5245,7 @@ def generate_custom_xfinity_xfi_page(isp):
                 "name": "Can I change my Xfinity Wi-Fi password?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. Use the Xfinity app or log in at 10.0.0.1 and open the Wi-Fi settings."
+                    "text": "On XB6 or newer, or if you use Xfinity WiFi Extenders, change your Wi-Fi name and password in the Xfinity app. Follow Xfinity’s instructions for older models."
                 }
             },
             {
@@ -5252,7 +5253,7 @@ def generate_custom_xfinity_xfi_page(isp):
                 "name": "Can I use my own router with Xfinity?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. Connect your router’s WAN/Internet port to an Xfinity gateway LAN port and enable Bridge Mode for the best setup."
+                    "text": "Yes. Use Bridge Mode if eligible and connect only your personal router to the gateway by Ethernet."
                 }
             },
             {
@@ -5266,7 +5267,7 @@ def generate_custom_xfinity_xfi_page(isp):
         ]
     }
 
-    byline_html = get_byline_html()
+    byline_html = get_byline_html(XFINITY_GUIDES_UPDATED)
     internal_links_html = build_isp_internal_links_html("xfinity-gateway-login-admin-access", "10.0.0.1")
 
     content = f"""
@@ -5282,16 +5283,14 @@ def generate_custom_xfinity_xfi_page(isp):
         To access your Xfinity gateway, connect to your home Xfinity Wi&#8209;Fi or use an Ethernet cable, then enter <strong>10.0.0.1</strong> in your browser’s address bar. This opens the local admin page for many Xfinity-provided gateways, including Comcast xFi-compatible devices.
       </p>
       <p style="font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 1.75rem; line-height: 1.6;">
-        Most Xfinity gateways use <strong><code>http://10.0.0.1</code></strong> as the default local admin address. You may need the <strong>admin username and password</strong> printed on the gateway label or the credentials you created during setup.
+        Most Xfinity gateways use <strong><code>http://10.0.0.1</code></strong> as the default local admin address. Enable Admin Tool access in the Xfinity app if your model supports it, then use the separate Admin Tool password, not your Wi-Fi password.
       </p>
 
       <div class="action-btn-group" style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2rem;">
         <a href="http://10.0.0.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.65rem 1.25rem; font-weight: 600; text-decoration: none; border-radius: 9999px;">
           Open http://10.0.0.1 &rarr;
         </a>
-        <a href="https://10.0.0.1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.65rem 1.25rem; font-weight: 600; text-decoration: none; border-radius: 9999px;">
-          Open https://10.0.0.1 (Secure)
-        </a>
+        <a href="https://www.xfinity.com/support/articles/admin-tool-access" class="btn btn-secondary">Xfinity Admin Tool instructions</a>
       </div>
 
       <!-- Quick Answer Section -->
@@ -5306,7 +5305,7 @@ def generate_custom_xfinity_xfi_page(isp):
           <li>Access the gateway settings.</li>
         </ol>
         <div style="background: rgba(2, 132, 199, 0.08); border-left: 3px solid var(--primary); padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5;">
-          <strong>Fastest action:</strong> Connect to Xfinity Wi&#8209;Fi or Ethernet, type <code>10.0.0.1</code> into the browser address bar, and use the credentials printed on the gateway label if prompted.
+          On Xfinity XB6, XB7, XB8 and XB10, open the Xfinity app and go to WiFi &gt; View WiFi equipment &gt; Advanced settings &gt; Admin Tool online access. Enable access and save. The first time you enable it, set a separate Admin Tool password in the app. Then open <code>http://10.0.0.1</code> on your home network and sign in as <code>admin</code> with that password. If access was enabled before February 2026, the labeled Admin Tool password may still work. <a href="https://www.xfinity.com/support/articles/admin-tool-access">See Xfinity’s Admin Tool instructions</a>.
         </div>
       </div>
 
@@ -5339,7 +5338,7 @@ def generate_custom_xfinity_xfi_page(isp):
             </tr>
             <tr>
               <td><strong>Default password</strong></td>
-              <td>Check the gateway label (or previously configured password)</td>
+              <td>Use the Admin Tool password set in the app on supported models</td>
             </tr>
             <tr>
               <td><strong>Primary management method</strong></td>
@@ -5376,6 +5375,7 @@ def generate_custom_xfinity_xfi_page(isp):
 
       <!-- How to Log In -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">How to Log In</h2>
+      <p>Do not enter credentials past an unexpected browser privacy warning. Check that you are on your own network and verify the address in the instructions for your model. If you cannot verify the connection, use the Xfinity app or contact your provider instead.</p>
 
       <h3 style="font-size: 1.2rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.75rem; color: var(--text-primary);">On Windows or Mac</h3>
       <ol style="padding-left: 1.5rem; line-height: 1.75; font-size: 1.025rem; margin-bottom: 1.5rem;">
@@ -5384,7 +5384,7 @@ def generate_custom_xfinity_xfi_page(isp):
         <li>Type <strong>10.0.0.1</strong> into the address bar.</li>
         <li>Press Enter.</li>
         <li>Enter <strong>admin</strong> in the username field if prompted.</li>
-        <li>Enter the password from the gateway label.</li>
+        <li>Enter the Admin Tool password for your gateway.</li>
         <li>Select <strong>Sign In</strong> or <strong>Log In</strong>.</li>
       </ol>
 
@@ -5414,7 +5414,7 @@ def generate_custom_xfinity_xfi_page(isp):
       <!-- Default Gateway Credentials -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">Default Gateway Credentials</h2>
       <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.25rem;">
-        Xfinity gateway passwords vary by model and setup. The most reliable place to find the current password is the label on the gateway itself.
+        Xfinity gateway passwords vary by model and setup. On supported models, use the Admin Tool password you set in the Xfinity app. If access was enabled before February 2026, the labeled Admin Tool password may still work.
       </p>
 
       <div class="table-responsive" style="margin-bottom: 1.5rem;">
@@ -5430,27 +5430,27 @@ def generate_custom_xfinity_xfi_page(isp):
             <tr>
               <td><strong>Xfinity xFi Gateway</strong></td>
               <td><code>admin</code></td>
-              <td>Gateway label</td>
+              <td>App-set Admin Tool password; legacy setups vary</td>
             </tr>
             <tr>
               <td><strong>Xfinity XB6</strong></td>
               <td><code>admin</code></td>
-              <td>Gateway label</td>
+              <td>App-set Admin Tool password; legacy setups vary</td>
             </tr>
             <tr>
               <td><strong>Xfinity XB7</strong></td>
               <td><code>admin</code></td>
-              <td>Gateway label</td>
+              <td>App-set Admin Tool password; legacy setups vary</td>
             </tr>
             <tr>
               <td><strong>Xfinity XB8</strong></td>
               <td><code>admin</code></td>
-              <td>Gateway label</td>
+              <td>App-set Admin Tool password; legacy setups vary</td>
             </tr>
             <tr>
               <td><strong>Xfinity XB10</strong></td>
               <td><code>admin</code></td>
-              <td>Gateway label</td>
+              <td>App-set Admin Tool password; legacy setups vary</td>
             </tr>
           </tbody>
         </table>
@@ -5462,7 +5462,7 @@ def generate_custom_xfinity_xfi_page(isp):
       </figure>
 
       <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1rem;">
-        If the label lists a <strong>Wi&#8209;Fi password</strong>, it may not always be the same as the admin password. Look specifically for <strong>admin password</strong>, <strong>router password</strong>, or a password printed near the serial number.
+        The Admin Tool password is separate from your Wi-Fi and Xfinity account passwords. Older gateways may not support the app toggle; check your model’s instructions.
       </p>
       <div style="background: rgba(239, 68, 68, 0.08); border-left: 3px solid #ef4444; padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5; margin-bottom: 2rem;">
         <strong>Important:</strong> Do not keep using the default password after logging in. Change it to a strong, unique password to protect your home network.
@@ -5484,11 +5484,11 @@ def generate_custom_xfinity_xfi_page(isp):
           <tbody>
             <tr>
               <td><strong>Change Wi&#8209;Fi name</strong></td>
-              <td>Xfinity app or 10.0.0.1</td>
+              <td>Xfinity app on newer gateways; older models vary</td>
             </tr>
             <tr>
               <td><strong>Change Wi&#8209;Fi password</strong></td>
-              <td>Xfinity app or 10.0.0.1</td>
+              <td>Xfinity app on newer gateways; older models vary</td>
             </tr>
             <tr>
               <td><strong>View connected devices</strong></td>
@@ -5520,7 +5520,7 @@ def generate_custom_xfinity_xfi_page(isp):
             </tr>
             <tr>
               <td><strong>Port forwarding</strong></td>
-              <td>10.0.0.1</td>
+              <td>Xfinity app on newer gateways</td>
             </tr>
             <tr>
               <td><strong>Advanced router configuration</strong></td>
@@ -5530,20 +5530,12 @@ def generate_custom_xfinity_xfi_page(isp):
         </table>
       </div>
       <p style="font-size: 1.025rem; line-height: 1.6; margin-bottom: 2rem;">
-        Use the <strong>Xfinity app</strong> for simple everyday tasks. Use <strong>10.0.0.1</strong> when you need advanced settings such as Bridge Mode, firewall rules, port forwarding, or local network configuration.
+        Use the <strong>Xfinity app</strong> for simple everyday tasks. Use <strong>10.0.0.1</strong> when you need advanced settings available in your model’s Admin Tool, such as Bridge Mode. Use the Xfinity app for port forwarding on newer gateways.
       </p>
 
       <!-- How to Change Wi-Fi Name and Password -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">How to Change Wi-Fi Name and Password</h2>
-      <ol style="padding-left: 1.5rem; line-height: 1.75; font-size: 1.025rem; margin-bottom: 1.25rem;">
-        <li>Log in at <strong>10.0.0.1</strong>.</li>
-        <li>Open <strong>Wi&#8209;Fi Settings</strong>, <strong>Wireless Settings</strong>, or a similar menu.</li>
-        <li>Select the 2.4 GHz and 5 GHz networks if they appear separately.</li>
-        <li>Enter a new Wi&#8209;Fi network name, also called an SSID.</li>
-        <li>Enter a strong new Wi&#8209;Fi password.</li>
-        <li>Save the changes.</li>
-        <li>Reconnect your devices using the new password.</li>
-      </ol>
+      <p>On XB6 or newer, or if you use Xfinity WiFi Extenders, change your Wi-Fi name and password in the Xfinity app. Follow Xfinity’s instructions for older models. <a href="https://www.xfinity.com/support/articles/wifi-change-admin-tool">See Xfinity’s Wi-Fi settings instructions</a>.</p>
       <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 2rem;">
         Use a Wi&#8209;Fi password with at least 12 characters. Include uppercase letters, lowercase letters, numbers, and symbols.
       </p>
@@ -5561,30 +5553,15 @@ def generate_custom_xfinity_xfi_page(isp):
         <li>Select <strong>Enable</strong>.</li>
         <li>Confirm the change.</li>
         <li>Wait for the gateway to restart.</li>
-        <li>Connect your own router to an available Ethernet LAN port on the Xfinity gateway.</li>
+        <li>Connect your personal router to an Ethernet port on the Xfinity gateway. Xfinity allows any Ethernet port, but connect only one device to the gateway while Bridge Mode is on.</li>
       </ol>
       <div style="background: rgba(245, 158, 11, 0.08); border-left: 3px solid #f59e0b; padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5; margin-bottom: 2rem;">
-        <strong>Warning:</strong> Do not enable Bridge Mode unless you have another router ready to manage Wi&#8209;Fi. Enabling Bridge Mode can disable the Xfinity gateway’s Wi&#8209;Fi network.
+        <strong>Warning:</strong> Do not enable Bridge Mode unless you have another router ready to manage Wi&#8209;Fi. Enabling Bridge Mode disables the gateway’s own Wi-Fi network. <a href="https://www.xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode">See Xfinity’s Bridge Mode instructions</a> for how to turn it off using Ethernet.
       </div>
 
       <!-- Port Forwarding -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">Port Forwarding</h2>
-      <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1rem;">
-        Port forwarding allows specific devices to receive incoming connections from the internet. It is commonly used for gaming consoles, security cameras, NAS devices, and self-hosted services.
-      </p>
-      <ol style="padding-left: 1.5rem; line-height: 1.75; font-size: 1.025rem; margin-bottom: 1.25rem;">
-        <li>Log in at <strong>10.0.0.1</strong>.</li>
-        <li>Go to <strong>Gateway</strong>.</li>
-        <li>Select <strong>Advanced Settings</strong>.</li>
-        <li>Choose <strong>Port Forwarding</strong>.</li>
-        <li>Select the device or enter its local IP address.</li>
-        <li>Add the required port or port range.</li>
-        <li>Select TCP, UDP, or both.</li>
-        <li>Save the rule.</li>
-      </ol>
-      <div style="background: rgba(245, 158, 11, 0.08); border-left: 3px solid #f59e0b; padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5; margin-bottom: 2rem;">
-        <strong>Warning:</strong> Only forward ports when necessary. Each open port can increase exposure to unwanted internet traffic.
-      </div>
+      <p>On newer Xfinity gateways, manage port forwarding in the Xfinity app under WiFi &gt; View WiFi equipment &gt; Advanced settings &gt; Port forwarding. Older models can differ. Avoid opening ports you do not need.</p>
 
       <!-- Firewall and Security Settings -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">Firewall and Security Settings</h2>
@@ -5623,7 +5600,7 @@ def generate_custom_xfinity_xfi_page(isp):
       <div class="card" style="padding: 1.25rem; margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px;">
         <h3 style="font-size: 1.15rem; font-weight: 700; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">Admin Password Not Working</h3>
         <p style="margin-bottom: 0.5rem;"><strong>Cause:</strong> The password may have been changed, entered incorrectly, or the label password may not apply to the admin login.</p>
-        <p style="margin-bottom: 0; color: var(--text-secondary);"><strong>Fix:</strong> Check the gateway label carefully. If the password still fails, use the Xfinity app or contact Xfinity support.</p>
+        <p style="margin-bottom: 0; color: var(--text-secondary);"><strong>Fix:</strong> Make sure you are using the Admin Tool password, not your Wi-Fi password. If you still cannot sign in, check the Xfinity app or contact Xfinity before resetting.</p>
       </div>
 
       <div class="card" style="padding: 1.25rem; margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px;">
@@ -5641,17 +5618,8 @@ def generate_custom_xfinity_xfi_page(isp):
       <!-- Factory Reset -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">Factory Reset</h2>
       <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1rem;">
-        A factory reset should be your last option.
+        Contact Xfinity or check the instructions for your exact gateway before resetting. Reset controls and procedures vary by model.
       </p>
-      <ol style="padding-left: 1.5rem; line-height: 1.75; font-size: 1.025rem; margin-bottom: 1.25rem;">
-        <li>Locate the <strong>Reset</strong> button on the Xfinity gateway.</li>
-        <li>Keep the gateway powered on.</li>
-        <li>Press and hold the Reset button for about 10–15 seconds.</li>
-        <li>Release the button when the gateway begins restarting.</li>
-        <li>Wait several minutes for the gateway to reboot.</li>
-        <li>Reconnect using the Wi&#8209;Fi name and password printed on the label.</li>
-        <li>Reconfigure settings through 10.0.0.1 if needed.</li>
-      </ol>
       <div style="background: rgba(239, 68, 68, 0.08); border-left: 3px solid #ef4444; padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5; margin-bottom: 2rem;">
         <strong>Warning:</strong> A factory reset removes custom Wi&#8209;Fi settings, Bridge Mode settings, port-forwarding rules, and other configurations. It may also require reactivation through Xfinity.
       </div>
@@ -5720,7 +5688,7 @@ def generate_custom_xfinity_xfi_page(isp):
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer" style="display: none;">
-            Check the label on the gateway. It may be listed as <strong>admin password</strong>, <strong>router password</strong>, or <strong>Wi&#8209;Fi password</strong>, depending on the model.
+            Use the Admin Tool password you set in the Xfinity app. If access was enabled before February 2026, the labeled Admin Tool password may still work. Do not use your Wi-Fi password.
           </div>
         </div>
 
@@ -5740,7 +5708,7 @@ def generate_custom_xfinity_xfi_page(isp):
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer" style="display: none;">
-            Yes. Use the Xfinity app or log in at 10.0.0.1 and open the Wi&#8209;Fi settings.
+            On XB6 or newer, or if you use Xfinity WiFi Extenders, change your Wi-Fi name and password in the Xfinity app. Follow Xfinity’s instructions for older models.
           </div>
         </div>
 
@@ -5750,7 +5718,7 @@ def generate_custom_xfinity_xfi_page(isp):
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer" style="display: none;">
-            Yes. Connect your router’s WAN/Internet port to an Xfinity gateway LAN port and enable Bridge Mode for the best setup.
+            Yes. Use Bridge Mode if eligible and connect only your personal router to the gateway by Ethernet.
           </div>
         </div>
 
@@ -5769,10 +5737,10 @@ def generate_custom_xfinity_xfi_page(isp):
       <div class="card" style="padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; margin-bottom: 2.5rem;">
         <h2 style="font-size: 1.35rem; font-weight: 700; margin-top: 0; margin-bottom: 0.75rem; color: var(--text-primary);">Bottom Line</h2>
         <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1rem;">
-          Use <strong>10.0.0.1</strong> to access your Xfinity gateway’s local admin page. Sign in with <strong>admin</strong> and the password printed on the gateway label, then change the default credentials as soon as possible.
+          Use <strong>10.0.0.1</strong> to access your Xfinity gateway’s local admin page. Sign in as <strong>admin</strong> with your Admin Tool password, not your Wi-Fi password.
         </p>
         <div style="background: rgba(2, 132, 199, 0.08); border-left: 3px solid var(--primary); padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5;">
-          <strong>Fastest fix:</strong> Connect to Xfinity Wi&#8209;Fi or Ethernet, type <code>10.0.0.1</code> into the browser address bar, and use the gateway label for the correct password. If the page redirects or does not load, use the Xfinity app to manage your network.
+          <strong>Fastest fix:</strong> Enable Admin Tool access in the Xfinity app if supported, then sign in at <code>10.0.0.1</code> with the separate Admin Tool password.
         </div>
       </div>
 
@@ -13123,7 +13091,7 @@ def generate_custom_10_0_0_1_page():
         "description": desc,
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
-        "dateModified": f"{TODAY}T02:00:00+00:00",
+        "dateModified": f"{XFINITY_GUIDES_UPDATED}T02:00:00+00:00",
         "author": AUTHOR_VIKAS,
         "reviewedBy": REVIEWER_LAB,
         "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"},
@@ -13133,7 +13101,7 @@ def generate_custom_10_0_0_1_page():
     howto_schema = {
         "@type": "HowTo",
         "name": "How to Log In at 10.0.0.1 and Enable Bridge Mode",
-        "description": "Step-by-step instructions to access 10.0.0.1, enable Admin Tool online access on Xfinity XB7/XB8 gateways, and configure Bridge Mode without Double NAT.",
+        "description": "Step-by-step instructions to access 10.0.0.1, enable Admin Tool online access on supported Xfinity gateways, and configure Bridge Mode without Double NAT.",
         "step": [
             {
                 "@type": "HowToStep",
@@ -13144,26 +13112,26 @@ def generate_custom_10_0_0_1_page():
             {
                 "@type": "HowToStep",
                 "position": 2,
-                "name": "Allow Admin Tool Access on XB7/XB8 (If Blocked)",
-                "text": "On newer Xfinity XB7/XB8 gateways, open the Xfinity app > WiFi > View WiFi equipment > Advanced settings > Admin Tool online access and toggle it On."
+                "name": "Enable Admin Tool access on supported Xfinity gateways",
+                "text": "Enable Admin Tool access in the Xfinity app on supported models. If this is your first time, create an Admin Tool password in the app."
             },
             {
                 "@type": "HowToStep",
                 "position": 3,
                 "name": "Open http://10.0.0.1 in the Address Bar",
-                "text": "Type http://10.0.0.1 into your browser's top address bar and press Enter. Bypass any self-signed HTTPS warning via Advanced > Proceed."
+                "text": "Type http://10.0.0.1 into your browser's top address bar and press Enter. Do not enter credentials past an unexpected browser privacy warning."
             },
             {
                 "@type": "HowToStep",
                 "position": 4,
-                "name": "Sign In With admin / password or Base Sticker",
-                "text": "Enter admin and password (or your custom/sticker credentials) and click Login."
+                "name": "Sign in with the Admin Tool credentials for your model",
+                "text": "Use the gateway’s Admin Tool username and password. On supported Xfinity gateways, use the password set in the app."
             },
             {
                 "@type": "HowToStep",
                 "position": 5,
                 "name": "Enable Bridge Mode (Optional)",
-                "text": "Unpair any xFi Pods first, then open Gateway > At a Glance, enable Bridge Mode, wait 3 minutes for reboot, and connect your personal router's WAN port to Port 4 (2.5 Gbps on XB7/XB8)."
+                "text": "If eligible, enable Bridge Mode under Gateway > At a Glance. Connect only your personal router to the gateway using an Ethernet port."
             }
         ]
     }
@@ -13192,7 +13160,7 @@ def generate_custom_10_0_0_1_page():
                 "name": "Why does 10.0.0.1 tell me to use the Xfinity app?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Comcast moved Wi-Fi credential changes and Port Forwarding into the Xfinity app on XB6, XB7, and XB8 firmware, leaving 10.0.0.1 active mainly for Bridge Mode and diagnostics. If 10.0.0.1 blocks logins completely, switch on Admin Tool online access inside the app's advanced settings."
+                    "text": "On XB6 or newer, or with Xfinity WiFi Extenders, use the Xfinity app for Wi-Fi changes. On supported gateways, the app also turns local Admin Tool access on or off."
                 }
             },
             {
@@ -13208,13 +13176,13 @@ def generate_custom_10_0_0_1_page():
                 "name": "What if I forgot my 10.0.0.1 admin password?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Try admin / password first if you never changed the factory login, or check the sticker underneath Arris and Technicolor hardware. If a custom password was lost, hold the recessed rear Reset pinhole for 15 seconds while powered on to revert to defaults."
+                    "text": "For supported Xfinity gateways, use the Admin Tool password set in the app, not your Wi-Fi or Xfinity account password. If access was enabled before February 2026, the labeled Admin Tool password may still work. If you are locked out, check your model’s recovery instructions or contact your provider before factory resetting."
                 }
             }
         ]
     }
 
-    byline_html = get_byline_html()
+    byline_html = get_byline_html(XFINITY_GUIDES_UPDATED)
 
     content = f"""
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
@@ -13236,7 +13204,7 @@ def generate_custom_10_0_0_1_page():
         </figure>
 
         <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>10.0.0.1</code> is a private local gateway IP used heavily by Xfinity (Comcast) XB3/XB6/XB7/XB8 gateways, Rogers Ignite boxes, and select Cisco or Arris routers to open their admin panel. Join your home Wi-Fi or plug in an Ethernet cable, type <code>http://10.0.0.1</code> straight into your browser's address bar (local <code>10.0.0.x</code> LAN only), and sign in with <code>admin</code> / <code>password</code> or the credentials on your unit's base sticker. On newer XB7/XB8 units, you may need to switch on <strong>Admin Tool online access</strong> in the Xfinity app first.</p>
+          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>10.0.0.1</code> is a private gateway address used by many Xfinity and Rogers gateways and some other routers. Confirm the gateway address on your device first. On supported Xfinity gateways, enable Admin Tool access in the Xfinity app before signing in. Other routers use the credentials documented for their model.</p>
         </aside>
 
         <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
@@ -13268,10 +13236,10 @@ def generate_custom_10_0_0_1_page():
             <li>Enter your username and password, then click <strong>Login</strong>.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            <strong>Blocked on an Xfinity XB7 or XB8?</strong> Newer Comcast firmware ships with local browser access turned off by default. Open the <strong>Xfinity app</strong>, tap <strong>WiFi &gt; View WiFi equipment &gt; Advanced settings &gt; Admin Tool online access</strong>, toggle <strong>Allow Admin Tool access</strong> to <strong>On</strong>, save, and reload <code>http://10.0.0.1</code>. Do this <em>before</em> enabling Bridge Mode, because those wireless menus often disappear from the app once Bridge Mode takes over.
+            On Xfinity XB6, XB7, XB8 and XB10, open the Xfinity app and go to WiFi &gt; View WiFi equipment &gt; Advanced settings &gt; Admin Tool online access. Enable access and save. The first time you enable it, set a separate Admin Tool password in the app. Then open <code>http://10.0.0.1</code> on your home network and sign in as <code>admin</code> with that password. If access was enabled before February 2026, the labeled Admin Tool password may still work. <a href="https://www.xfinity.com/support/articles/admin-tool-access">See Xfinity’s Admin Tool instructions</a>. On older models without the toggle, check with Xfinity.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            <strong>Privacy warning popping up?</strong> Chrome and Edge push HTTPS-First rules that rewrite <code>10.0.0.1</code> to <code>https://10.0.0.1</code>, tripping over the gateway's self-signed certificate with <code>NET::ERR_CERT_AUTHORITY_INVALID</code>. Nothing is compromised. Provided you typed <code>10.0.0.1</code> yourself on your own Wi-Fi, click <strong>Advanced &gt; Proceed to 10.0.0.1 (unsafe)</strong> or retype <code>http://10.0.0.1</code> explicitly.
+            <strong>Browser privacy warning?</strong> Do not enter credentials past an unexpected browser privacy warning. Check that you are on your own network and verify the address in the instructions for your model. If you cannot verify the connection, use the Xfinity app or contact your provider instead.
           </p>
         </section>
 
@@ -13303,11 +13271,11 @@ def generate_custom_10_0_0_1_page():
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Default Login</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> / <code>password</code>, <code>admin</code> / <code>admin</code>, or unique base sticker key</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">App-set Admin Tool password on supported Xfinity gateways; other models vary</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds while powered on</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varies by model. Check the provider’s instructions.</td>
                 </tr>
               </tbody>
             </table>
@@ -13317,7 +13285,7 @@ def generate_custom_10_0_0_1_page():
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Usernames and Passwords</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            Flip the gateway over and read the sticker first. Traditional Xfinity boxes shipped with <code>admin</code> and <code>password</code> (forcing a password change on your first sign-in), while newer XB7/XB8 gateways and ISP-branded Arris or Technicolor units print a unique admin key right on the base label or pull it from your Xfinity app setup.
+            For supported Xfinity models, use the Admin Tool password set in the app. If access was enabled before February 2026, the labeled Admin Tool password may still work. For other brands or older equipment, check the model documentation. Do not assume the Wi-Fi password is the Admin Tool password.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/10-0-0-1-gateway-label-default-password.webp" alt="Close-up of Xfinity cable gateway bottom label showing default login credentials and Wi-Fi passphrase" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
@@ -13335,10 +13303,10 @@ def generate_custom_10_0_0_1_page():
               </thead>
               <tbody>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/xfinity-gateway-login-admin-access/">Xfinity Gateways (XB3/XB6/XB7/XB8)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/xfinity-gateway-login-admin-access/">Xfinity Gateways (XB6/XB7/XB8/XB10)</a></td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or custom password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer firmware prompts you to create an admin password in the Xfinity app.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Admin Tool password set in the Xfinity app</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Some earlier setups may still use the labeled Admin Tool password.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/arris/">Arris</a> &amp; Technicolor ISP Units</td>
@@ -13403,11 +13371,11 @@ def generate_custom_10_0_0_1_page():
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Log into <code>http://10.0.0.1</code> and open <strong>Gateway &gt; At a Glance</strong> in the left menu.</li>
             <li>Find <strong>Bridge Mode</strong>, toggle it to <strong>Enable</strong>, and confirm the warning prompt.</li>
-            <li>Wait three full minutes while the gateway reboots into modem-only mode.</li>
-            <li>Plug your personal router's <strong>WAN</strong> port into <strong>Port 4</strong> on an XB7 or XB8 (the bottom-right port marked with an orange or red stripe for <strong>2.5 Gbps</strong> multi-gig speeds, or Port 1 on older XB3/XB6 models), then run setup on your personal router.</li>
+            <li>Wait for the gateway to restart if prompted.</li>
+            <li>Connect your personal router’s WAN port to an Ethernet port on the gateway, then finish setup on your personal router.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            Once Bridge Mode is running, your personal router hands out <code>192.168.x.x</code> addresses instead of <code>10.0.0.x</code>. Keep in mind that <code>10.0.0.1</code> often stops responding from behind your personal router unless you wire a laptop straight into a spare port on the gateway (or factory reset it to revert back to router mode).
+            Xfinity allows any Ethernet port, but connect only one device to the gateway while Bridge Mode is on. To turn it off, use a wired connection as described in <a href="https://www.xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode">Xfinity’s Bridge Mode guide</a>; do not connect a laptop alongside the personal router.
           </p>
         </section>
 
@@ -13425,19 +13393,8 @@ def generate_custom_10_0_0_1_page():
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Resetting a 10.0.0.1 Gateway</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            A factory reset wipes your custom admin password, Bridge Mode toggle, static leases, and local firewall rules. Save this for when you're permanently locked out, because ISP cable/fiber gateways take five to ten minutes to re-lock onto the network afterward, and Xfinity boxes may re-sync your cloud Wi-Fi SSID from your account automatically once online.
+            A factory reset can erase the Admin Tool password, Wi-Fi settings, Bridge Mode, and custom network rules. Check the recovery options for your model or contact your provider before resetting. If a reset is necessary, follow your provider’s exact procedure. Button location and hold time vary by model.
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/10-0-0-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on Xfinity cable gateway rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory defaults.</figcaption>
-          </figure>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Keep the gateway plugged into wall power and turned on.</li>
-            <li>Find the recessed <strong>Reset</strong> pinhole on the back panel.</li>
-            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it down for 10 to 15 seconds</strong> (on older XB3 units without a pinhole, holding the rear WPS button for 30 seconds performs the reset).</li>
-            <li>Release the pin when the front status lights flash or shut off, then wait 5 to 10 minutes for the coax/WAN light to turn solid again.</li>
-            <li>Reconnect with the factory SSID and key printed on the bottom sticker, open <code>http://10.0.0.1</code>, and re-enable Bridge Mode if you use your own router.</li>
-          </ol>
         </section>
 
         <section id="faqs" style="margin-bottom: 2.5rem;">
@@ -13453,7 +13410,7 @@ def generate_custom_10_0_0_1_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Why does 10.0.0.1 tell me to use the Xfinity app?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Comcast moved Wi-Fi credential changes and Port Forwarding into the Xfinity app on XB6, XB7, and XB8 firmware, leaving <code>10.0.0.1</code> active mainly for Bridge Mode and diagnostics. If <code>10.0.0.1</code> blocks logins completely, switch on <strong>Admin Tool online access</strong> inside the app's advanced settings.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">On XB6 or newer, or with Xfinity WiFi Extenders, use the Xfinity app for Wi-Fi changes. On supported gateways, the app also turns local Admin Tool access on or off.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Can I log into 10.0.0.1 outside my home?</h3>
@@ -13461,7 +13418,7 @@ def generate_custom_10_0_0_1_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I forgot my 10.0.0.1 admin password?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Try <code>admin</code> / <code>password</code> first if you never changed the factory login, or check the sticker underneath Arris and Technicolor hardware. If a custom password was lost, hold the recessed rear <strong>Reset</strong> pinhole for 15 seconds while powered on to revert to defaults.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">For supported Xfinity gateways, use the Admin Tool password set in the app, not your Wi-Fi or Xfinity account password. If access was enabled before February 2026, the labeled Admin Tool password may still work. If you are locked out, check your model’s recovery instructions or contact your provider before factory resetting.</p>
             </div>
           </div>
         </section>
@@ -24265,7 +24222,7 @@ def generate_sitemaps():
     # 1. ips.xml
     ip_urls = [("https://routeriphub.com/ip/", "0.9", "weekly", get_sitemap_lastmod("ip", "index"))]
     for ip_item in IP_GATEWAYS:
-        ip_urls.append((f"https://routeriphub.com/ip/{ip_item['slug']}/", "0.9", "monthly", (netgear_guides.UPDATED if ip_item["slug"] == "192-168-1-250" else get_sitemap_lastmod("ip", ip_item["slug"]))))
+        ip_urls.append((f"https://routeriphub.com/ip/{ip_item['slug']}/", "0.9", "monthly", (netgear_guides.UPDATED if ip_item["slug"] == "192-168-1-250" else XFINITY_GUIDES_UPDATED if ip_item["slug"] == "10-0-0-1" else get_sitemap_lastmod("ip", ip_item["slug"]))))
     ips_lastmod = write_sub_sitemap("ips.xml", ip_urls)
 
     # 2. brands.xml
@@ -24287,7 +24244,7 @@ def generate_sitemaps():
     # 4. isps.xml
     isp_urls = [("https://routeriphub.com/isp/", "0.9", "weekly", TODAY)]
     for isp in ISP_GATEWAYS:
-        isp_urls.append((f"https://routeriphub.com/isp/{isp['slug']}/", "0.8", "monthly", get_sitemap_lastmod("isp", isp["slug"])))
+        isp_urls.append((f"https://routeriphub.com/isp/{isp['slug']}/", "0.8", "monthly", (XFINITY_GUIDES_UPDATED if isp["slug"] == "xfinity-gateway-login-admin-access" else get_sitemap_lastmod("isp", isp["slug"]))))
     isps_lastmod = write_sub_sitemap("isps.xml", isp_urls)
 
     # 5. tools.xml
@@ -25040,7 +24997,7 @@ RouterIPHub indexes {model_count} specific router models, {brand_count} major ha
 - [Synology RT2600ac Router Guide](https://routeriphub.com/routers/synology-rt2600ac/): Dual-WAN setup, Smart Connect Wi-Fi, and factory reset procedures.
 
 ## ISP Gateway Portals & Extenders
-- [Comcast Xfinity xFi Gateway Admin Guide](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/): 10.0.0.1 login, Bridge Mode activation, and default credentials.
+- [Comcast Xfinity xFi Gateway Admin Guide](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/): 10.0.0.1 login, app-set Admin Tool passwords, and Bridge Mode.
 - [AT&T Fiber BGW Gateway Admin Guide](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/): 192.168.1.254 access, IP Passthrough configuration, and Device Access Code setup.
 - [Verizon Fios Gateway Admin Guide](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/): 192.168.1.1 login, CR1000A / G3100 setup, and admin password recovery.
 - [Spectrum Router Admin Guide](https://routeriphub.com/isp/spectrum-router-login-admin-access/): 192.168.1.1 login, My Spectrum app pairing, and Wi-Fi management.
@@ -25064,7 +25021,7 @@ RouterIPHub indexes {model_count} specific router models, {brand_count} major ha
 ## Gateway Quick Reference
 - [192.168.1.1 Setup Guide](https://routeriphub.com/ip/192-168-1-1/): Default gateway for Netgear, ASUS, Linksys, and Cisco. Factory default credentials: admin / password or admin / admin.
 - [192.168.0.1 Setup Guide](https://routeriphub.com/ip/192-168-0-1/): Default gateway for TP-Link and D-Link. Factory default credentials: admin / admin.
-- [10.0.0.1 Setup Guide](https://routeriphub.com/ip/10-0-0-1/): Default gateway for Comcast Xfinity xFi Gateways and Apple AirPort. Default credentials: admin / password.
+- [10.0.0.1 Setup Guide](https://routeriphub.com/ip/10-0-0-1/): Local gateway on some routers. On supported Xfinity models, use the Admin Tool password set in the Xfinity app.
 - [192.168.1.254 Setup Guide](https://routeriphub.com/ip/192-168-1-254/): Default gateway for AT&T Fiber BGW gateways and BT Smart Hub. Uses printed Device Access Code.
 - [192.168.100.1 Setup & Status Guide](https://routeriphub.com/ip/192-168-100-1/): Cable modem status page and gateway login for Arris SURFboard, Motorola, Netgear, and Huawei ONTs. Downstream/upstream signal diagnostic levels and default passwords.
 - [192.168.2.1 Setup Guide](https://routeriphub.com/ip/192-168-2-1/): Default gateway for Belkin routers and Bell Canada Home Hub. Factory credentials: admin / [blank].
@@ -25093,6 +25050,9 @@ Website: https://routeriphub.com
         if ip_item["slug"] == "192-168-1-250":
             llms_full_txt += f"- [{netgear_guides.IP_TITLE}](https://routeriphub.com{netgear_guides.IP_URL}): {netgear_guides.IP_DESC}\n"
             continue
+        if ip_item["slug"] == "10-0-0-1":
+            llms_full_txt += "- [10.0.0.1 Guide](https://routeriphub.com/ip/10-0-0-1/): Verify your gateway address. On supported Xfinity models, enable Admin Tool access and set its password in the Xfinity app.\n"
+            continue
         llms_full_txt += f"- [{ip_item['ip']} Guide](https://routeriphub.com/ip/{ip_item['slug']}/): Subnet {ip_item['subnet_mask']}. Brands: {ip_item['brands']}. Default credentials: {ip_item['default_creds']}.\n"
 
     llms_full_txt += "\n## 2. Hardware Models Database\n"
@@ -25106,6 +25066,9 @@ Website: https://routeriphub.com
 
     llms_full_txt += "\n## 4. ISP Gateway Portals\n"
     for isp in ISP_GATEWAYS:
+        if isp["slug"] == "xfinity-gateway-login-admin-access":
+            llms_full_txt += "- [Xfinity Gateway Login](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/): Use the app-set Admin Tool password on XB6, XB7, XB8 or XB10. Earlier enabled setups may still use the labeled Admin Tool password.\n"
+            continue
         llms_full_txt += f"- [{isp['isp_name']} {isp['gateway_name']}](https://routeriphub.com/isp/{isp['slug']}/): Gateway {isp['default_ip']} ({isp['web_address']}). Default login: {isp['default_username']} / {isp['default_password']}.\n"
 
     llms_full_txt += "\n## 5. Wi-Fi Range Extenders\n"

@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/css/style.css?v=8dc1dbfb">
-  <script src="/js/app.js?v=42ecab06" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=a6fd2097">
+  <script src="/js/app.js?v=7c9ce322" defer></script>
 
   <script type="speculationrules">
   {
@@ -108,7 +108,7 @@
       "description": "To access your Xfinity gateway, enter 10.0.0.1 in your browser. Complete setup guide for xFi XB6, XB7, XB8, default passwords, Bridge Mode, and troubleshooting.",
       "mainEntityOfPage": "https://routeriphub.com/isp/xfinity-gateway-login-admin-access/",
       "datePublished": "2026-01-15T08:00:00+00:00",
-      "dateModified": "2026-12-09T02:00:00+00:00",
+      "dateModified": "2026-12-11T02:00:00+00:00",
       "author": {
         "@type": "Person",
         "name": "Vikas Behl",
@@ -175,7 +175,7 @@
           "@type": "HowToStep",
           "position": 5,
           "name": "Enter admin username and password",
-          "text": "Enter the admin username (usually admin) and password from the gateway label."
+          "text": "On supported models, use admin and the Admin Tool password set in the Xfinity app."
         },
         {
           "@type": "HowToStep",
@@ -209,7 +209,7 @@
           "name": "Where is the Xfinity admin password?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Check the label on the gateway. It may be listed as admin password, router password, or Wi-Fi password, depending on the model."
+            "text": "Use the Admin Tool password you set in the Xfinity app. If access was enabled before February 2026, the labeled Admin Tool password may still work. Do not use your Wi-Fi password."
           }
         },
         {
@@ -225,7 +225,7 @@
           "name": "Can I change my Xfinity Wi-Fi password?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Use the Xfinity app or log in at 10.0.0.1 and open the Wi-Fi settings."
+            "text": "On XB6 or newer, or if you use Xfinity WiFi Extenders, change your Wi-Fi name and password in the Xfinity app. Follow Xfinity\u2019s instructions for older models."
           }
         },
         {
@@ -233,7 +233,7 @@
           "name": "Can I use my own router with Xfinity?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Connect your router\u2019s WAN/Internet port to an Xfinity gateway LAN port and enable Bridge Mode for the best setup."
+            "text": "Yes. Use Bridge Mode if eligible and connect only your personal router to the gateway by Ethernet."
           }
         },
         {
@@ -506,7 +506,7 @@
         <div class="byline-divider"></div>
         <div class="byline-date-group">
           <span class="byline-role">Last Updated</span>
-          <time datetime="2026-12-09" class="byline-date">December 2026</time>
+          <time datetime="2026-12-11" class="byline-date">2026-12-11</time>
         </div>
       </div>
 
@@ -515,16 +515,14 @@
         To access your Xfinity gateway, connect to your home Xfinity Wi&#8209;Fi or use an Ethernet cable, then enter <strong>10.0.0.1</strong> in your browser’s address bar. This opens the local admin page for many Xfinity-provided gateways, including Comcast xFi-compatible devices.
       </p>
       <p style="font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 1.75rem; line-height: 1.6;">
-        Most Xfinity gateways use <strong><code>http://10.0.0.1</code></strong> as the default local admin address. You may need the <strong>admin username and password</strong> printed on the gateway label or the credentials you created during setup.
+        Most Xfinity gateways use <strong><code>http://10.0.0.1</code></strong> as the default local admin address. Enable Admin Tool access in the Xfinity app if your model supports it, then use the separate Admin Tool password, not your Wi-Fi password.
       </p>
 
       <div class="action-btn-group" style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2rem;">
         <a href="http://10.0.0.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.65rem 1.25rem; font-weight: 600; text-decoration: none; border-radius: 9999px;">
           Open http://10.0.0.1 &rarr;
         </a>
-        <a href="https://10.0.0.1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.65rem 1.25rem; font-weight: 600; text-decoration: none; border-radius: 9999px;">
-          Open https://10.0.0.1 (Secure)
-        </a>
+        <a href="https://www.xfinity.com/support/articles/admin-tool-access" class="btn btn-secondary">Xfinity Admin Tool instructions</a>
       </div>
 
       <!-- Quick Answer Section -->
@@ -539,7 +537,7 @@
           <li>Access the gateway settings.</li>
         </ol>
         <div style="background: rgba(2, 132, 199, 0.08); border-left: 3px solid var(--primary); padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5;">
-          <strong>Fastest action:</strong> Connect to Xfinity Wi&#8209;Fi or Ethernet, type <code>10.0.0.1</code> into the browser address bar, and use the credentials printed on the gateway label if prompted.
+          On Xfinity XB6, XB7, XB8 and XB10, open the Xfinity app and go to WiFi &gt; View WiFi equipment &gt; Advanced settings &gt; Admin Tool online access. Enable access and save. The first time you enable it, set a separate Admin Tool password in the app. Then open <code>http://10.0.0.1</code> on your home network and sign in as <code>admin</code> with that password. If access was enabled before February 2026, the labeled Admin Tool password may still work. <a href="https://www.xfinity.com/support/articles/admin-tool-access">See Xfinity’s Admin Tool instructions</a>.
         </div>
       </div>
 
@@ -572,7 +570,7 @@
             </tr>
             <tr>
               <td><strong>Default password</strong></td>
-              <td>Check the gateway label (or previously configured password)</td>
+              <td>Use the Admin Tool password set in the app on supported models</td>
             </tr>
             <tr>
               <td><strong>Primary management method</strong></td>
@@ -609,6 +607,7 @@
 
       <!-- How to Log In -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;" id="how-to-log-in">How to Log In</h2>
+      <p>Do not enter credentials past an unexpected browser privacy warning. Check that you are on your own network and verify the address in the instructions for your model. If you cannot verify the connection, use the Xfinity app or contact your provider instead.</p>
 
       <h3 style="font-size: 1.2rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.75rem; color: var(--text-primary);">On Windows or Mac</h3>
       <ol style="padding-left: 1.5rem; line-height: 1.75; font-size: 1.025rem; margin-bottom: 1.5rem;">
@@ -617,7 +616,7 @@
         <li>Type <strong>10.0.0.1</strong> into the address bar.</li>
         <li>Press Enter.</li>
         <li>Enter <strong>admin</strong> in the username field if prompted.</li>
-        <li>Enter the password from the gateway label.</li>
+        <li>Enter the Admin Tool password for your gateway.</li>
         <li>Select <strong>Sign In</strong> or <strong>Log In</strong>.</li>
       </ol>
 
@@ -647,7 +646,7 @@
       <!-- Default Gateway Credentials -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;" id="default-gateway-credentials">Default Gateway Credentials</h2>
       <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.25rem;">
-        Xfinity gateway passwords vary by model and setup. The most reliable place to find the current password is the label on the gateway itself.
+        Xfinity gateway passwords vary by model and setup. On supported models, use the Admin Tool password you set in the Xfinity app. If access was enabled before February 2026, the labeled Admin Tool password may still work.
       </p>
 
       <div class="table-responsive" style="margin-bottom: 1.5rem;">
@@ -663,27 +662,27 @@
             <tr>
               <td><strong>Xfinity xFi Gateway</strong></td>
               <td><code>admin</code></td>
-              <td>Gateway label</td>
+              <td>App-set Admin Tool password; legacy setups vary</td>
             </tr>
             <tr>
               <td><strong>Xfinity XB6</strong></td>
               <td><code>admin</code></td>
-              <td>Gateway label</td>
+              <td>App-set Admin Tool password; legacy setups vary</td>
             </tr>
             <tr>
               <td><strong>Xfinity XB7</strong></td>
               <td><code>admin</code></td>
-              <td>Gateway label</td>
+              <td>App-set Admin Tool password; legacy setups vary</td>
             </tr>
             <tr>
               <td><strong>Xfinity XB8</strong></td>
               <td><code>admin</code></td>
-              <td>Gateway label</td>
+              <td>App-set Admin Tool password; legacy setups vary</td>
             </tr>
             <tr>
               <td><strong>Xfinity XB10</strong></td>
               <td><code>admin</code></td>
-              <td>Gateway label</td>
+              <td>App-set Admin Tool password; legacy setups vary</td>
             </tr>
           </tbody>
         </table>
@@ -695,7 +694,7 @@
       </figure>
 
       <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1rem;">
-        If the label lists a <strong>Wi&#8209;Fi password</strong>, it may not always be the same as the admin password. Look specifically for <strong>admin password</strong>, <strong>router password</strong>, or a password printed near the serial number.
+        The Admin Tool password is separate from your Wi-Fi and Xfinity account passwords. Older gateways may not support the app toggle; check your model’s instructions.
       </p>
       <div style="background: rgba(239, 68, 68, 0.08); border-left: 3px solid #ef4444; padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5; margin-bottom: 2rem;">
         <strong>Important:</strong> Do not keep using the default password after logging in. Change it to a strong, unique password to protect your home network.
@@ -717,11 +716,11 @@
           <tbody>
             <tr>
               <td><strong>Change Wi&#8209;Fi name</strong></td>
-              <td>Xfinity app or 10.0.0.1</td>
+              <td>Xfinity app on newer gateways; older models vary</td>
             </tr>
             <tr>
               <td><strong>Change Wi&#8209;Fi password</strong></td>
-              <td>Xfinity app or 10.0.0.1</td>
+              <td>Xfinity app on newer gateways; older models vary</td>
             </tr>
             <tr>
               <td><strong>View connected devices</strong></td>
@@ -753,7 +752,7 @@
             </tr>
             <tr>
               <td><strong>Port forwarding</strong></td>
-              <td>10.0.0.1</td>
+              <td>Xfinity app on newer gateways</td>
             </tr>
             <tr>
               <td><strong>Advanced router configuration</strong></td>
@@ -763,20 +762,12 @@
         </table>
       </div>
       <p style="font-size: 1.025rem; line-height: 1.6; margin-bottom: 2rem;">
-        Use the <strong>Xfinity app</strong> for simple everyday tasks. Use <strong>10.0.0.1</strong> when you need advanced settings such as Bridge Mode, firewall rules, port forwarding, or local network configuration.
+        Use the <strong>Xfinity app</strong> for simple everyday tasks. Use <strong>10.0.0.1</strong> when you need advanced settings available in your model’s Admin Tool, such as Bridge Mode. Use the Xfinity app for port forwarding on newer gateways.
       </p>
 
       <!-- How to Change Wi-Fi Name and Password -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;" id="how-to-change-wi-fi-name-and-password">How to Change Wi-Fi Name and Password</h2>
-      <ol style="padding-left: 1.5rem; line-height: 1.75; font-size: 1.025rem; margin-bottom: 1.25rem;">
-        <li>Log in at <strong>10.0.0.1</strong>.</li>
-        <li>Open <strong>Wi&#8209;Fi Settings</strong>, <strong>Wireless Settings</strong>, or a similar menu.</li>
-        <li>Select the 2.4 GHz and 5 GHz networks if they appear separately.</li>
-        <li>Enter a new Wi&#8209;Fi network name, also called an SSID.</li>
-        <li>Enter a strong new Wi&#8209;Fi password.</li>
-        <li>Save the changes.</li>
-        <li>Reconnect your devices using the new password.</li>
-      </ol>
+      <p>On XB6 or newer, or if you use Xfinity WiFi Extenders, change your Wi-Fi name and password in the Xfinity app. Follow Xfinity’s instructions for older models. <a href="https://www.xfinity.com/support/articles/wifi-change-admin-tool">See Xfinity’s Wi-Fi settings instructions</a>.</p>
       <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 2rem;">
         Use a Wi&#8209;Fi password with at least 12 characters. Include uppercase letters, lowercase letters, numbers, and symbols.
       </p>
@@ -794,30 +785,15 @@
         <li>Select <strong>Enable</strong>.</li>
         <li>Confirm the change.</li>
         <li>Wait for the gateway to restart.</li>
-        <li>Connect your own router to an available Ethernet LAN port on the Xfinity gateway.</li>
+        <li>Connect your personal router to an Ethernet port on the Xfinity gateway. Xfinity allows any Ethernet port, but connect only one device to the gateway while Bridge Mode is on.</li>
       </ol>
       <div style="background: rgba(245, 158, 11, 0.08); border-left: 3px solid #f59e0b; padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5; margin-bottom: 2rem;">
-        <strong>Warning:</strong> Do not enable Bridge Mode unless you have another router ready to manage Wi&#8209;Fi. Enabling Bridge Mode can disable the Xfinity gateway’s Wi&#8209;Fi network.
+        <strong>Warning:</strong> Do not enable Bridge Mode unless you have another router ready to manage Wi&#8209;Fi. Enabling Bridge Mode disables the gateway’s own Wi-Fi network. <a href="https://www.xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode">See Xfinity’s Bridge Mode instructions</a> for how to turn it off using Ethernet.
       </div>
 
       <!-- Port Forwarding -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;" id="port-forwarding">Port Forwarding</h2>
-      <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1rem;">
-        Port forwarding allows specific devices to receive incoming connections from the internet. It is commonly used for gaming consoles, security cameras, NAS devices, and self-hosted services.
-      </p>
-      <ol style="padding-left: 1.5rem; line-height: 1.75; font-size: 1.025rem; margin-bottom: 1.25rem;">
-        <li>Log in at <strong>10.0.0.1</strong>.</li>
-        <li>Go to <strong>Gateway</strong>.</li>
-        <li>Select <strong>Advanced Settings</strong>.</li>
-        <li>Choose <strong>Port Forwarding</strong>.</li>
-        <li>Select the device or enter its local IP address.</li>
-        <li>Add the required port or port range.</li>
-        <li>Select TCP, UDP, or both.</li>
-        <li>Save the rule.</li>
-      </ol>
-      <div style="background: rgba(245, 158, 11, 0.08); border-left: 3px solid #f59e0b; padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5; margin-bottom: 2rem;">
-        <strong>Warning:</strong> Only forward ports when necessary. Each open port can increase exposure to unwanted internet traffic.
-      </div>
+      <p>On newer Xfinity gateways, manage port forwarding in the Xfinity app under WiFi &gt; View WiFi equipment &gt; Advanced settings &gt; Port forwarding. Older models can differ. Avoid opening ports you do not need.</p>
 
       <!-- Firewall and Security Settings -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;" id="firewall-and-security-settings">Firewall and Security Settings</h2>
@@ -856,7 +832,7 @@
       <div class="card" style="padding: 1.25rem; margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px;">
         <h3 style="font-size: 1.15rem; font-weight: 700; margin-top: 0; margin-bottom: 0.5rem; color: var(--text-primary);">Admin Password Not Working</h3>
         <p style="margin-bottom: 0.5rem;"><strong>Cause:</strong> The password may have been changed, entered incorrectly, or the label password may not apply to the admin login.</p>
-        <p style="margin-bottom: 0; color: var(--text-secondary);"><strong>Fix:</strong> Check the gateway label carefully. If the password still fails, use the Xfinity app or contact Xfinity support.</p>
+        <p style="margin-bottom: 0; color: var(--text-secondary);"><strong>Fix:</strong> Make sure you are using the Admin Tool password, not your Wi-Fi password. If you still cannot sign in, check the Xfinity app or contact Xfinity before resetting.</p>
       </div>
 
       <div class="card" style="padding: 1.25rem; margin-bottom: 1rem; border: 1px solid var(--border-color); border-radius: 8px;">
@@ -874,17 +850,8 @@
       <!-- Factory Reset -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;" id="factory-reset">Factory Reset</h2>
       <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1rem;">
-        A factory reset should be your last option.
+        Contact Xfinity or check the instructions for your exact gateway before resetting. Reset controls and procedures vary by model.
       </p>
-      <ol style="padding-left: 1.5rem; line-height: 1.75; font-size: 1.025rem; margin-bottom: 1.25rem;">
-        <li>Locate the <strong>Reset</strong> button on the Xfinity gateway.</li>
-        <li>Keep the gateway powered on.</li>
-        <li>Press and hold the Reset button for about 10–15 seconds.</li>
-        <li>Release the button when the gateway begins restarting.</li>
-        <li>Wait several minutes for the gateway to reboot.</li>
-        <li>Reconnect using the Wi&#8209;Fi name and password printed on the label.</li>
-        <li>Reconfigure settings through 10.0.0.1 if needed.</li>
-      </ol>
       <div style="background: rgba(239, 68, 68, 0.08); border-left: 3px solid #ef4444; padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5; margin-bottom: 2rem;">
         <strong>Warning:</strong> A factory reset removes custom Wi&#8209;Fi settings, Bridge Mode settings, port-forwarding rules, and other configurations. It may also require reactivation through Xfinity.
       </div>
@@ -953,7 +920,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer" style="display: none;">
-            Check the label on the gateway. It may be listed as <strong>admin password</strong>, <strong>router password</strong>, or <strong>Wi&#8209;Fi password</strong>, depending on the model.
+            Use the Admin Tool password you set in the Xfinity app. If access was enabled before February 2026, the labeled Admin Tool password may still work. Do not use your Wi-Fi password.
           </div>
         </div>
 
@@ -973,7 +940,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer" style="display: none;">
-            Yes. Use the Xfinity app or log in at 10.0.0.1 and open the Wi&#8209;Fi settings.
+            On XB6 or newer, or if you use Xfinity WiFi Extenders, change your Wi-Fi name and password in the Xfinity app. Follow Xfinity’s instructions for older models.
           </div>
         </div>
 
@@ -983,7 +950,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer" style="display: none;">
-            Yes. Connect your router’s WAN/Internet port to an Xfinity gateway LAN port and enable Bridge Mode for the best setup.
+            Yes. Use Bridge Mode if eligible and connect only your personal router to the gateway by Ethernet.
           </div>
         </div>
 
@@ -1002,10 +969,10 @@
       <div class="card" style="padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; margin-bottom: 2.5rem;">
         <h2 style="font-size: 1.35rem; font-weight: 700; margin-top: 0; margin-bottom: 0.75rem; color: var(--text-primary);" id="bottom-line">Bottom Line</h2>
         <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1rem;">
-          Use <strong>10.0.0.1</strong> to access your Xfinity gateway’s local admin page. Sign in with <strong>admin</strong> and the password printed on the gateway label, then change the default credentials as soon as possible.
+          Use <strong>10.0.0.1</strong> to access your Xfinity gateway’s local admin page. Sign in as <strong>admin</strong> with your Admin Tool password, not your Wi-Fi password.
         </p>
         <div style="background: rgba(2, 132, 199, 0.08); border-left: 3px solid var(--primary); padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.95rem; line-height: 1.5;">
-          <strong>Fastest fix:</strong> Connect to Xfinity Wi&#8209;Fi or Ethernet, type <code>10.0.0.1</code> into the browser address bar, and use the gateway label for the correct password. If the page redirects or does not load, use the Xfinity app to manage your network.
+          <strong>Fastest fix:</strong> Enable Admin Tool access in the Xfinity app if supported, then sign in at <code>10.0.0.1</code> with the separate Admin Tool password.
         </div>
       </div>
 

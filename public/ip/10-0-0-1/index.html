@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/css/style.css?v=8dc1dbfb">
-  <script src="/js/app.js?v=42ecab06" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=a6fd2097">
+  <script src="/js/app.js?v=7c9ce322" defer></script>
 
   <script type="speculationrules">
   {
@@ -108,7 +108,7 @@
       "description": "Log in to 10.0.0.1 for Xfinity, Cisco, and Arris gateways. Find default passwords, enable Bridge Mode without Double NAT, and fix admin access errors.",
       "mainEntityOfPage": "https://routeriphub.com/ip/10-0-0-1/",
       "datePublished": "2026-01-15T08:00:00+00:00",
-      "dateModified": "2026-12-09T02:00:00+00:00",
+      "dateModified": "2026-12-11T02:00:00+00:00",
       "author": {
         "@type": "Person",
         "name": "Vikas Behl",
@@ -146,7 +146,7 @@
     {
       "@type": "HowTo",
       "name": "How to Log In at 10.0.0.1 and Enable Bridge Mode",
-      "description": "Step-by-step instructions to access 10.0.0.1, enable Admin Tool online access on Xfinity XB7/XB8 gateways, and configure Bridge Mode without Double NAT.",
+      "description": "Step-by-step instructions to access 10.0.0.1, enable Admin Tool online access on supported Xfinity gateways, and configure Bridge Mode without Double NAT.",
       "step": [
         {
           "@type": "HowToStep",
@@ -157,26 +157,26 @@
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "Allow Admin Tool Access on XB7/XB8 (If Blocked)",
-          "text": "On newer Xfinity XB7/XB8 gateways, open the Xfinity app > WiFi > View WiFi equipment > Advanced settings > Admin Tool online access and toggle it On."
+          "name": "Enable Admin Tool access on supported Xfinity gateways",
+          "text": "Enable Admin Tool access in the Xfinity app on supported models. If this is your first time, create an Admin Tool password in the app."
         },
         {
           "@type": "HowToStep",
           "position": 3,
           "name": "Open http://10.0.0.1 in the Address Bar",
-          "text": "Type http://10.0.0.1 into your browser's top address bar and press Enter. Bypass any self-signed HTTPS warning via Advanced > Proceed."
+          "text": "Type http://10.0.0.1 into your browser's top address bar and press Enter. Do not enter credentials past an unexpected browser privacy warning."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Sign In With admin / password or Base Sticker",
-          "text": "Enter admin and password (or your custom/sticker credentials) and click Login."
+          "name": "Sign in with the Admin Tool credentials for your model",
+          "text": "Use the gateway\u2019s Admin Tool username and password. On supported Xfinity gateways, use the password set in the app."
         },
         {
           "@type": "HowToStep",
           "position": 5,
           "name": "Enable Bridge Mode (Optional)",
-          "text": "Unpair any xFi Pods first, then open Gateway > At a Glance, enable Bridge Mode, wait 3 minutes for reboot, and connect your personal router's WAN port to Port 4 (2.5 Gbps on XB7/XB8)."
+          "text": "If eligible, enable Bridge Mode under Gateway > At a Glance. Connect only your personal router to the gateway using an Ethernet port."
         }
       ]
     },
@@ -204,7 +204,7 @@
           "name": "Why does 10.0.0.1 tell me to use the Xfinity app?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Comcast moved Wi-Fi credential changes and Port Forwarding into the Xfinity app on XB6, XB7, and XB8 firmware, leaving 10.0.0.1 active mainly for Bridge Mode and diagnostics. If 10.0.0.1 blocks logins completely, switch on Admin Tool online access inside the app's advanced settings."
+            "text": "On XB6 or newer, or with Xfinity WiFi Extenders, use the Xfinity app for Wi-Fi changes. On supported gateways, the app also turns local Admin Tool access on or off."
           }
         },
         {
@@ -220,7 +220,7 @@
           "name": "What if I forgot my 10.0.0.1 admin password?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Try admin / password first if you never changed the factory login, or check the sticker underneath Arris and Technicolor hardware. If a custom password was lost, hold the recessed rear Reset pinhole for 15 seconds while powered on to revert to defaults."
+            "text": "For supported Xfinity gateways, use the Admin Tool password set in the app, not your Wi-Fi or Xfinity account password. If access was enabled before February 2026, the labeled Admin Tool password may still work. If you are locked out, check your model\u2019s recovery instructions or contact your provider before factory resetting."
           }
         }
       ]
@@ -488,7 +488,7 @@
         <div class="byline-divider"></div>
         <div class="byline-date-group">
           <span class="byline-role">Last Updated</span>
-          <time datetime="2026-12-09" class="byline-date">December 2026</time>
+          <time datetime="2026-12-11" class="byline-date">2026-12-11</time>
         </div>
       </div>
 
@@ -500,7 +500,7 @@
         </figure>
 
         <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>10.0.0.1</code> is a private local gateway IP used heavily by Xfinity (Comcast) XB3/XB6/XB7/XB8 gateways, Rogers Ignite boxes, and select Cisco or Arris routers to open their admin panel. Join your home Wi-Fi or plug in an Ethernet cable, type <code>http://10.0.0.1</code> straight into your browser's address bar (local <code>10.0.0.x</code> LAN only), and sign in with <code>admin</code> / <code>password</code> or the credentials on your unit's base sticker. On newer XB7/XB8 units, you may need to switch on <strong>Admin Tool online access</strong> in the Xfinity app first.</p>
+          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>10.0.0.1</code> is a private gateway address used by many Xfinity and Rogers gateways and some other routers. Confirm the gateway address on your device first. On supported Xfinity gateways, enable Admin Tool access in the Xfinity app before signing in. Other routers use the credentials documented for their model.</p>
         </aside>
 
         <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
@@ -532,10 +532,10 @@
             <li>Enter your username and password, then click <strong>Login</strong>.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            <strong>Blocked on an Xfinity XB7 or XB8?</strong> Newer Comcast firmware ships with local browser access turned off by default. Open the <strong>Xfinity app</strong>, tap <strong>WiFi &gt; View WiFi equipment &gt; Advanced settings &gt; Admin Tool online access</strong>, toggle <strong>Allow Admin Tool access</strong> to <strong>On</strong>, save, and reload <code>http://10.0.0.1</code>. Do this <em>before</em> enabling Bridge Mode, because those wireless menus often disappear from the app once Bridge Mode takes over.
+            On Xfinity XB6, XB7, XB8 and XB10, open the Xfinity app and go to WiFi &gt; View WiFi equipment &gt; Advanced settings &gt; Admin Tool online access. Enable access and save. The first time you enable it, set a separate Admin Tool password in the app. Then open <code>http://10.0.0.1</code> on your home network and sign in as <code>admin</code> with that password. If access was enabled before February 2026, the labeled Admin Tool password may still work. <a href="https://www.xfinity.com/support/articles/admin-tool-access">See Xfinity’s Admin Tool instructions</a>. On older models without the toggle, check with Xfinity.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            <strong>Privacy warning popping up?</strong> Chrome and Edge push HTTPS-First rules that rewrite <code>10.0.0.1</code> to <code>https://10.0.0.1</code>, tripping over the gateway's self-signed certificate with <code>NET::ERR_CERT_AUTHORITY_INVALID</code>. Nothing is compromised. Provided you typed <code>10.0.0.1</code> yourself on your own Wi-Fi, click <strong>Advanced &gt; Proceed to 10.0.0.1 (unsafe)</strong> or retype <code>http://10.0.0.1</code> explicitly.
+            <strong>Browser privacy warning?</strong> Do not enter credentials past an unexpected browser privacy warning. Check that you are on your own network and verify the address in the instructions for your model. If you cannot verify the connection, use the Xfinity app or contact your provider instead.
           </p>
         </section>
 
@@ -567,11 +567,11 @@
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Default Login</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> / <code>password</code>, <code>admin</code> / <code>admin</code>, or unique base sticker key</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">App-set Admin Tool password on supported Xfinity gateways; other models vary</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds while powered on</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varies by model. Check the provider’s instructions.</td>
                 </tr>
               </tbody>
             </table>
@@ -581,7 +581,7 @@
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Usernames and Passwords</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            Flip the gateway over and read the sticker first. Traditional Xfinity boxes shipped with <code>admin</code> and <code>password</code> (forcing a password change on your first sign-in), while newer XB7/XB8 gateways and ISP-branded Arris or Technicolor units print a unique admin key right on the base label or pull it from your Xfinity app setup.
+            For supported Xfinity models, use the Admin Tool password set in the app. If access was enabled before February 2026, the labeled Admin Tool password may still work. For other brands or older equipment, check the model documentation. Do not assume the Wi-Fi password is the Admin Tool password.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/10-0-0-1-gateway-label-default-password.webp" alt="Close-up of Xfinity cable gateway bottom label showing default login credentials and Wi-Fi passphrase" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
@@ -599,10 +599,10 @@
               </thead>
               <tbody>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/xfinity-gateway-login-admin-access/">Xfinity Gateways (XB3/XB6/XB7/XB8)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/xfinity-gateway-login-admin-access/">Xfinity Gateways (XB6/XB7/XB8/XB10)</a></td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or custom password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer firmware prompts you to create an admin password in the Xfinity app.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Admin Tool password set in the Xfinity app</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Some earlier setups may still use the labeled Admin Tool password.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/arris/">Arris</a> &amp; Technicolor ISP Units</td>
@@ -667,11 +667,11 @@
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Log into <code>http://10.0.0.1</code> and open <strong>Gateway &gt; At a Glance</strong> in the left menu.</li>
             <li>Find <strong>Bridge Mode</strong>, toggle it to <strong>Enable</strong>, and confirm the warning prompt.</li>
-            <li>Wait three full minutes while the gateway reboots into modem-only mode.</li>
-            <li>Plug your personal router's <strong>WAN</strong> port into <strong>Port 4</strong> on an XB7 or XB8 (the bottom-right port marked with an orange or red stripe for <strong>2.5 Gbps</strong> multi-gig speeds, or Port 1 on older XB3/XB6 models), then run setup on your personal router.</li>
+            <li>Wait for the gateway to restart if prompted.</li>
+            <li>Connect your personal router’s WAN port to an Ethernet port on the gateway, then finish setup on your personal router.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            Once Bridge Mode is running, your personal router hands out <code>192.168.x.x</code> addresses instead of <code>10.0.0.x</code>. Keep in mind that <code>10.0.0.1</code> often stops responding from behind your personal router unless you wire a laptop straight into a spare port on the gateway (or factory reset it to revert back to router mode).
+            Xfinity allows any Ethernet port, but connect only one device to the gateway while Bridge Mode is on. To turn it off, use a wired connection as described in <a href="https://www.xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode">Xfinity’s Bridge Mode guide</a>; do not connect a laptop alongside the personal router.
           </p>
         </section>
 
@@ -689,19 +689,8 @@
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Resetting a 10.0.0.1 Gateway</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            A factory reset wipes your custom admin password, Bridge Mode toggle, static leases, and local firewall rules. Save this for when you're permanently locked out, because ISP cable/fiber gateways take five to ten minutes to re-lock onto the network afterward, and Xfinity boxes may re-sync your cloud Wi-Fi SSID from your account automatically once online.
+            A factory reset can erase the Admin Tool password, Wi-Fi settings, Bridge Mode, and custom network rules. Check the recovery options for your model or contact your provider before resetting. If a reset is necessary, follow your provider’s exact procedure. Button location and hold time vary by model.
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/10-0-0-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on Xfinity cable gateway rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory defaults.</figcaption>
-          </figure>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Keep the gateway plugged into wall power and turned on.</li>
-            <li>Find the recessed <strong>Reset</strong> pinhole on the back panel.</li>
-            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it down for 10 to 15 seconds</strong> (on older XB3 units without a pinhole, holding the rear WPS button for 30 seconds performs the reset).</li>
-            <li>Release the pin when the front status lights flash or shut off, then wait 5 to 10 minutes for the coax/WAN light to turn solid again.</li>
-            <li>Reconnect with the factory SSID and key printed on the bottom sticker, open <code>http://10.0.0.1</code>, and re-enable Bridge Mode if you use your own router.</li>
-          </ol>
         </section>
 
         <section id="faqs" style="margin-bottom: 2.5rem;">
@@ -717,7 +706,7 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Why does 10.0.0.1 tell me to use the Xfinity app?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Comcast moved Wi-Fi credential changes and Port Forwarding into the Xfinity app on XB6, XB7, and XB8 firmware, leaving <code>10.0.0.1</code> active mainly for Bridge Mode and diagnostics. If <code>10.0.0.1</code> blocks logins completely, switch on <strong>Admin Tool online access</strong> inside the app's advanced settings.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">On XB6 or newer, or with Xfinity WiFi Extenders, use the Xfinity app for Wi-Fi changes. On supported gateways, the app also turns local Admin Tool access on or off.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Can I log into 10.0.0.1 outside my home?</h3>
@@ -725,7 +714,7 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I forgot my 10.0.0.1 admin password?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Try <code>admin</code> / <code>password</code> first if you never changed the factory login, or check the sticker underneath Arris and Technicolor hardware. If a custom password was lost, hold the recessed rear <strong>Reset</strong> pinhole for 15 seconds while powered on to revert to defaults.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">For supported Xfinity gateways, use the Admin Tool password set in the app, not your Wi-Fi or Xfinity account password. If access was enabled before February 2026, the labeled Admin Tool password may still work. If you are locked out, check your model’s recovery instructions or contact your provider before factory resetting.</p>
             </div>
           </div>
         </section>

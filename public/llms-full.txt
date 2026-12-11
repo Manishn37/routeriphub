@@ -7,7 +7,7 @@ Website: https://routeriphub.com
 ## 1. Gateway IP Directory
 - [192.168.1.1 Guide](https://routeriphub.com/ip/192-168-1-1/): Subnet 255.255.255.0 (/24). Brands: Netgear, ASUS, Linksys, Cisco, Verizon Fios, Ubiquiti. Default credentials: admin / admin or admin / password.
 - [192.168.0.1 Guide](https://routeriphub.com/ip/192-168-0-1/): Subnet 255.255.255.0 (/24). Brands: TP-Link, D-Link, Arris, Sky Broadband, Virgin Media. Default credentials: admin / admin (or created on first boot).
-- [10.0.0.1 Guide](https://routeriphub.com/ip/10-0-0-1/): Subnet 255.255.255.0 (/24 standard local allocation). Brands: Xfinity (Comcast), Apple AirPort, Cisco, Spectrum. Default credentials: admin / password.
+- [10.0.0.1 Guide](https://routeriphub.com/ip/10-0-0-1/): Verify your gateway address. On supported Xfinity models, enable Admin Tool access and set its password in the Xfinity app.
 - [192.168.1.254 Guide](https://routeriphub.com/ip/192-168-1-254/): Subnet 255.255.255.0 (/24). Brands: AT&T Fiber (BGW320), BT Smart Hub (UK), Plusnet, 2Wire. Default credentials: admin / Printed Access Code.
 - [192.168.2.1 Guide](https://routeriphub.com/ip/192-168-2-1/): Subnet 255.255.255.0 (/24). Brands: Belkin, SMC, Bell Home Hub (Canada), Philips Hue Bridge. Default credentials: admin / [empty] or admin / admin.
 - [192.168.8.1 Guide](https://routeriphub.com/ip/192-168-8-1/): Subnet 255.255.255.0 (/24). Brands: Huawei, GL.iNet Travel Routers, 4G/5G Mobile Hotspots. Default credentials: admin / admin.
@@ -314,7 +314,7 @@ Website: https://routeriphub.com
 - [What Does a Blinking Red Light Mean on a Spectrum Router or Modem?](https://routeriphub.com/howto/spectrum-router-blinking-red-light/): Understand what a blinking red light on a Spectrum router or modem means, how to fix loose cables, power cycle properly, and resolve connection errors.
 
 ## 4. ISP Gateway Portals
-- [Xfinity (Comcast) xFi Advanced Gateway (XB6, XB7, XB8)](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/): Gateway 10.0.0.1 (http://10.0.0.1). Default login: admin / password.
+- [Xfinity Gateway Login](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/): Use the app-set Admin Tool password on XB6, XB7, XB8 or XB10. Earlier enabled setups may still use the labeled Admin Tool password.
 - [AT&T Fiber AT&T Fiber BGW320 / BGW210 Gateway](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/): Gateway 192.168.1.254 (http://192.168.1.254). Default login: admin / Printed Device Access Code (DAC).
 - [Verizon Fios Fios Router CR1000A / Fios Home Router G3100](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/): Gateway 192.168.1.1 (http://192.168.1.1). Default login: admin / Printed on router base label.
 - [Spectrum (Charter) Spectrum Wi-Fi 6 Router (SAC2V1K, SAX1V1K)](https://routeriphub.com/isp/spectrum-router-login-admin-access/): Gateway 192.168.1.1 (http://192.168.1.1). Default login: admin / admin (or managed via My Spectrum App).
