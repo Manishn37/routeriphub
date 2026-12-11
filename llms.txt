@@ -88,4 +88,4 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [Authors & Verification Lab](https://routeriphub.com/authors/): Editorial contributors and network engineering verification credentials.
 
 ## Text editions
-- [Public Markdown directory](https://routeriphub.com/text/index.md): Text copies of the same canonical pages. Supported page URLs also return Markdown when requested with `Accept: text/markdown`.
+- [Public Markdown directory](https://routeriphub.com/text/index.md): Text copies of the same canonical pages. Supported page URLs also redirect to their Markdown edition when requested with `Accept: text/markdown`.

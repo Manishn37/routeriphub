@@ -21,7 +21,7 @@ TEXT_HEADER = {'key': 'Content-Type', 'value': 'text/markdown; charset=utf-8'}
 DISCOVERY = ('## Text editions\n'
              '- [Public Markdown directory](' + BASE + '/text/index.md): '
              'Text copies of the same canonical pages. Supported page URLs also '
-             'return Markdown when requested with `Accept: text/markdown`.\n')
+             'redirect to their Markdown edition when requested with `Accept: text/markdown`.\n')
 
 @dataclass
 class Node:
@@ -153,32 +153,34 @@ def edition(public, path):
 def text_path(path):
     return '/text/'+(path.strip('/') or 'home')+'.md'
 
-def router_config(config, paths):
-    headers=list(config.get('headers', []))
-    rewrites=[r for r in config.get('rewrites',[]) if not (
-        r.get('destination','').startswith('/text/') and SWITCH in r.get('has',[]))]
-    # Match canonical paths; Vercel handles normal slash redirects separately.
+def apply_router_config(config, paths):
+    def ours(route):
+        return (route.get('destination','').startswith('/text/')
+                and SWITCH in route.get('has',[]))
+
+    old_sources = {r['source'] for k in ('redirects','rewrites')
+                   for r in config.get(k,[]) if ours(r)}
+    rewrites = [r for r in config.get('rewrites',[]) if not ours(r)]
+    if rewrites: config['rewrites'] = rewrites
+    else: config.pop('rewrites',None)
+
+    headers = [h for h in config.get('headers',[]) if not (
+        (h.get('source') in old_sources and
+         (h.get('has') == [SWITCH] or h.get('headers') == [{'key':'Vary','value':'Accept'}]))
+        or (h.get('source','').startswith('/text/') and TEXT_HEADER in h.get('headers',[])))]
+    # Vercel resolves existing static files before ordinary rewrites. Use a
+    # temporary redirect only for the explicit Markdown request, never browsers.
+    redirects = [{'source':path, 'has':[SWITCH], 'destination':text_path(path),
+                  'permanent':False} for path in paths]
+    config['redirects'] = redirects + [r for r in config.get('redirects',[]) if not ours(r)]
     for path in paths:
-        src = path.rstrip('/') or '/'
-        rewrites.append({'source':src, 'has':[SWITCH], 'destination':text_path(path)})
-        headers.append({'source':src, 'headers':[{'key':'Vary','value':'Accept'}]})
-        headers.append({'source':src,'has':[SWITCH],'headers':[TEXT_HEADER]})
-        headers.append({'source':text_path(path), 'headers':[TEXT_HEADER,
+        headers.append({'source':path,'headers':[{'key':'Vary','value':'Accept'}]})
+        headers.append({'source':text_path(path),'headers':[TEXT_HEADER,
                         {'key':'Link', 'value':'<' + BASE + path + '>; rel="canonical"'}]})
     headers.append({'source':'/text/index.md','headers':[TEXT_HEADER,
                     {'key':'X-Robots-Tag','value':'noindex, follow'}]})
-    config['headers']=headers
-    config['rewrites']=rewrites
+    config['headers'] = headers
     return config
-
-def apply_router_config(config, paths):
-    old_canonical_sources = {r['source'] for r in config.get('rewrites', [])
-        if r.get('destination','').startswith('/text/') and SWITCH in r.get('has',[])}
-    config['headers']=[h for h in config.get('headers',[]) if not (
-        (h.get('source') in old_canonical_sources and
-         (h.get('has') == [SWITCH] or h.get('headers') == [{'key':'Vary','value':'Accept'}]))
-        or (h.get('source','').startswith('/text/') and TEXT_HEADER in h.get('headers',[])))]
-    return router_config(config,paths)
 
 def generate(root):
     public = root/'public'

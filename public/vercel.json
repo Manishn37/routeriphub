@@ -5,6 +5,1374 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/home.md",
+      "permanent": false
+    },
+    {
+      "source": "/about/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/about.md",
+      "permanent": false
+    },
+    {
+      "source": "/authors/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/authors.md",
+      "permanent": false
+    },
+    {
+      "source": "/authors/vikas-behl/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/authors/vikas-behl.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/arris/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/arris.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/asus/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/asus.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/avm-fritzbox/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/avm-fritzbox.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/cisco/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/cisco.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/d-link/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/d-link.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/draytek/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/draytek.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/eero/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/eero.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/gl-inet/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/gl-inet.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/google-nest/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/google-nest.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/huawei/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/huawei.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/linksys/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/linksys.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/mikrotik/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/mikrotik.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/motorola/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/motorola.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/netgear/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/netgear.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/synology/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/synology.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/tp-link/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/tp-link.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/ubiquiti/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/ubiquiti.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/xfinity/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/xfinity.md",
+      "permanent": false
+    },
+    {
+      "source": "/brands/zyxel/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/brands/zyxel.md",
+      "permanent": false
+    },
+    {
+      "source": "/contact/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/contact.md",
+      "permanent": false
+    },
+    {
+      "source": "/developers/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/developers.md",
+      "permanent": false
+    },
+    {
+      "source": "/editorial-policy/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/editorial-policy.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/ap-setup/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/ap-setup.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/dlinkap-local/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/dlinkap-local.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/extender-linksys-com/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/extender-linksys-com.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/fritz-repeater-not-working/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/fritz-repeater-not-working.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/myrepeater-net/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/myrepeater-net.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/mywifiext-net/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/mywifiext-net.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/rangextd-extender/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/rangextd-extender.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/sewot-sw-01/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/sewot-sw-01.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/topvision-extender/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/topvision-extender.md",
+      "permanent": false
+    },
+    {
+      "source": "/extenders/tplinkrepeater-net/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/extenders/tplinkrepeater-net.md",
+      "permanent": false
+    },
+    {
+      "source": "/find-router-ip/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/find-router-ip.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/30-second-hard-factory-reset/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/30-second-hard-factory-reset.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/access-my-router-settings-page/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/access-my-router-settings-page.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/attwifimanager-login/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/attwifimanager-login.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/change-router-dns/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/change-router-dns.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/change-tenda-wifi-password-without-previous-password/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/change-tenda-wifi-password-without-previous-password.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/change-wifi-password/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/change-wifi-password.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/fiber-ont-bridge-mode-setup/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/fiber-ont-bridge-mode-setup.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/guest-wifi-network-setup/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/guest-wifi-network-setup.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/how-to-enable-upnp-router-gaming-consoles/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/how-to-enable-upnp-router-gaming-consoles.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/how-to-flush-dns-cache/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/how-to-flush-dns-cache.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/install-wifi-extender/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/install-wifi-extender.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/ipv6-default-gateway-discovery/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/ipv6-default-gateway-discovery.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/jiofi-local-html-login/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/jiofi-local-html-login.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/lpb-piso-wifi-10-0-0-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/lpb-piso-wifi-10-0-0-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/mesh-wifi-backhaul-optimization/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/mesh-wifi-backhaul-optimization.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/port-forwarding-gaming-servers/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/port-forwarding-gaming-servers.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/spectrum-router-blinking-red-light/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/spectrum-router-blinking-red-light.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/tplinkmodem-net-not-working/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/tplinkmodem-net-not-working.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/two-routers-access-point-mode/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/two-routers-access-point-mode.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/which-port-plug-router-att-gateway/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/which-port-plug-router-att-gateway.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/why-cant-i-access-my-bt-hub-manager/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/why-cant-i-access-my-bt-hub-manager.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/why-is-192-168-1-1-not-working/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/why-is-192-168-1-1-not-working.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/wifi-7-6ghz-setup-guide/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/wifi-7-6ghz-setup-guide.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/wifi-connected-no-internet-android-iphone/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/wifi-connected-no-internet-android-iphone.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/wifi-connected-no-internet-windows/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/wifi-connected-no-internet-windows.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/10-0-0-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/10-0-0-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/10-0-0-138/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/10-0-0-138.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/10-0-1-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/10-0-1-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/10-10-10-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/10-10-10-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-0-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-0-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-1-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-1-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-1-2/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-1-2.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-1-250/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-1-250.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-1-254/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-1-254.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-10-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-10-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-100-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-100-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-11-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-11-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-112-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-112-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-12-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-12-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-128-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-128-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-178-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-178-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-2-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-2-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-212-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-212-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-3-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-3-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-31-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-31-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-4-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-4-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-50-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-50-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-68-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-68-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-8-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-8-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-86-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-86-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-88-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-88-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/att-fiber-gateway-login-admin-access/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/att-fiber-gateway-login-admin-access.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/bt-smart-hub-manager-login-admin-access/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/bt-smart-hub-manager-login-admin-access.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/centurylink-modem-login-admin-access/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/centurylink-modem-login-admin-access.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/sky-broadband-hub-login-admin-access/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/sky-broadband-hub-login-admin-access.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/spectrum-router-login-admin-access/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/spectrum-router-login-admin-access.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/t-mobile-5g-gateway-login-admin-access/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/t-mobile-5g-gateway-login-admin-access.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/telstra-smart-modem-login-admin-access/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/telstra-smart-modem-login-admin-access.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/verizon-fios-gateway-login-admin-access/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/verizon-fios-gateway-login-admin-access.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/virgin-media-hub-login-admin-access/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/virgin-media-hub-login-admin-access.md",
+      "permanent": false
+    },
+    {
+      "source": "/isp/xfinity-gateway-login-admin-access/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/isp/xfinity-gateway-login-admin-access.md",
+      "permanent": false
+    },
+    {
+      "source": "/privacy/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/privacy.md",
+      "permanent": false
+    },
+    {
+      "source": "/routers/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers.md",
+      "permanent": false
+    },
+    {
+      "source": "/routers/asus-rt-ax88u/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/asus-rt-ax88u.md",
+      "permanent": false
+    },
+    {
+      "source": "/routers/netgear-nighthawk-rax120/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/netgear-nighthawk-rax120.md",
+      "permanent": false
+    },
+    {
+      "source": "/routers/netgear-nighthawk-rax50/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/netgear-nighthawk-rax50.md",
+      "permanent": false
+    },
+    {
+      "source": "/routers/netgear-nighthawk-xr1000/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/netgear-nighthawk-xr1000.md",
+      "permanent": false
+    },
+    {
+      "source": "/routers/pldt/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/pldt.md",
+      "permanent": false
+    },
+    {
+      "source": "/routers/synology-rt2600ac/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/synology-rt2600ac.md",
+      "permanent": false
+    },
+    {
+      "source": "/routers/synology-rt6600ax/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/routers/synology-rt6600ax.md",
+      "permanent": false
+    },
+    {
+      "source": "/terms/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/terms.md",
+      "permanent": false
+    },
+    {
+      "source": "/tools/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/tools.md",
+      "permanent": false
+    },
+    {
       "source": "/tools/dns-lookup",
       "destination": "/tools/dns-propagation/",
       "permanent": true
@@ -1227,22 +2595,6 @@
       ]
     },
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
-        }
-      ]
-    },
-    {
       "source": "/text/home.md",
       "headers": [
         {
@@ -1256,27 +2608,11 @@
       ]
     },
     {
-      "source": "/about",
+      "source": "/about/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/about",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1294,27 +2630,11 @@
       ]
     },
     {
-      "source": "/authors",
+      "source": "/authors/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/authors",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1332,27 +2652,11 @@
       ]
     },
     {
-      "source": "/authors/vikas-behl",
+      "source": "/authors/vikas-behl/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/authors/vikas-behl",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1370,27 +2674,11 @@
       ]
     },
     {
-      "source": "/brands",
+      "source": "/brands/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1408,27 +2696,11 @@
       ]
     },
     {
-      "source": "/brands/arris",
+      "source": "/brands/arris/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/arris",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1446,27 +2718,11 @@
       ]
     },
     {
-      "source": "/brands/asus",
+      "source": "/brands/asus/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/asus",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1484,27 +2740,11 @@
       ]
     },
     {
-      "source": "/brands/avm-fritzbox",
+      "source": "/brands/avm-fritzbox/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/avm-fritzbox",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1522,27 +2762,11 @@
       ]
     },
     {
-      "source": "/brands/cisco",
+      "source": "/brands/cisco/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/cisco",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1560,27 +2784,11 @@
       ]
     },
     {
-      "source": "/brands/d-link",
+      "source": "/brands/d-link/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/d-link",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1598,27 +2806,11 @@
       ]
     },
     {
-      "source": "/brands/draytek",
+      "source": "/brands/draytek/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/draytek",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1636,27 +2828,11 @@
       ]
     },
     {
-      "source": "/brands/eero",
+      "source": "/brands/eero/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/eero",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1674,27 +2850,11 @@
       ]
     },
     {
-      "source": "/brands/gl-inet",
+      "source": "/brands/gl-inet/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/gl-inet",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1712,27 +2872,11 @@
       ]
     },
     {
-      "source": "/brands/google-nest",
+      "source": "/brands/google-nest/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/google-nest",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1750,27 +2894,11 @@
       ]
     },
     {
-      "source": "/brands/huawei",
+      "source": "/brands/huawei/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/huawei",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1788,27 +2916,11 @@
       ]
     },
     {
-      "source": "/brands/linksys",
+      "source": "/brands/linksys/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/linksys",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1826,27 +2938,11 @@
       ]
     },
     {
-      "source": "/brands/mikrotik",
+      "source": "/brands/mikrotik/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/mikrotik",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1864,27 +2960,11 @@
       ]
     },
     {
-      "source": "/brands/motorola",
+      "source": "/brands/motorola/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/motorola",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1902,27 +2982,11 @@
       ]
     },
     {
-      "source": "/brands/netgear",
+      "source": "/brands/netgear/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/netgear",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1940,27 +3004,11 @@
       ]
     },
     {
-      "source": "/brands/synology",
+      "source": "/brands/synology/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/synology",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -1978,27 +3026,11 @@
       ]
     },
     {
-      "source": "/brands/tp-link",
+      "source": "/brands/tp-link/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/tp-link",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2016,27 +3048,11 @@
       ]
     },
     {
-      "source": "/brands/ubiquiti",
+      "source": "/brands/ubiquiti/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/ubiquiti",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2054,27 +3070,11 @@
       ]
     },
     {
-      "source": "/brands/xfinity",
+      "source": "/brands/xfinity/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/xfinity",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2092,27 +3092,11 @@
       ]
     },
     {
-      "source": "/brands/zyxel",
+      "source": "/brands/zyxel/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/brands/zyxel",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2130,27 +3114,11 @@
       ]
     },
     {
-      "source": "/contact",
+      "source": "/contact/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/contact",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2168,27 +3136,11 @@
       ]
     },
     {
-      "source": "/developers",
+      "source": "/developers/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/developers",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2206,27 +3158,11 @@
       ]
     },
     {
-      "source": "/editorial-policy",
+      "source": "/editorial-policy/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/editorial-policy",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2244,27 +3180,11 @@
       ]
     },
     {
-      "source": "/extenders",
+      "source": "/extenders/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2282,27 +3202,11 @@
       ]
     },
     {
-      "source": "/extenders/ap-setup",
+      "source": "/extenders/ap-setup/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders/ap-setup",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2320,27 +3224,11 @@
       ]
     },
     {
-      "source": "/extenders/dlinkap-local",
+      "source": "/extenders/dlinkap-local/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders/dlinkap-local",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2358,27 +3246,11 @@
       ]
     },
     {
-      "source": "/extenders/extender-linksys-com",
+      "source": "/extenders/extender-linksys-com/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders/extender-linksys-com",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2396,27 +3268,11 @@
       ]
     },
     {
-      "source": "/extenders/fritz-repeater-not-working",
+      "source": "/extenders/fritz-repeater-not-working/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders/fritz-repeater-not-working",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2434,27 +3290,11 @@
       ]
     },
     {
-      "source": "/extenders/myrepeater-net",
+      "source": "/extenders/myrepeater-net/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders/myrepeater-net",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2472,27 +3312,11 @@
       ]
     },
     {
-      "source": "/extenders/mywifiext-net",
+      "source": "/extenders/mywifiext-net/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders/mywifiext-net",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2510,27 +3334,11 @@
       ]
     },
     {
-      "source": "/extenders/rangextd-extender",
+      "source": "/extenders/rangextd-extender/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders/rangextd-extender",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2548,27 +3356,11 @@
       ]
     },
     {
-      "source": "/extenders/sewot-sw-01",
+      "source": "/extenders/sewot-sw-01/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders/sewot-sw-01",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2586,27 +3378,11 @@
       ]
     },
     {
-      "source": "/extenders/topvision-extender",
+      "source": "/extenders/topvision-extender/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders/topvision-extender",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2624,27 +3400,11 @@
       ]
     },
     {
-      "source": "/extenders/tplinkrepeater-net",
+      "source": "/extenders/tplinkrepeater-net/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/extenders/tplinkrepeater-net",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2662,27 +3422,11 @@
       ]
     },
     {
-      "source": "/find-router-ip",
+      "source": "/find-router-ip/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/find-router-ip",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2700,27 +3444,11 @@
       ]
     },
     {
-      "source": "/howto",
+      "source": "/howto/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2738,27 +3466,11 @@
       ]
     },
     {
-      "source": "/howto/30-second-hard-factory-reset",
+      "source": "/howto/30-second-hard-factory-reset/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/30-second-hard-factory-reset",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2776,27 +3488,11 @@
       ]
     },
     {
-      "source": "/howto/access-my-router-settings-page",
+      "source": "/howto/access-my-router-settings-page/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/access-my-router-settings-page",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2814,27 +3510,11 @@
       ]
     },
     {
-      "source": "/howto/attwifimanager-login",
+      "source": "/howto/attwifimanager-login/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/attwifimanager-login",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2852,27 +3532,11 @@
       ]
     },
     {
-      "source": "/howto/change-router-dns",
+      "source": "/howto/change-router-dns/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/change-router-dns",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2890,27 +3554,11 @@
       ]
     },
     {
-      "source": "/howto/change-tenda-wifi-password-without-previous-password",
+      "source": "/howto/change-tenda-wifi-password-without-previous-password/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/change-tenda-wifi-password-without-previous-password",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2928,27 +3576,11 @@
       ]
     },
     {
-      "source": "/howto/change-wifi-password",
+      "source": "/howto/change-wifi-password/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/change-wifi-password",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -2966,27 +3598,11 @@
       ]
     },
     {
-      "source": "/howto/fiber-ont-bridge-mode-setup",
+      "source": "/howto/fiber-ont-bridge-mode-setup/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/fiber-ont-bridge-mode-setup",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3004,27 +3620,11 @@
       ]
     },
     {
-      "source": "/howto/guest-wifi-network-setup",
+      "source": "/howto/guest-wifi-network-setup/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/guest-wifi-network-setup",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3042,27 +3642,11 @@
       ]
     },
     {
-      "source": "/howto/how-to-enable-upnp-router-gaming-consoles",
+      "source": "/howto/how-to-enable-upnp-router-gaming-consoles/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/how-to-enable-upnp-router-gaming-consoles",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3080,27 +3664,11 @@
       ]
     },
     {
-      "source": "/howto/how-to-flush-dns-cache",
+      "source": "/howto/how-to-flush-dns-cache/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/how-to-flush-dns-cache",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3118,27 +3686,11 @@
       ]
     },
     {
-      "source": "/howto/install-wifi-extender",
+      "source": "/howto/install-wifi-extender/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/install-wifi-extender",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3156,27 +3708,11 @@
       ]
     },
     {
-      "source": "/howto/ipv6-default-gateway-discovery",
+      "source": "/howto/ipv6-default-gateway-discovery/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/ipv6-default-gateway-discovery",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3194,27 +3730,11 @@
       ]
     },
     {
-      "source": "/howto/jiofi-local-html-login",
+      "source": "/howto/jiofi-local-html-login/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/jiofi-local-html-login",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3232,27 +3752,11 @@
       ]
     },
     {
-      "source": "/howto/lpb-piso-wifi-10-0-0-1",
+      "source": "/howto/lpb-piso-wifi-10-0-0-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/lpb-piso-wifi-10-0-0-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3270,27 +3774,11 @@
       ]
     },
     {
-      "source": "/howto/mesh-wifi-backhaul-optimization",
+      "source": "/howto/mesh-wifi-backhaul-optimization/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/mesh-wifi-backhaul-optimization",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3308,27 +3796,11 @@
       ]
     },
     {
-      "source": "/howto/port-forwarding-gaming-servers",
+      "source": "/howto/port-forwarding-gaming-servers/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/port-forwarding-gaming-servers",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3346,27 +3818,11 @@
       ]
     },
     {
-      "source": "/howto/spectrum-router-blinking-red-light",
+      "source": "/howto/spectrum-router-blinking-red-light/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/spectrum-router-blinking-red-light",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3384,27 +3840,11 @@
       ]
     },
     {
-      "source": "/howto/tplinkmodem-net-not-working",
+      "source": "/howto/tplinkmodem-net-not-working/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/tplinkmodem-net-not-working",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3422,27 +3862,11 @@
       ]
     },
     {
-      "source": "/howto/two-routers-access-point-mode",
+      "source": "/howto/two-routers-access-point-mode/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/two-routers-access-point-mode",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3460,27 +3884,11 @@
       ]
     },
     {
-      "source": "/howto/which-port-plug-router-att-gateway",
+      "source": "/howto/which-port-plug-router-att-gateway/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/which-port-plug-router-att-gateway",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3498,27 +3906,11 @@
       ]
     },
     {
-      "source": "/howto/why-cant-i-access-my-bt-hub-manager",
+      "source": "/howto/why-cant-i-access-my-bt-hub-manager/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/why-cant-i-access-my-bt-hub-manager",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3536,27 +3928,11 @@
       ]
     },
     {
-      "source": "/howto/why-is-192-168-1-1-not-working",
+      "source": "/howto/why-is-192-168-1-1-not-working/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/why-is-192-168-1-1-not-working",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3574,27 +3950,11 @@
       ]
     },
     {
-      "source": "/howto/wifi-7-6ghz-setup-guide",
+      "source": "/howto/wifi-7-6ghz-setup-guide/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/wifi-7-6ghz-setup-guide",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3612,27 +3972,11 @@
       ]
     },
     {
-      "source": "/howto/wifi-connected-no-internet-android-iphone",
+      "source": "/howto/wifi-connected-no-internet-android-iphone/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/wifi-connected-no-internet-android-iphone",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3650,27 +3994,11 @@
       ]
     },
     {
-      "source": "/howto/wifi-connected-no-internet-windows",
+      "source": "/howto/wifi-connected-no-internet-windows/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/howto/wifi-connected-no-internet-windows",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3688,27 +4016,11 @@
       ]
     },
     {
-      "source": "/ip",
+      "source": "/ip/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3726,27 +4038,11 @@
       ]
     },
     {
-      "source": "/ip/10-0-0-1",
+      "source": "/ip/10-0-0-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/10-0-0-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3764,27 +4060,11 @@
       ]
     },
     {
-      "source": "/ip/10-0-0-138",
+      "source": "/ip/10-0-0-138/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/10-0-0-138",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3802,27 +4082,11 @@
       ]
     },
     {
-      "source": "/ip/10-0-1-1",
+      "source": "/ip/10-0-1-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/10-0-1-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3840,27 +4104,11 @@
       ]
     },
     {
-      "source": "/ip/10-10-10-1",
+      "source": "/ip/10-10-10-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/10-10-10-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3878,27 +4126,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-0-1",
+      "source": "/ip/192-168-0-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-0-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3916,27 +4148,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-1-1",
+      "source": "/ip/192-168-1-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-1-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3954,27 +4170,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-1-2",
+      "source": "/ip/192-168-1-2/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-1-2",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -3992,27 +4192,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-1-250",
+      "source": "/ip/192-168-1-250/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-1-250",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4030,27 +4214,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-1-254",
+      "source": "/ip/192-168-1-254/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-1-254",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4068,27 +4236,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-10-1",
+      "source": "/ip/192-168-10-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-10-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4106,27 +4258,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-100-1",
+      "source": "/ip/192-168-100-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-100-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4144,27 +4280,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-11-1",
+      "source": "/ip/192-168-11-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-11-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4182,27 +4302,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-112-1",
+      "source": "/ip/192-168-112-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-112-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4220,27 +4324,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-12-1",
+      "source": "/ip/192-168-12-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-12-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4258,27 +4346,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-128-1",
+      "source": "/ip/192-168-128-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-128-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4296,27 +4368,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-178-1",
+      "source": "/ip/192-168-178-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-178-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4334,27 +4390,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-2-1",
+      "source": "/ip/192-168-2-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-2-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4372,27 +4412,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-212-1",
+      "source": "/ip/192-168-212-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-212-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4410,27 +4434,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-3-1",
+      "source": "/ip/192-168-3-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-3-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4448,27 +4456,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-31-1",
+      "source": "/ip/192-168-31-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-31-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4486,27 +4478,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-4-1",
+      "source": "/ip/192-168-4-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-4-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4524,27 +4500,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-50-1",
+      "source": "/ip/192-168-50-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-50-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4562,27 +4522,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-68-1",
+      "source": "/ip/192-168-68-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-68-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4600,27 +4544,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-8-1",
+      "source": "/ip/192-168-8-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-8-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4638,27 +4566,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-86-1",
+      "source": "/ip/192-168-86-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-86-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4676,27 +4588,11 @@
       ]
     },
     {
-      "source": "/ip/192-168-88-1",
+      "source": "/ip/192-168-88-1/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/ip/192-168-88-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4714,27 +4610,11 @@
       ]
     },
     {
-      "source": "/isp",
+      "source": "/isp/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4752,27 +4632,11 @@
       ]
     },
     {
-      "source": "/isp/att-fiber-gateway-login-admin-access",
+      "source": "/isp/att-fiber-gateway-login-admin-access/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp/att-fiber-gateway-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4790,27 +4654,11 @@
       ]
     },
     {
-      "source": "/isp/bt-smart-hub-manager-login-admin-access",
+      "source": "/isp/bt-smart-hub-manager-login-admin-access/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp/bt-smart-hub-manager-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4828,27 +4676,11 @@
       ]
     },
     {
-      "source": "/isp/centurylink-modem-login-admin-access",
+      "source": "/isp/centurylink-modem-login-admin-access/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp/centurylink-modem-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4866,27 +4698,11 @@
       ]
     },
     {
-      "source": "/isp/sky-broadband-hub-login-admin-access",
+      "source": "/isp/sky-broadband-hub-login-admin-access/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp/sky-broadband-hub-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4904,27 +4720,11 @@
       ]
     },
     {
-      "source": "/isp/spectrum-router-login-admin-access",
+      "source": "/isp/spectrum-router-login-admin-access/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp/spectrum-router-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4942,27 +4742,11 @@
       ]
     },
     {
-      "source": "/isp/t-mobile-5g-gateway-login-admin-access",
+      "source": "/isp/t-mobile-5g-gateway-login-admin-access/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp/t-mobile-5g-gateway-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -4980,27 +4764,11 @@
       ]
     },
     {
-      "source": "/isp/telstra-smart-modem-login-admin-access",
+      "source": "/isp/telstra-smart-modem-login-admin-access/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp/telstra-smart-modem-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5018,27 +4786,11 @@
       ]
     },
     {
-      "source": "/isp/verizon-fios-gateway-login-admin-access",
+      "source": "/isp/verizon-fios-gateway-login-admin-access/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp/verizon-fios-gateway-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5056,27 +4808,11 @@
       ]
     },
     {
-      "source": "/isp/virgin-media-hub-login-admin-access",
+      "source": "/isp/virgin-media-hub-login-admin-access/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp/virgin-media-hub-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5094,27 +4830,11 @@
       ]
     },
     {
-      "source": "/isp/xfinity-gateway-login-admin-access",
+      "source": "/isp/xfinity-gateway-login-admin-access/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/isp/xfinity-gateway-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5132,27 +4852,11 @@
       ]
     },
     {
-      "source": "/privacy",
+      "source": "/privacy/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/privacy",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5170,27 +4874,11 @@
       ]
     },
     {
-      "source": "/routers",
+      "source": "/routers/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/routers",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5208,27 +4896,11 @@
       ]
     },
     {
-      "source": "/routers/asus-rt-ax88u",
+      "source": "/routers/asus-rt-ax88u/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/routers/asus-rt-ax88u",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5246,27 +4918,11 @@
       ]
     },
     {
-      "source": "/routers/netgear-nighthawk-rax120",
+      "source": "/routers/netgear-nighthawk-rax120/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/routers/netgear-nighthawk-rax120",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5284,27 +4940,11 @@
       ]
     },
     {
-      "source": "/routers/netgear-nighthawk-rax50",
+      "source": "/routers/netgear-nighthawk-rax50/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/routers/netgear-nighthawk-rax50",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5322,27 +4962,11 @@
       ]
     },
     {
-      "source": "/routers/netgear-nighthawk-xr1000",
+      "source": "/routers/netgear-nighthawk-xr1000/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/routers/netgear-nighthawk-xr1000",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5360,27 +4984,11 @@
       ]
     },
     {
-      "source": "/routers/pldt",
+      "source": "/routers/pldt/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/routers/pldt",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5398,27 +5006,11 @@
       ]
     },
     {
-      "source": "/routers/synology-rt2600ac",
+      "source": "/routers/synology-rt2600ac/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/routers/synology-rt2600ac",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5436,27 +5028,11 @@
       ]
     },
     {
-      "source": "/routers/synology-rt6600ax",
+      "source": "/routers/synology-rt6600ax/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/routers/synology-rt6600ax",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5474,27 +5050,11 @@
       ]
     },
     {
-      "source": "/terms",
+      "source": "/terms/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/terms",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5512,27 +5072,11 @@
       ]
     },
     {
-      "source": "/tools",
+      "source": "/tools/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/tools",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/markdown; charset=utf-8"
         }
       ]
     },
@@ -5561,1262 +5105,6 @@
           "value": "noindex, follow"
         }
       ]
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/home.md"
-    },
-    {
-      "source": "/about",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/about.md"
-    },
-    {
-      "source": "/authors",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/authors.md"
-    },
-    {
-      "source": "/authors/vikas-behl",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/authors/vikas-behl.md"
-    },
-    {
-      "source": "/brands",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands.md"
-    },
-    {
-      "source": "/brands/arris",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/arris.md"
-    },
-    {
-      "source": "/brands/asus",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/asus.md"
-    },
-    {
-      "source": "/brands/avm-fritzbox",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/avm-fritzbox.md"
-    },
-    {
-      "source": "/brands/cisco",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/cisco.md"
-    },
-    {
-      "source": "/brands/d-link",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/d-link.md"
-    },
-    {
-      "source": "/brands/draytek",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/draytek.md"
-    },
-    {
-      "source": "/brands/eero",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/eero.md"
-    },
-    {
-      "source": "/brands/gl-inet",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/gl-inet.md"
-    },
-    {
-      "source": "/brands/google-nest",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/google-nest.md"
-    },
-    {
-      "source": "/brands/huawei",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/huawei.md"
-    },
-    {
-      "source": "/brands/linksys",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/linksys.md"
-    },
-    {
-      "source": "/brands/mikrotik",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/mikrotik.md"
-    },
-    {
-      "source": "/brands/motorola",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/motorola.md"
-    },
-    {
-      "source": "/brands/netgear",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/netgear.md"
-    },
-    {
-      "source": "/brands/synology",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/synology.md"
-    },
-    {
-      "source": "/brands/tp-link",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/tp-link.md"
-    },
-    {
-      "source": "/brands/ubiquiti",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/ubiquiti.md"
-    },
-    {
-      "source": "/brands/xfinity",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/xfinity.md"
-    },
-    {
-      "source": "/brands/zyxel",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/brands/zyxel.md"
-    },
-    {
-      "source": "/contact",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/contact.md"
-    },
-    {
-      "source": "/developers",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/developers.md"
-    },
-    {
-      "source": "/editorial-policy",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/editorial-policy.md"
-    },
-    {
-      "source": "/extenders",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders.md"
-    },
-    {
-      "source": "/extenders/ap-setup",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders/ap-setup.md"
-    },
-    {
-      "source": "/extenders/dlinkap-local",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders/dlinkap-local.md"
-    },
-    {
-      "source": "/extenders/extender-linksys-com",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders/extender-linksys-com.md"
-    },
-    {
-      "source": "/extenders/fritz-repeater-not-working",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders/fritz-repeater-not-working.md"
-    },
-    {
-      "source": "/extenders/myrepeater-net",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders/myrepeater-net.md"
-    },
-    {
-      "source": "/extenders/mywifiext-net",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders/mywifiext-net.md"
-    },
-    {
-      "source": "/extenders/rangextd-extender",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders/rangextd-extender.md"
-    },
-    {
-      "source": "/extenders/sewot-sw-01",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders/sewot-sw-01.md"
-    },
-    {
-      "source": "/extenders/topvision-extender",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders/topvision-extender.md"
-    },
-    {
-      "source": "/extenders/tplinkrepeater-net",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/extenders/tplinkrepeater-net.md"
-    },
-    {
-      "source": "/find-router-ip",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/find-router-ip.md"
-    },
-    {
-      "source": "/howto",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto.md"
-    },
-    {
-      "source": "/howto/30-second-hard-factory-reset",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/30-second-hard-factory-reset.md"
-    },
-    {
-      "source": "/howto/access-my-router-settings-page",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/access-my-router-settings-page.md"
-    },
-    {
-      "source": "/howto/attwifimanager-login",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/attwifimanager-login.md"
-    },
-    {
-      "source": "/howto/change-router-dns",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/change-router-dns.md"
-    },
-    {
-      "source": "/howto/change-tenda-wifi-password-without-previous-password",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/change-tenda-wifi-password-without-previous-password.md"
-    },
-    {
-      "source": "/howto/change-wifi-password",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/change-wifi-password.md"
-    },
-    {
-      "source": "/howto/fiber-ont-bridge-mode-setup",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/fiber-ont-bridge-mode-setup.md"
-    },
-    {
-      "source": "/howto/guest-wifi-network-setup",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/guest-wifi-network-setup.md"
-    },
-    {
-      "source": "/howto/how-to-enable-upnp-router-gaming-consoles",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/how-to-enable-upnp-router-gaming-consoles.md"
-    },
-    {
-      "source": "/howto/how-to-flush-dns-cache",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/how-to-flush-dns-cache.md"
-    },
-    {
-      "source": "/howto/install-wifi-extender",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/install-wifi-extender.md"
-    },
-    {
-      "source": "/howto/ipv6-default-gateway-discovery",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/ipv6-default-gateway-discovery.md"
-    },
-    {
-      "source": "/howto/jiofi-local-html-login",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/jiofi-local-html-login.md"
-    },
-    {
-      "source": "/howto/lpb-piso-wifi-10-0-0-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/lpb-piso-wifi-10-0-0-1.md"
-    },
-    {
-      "source": "/howto/mesh-wifi-backhaul-optimization",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/mesh-wifi-backhaul-optimization.md"
-    },
-    {
-      "source": "/howto/port-forwarding-gaming-servers",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/port-forwarding-gaming-servers.md"
-    },
-    {
-      "source": "/howto/spectrum-router-blinking-red-light",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/spectrum-router-blinking-red-light.md"
-    },
-    {
-      "source": "/howto/tplinkmodem-net-not-working",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/tplinkmodem-net-not-working.md"
-    },
-    {
-      "source": "/howto/two-routers-access-point-mode",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/two-routers-access-point-mode.md"
-    },
-    {
-      "source": "/howto/which-port-plug-router-att-gateway",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/which-port-plug-router-att-gateway.md"
-    },
-    {
-      "source": "/howto/why-cant-i-access-my-bt-hub-manager",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/why-cant-i-access-my-bt-hub-manager.md"
-    },
-    {
-      "source": "/howto/why-is-192-168-1-1-not-working",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/why-is-192-168-1-1-not-working.md"
-    },
-    {
-      "source": "/howto/wifi-7-6ghz-setup-guide",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/wifi-7-6ghz-setup-guide.md"
-    },
-    {
-      "source": "/howto/wifi-connected-no-internet-android-iphone",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/wifi-connected-no-internet-android-iphone.md"
-    },
-    {
-      "source": "/howto/wifi-connected-no-internet-windows",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/howto/wifi-connected-no-internet-windows.md"
-    },
-    {
-      "source": "/ip",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip.md"
-    },
-    {
-      "source": "/ip/10-0-0-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/10-0-0-1.md"
-    },
-    {
-      "source": "/ip/10-0-0-138",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/10-0-0-138.md"
-    },
-    {
-      "source": "/ip/10-0-1-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/10-0-1-1.md"
-    },
-    {
-      "source": "/ip/10-10-10-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/10-10-10-1.md"
-    },
-    {
-      "source": "/ip/192-168-0-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-0-1.md"
-    },
-    {
-      "source": "/ip/192-168-1-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-1-1.md"
-    },
-    {
-      "source": "/ip/192-168-1-2",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-1-2.md"
-    },
-    {
-      "source": "/ip/192-168-1-250",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-1-250.md"
-    },
-    {
-      "source": "/ip/192-168-1-254",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-1-254.md"
-    },
-    {
-      "source": "/ip/192-168-10-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-10-1.md"
-    },
-    {
-      "source": "/ip/192-168-100-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-100-1.md"
-    },
-    {
-      "source": "/ip/192-168-11-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-11-1.md"
-    },
-    {
-      "source": "/ip/192-168-112-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-112-1.md"
-    },
-    {
-      "source": "/ip/192-168-12-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-12-1.md"
-    },
-    {
-      "source": "/ip/192-168-128-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-128-1.md"
-    },
-    {
-      "source": "/ip/192-168-178-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-178-1.md"
-    },
-    {
-      "source": "/ip/192-168-2-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-2-1.md"
-    },
-    {
-      "source": "/ip/192-168-212-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-212-1.md"
-    },
-    {
-      "source": "/ip/192-168-3-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-3-1.md"
-    },
-    {
-      "source": "/ip/192-168-31-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-31-1.md"
-    },
-    {
-      "source": "/ip/192-168-4-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-4-1.md"
-    },
-    {
-      "source": "/ip/192-168-50-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-50-1.md"
-    },
-    {
-      "source": "/ip/192-168-68-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-68-1.md"
-    },
-    {
-      "source": "/ip/192-168-8-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-8-1.md"
-    },
-    {
-      "source": "/ip/192-168-86-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-86-1.md"
-    },
-    {
-      "source": "/ip/192-168-88-1",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/ip/192-168-88-1.md"
-    },
-    {
-      "source": "/isp",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp.md"
-    },
-    {
-      "source": "/isp/att-fiber-gateway-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp/att-fiber-gateway-login-admin-access.md"
-    },
-    {
-      "source": "/isp/bt-smart-hub-manager-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp/bt-smart-hub-manager-login-admin-access.md"
-    },
-    {
-      "source": "/isp/centurylink-modem-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp/centurylink-modem-login-admin-access.md"
-    },
-    {
-      "source": "/isp/sky-broadband-hub-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp/sky-broadband-hub-login-admin-access.md"
-    },
-    {
-      "source": "/isp/spectrum-router-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp/spectrum-router-login-admin-access.md"
-    },
-    {
-      "source": "/isp/t-mobile-5g-gateway-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp/t-mobile-5g-gateway-login-admin-access.md"
-    },
-    {
-      "source": "/isp/telstra-smart-modem-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp/telstra-smart-modem-login-admin-access.md"
-    },
-    {
-      "source": "/isp/verizon-fios-gateway-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp/verizon-fios-gateway-login-admin-access.md"
-    },
-    {
-      "source": "/isp/virgin-media-hub-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp/virgin-media-hub-login-admin-access.md"
-    },
-    {
-      "source": "/isp/xfinity-gateway-login-admin-access",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/isp/xfinity-gateway-login-admin-access.md"
-    },
-    {
-      "source": "/privacy",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/privacy.md"
-    },
-    {
-      "source": "/routers",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/routers.md"
-    },
-    {
-      "source": "/routers/asus-rt-ax88u",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/routers/asus-rt-ax88u.md"
-    },
-    {
-      "source": "/routers/netgear-nighthawk-rax120",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/routers/netgear-nighthawk-rax120.md"
-    },
-    {
-      "source": "/routers/netgear-nighthawk-rax50",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/routers/netgear-nighthawk-rax50.md"
-    },
-    {
-      "source": "/routers/netgear-nighthawk-xr1000",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/routers/netgear-nighthawk-xr1000.md"
-    },
-    {
-      "source": "/routers/pldt",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/routers/pldt.md"
-    },
-    {
-      "source": "/routers/synology-rt2600ac",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/routers/synology-rt2600ac.md"
-    },
-    {
-      "source": "/routers/synology-rt6600ax",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/routers/synology-rt6600ax.md"
-    },
-    {
-      "source": "/terms",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/terms.md"
-    },
-    {
-      "source": "/tools",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "^\\s*text/markdown\\s*$"
-        }
-      ],
-      "destination": "/text/tools.md"
     }
   ]
 }
