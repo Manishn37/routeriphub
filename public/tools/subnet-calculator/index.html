@@ -378,12 +378,12 @@
         <div class="tool-grid-2">
           <div>
             <div class="form-group">
-              <label for="subnet-ip">IP Address</label>
-              <input type="text" id="subnet-ip" class="form-control" value="192.168.1.1" placeholder="e.g. 192.168.1.1">
+              <label for="calc-ip">IP Address</label>
+              <input type="text" id="calc-ip" class="form-control" inputmode="decimal" spellcheck="false" value="192.168.1.1" placeholder="e.g. 192.168.1.1">
             </div>
             <div class="form-group">
-              <label for="subnet-cidr">CIDR Prefix / Subnet Mask</label>
-              <select id="subnet-cidr" class="form-control">
+              <label for="calc-cidr">CIDR Prefix / Subnet Mask</label>
+              <select id="calc-cidr" class="form-control">
                 <option value="24" selected>/24 - 255.255.255.0 (256 IPs, 254 hosts)</option>
                 <option value="25">/25 - 255.255.255.128 (128 IPs, 126 hosts)</option>
                 <option value="26">/26 - 255.255.255.192 (64 IPs, 62 hosts)</option>
@@ -395,10 +395,18 @@
                 <option value="8">/8 - 255.0.0.0 (16,777,216 IPs)</option>
               </select>
             </div>
+            <button type="button" id="calc-submit" class="btn btn-primary">Calculate</button>
           </div>
           <div>
-            <div id="subnet-results" class="subnet-result-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
-              <!-- Populated by tools.js -->
+            <div id="subnet-results" aria-live="polite" class="subnet-result-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+              <div>Network Address<br><strong id="res-network"></strong></div>
+              <div>Broadcast Address<br><strong id="res-broadcast"></strong></div>
+              <div>First Usable Host<br><strong id="res-first"></strong></div>
+              <div>Last Usable Host<br><strong id="res-last"></strong></div>
+              <div>Usable Hosts<br><strong id="res-hosts"></strong></div>
+              <div>Subnet Mask<br><strong id="res-mask"></strong></div>
+              <div>Wildcard Mask<br><strong id="res-wildcard"></strong></div>
+              <div>Address Classification<br><strong id="res-class"></strong></div>
             </div>
           </div>
         </div>
@@ -415,7 +423,7 @@
         <ol style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: var(--text-secondary); line-height: 1.7;">
           <li><strong>Enter your IP Address:</strong> Type the host IP address or gateway address (e.g., <code>192.168.1.1</code> or <code>10.0.0.1</code>) into the input field.</li>
           <li><strong>Select your CIDR Prefix / Subnet Mask:</strong> Choose the prefix length from the dropdown menu, ranging from <code>/8</code> (Class A) to <code>/30</code> (Point-to-Point links). The standard home subnet is <code>/24</code> (255.255.255.0).</li>
-          <li><strong>Inspect Calculated Parameters:</strong> The tool dynamically calculates the Network ID, Broadcast Address, Total IP count, Usable Host Range, and Wildcard Mask in real time.</li>
+          <li><strong>Calculate:</strong> Click Calculate to see the network and broadcast addresses, first and last usable hosts, usable host count, subnet mask, and wildcard mask.</li>
         </ol>
 
         <h2 style="font-size: 1.6rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem; color: var(--text-primary);" id="understanding-cidr-notation-and-subnetting-fundamentals">Understanding CIDR Notation &amp; Subnetting Fundamentals</h2>
