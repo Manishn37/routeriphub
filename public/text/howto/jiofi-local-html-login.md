@@ -115,6 +115,6 @@ Browse factory default credentials, setup guides, and model databases by brand:
 
 ### Related Guides
 
+- [Fix fritz.repeater →](https://routeriphub.com/extenders/fritz-repeater-not-working/)
+- [Fix the TP-Link Modem Login →](https://routeriphub.com/howto/tplinkmodem-net-not-working/)
 - [ATTWiFiManager Login →](https://routeriphub.com/howto/attwifimanager-login/)
-- [LPB Piso Wifi 10.0.0.1 →](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/)
-- [Access Router Settings Page →](https://routeriphub.com/howto/access-my-router-settings-page/)

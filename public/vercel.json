@@ -1373,66 +1373,6 @@
       "permanent": false
     },
     {
-      "source": "/tools/dns-lookup",
-      "destination": "/tools/dns-propagation/",
-      "permanent": true
-    },
-    {
-      "source": "/tools/dns-lookup/",
-      "destination": "/tools/dns-propagation/",
-      "permanent": true
-    },
-    {
-      "source": "/192.168.1.1",
-      "destination": "/ip/192-168-1-1/",
-      "permanent": true
-    },
-    {
-      "source": "/192.168.1.1/",
-      "destination": "/ip/192-168-1-1/",
-      "permanent": true
-    },
-    {
-      "source": "/192.168.0.1",
-      "destination": "/ip/192-168-0-1/",
-      "permanent": true
-    },
-    {
-      "source": "/192.168.0.1/",
-      "destination": "/ip/192-168-0-1/",
-      "permanent": true
-    },
-    {
-      "source": "/tp-link",
-      "destination": "/brands/tp-link/",
-      "permanent": true
-    },
-    {
-      "source": "/tp-link/",
-      "destination": "/brands/tp-link/",
-      "permanent": true
-    },
-    {
-      "source": "/netgear",
-      "destination": "/brands/netgear/",
-      "permanent": true
-    },
-    {
-      "source": "/netgear/",
-      "destination": "/brands/netgear/",
-      "permanent": true
-    },
-    {
-      "source": "/asus",
-      "destination": "/brands/asus/",
-      "permanent": true
-    },
-    {
-      "source": "/asus/",
-      "destination": "/brands/asus/",
-      "permanent": true
-    },
-    {
       "source": "/isp/xfinity-xfi",
       "destination": "/isp/xfinity-gateway-login-admin-access/",
       "permanent": true
@@ -2190,6 +2130,66 @@
     {
       "source": "/rangextd-extender",
       "destination": "/extenders/rangextd-extender/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/dns-lookup",
+      "destination": "/tools/dns-propagation/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/dns-lookup/",
+      "destination": "/tools/dns-propagation/",
+      "permanent": true
+    },
+    {
+      "source": "/192.168.1.1",
+      "destination": "/ip/192-168-1-1/",
+      "permanent": true
+    },
+    {
+      "source": "/192.168.1.1/",
+      "destination": "/ip/192-168-1-1/",
+      "permanent": true
+    },
+    {
+      "source": "/192.168.0.1",
+      "destination": "/ip/192-168-0-1/",
+      "permanent": true
+    },
+    {
+      "source": "/192.168.0.1/",
+      "destination": "/ip/192-168-0-1/",
+      "permanent": true
+    },
+    {
+      "source": "/tp-link",
+      "destination": "/brands/tp-link/",
+      "permanent": true
+    },
+    {
+      "source": "/tp-link/",
+      "destination": "/brands/tp-link/",
+      "permanent": true
+    },
+    {
+      "source": "/netgear",
+      "destination": "/brands/netgear/",
+      "permanent": true
+    },
+    {
+      "source": "/netgear/",
+      "destination": "/brands/netgear/",
+      "permanent": true
+    },
+    {
+      "source": "/asus",
+      "destination": "/brands/asus/",
+      "permanent": true
+    },
+    {
+      "source": "/asus/",
+      "destination": "/brands/asus/",
       "permanent": true
     },
     {

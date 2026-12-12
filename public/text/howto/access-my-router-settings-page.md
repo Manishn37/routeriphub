@@ -303,9 +303,9 @@ Browse factory default credentials, setup guides, and model databases by brand:
 
 ### Related Guides
 
-- [LPB Piso Wifi 10.0.0.1 →](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/)
-- [192.168.1.1 Not Working →](https://routeriphub.com/howto/why-is-192-168-1-1-not-working/)
-- [BT Hub Manager Fixes →](https://routeriphub.com/howto/why-cant-i-access-my-bt-hub-manager/)
+- [Fix fritz.repeater →](https://routeriphub.com/extenders/fritz-repeater-not-working/)
+- [Fix the TP-Link Modem Login →](https://routeriphub.com/howto/tplinkmodem-net-not-working/)
+- [JioFi Hotspot Login →](https://routeriphub.com/howto/jiofi-local-html-login/)
 
 VB
 

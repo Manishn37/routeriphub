@@ -69,7 +69,7 @@ Unplug the configured extender, move it roughly **halfway** between your router 
 | **Solid Blue / Green** | Strong backhaul link to your main router | Leave it here; ideal spot. |
 | **Solid Amber / Orange** | Fair link, or sitting too close to the router | Works fine, though moving one outlet farther may add range. |
 | **Solid Red / Blinking Red** | Weak link; too far from your main router | Move it one or two rooms closer to the router until it turns blue/green. |
-| **Off** | No link (or unit is running in wired **AP Mode**) | Check router proximity in Repeater mode; normal if wired in AP Mode. |
+| **Off** | No link (or unit is running in wired **[AP Mode](https://routeriphub.com/howto/two-routers-access-point-mode/)**) | Check router proximity in Repeater mode; normal if wired in AP Mode. |
 
 [Image: Diagram and wall outlet photo showing halfway placement between router and dead zone with solid blue Signal LED]
 
@@ -177,9 +177,9 @@ Browse factory default credentials, setup guides, and model databases by brand:
 
 ### Related Guides
 
+- [Windows Wi-Fi: No Internet →](https://routeriphub.com/howto/wifi-connected-no-internet-windows/)
 - [Change Tenda WiFi Password →](https://routeriphub.com/howto/change-tenda-wifi-password-without-previous-password/)
 - [Change Wi-Fi Password →](https://routeriphub.com/howto/change-wifi-password/)
-- [Two Routers AP Mode →](https://routeriphub.com/howto/two-routers-access-point-mode/)
 
 VB
 

@@ -2416,11 +2416,11 @@
     "keywords": "192.168.1.2 192-168-1-2 login admin gateway wi-fi range extenders, secondary access points, repeater hubs"
   },
   {
-    "title": "192.168.1.250 Not Working? Find Your NETGEAR Extender\u2019s IP",
+    "title": "192.168.1.250 Default Gateway Hub",
     "category": "Gateway IP",
     "badge": "192.168.1.250",
     "url": "/ip/192-168-1-250/",
-    "snippet": "Find your NETGEAR extender\u2019s current IP after setup, identify it in your router\u2019s device list, and check when 192.168.1.250 applies before resetting.",
+    "snippet": "Class C Private (192.168.0.0/16) - Used on NETGEAR Wi-Fi Range Extenders (EX, EAX, EXS Series).",
     "keywords": "192.168.1.250 192-168-1-250 login admin gateway netgear wi-fi range extenders (ex, eax, exs series)"
   },
   {

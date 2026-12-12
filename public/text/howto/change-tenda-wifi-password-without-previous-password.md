@@ -270,9 +270,9 @@ Browse factory default credentials, setup guides, and model databases by brand:
 
 ### Related Guides
 
+- [Windows Wi-Fi: No Internet →](https://routeriphub.com/howto/wifi-connected-no-internet-windows/)
 - [Install a WiFi Extender →](https://routeriphub.com/howto/install-wifi-extender/)
 - [Change Wi-Fi Password →](https://routeriphub.com/howto/change-wifi-password/)
-- [Two Routers AP Mode →](https://routeriphub.com/howto/two-routers-access-point-mode/)
 
 VB
 

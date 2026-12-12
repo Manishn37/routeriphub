@@ -111,6 +111,6 @@ Browse factory default credentials, setup guides, and model databases by brand:
 
 ### Related Guides
 
+- [Fix fritz.repeater →](https://routeriphub.com/extenders/fritz-repeater-not-working/)
 - [JioFi Hotspot Login →](https://routeriphub.com/howto/jiofi-local-html-login/)
 - [ATTWiFiManager Login →](https://routeriphub.com/howto/attwifimanager-login/)
-- [LPB Piso Wifi 10.0.0.1 →](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/)

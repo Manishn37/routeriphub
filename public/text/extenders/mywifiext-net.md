@@ -174,3 +174,7 @@ If your model shows Username & Password Help on the local sign-in page, try that
 Not usually. Check the network first, try the documented local hostname, or look up the extender’s assigned IP if it is already paired.
 
 RouterIPHub is an independent reference and is not affiliated with NETGEAR.
+
+### Related Diagnostic Guides & Resources
+
+Looking for additional configuration support? Explore our verified [Router Models Directory (252 Models)](https://routeriphub.com/routers/), [192.168.1.1 Gateway Setup](https://routeriphub.com/ip/192-168-1-1/), [192.168.0.1 Gateway Setup](https://routeriphub.com/ip/192-168-0-1/), [10.0.0.1 Admin Login](https://routeriphub.com/ip/10-0-0-1/).

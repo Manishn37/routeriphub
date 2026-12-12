@@ -208,7 +208,3 @@ Last Updated December 2026
 ### Explore Other Hardware Hubs & Gateways
 
 [192.168.1.250 Hub →](https://routeriphub.com/ip/192-168-1-250/) [mywifiext.net Guide →](https://routeriphub.com/extenders/mywifiext-net/) [tplinkrepeater.net Guide →](https://routeriphub.com/extenders/tplinkrepeater-net/) [192.168.1.1 Router Gateway →](https://routeriphub.com/ip/192-168-1-1/) [Auto-Detect Gateway →](https://routeriphub.com/tools/detect-gateway/)
-
-### Related Diagnostic Guides & Resources
-
-Looking for additional configuration support? Explore our verified [Router Models Directory (252 Models)](https://routeriphub.com/routers/), [192.168.0.1 Gateway Setup](https://routeriphub.com/ip/192-168-0-1/), [10.0.0.1 Admin Login](https://routeriphub.com/ip/10-0-0-1/), [How to Find Router IP](https://routeriphub.com/find-router-ip/).
