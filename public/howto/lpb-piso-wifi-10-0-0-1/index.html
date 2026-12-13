@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/css/style.css?v=8dc1dbfb">
-  <script src="/js/app.js?v=42ecab06" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=a6fd2097">
+  <script src="/js/app.js?v=7c9ce322" defer></script>
 
   <script type="speculationrules">
   {
@@ -109,7 +109,7 @@
       "inLanguage": "en",
       "mainEntityOfPage": "https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/",
       "datePublished": "2026-12-09T08:00:00+00:00",
-      "dateModified": "2026-12-09T08:00:00+00:00",
+      "dateModified": "2026-12-13T08:00:00+00:00",
       "author": {
         "@type": "Person",
         "name": "Vikas Behl",
@@ -147,7 +147,7 @@
           "name": "Why won't 10.0.0.1 open on my phone when connected to Piso Wifi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Mobile data, active VPNs, or Android Private DNS block local 10.0.0.1 captive redirects. Turn off cellular data and VPNs, disable Private DNS, and open http://10.0.0.1 or http://neverssl.com directly in your browser's address bar."
+            "text": "Check that you joined the correct hotspot, then open the operator\u2019s documented portal address. A numeric IP does not need DNS; leave Private DNS enabled."
           }
         },
         {
@@ -470,7 +470,7 @@
       </p>
       <ol>
         <li>Turn off <strong>Mobile / Cellular Data</strong> completely. Phones routinely try loading <code>10.0.0.1</code> over 4G/5G instead of the local Wi-Fi, which fails immediately.</li>
-        <li>Disable any active VPN, iCloud Private Relay, or Android <strong>Private DNS</strong> (<strong>Settings &gt; Network &amp; internet &gt; Private DNS &gt; Off</strong>). Encrypted DNS blocks the local captive-portal redirect.</li>
+        <li>If the captive-portal prompt does not appear, open the operator’s documented address from the connected Wi-Fi network. A numeric address entered directly does not require a DNS lookup; leave Private DNS enabled.</li>
         <li>Open Chrome or Safari, click the top <strong>address bar</strong>, and type <code>http://10.0.0.1</code> explicitly. Don&rsquo;t use <code>https://10.0.0.1</code> or Google search.</li>
         <li>Still stuck on a blank page? Visit a plain unencrypted site like <code>http://neverssl.com</code> or <code>http://captive.apple.com</code> to force the LPB redirect engine to throw <code>10.0.0.1</code> onto your screen.</li>
         <li>Tap <strong>Pause Time</strong> when you want to freeze your remaining minutes before walking away, or tap <strong>Resume Time</strong> when you return.</li>
@@ -542,7 +542,7 @@
         </div>
         <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
           <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Why won&#x27;t 10.0.0.1 open on my phone when connected to Piso Wifi?</h3>
-          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">Mobile data, active VPNs, or Android Private DNS block local 10.0.0.1 captive redirects. Turn off cellular data and VPNs, disable Private DNS, and open http://10.0.0.1 or http://neverssl.com directly in your browser&#x27;s address bar.</p>
+          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">Check that you joined the correct hotspot, then open the operator’s documented portal address. A numeric IP does not need DNS; leave Private DNS enabled.</p>
         </div>
         <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
           <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Why did my Pause Time button or remaining minutes disappear?</h3>
@@ -561,7 +561,7 @@
         <h2 id="bottom-line">The Bottom Line</h2>
         <div class="bottom-line-callout">
           <p style="font-size: 1.025rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
-            Use http://10.0.0.1 for customer Insert Coin and Pause Time controls, and http://10.0.0.1/admin (default admin / 123456789) for machine management. If Pause Time vanishes, disable Randomized MAC on your phone; if the portal won't load, turn off mobile data and Private DNS before testing http://neverssl.com.
+            Use http://10.0.0.1 for customer Insert Coin and Pause Time controls, and http://10.0.0.1/admin (default admin / 123456789) for machine management. If Pause Time vanishes, disable Randomized MAC on your phone; if the portal won’t load, confirm the hotspot connection and the operator’s documented address.
           </p>
         </div>
 
@@ -587,7 +587,7 @@
           <div class="byline-divider"></div>
           <div class="byline-date-group">
             <span class="byline-role">Updated</span>
-            <time datetime="2026-12-09" class="byline-date">Dec 9, 2026</time>
+            <time datetime="2026-12-13" class="byline-date">Dec 13, 2026</time>
           </div>
         </div>
 

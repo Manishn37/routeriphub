@@ -194,21 +194,21 @@ When multiple client devices report “No Internet Access” despite showing ful
 - **Update Router Firmware:** Outdated router software can crash under high concurrent Wi-Fi 6 / 6E traffic. Update firmware via the manufacturer’s support site for your exact model and hardware revision.
 - **Verify DHCP Scope Exhaustion:** Ensure your router’s DHCP server has spare available IP addresses in its allocation pool (e.g., `192.168.1.100` to `192.168.1.250`).
 
-## Disable VPN or Private DNS
+## Check VPN and DNS separately
 
-Virtual Private Networks (VPNs) and third-party encrypted DNS configurations route traffic through remote servers. If the remote VPN tunnel fails or the proxy endpoint drops offline, the operating system’s “kill-switch” will silently sever all outbound internet traffic while maintaining an active Wi-Fi radio connection.
+A VPN can affect network routing; Private DNS resolves website names. If only domain names fail, check whether a recently added DNS provider hostname is reachable. If a verified local numeric IP also fails, look at Wi-Fi and routing instead.
 
 ### On Android
 
 1. Open **Settings** → **Network & internet** → **VPN**.
-2. If an active VPN connection is listed, tap the gear icon next to it and toggle **Disconnect** or disable **Block connections without VPN**.
-3. Return to **Network & internet**, tap **Private DNS**, and set it temporarily to **Off** to see if your custom DNS resolver was timing out.
+2. Check whether the VPN can reach your local network. Keep managed VPN settings in place and ask your administrator if needed.
+3. If the problem began after setting a custom Private DNS hostname, try **Automatic** and restore your original setting after the test. A local numeric IP does not rely on DNS.
 
 ### On iPhone
 
 1. Open **Settings** → **General** → **VPN & Device Management**.
 2. Under **VPN**, verify that the status toggle is set to **Not Connected**.
-3. If third-party security apps (like Cloudflare WARP, NordVPN, or ExpressVPN) remain installed, tap the info icon and delete the profile temporarily.
+3. If the problem is limited to one VPN app, check its connection status and local-network settings. Do not delete a work or school profile.
 4. Reconnect to your local Wi-Fi and test website loading in Safari.
 
 ## Update Your Phone
@@ -282,7 +282,7 @@ Senior Technical Support & Network Engineer
 
 Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
 
-Updated Mar 28, 2026
+Updated Dec 13, 2026
 
 ### Default Gateway Directories & Subnets
 
@@ -310,7 +310,7 @@ Browse factory default credentials, setup guides, and model databases by brand:
 - [Fix DNS Settings](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/#fix-dns-settings)
 - [Reset Network Settings](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/#reset-network-settings)
 - [Check Router Settings](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/#check-router-settings)
-- [Disable VPN or Private DNS](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/#disable-vpn-or-private-dns)
+- [Check VPN and DNS separately](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/#check-vpn-and-dns-separately)
 - [Update Your Phone](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/#update-your-phone)
 - [When to Contact Your Internet Prov&hellip;](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/#when-to-contact-your-internet-provider)
 - [Frequently Asked Questions](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/#frequently-asked-questions)

@@ -180,7 +180,7 @@ No. It supports Wi-Fi 6 on 2.4GHz and 5GHz only.
 - [→ All Netgear Routers](https://routeriphub.com/brands/netgear/)
 - [→ 192.168.1.1 Login Guide](https://routeriphub.com/ip/192-168-1-1/)
 - [→ 192.168.0.1 Fallback Guide](https://routeriphub.com/ip/192-168-0-1/)
-- [→ Netgear Extender Setup](https://routeriphub.com/extenders/netgear-extender-setup/)
+- [→ Netgear Extender Setup](https://routeriphub.com/extenders/mywifiext-net/)
 
 ### Editorial Verification
 

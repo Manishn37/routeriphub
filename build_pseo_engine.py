@@ -178,8 +178,6 @@ def build_router_internal_links_html(m):
     brand_links = []
     if brand_slug != "pldt":
         brand_links.append(f'<a href="/brands/{brand_slug}/" class="btn btn-secondary" style="font-size: 0.85rem;">All {clean_brand} Routers &rarr;</a>')
-    else:
-        brand_links.append('<a href="/routers/pldt/" class="btn btn-secondary" style="font-size: 0.85rem;">PLDT Home Hub &rarr;</a>')
     
     siblings = [other for other in ROUTER_MODELS if other['brand_slug'] == m['brand_slug'] and other['slug'] != m['slug']][:3]
     for sib in siblings:
@@ -3278,7 +3276,7 @@ def generate_custom_netgear_nighthawk_rax50_page(m):
             <li><a href="/brands/netgear/" style="color: var(--accent); font-weight: 600;">&rarr; All Netgear Routers</a></li>
             <li><a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">&rarr; 192.168.1.1 Login Guide</a></li>
             <li><a href="/ip/192-168-0-1/" style="color: var(--accent); font-weight: 600;">&rarr; 192.168.0.1 Fallback Guide</a></li>
-            <li><a href="/extenders/netgear-extender-setup/" style="color: var(--accent); font-weight: 600;">&rarr; Netgear Extender Setup</a></li>
+            <li><a href="/extenders/mywifiext-net/" style="color: var(--accent); font-weight: 600;">&rarr; Netgear Extender Setup</a></li>
           </ul>
         </div>
 
@@ -4718,7 +4716,6 @@ def generate_custom_asus_rt_ax88u_page(m):
             <li><a href="/brands/asus/" style="color: var(--accent); text-decoration: none;">&rarr; ASUS Default Router Passwords</a></li>
             <li><a href="/ip/192-168-50-1/" style="color: var(--accent); text-decoration: none;">&rarr; 192.168.50.1 Gateway Guide</a></li>
             <li><a href="/ip/192-168-1-1/" style="color: var(--accent); text-decoration: none;">&rarr; 192.168.1.1 Gateway Guide</a></li>
-            <li><a href="/tools/ping-test/" style="color: var(--accent); text-decoration: none;">&rarr; Network Latency Ping Tool</a></li>
           </ul>
         </div>
 
@@ -8802,47 +8799,8 @@ def generate_custom_bt_smart_hub_page(isp):
         Do not enter the address into a search engine. You need the local Hub Manager page, not a web search result.
       </p>
 
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">3. Accept the HTTPS security warning if it appears</h3>
-      <p>
-        If your browser shows a message such as <strong>“Your connection is not private,”</strong> select <strong>Advanced</strong>, then choose the option to proceed to <code>192.168.1.254</code>.
-      </p>
-      <p>
-        This warning can appear because the Hub uses a self-signed certificate for its local HTTPS page. Only proceed if you entered the address yourself and are connected to your own home network.
-      </p>
-      <div class="table-responsive" style="margin: 1rem 0 1.25rem;">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Browser</th>
-              <th>What to select</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Chrome</strong></td>
-              <td><strong>Advanced</strong> &rarr; <strong>Proceed to 192.168.1.254 (unsafe)</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Microsoft Edge</strong></td>
-              <td><strong>Advanced</strong> &rarr; <strong>Continue to 192.168.1.254 (unsafe)</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Safari</strong></td>
-              <td><strong>Show Details</strong> &rarr; <strong>Visit this website</strong> &rarr; <strong>Visit Website</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Firefox</strong></td>
-              <td><strong>Advanced</strong> &rarr; <strong>Accept the Risk and Continue</strong></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <!-- Figure 2: HTTPS Warning -->
-      <figure class="guide-figure">
-        <img src="/images/isp/bt-hub-manager-https-warning-browser-steps.webp" alt="Browser HTTPS certificate warning screen for 192.168.1.254 showing steps to click Advanced and proceed" width="1376" height="768" loading="lazy" decoding="async">
-        <figcaption>Accepting the self-signed HTTPS certificate warning in web browsers when opening https://192.168.1.254.</figcaption>
-      </figure>
+      <h3>3. Verify an unexpected browser warning</h3>
+      <p>Stop before entering credentials. Check BT’s instructions for your exact Hub and confirm you’re on your own network. If you can’t verify the warning, contact BT support.</p>
 
       <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">4. Enter the admin password</h3>
       <p>When prompted, enter the Hub admin password.</p>
@@ -8924,7 +8882,7 @@ def generate_custom_bt_smart_hub_page(isp):
       <p>Use:</p>
       <p><code>https://192.168.1.254</code></p>
       <p>
-        If your browser shows a security warning, it may be because the Hub uses a self-signed certificate for its local HTTPS page. Only proceed if you entered the address yourself and are connected to your own home network.
+        If a security warning appears, stop before entering credentials. Verify the address against your model’s official instructions before continuing.
       </p>
 
       <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">5. Disable VPN or proxy temporarily</h3>
@@ -12336,12 +12294,12 @@ IP_HARDWARE_CATALOG = {
         {"model": "Inseego Wavemaker 5G Indoor Router (FX2000)", "user": "admin", "pass": "Printed Password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/isp/t-mobile-5g-gateway-login-admin-access/", "link_text": "T-Mobile Hub &rarr;"}
     ],
     "192.168.31.1": [
-        {"model": "Xiaomi Mi Router AX9000 Tri-Band Gaming Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/xiaomi/", "link_text": "Xiaomi Hub &rarr;"},
-        {"model": "Xiaomi Router BE7000 Multi-Gigabit Wi-Fi 7 Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 7 (802.11be)", "link": "/brands/xiaomi/", "link_text": "Xiaomi Hub &rarr;"},
-        {"model": "Xiaomi Router AX3000 NE Dual-Band Wi-Fi 6", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/xiaomi/", "link_text": "Xiaomi Hub &rarr;"},
-        {"model": "Redmi Gaming Router AX5400 Dual-Band Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/xiaomi/", "link_text": "Xiaomi Hub &rarr;"},
-        {"model": "Xiaomi Mi Router AX6000 AIoT Flagship Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/xiaomi/", "link_text": "Xiaomi Hub &rarr;"},
-        {"model": "Redmi Router AC2100 Dual-Core Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/brands/xiaomi/", "link_text": "Xiaomi Hub &rarr;"}
+        {"model": "Xiaomi Mi Router AX9000 Tri-Band Gaming Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "", "link_text": ""},
+        {"model": "Xiaomi Router BE7000 Multi-Gigabit Wi-Fi 7 Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 7 (802.11be)", "link": "", "link_text": ""},
+        {"model": "Xiaomi Router AX3000 NE Dual-Band Wi-Fi 6", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "", "link_text": ""},
+        {"model": "Redmi Gaming Router AX5400 Dual-Band Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "", "link_text": ""},
+        {"model": "Xiaomi Mi Router AX6000 AIoT Flagship Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "", "link_text": ""},
+        {"model": "Redmi Router AC2100 Dual-Core Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 5 (802.11ac)", "link": "", "link_text": ""}
     ],
     "192.168.68.1": [
         {"model": "TP-Link Deco X55 AX3000 Whole Home Mesh System", "user": "TP-Link ID", "pass": "Cloud Account Password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/tp-link/", "link_text": "TP-Link Hub &rarr;"},
@@ -13800,7 +13758,7 @@ def generate_custom_192_168_1_1_page():
         "description": desc,
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
-        "dateModified": f"{TODAY}T02:00:00+00:00",
+        "dateModified": "2026-12-13",
         "author": AUTHOR_VIKAS,
         "reviewedBy": REVIEWER_LAB,
         "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"},
@@ -13810,7 +13768,7 @@ def generate_custom_192_168_1_1_page():
     howto_schema = {
         "@type": "HowTo",
         "name": "How to Log In at 192.168.1.1",
-        "description": "Step-by-step instructions to verify your gateway IP, connect directly to your router, bypass HTTPS warnings, and sign in at 192.168.1.1.",
+        "description": "Step-by-step instructions to verify your gateway IP, connect directly to your router, check browser warnings, and sign in at 192.168.1.1.",
         "step": [
             {
                 "@type": "HowToStep",
@@ -13828,7 +13786,7 @@ def generate_custom_192_168_1_1_page():
                 "@type": "HowToStep",
                 "position": 3,
                 "name": "Open http://192.168.1.1",
-                "text": "Type http://192.168.1.1 and press Enter. If a certificate warning appears, click Advanced > Proceed to 192.168.1.1 (unsafe)."
+                "text": "Type http://192.168.1.1 and press Enter. If a warning appears, stop and verify your model’s official instructions before signing in."
             },
             {
                 "@type": "HowToStep",
@@ -13891,7 +13849,7 @@ def generate_custom_192_168_1_1_page():
         ]
     }
 
-    byline_html = get_byline_html()
+    byline_html = get_byline_html("December 13, 2026")
 
     content = f"""
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
@@ -13948,7 +13906,7 @@ def generate_custom_192_168_1_1_page():
             <li>Enter your admin username and password, then submit.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            <strong>Privacy warning popping up?</strong> Chrome and Edge now push HTTPS-First rules that rewrite <code>192.168.1.1</code> to <code>https://192.168.1.1</code>, hitting the router's self-signed local certificate and throwing <code>NET::ERR_CERT_AUTHORITY_INVALID</code>. Nothing is hacked. Provided you typed <code>192.168.1.1</code> yourself on your own Wi-Fi, click <strong>Advanced &gt; Proceed to 192.168.1.1 (unsafe)</strong> or retype <code>http://192.168.1.1</code> explicitly.
+            <strong>Browser privacy warning?</strong> Stop before entering credentials. Confirm that you are on your own network and check the address and expected connection method in the documentation for your exact model. If you can’t verify the warning, use the manufacturer’s app or ask your provider.
           </p>
         </section>
 
@@ -14234,7 +14192,7 @@ def generate_custom_192_168_0_1_page():
         "description": desc,
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
-        "dateModified": f"{TODAY}T02:00:00+00:00",
+        "dateModified": "2026-12-13",
         "author": AUTHOR_VIKAS,
         "reviewedBy": REVIEWER_LAB,
         "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"},
@@ -14244,7 +14202,7 @@ def generate_custom_192_168_0_1_page():
     howto_schema = {
         "@type": "HowTo",
         "name": "How to Log In at 192.168.0.1",
-        "description": "Step-by-step instructions to confirm your gateway IP, connect directly to your router, bypass HTTPS certificate warnings, and sign in at 192.168.0.1.",
+        "description": "Step-by-step instructions to confirm your gateway IP, connect directly to your router, check browser warnings, and sign in at 192.168.0.1.",
         "step": [
             {
                 "@type": "HowToStep",
@@ -14262,7 +14220,7 @@ def generate_custom_192_168_0_1_page():
                 "@type": "HowToStep",
                 "position": 3,
                 "name": "Open http://192.168.0.1",
-                "text": "Type http://192.168.0.1 and press Enter. If a local certificate warning appears, click Advanced > Proceed to 192.168.0.1 (unsafe)."
+                "text": "Type http://192.168.0.1 and press Enter. If a warning appears, stop and verify your model’s official instructions before signing in."
             },
             {
                 "@type": "HowToStep",
@@ -14325,7 +14283,7 @@ def generate_custom_192_168_0_1_page():
         ]
     }
 
-    byline_html = get_byline_html()
+    byline_html = get_byline_html("December 13, 2026")
 
     content = f"""
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
@@ -14382,7 +14340,7 @@ def generate_custom_192_168_0_1_page():
             <li>Sign in with your admin username and password, or set a local password if you're running first-time setup.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            <strong>Privacy warning popping up?</strong> Chrome and Edge enforce HTTPS-First rules that rewrite <code>192.168.0.1</code> to <code>https://192.168.0.1</code>, hitting the router's self-signed local certificate and throwing <code>NET::ERR_CERT_AUTHORITY_INVALID</code>. Nothing is hacked. Provided you typed <code>192.168.0.1</code> yourself on your own Wi-Fi, click <strong>Advanced &gt; Proceed to 192.168.0.1 (unsafe)</strong> or retype <code>http://192.168.0.1</code> explicitly.
+            <strong>Browser privacy warning?</strong> Stop before entering credentials. Confirm that you are on your own network and check the address and expected connection method in the documentation for your exact model. If you can’t verify the warning, use the manufacturer’s app or ask your provider.
           </p>
         </section>
 
@@ -14662,7 +14620,7 @@ def generate_custom_192_168_1_254_page():
         "description": desc,
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
-        "dateModified": f"{TODAY}T02:00:00+00:00",
+        "dateModified": "2026-12-13",
         "author": AUTHOR_VIKAS,
         "reviewedBy": REVIEWER_LAB,
         "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"},
@@ -14672,7 +14630,7 @@ def generate_custom_192_168_1_254_page():
     howto_schema = {
         "@type": "HowTo",
         "name": "How to Log In at 192.168.1.254 and Configure IP Passthrough",
-        "description": "Step-by-step instructions to log in at 192.168.1.254 with your Device Access Code, bypass HTTPS warnings, and configure IP Passthrough on AT&T BGW320/BGW210.",
+        "description": "Step-by-step instructions to log in at 192.168.1.254 with your Device Access Code, check browser warnings, and configure IP Passthrough on AT&T BGW320/BGW210.",
         "step": [
             {
                 "@type": "HowToStep",
@@ -14684,7 +14642,7 @@ def generate_custom_192_168_1_254_page():
                 "@type": "HowToStep",
                 "position": 2,
                 "name": "Open http://192.168.1.254 in the Address Bar",
-                "text": "Type http://192.168.1.254 into your browser's top address bar and press Enter. Bypass any local certificate warning via Advanced > Proceed."
+                "text": "Type http://192.168.1.254 into your browser's top address bar and press Enter. If a warning appears, stop and verify your model’s official instructions before signing in."
             },
             {
                 "@type": "HowToStep",
@@ -14747,7 +14705,7 @@ def generate_custom_192_168_1_254_page():
         ]
     }
 
-    byline_html = get_byline_html()
+    byline_html = get_byline_html("December 13, 2026")
 
     content = f"""
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
@@ -14801,7 +14759,7 @@ def generate_custom_192_168_1_254_page():
             <li>Click any configuration tab (like <strong>Home Network</strong> or <strong>Firewall</strong> on AT&amp;T) and enter the <strong>Device Access Code</strong> when prompted.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            <strong>Privacy warning popping up?</strong> Chrome and Edge push HTTPS-First rules that rewrite <code>192.168.1.254</code> to <code>https://192.168.1.254</code>, hitting the gateway's self-signed local certificate and throwing <code>NET::ERR_CERT_AUTHORITY_INVALID</code>. Nothing is hacked. Provided you typed <code>192.168.1.254</code> yourself on your own network, click <strong>Advanced &gt; Proceed to 192.168.1.254 (unsafe)</strong> or retype <code>http://192.168.1.254</code> explicitly.
+            <strong>Browser privacy warning?</strong> Stop before entering credentials. Confirm that you are on your own network and check the address and expected connection method in the documentation for your exact model. If you can’t verify the warning, use the manufacturer’s app or ask your provider.
           </p>
         </section>
 
@@ -15086,7 +15044,7 @@ def generate_custom_192_168_1_2_page():
         "description": desc,
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
-        "dateModified": f"{TODAY}T02:00:00+00:00",
+        "dateModified": "2026-12-13",
         "author": AUTHOR_VIKAS,
         "reviewedBy": REVIEWER_LAB,
         "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"},
@@ -15133,7 +15091,7 @@ def generate_custom_192_168_1_2_page():
                 "name": "What is 192.168.1.2?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "192.168.1.2 is a private IPv4 address on a 192.168.1.x local network, typically assigned either to the first DHCP client (like a printer, NAS, or phone) or manually set for a secondary router or access point behind 192.168.1.1."
+                    "text": "192.168.1.2 is a private IPv4 address on a 192.168.1.x local network, which can be assigned by your router or configured manually for a device such as an access point behind 192.168.1.1."
                 }
             },
             {
@@ -15157,7 +15115,7 @@ def generate_custom_192_168_1_2_page():
                 "name": "Why did 192.168.1.2 stop loading or open a different device?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "If 192.168.1.2 sits inside your main router's dynamic DHCP pool, rebooting your network lets another device grab .1.2 first. Narrow your main router's DHCP start IP to 192.168.1.20 and assign .1.2 statically to your secondary AP."
+                    "text": "If 192.168.1.2 sits inside your main router's dynamic DHCP pool, the device using it may change as leases expire or settings change. Check the device list again; use a DHCP reservation if your equipment supports it."
                 }
             },
             {
@@ -15171,7 +15129,7 @@ def generate_custom_192_168_1_2_page():
         ]
     }
 
-    byline_html = get_byline_html()
+    byline_html = get_byline_html("December 13, 2026")
 
     content = f"""
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
@@ -15193,13 +15151,13 @@ def generate_custom_192_168_1_2_page():
         </figure>
 
         <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.1.2</code> is almost never your main Wi-Fi router. On most home networks, your primary router lives at <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> and hands <code>192.168.1.2</code> to a second router, access point, range extender, printer, or NAS. Check your <strong>Default Gateway</strong> first; if it reads <code>192.168.1.1</code>, open your main router's <strong>DHCP Client List</strong> to see which device actually owns <code>.1.2</code>.</p>
+          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> Seeing <code>192.168.1.2</code> in a device list? Find that row in your router’s <strong>Connected Devices</strong> and match the name or MAC address to the device label before opening it. Setting up an access point instead? Use the management address in its manual. The IP alone doesn’t tell you which device it is or what password to use.</p>
         </aside>
 
         <section id="check-real-gateway" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Check Your Real Gateway Before Touching 192.168.1.2</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Don't assume <code>192.168.1.2</code> is your main router just because you saw it in a menu. On most <code>192.168.1.x</code> subnets, <code>.1</code> is the gateway and <code>.2</code> is simply the very first address in the DHCP pool, meaning your smart TV or phone could grab it after a power blink. Check what IP your device actually routes through first:
+            Check your default gateway first if you meant to open your main router. A DHCP pool can start at different addresses; an address ending in .2 can be assigned dynamically, reserved for a device, set manually, or unused.
           </p>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li><strong>Windows:</strong> Command Prompt &gt; <code>ipconfig</code> &gt; read <strong>Default Gateway</strong>.</li>
@@ -15236,17 +15194,17 @@ def generate_custom_192_168_1_2_page():
             <li>Verify what actually loaded (an AP login prompt, a NAS sign-in, or a printer status page) before entering any credentials.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            <strong>Standalone unit timing out on direct Ethernet?</strong> When you wire a laptop directly into an access point or EnGenius-style unit that holds static IP <code>192.168.1.2</code> with no DHCP server running, Windows or macOS falls back to a <code>169.254.x.x</code> address and the page never opens. Set your laptop's Ethernet IPv4 manually to <code>192.168.1.10</code> with subnet mask <code>255.255.255.0</code>, load <code>http://192.168.1.2</code>, and switch back to automatic DHCP once finished.
+            <strong>Standalone access point timing out?</strong> Confirm the model’s documented address and whether it supports direct setup. Use its specified connection and IP settings; restore automatic addressing afterward if you changed it.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            <strong>Privacy warning popping up?</strong> Chrome and Edge force HTTPS-First rules that rewrite <code>192.168.1.2</code> to <code>https://192.168.1.2</code>, hitting the unit's self-signed local certificate with <code>NET::ERR_CERT_AUTHORITY_INVALID</code>. Nothing is compromised. Provided you typed <code>192.168.1.2</code> yourself on your own LAN, click <strong>Advanced &gt; Proceed to 192.168.1.2 (unsafe)</strong> or retype <code>http://192.168.1.2</code> explicitly.
+            <strong>Browser privacy warning?</strong> Stop before entering credentials. Confirm that you are on your own network and check the address and expected connection method in the documentation for your exact model. If you can’t verify the warning, use the manufacturer’s app or ask your provider.
           </p>
         </section>
 
         <section id="what-is-192-168-1-2" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What 192.168.1.2 Actually Is</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            <code>192.168.1.2</code> is the second host IP inside the <code>192.168.1.0/24</code> private IPv4 block defined by RFC 1918. Because routers hand out dynamic leases sequentially from the bottom of their pool, <code>.1.2</code> changes owners whenever devices reboot unless you assign it statically. A small handful of enterprise access points (like select EnGenius models) use <code>192.168.1.2</code> as a factory management IP, though major home brands like TP-Link (<code>192.168.0.1</code>), ASUS (<code>192.168.1.1</code> / <a href="/ip/192-168-50-1/"><code>.50.1</code></a>), and Netgear (<code>192.168.1.1</code>) only land here when you move them manually.
+            <code>192.168.1.2</code> is a private address. One documented example is the <a href="https://download.zyxel.com/NWA90AX_PRO/user_guide_web/NWA30-50-55-90_7-40/h_APManagement.html">Zyxel NWA90AX Pro</a>: in standalone mode, it uses an address assigned by DHCP if it gets one, and falls back to <code>192.168.1.2</code> if it does not. Other devices may use a different address.
           </p>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -15267,7 +15225,7 @@ def generate_custom_192_168_1_2_page():
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical Owner</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Secondary router, AP, range extender, NAS, printer, IP camera, or DHCP client #1</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Secondary router, AP, range extender, NAS, printer, IP camera, or another device on your network</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common Primary Gateways</td>
@@ -15340,7 +15298,7 @@ def generate_custom_192_168_1_2_page():
         <section id="ap-setup" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Setting Up 192.168.1.2 as a Second Router or Access Point</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            If you're configuring an extra router at <code>192.168.1.2</code> to extend Wi-Fi into another room over Ethernet, don't just plug it in and leave DHCP turned on. Leaving both routers handing out addresses causes <strong>IP conflicts</strong> and <strong>Double NAT</strong>, and assigning <code>192.168.1.2</code> inside your primary router's active DHCP range guarantees a phone will steal <code>.1.2</code> later. (See our full <a href="/howto/two-routers-access-point-mode/">Connect Two Routers in AP Mode</a> guide.)
+            If you're configuring an extra router at <code>192.168.1.2</code> to extend Wi-Fi into another room over Ethernet, don't just plug it in and leave DHCP turned on. Leaving both routers handing out addresses causes <strong>IP conflicts</strong> and <strong>Double NAT</strong>, and a static address inside an active DHCP pool can conflict unless the router explicitly reserves or excludes it. (See our full <a href="/howto/two-routers-access-point-mode/">Connect Two Routers in AP Mode</a> guide.)
           </p>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li><strong>Narrow your main router's DHCP pool first:</strong> Log into <code>192.168.1.1</code>, open <strong>LAN &gt; DHCP Server</strong>, and change the <strong>Starting IP Address</strong> from <code>192.168.1.2</code> to <code>192.168.1.20</code> (leaving <code>.2</code> through <code>.19</code> free for static APs, NAS boxes, and printers).</li>
@@ -15355,7 +15313,7 @@ def generate_custom_192_168_1_2_page():
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
             <li><strong>Page times out completely:</strong> Nothing on your network holds <code>.1.2</code> right now, you're sitting on <code>192.168.0.x</code> or <code>10.0.0.x</code>, or a VPN is active. Check <code>ipconfig</code> and your main router's DHCP client table first.</li>
             <li><strong>A printer or camera opens instead of your AP:</strong> Your main router's DHCP server leased <code>192.168.1.2</code> to a different client after a reboot. Reserve static IPs outside the DHCP pool (<code>.2</code>&ndash;<code>.19</code>) so hardware addresses never drift.</li>
-            <li><strong>Intermittent drops / &ldquo;IP address conflict&rdquo; errors:</strong> Two devices are fighting over <code>192.168.1.2</code> because a secondary unit has <code>.1.2</code> hardcoded while the main router's DHCP pool still starts at <code>.1.2</code>. Move the main router's DHCP start IP up to <code>192.168.1.20</code> and reboot both devices.</li>
+            <li><strong>IP address conflict:</strong> Check which devices are using the address. Use a DHCP reservation if supported, or choose an unused static address outside the automatic pool according to your router’s manual.</li>
             <li><strong>Secondary extender unreachable:</strong> Plug a laptop straight into the extender via Ethernet, set static IP <code>192.168.1.10</code>, and retry <code>http://192.168.1.2</code>.</li>
             <li><strong>Typo check:</strong> Watch out for <code>192.168.l.2</code> (lowercase <code>L</code>), <code>192.168.1.2.1</code> (extra octet), <code>192.168.01.2</code> (leading zero), or <a href="/ip/192-168-2-1/"><code>192.168.2.1</code></a> (a completely separate subnet).</li>
           </ul>
@@ -15383,7 +15341,7 @@ def generate_custom_192_168_1_2_page():
           <div style="display: flex; flex-direction: column; gap: 1rem;">
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What is 192.168.1.2?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><code>192.168.1.2</code> is a private IPv4 address on a <code>192.168.1.x</code> local network, typically assigned either to the first DHCP client (like a printer, NAS, or phone) or manually set for a secondary router or access point behind <code>192.168.1.1</code>.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><code>192.168.1.2</code> is a private IPv4 address on a <code>192.168.1.x</code> local network, which can be assigned by your router or configured manually for a device such as an access point behind <code>192.168.1.1</code>.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 192.168.1.2 my main router login?</h3>
@@ -15395,7 +15353,7 @@ def generate_custom_192_168_1_2_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Why did 192.168.1.2 stop loading or open a different device?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">If <code>192.168.1.2</code> sits inside your main router's dynamic DHCP pool, rebooting your network lets another device grab <code>.1.2</code> first. Narrow your main router's DHCP start IP to <code>192.168.1.20</code> and assign <code>.1.2</code> statically to your secondary AP.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">If <code>192.168.1.2</code> sits inside your main router's dynamic DHCP pool, the device using it may change as leases expire or settings change. Check the device list again; use a DHCP reservation if your equipment supports it.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">How do I connect to a device at 192.168.1.2 with no router attached?</h3>
@@ -17818,13 +17776,14 @@ def generate_ip_pages():
         # If fewer than 6 models, supplement from IP_HARDWARE_CATALOG
         if len(ip_models) < 6 and ip in IP_HARDWARE_CATALOG:
             for item in IP_HARDWARE_CATALOG[ip]:
+                reference_html = f'<a href="{escape(item["link"])}" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.3rem 0.65rem;">{item["link_text"]}</a>' if item["link"] else "Check model documentation"
                 model_rows += f"""
             <tr>
               <td><strong>{escape(item['model'])}</strong></td>
               <td><code>{escape(item['user'])}</code></td>
               <td><code>{escape(item['pass'])}</code></td>
               <td><span style="font-size: 0.825rem; color: var(--text-muted);">{escape(item['wifi'])}</span></td>
-              <td><a href="{escape(item['link'])}" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.3rem 0.65rem;">{item['link_text']}</a></td>
+              <td>{reference_html}</td>
             </tr>
                 """
 
@@ -18258,7 +18217,7 @@ def generate_ip_pages():
             </p>
           </div>
           <div style="border-top: 1px solid var(--border-color); padding-top: 0.75rem; display: flex; justify-content: space-between; align-items: center;">
-            <span style="font-size: 0.775rem; color: var(--text-muted);">Pass: <code>{escape(ip_item['default_creds'].split()[0])}</code></span>
+            <span style="font-size: 0.775rem; color: var(--text-muted);">Credentials: <span>Check your model</span></span>
             <a href="/ip/{escape(ip_item['slug'])}/" style="font-size: 0.85rem; font-weight: 600;">Explore &amp; Fix &rarr;</a>
           </div>
         </div>
@@ -19114,7 +19073,7 @@ def generate_extender_pages():
       </h2>
       <div style="background: var(--bg-secondary); border-radius: var(--radius-md); border: 1px solid var(--border-color); padding: 1.25rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.7;">
         <p style="margin-bottom: 1rem;">
-          The most common reason <code>tplinkrepeater.net</code> stops working is that the extender is no longer in its factory state. Once it connects to your main router in Repeater or <a href="/howto/two-routers-access-point-mode/" style="color: var(--text-accent); text-decoration: underline; font-weight: 600;">Access Point (AP) mode</a>, the router assigns it a new dynamic LAN IP address through DHCP.
+          The most common reason <code>tplinkrepeater.net</code> stops working is that the extender is no longer in its factory state. Once it connects to your main router in Repeater or <a href="https://www.tp-link.com/us/support/faq/1401/">Access Point (AP) mode on supported TP-Link extenders</a>, the router assigns it a new dynamic LAN IP address through DHCP.
         </p>
         <p style="margin: 0;">
           That means the extender may no longer respond at <code>192.168.0.254</code>. To find it again, log into your main router and open the <strong>Attached Devices</strong>, <strong>Connected Devices</strong>, or <strong>DHCP Client List</strong> section. Locate the TP-Link extender and enter its assigned IP address directly into your browser.
@@ -24210,18 +24169,19 @@ def generate_sitemaps():
     def write_sub_sitemap(filename, urls_with_priority):
         lines = ['<?xml version="1.0" encoding="UTF-8"?>']
         lines.append('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')
-        max_lastmod = "2026-01-01"
+        max_lastmod = None
         for item in urls_with_priority:
             if len(item) == 4:
                 loc, prio, freq, lastmod = item
             else:
                 loc, prio, freq = item
                 lastmod = TODAY
-            if lastmod > max_lastmod:
+            if lastmod and (max_lastmod is None or lastmod > max_lastmod):
                 max_lastmod = lastmod
             lines.append("  <url>")
             lines.append(f"    <loc>{loc}</loc>")
-            lines.append(f"    <lastmod>{lastmod}</lastmod>")
+            if lastmod:
+                lines.append(f"    <lastmod>{lastmod}</lastmod>")
             lines.append(f"    <changefreq>{freq}</changefreq>")
             lines.append(f"    <priority>{prio}</priority>")
             lines.append("  </url>")
@@ -24230,11 +24190,22 @@ def generate_sitemaps():
             f.write("\n".join(lines))
         return max_lastmod
 
-    # 1. ips.xml
-    ip_urls = [("https://routeriphub.com/ip/", "0.9", "weekly", get_sitemap_lastmod("ip", "index"))]
+    # 1. ips.xml: Only publish dates for verified editorial revisions.
+    ip_updated = {
+        "192-168-1-250": netgear_guides.UPDATED,
+        "10-0-0-1": XFINITY_GUIDES_UPDATED,
+        "192-168-100-1": "2026-12-13",
+        "192-168-1-1": "2026-12-13",
+        "192-168-0-1": "2026-12-13",
+        "192-168-1-254": "2026-12-13",
+        "192-168-1-2": "2026-12-13",
+        "192-168-31-1": "2026-12-13",
+    }
+    ip_urls = [("https://routeriphub.com/ip/", "0.9", "weekly", "2026-12-13")]
     for ip_item in IP_GATEWAYS:
-        ip_urls.append((f"https://routeriphub.com/ip/{ip_item['slug']}/", "0.9", "monthly", (netgear_guides.UPDATED if ip_item["slug"] == "192-168-1-250" else XFINITY_GUIDES_UPDATED if ip_item["slug"] == "10-0-0-1" else get_sitemap_lastmod("ip", ip_item["slug"]))))
-    ips_lastmod = write_sub_sitemap("ips.xml", ip_urls)
+        slug = ip_item["slug"]
+        ip_urls.append((f"https://routeriphub.com/ip/{slug}/", "0.9", "monthly", ip_updated.get(slug)))
+    write_sub_sitemap("ips.xml", ip_urls)
 
     # 2. brands.xml
     brand_urls = [("https://routeriphub.com/brands/", "0.9", "weekly", TODAY)]
@@ -24298,7 +24269,6 @@ def generate_sitemaps():
         '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
         '  <sitemap>',
         '    <loc>https://routeriphub.com/sitemaps/ips.xml</loc>',
-        f'    <lastmod>{ips_lastmod}</lastmod>',
         '  </sitemap>',
         '  <sitemap>',
         '    <loc>https://routeriphub.com/sitemaps/brands.xml</loc>',

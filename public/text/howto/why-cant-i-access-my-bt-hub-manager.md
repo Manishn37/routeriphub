@@ -51,24 +51,9 @@ Do not use mobile data. Hub Manager is a local management page, so your device m
 
 In a new browser tab, enter `192.168.1.254`. You can also use `http://bthomehub.home`. Type the address directly into the browser’s address bar, not into a search engine.
 
-### 3. Accept the HTTPS security warning
+### 3. Verify an unexpected browser warning
 
-BT Hub Manager uses a secure HTTPS connection. Your browser may show a message saying the connection is not private or secure.
-
-This warning can be normal for a local Hub Manager page because the Hub uses a self-signed certificate. The connection is still encrypted and safe to proceed with when you reached the address yourself and are on your own home network.
-
-| Browser | What to select |
-| --- | --- |
-| Chrome | **Advanced** → **Proceed to 192.168.1.254 (unsafe)** |
-| Microsoft Edge | **Advanced** → **Continue to 192.168.1.254 (unsafe)** |
-| Safari | **Show Details** → **Visit this website** → **Visit Website** |
-| Firefox | **Advanced** → **Accept the Risk and Continue** |
-
-Only proceed if you entered `192.168.1.254` directly and you are connected to your own home network.
-
-[Image: Diagram explaining the local BT Hub HTTPS security notice for https://192.168.1.254 and how to choose Advanced then Proceed to 192.168.1.254 safely on your home network]
-
-How to handle the expected self-signed certificate prompt for https://192.168.1.254 across Chrome, Edge, Safari, and Firefox when connected locally.
+Stop before entering credentials. Confirm the address in BT’s instructions for your exact Hub and make sure you’re connected to your own network. Ask BT support if you can’t verify the warning.
 
 ### 4. Enter the admin password
 
@@ -179,7 +164,7 @@ The standard address is 192.168.1.254. You can also use http://bthomehub.home.
 
 ### Why does my browser say the BT Hub connection is not private?
 
-BT Hub Manager uses a self-signed certificate for its HTTPS connection. This browser warning is normal for a local Hub page, and the connection remains encrypted.
+An unexpected browser warning means you should stop before entering credentials. Confirm the address and connection instructions for your exact BT Hub, or contact BT support.
 
 ### What is the default BT Hub admin password?
 
@@ -209,7 +194,7 @@ Senior Technical Support & Network Engineer
 
 Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
 
-Updated Nov 12, 2026
+Updated Dec 13, 2026
 
 ### Default Gateway Directories & Subnets
 

@@ -206,7 +206,7 @@ Compare your device's active default gateway against alternative private IP addr
 
 ### PLDT Models & Diagnostic Tools
 
-[PLDT Home Hub →](https://routeriphub.com/routers/pldt/) [Auto-Detect Gateway →](https://routeriphub.com/tools/detect-gateway/)[Subnet Calculator →](https://routeriphub.com/tools/subnet-calculator/)[Wi-Fi QR Code Generator →](https://routeriphub.com/tools/wifi-qr-code/)
+[Auto-Detect Gateway →](https://routeriphub.com/tools/detect-gateway/)[Subnet Calculator →](https://routeriphub.com/tools/subnet-calculator/)[Wi-Fi QR Code Generator →](https://routeriphub.com/tools/wifi-qr-code/)
 
 ### Table of Contents
 
@@ -233,7 +233,6 @@ Compare your device's active default gateway against alternative private IP addr
 
 ### Related PLDT Guides
 
-- [→ All PLDT Routers](https://routeriphub.com/brands/pldt/)
 - [→ 192.168.1.1 Login Guide](https://routeriphub.com/ip/192-168-1-1/)
 - [→ All Gateway IP Hubs](https://routeriphub.com/ip/)
 - [→ Detect Gateway IP](https://routeriphub.com/tools/detect-gateway/)

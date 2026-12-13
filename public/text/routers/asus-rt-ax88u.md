@@ -181,7 +181,6 @@ ASUS lists it as end of life, so it gets no further firmware updates. While your
 - [→ ASUS Default Router Passwords](https://routeriphub.com/brands/asus/)
 - [→ 192.168.50.1 Gateway Guide](https://routeriphub.com/ip/192-168-50-1/)
 - [→ 192.168.1.1 Gateway Guide](https://routeriphub.com/ip/192-168-1-1/)
-- [→ Network Latency Ping Tool](https://routeriphub.com/tools/ping-test/)
 
 ### Editorial Verification
 

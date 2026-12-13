@@ -9,9 +9,9 @@ Login & Access 6 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 Start by confirming that you are connected to the correct home network. Then check the address, browser settings, and gateway address before considering a router restart or reset.
 
-[Image: Troubleshooting flowchart for 192.168.1.1 not loading: check router Wi-Fi or LAN connection, try 192.168.0.1 or 10.0.0.1, disable VPN, proxy, or private DNS, and check real gateway IP]
+[Image: Connect to your own router, enter your gateway address in the browser, and verify the router login screen]
 
-Top four checks when 192.168.1.1 fails to load: verify local Wi-Fi/LAN, test alternate gateway IPs, disable VPN/proxy/private DNS, and inspect your active default gateway.
+Connect to your own network and verify your router’s gateway before signing in.
 
 ## Quick Answer
 
@@ -19,7 +19,7 @@ Top four checks when 192.168.1.1 fails to load: verify local Wi-Fi/LAN, test alt
 | --- | --- |
 | Wrong network connection | Connect to the router’s Wi-Fi or use an Ethernet cable |
 | Router uses a different address | Try [`192.168.0.1`](https://routeriphub.com/ip/192-168-0-1/), [`10.0.0.1`](https://routeriphub.com/ip/10-0-0-1/), or your [gateway address](https://routeriphub.com/find-router-ip/) |
-| Browser or DNS issue | Use another browser or disable VPN, proxy, and private DNS |
+| Browser or DNS issue | Try another browser and check how your VPN or proxy handles local traffic. |
 | Typing mistake | Enter `192.168.1.1` exactly, without `.com` |
 | Router is offline or unresponsive | Restart the router |
 | Router has been reset or reassigned | Find the current gateway address |
@@ -128,7 +128,7 @@ A proxy can interfere with access to a local router address. Check your device�
 
 ### 4. Check private DNS
 
-On Android, private DNS can sometimes affect local-address access. Temporarily set Private DNS to **Automatic** or **Off**, then try again.
+Private DNS resolves names, not a numeric IP typed directly into the address bar. Leave it enabled while checking a local IP. If only a setup hostname fails, verify the name or alternate address in your model’s manual.
 
 ### 5. Disable browser extensions
 
@@ -231,7 +231,7 @@ Senior Technical Support & Network Engineer
 
 Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
 
-Updated Nov 12, 2026
+Updated Dec 13, 2026
 
 ### Default Gateway Directories & Subnets
 

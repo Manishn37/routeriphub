@@ -27,7 +27,7 @@ If the page shows a big **Insert Coin** button instead of a password box, you’
 Connect to the Piso Wifi hotspot first, ignoring any “Sign in to network” or “No Internet” popup until you’re ready to open a browser. If the captive portal doesn’t pop up automatically after joining the SSID:
 
 1. Turn off **Mobile / Cellular Data** completely. Phones routinely try loading `10.0.0.1` over 4G/5G instead of the local Wi-Fi, which fails immediately.
-2. Disable any active VPN, iCloud Private Relay, or Android **Private DNS** (**Settings &gt; Network & internet &gt; Private DNS &gt; Off**). Encrypted DNS blocks the local captive-portal redirect.
+2. If the captive-portal prompt does not appear, open the operator’s documented address from the connected Wi-Fi network. A numeric address entered directly does not require a DNS lookup; leave Private DNS enabled.
 3. Open Chrome or Safari, click the top **address bar**, and type `http://10.0.0.1` explicitly. Don’t use `https://10.0.0.1` or Google search.
 4. Still stuck on a blank page? Visit a plain unencrypted site like `http://neverssl.com` or `http://captive.apple.com` to force the LPB redirect engine to throw `10.0.0.1` onto your screen.
 5. Tap **Pause Time** when you want to freeze your remaining minutes before walking away, or tap **Resume Time** when you return.
@@ -84,7 +84,7 @@ The default operator portal lives at http://10.0.0.1/admin with username admin a
 
 ### Why won't 10.0.0.1 open on my phone when connected to Piso Wifi?
 
-Mobile data, active VPNs, or Android Private DNS block local 10.0.0.1 captive redirects. Turn off cellular data and VPNs, disable Private DNS, and open http://10.0.0.1 or http://neverssl.com directly in your browser's address bar.
+Check that you joined the correct hotspot, then open the operator’s documented portal address. A numeric IP does not need DNS; leave Private DNS enabled.
 
 ### Why did my Pause Time button or remaining minutes disappear?
 
@@ -100,7 +100,7 @@ No. Pressing the reset button on an external access point (like a Comfast or TP-
 
 ## The Bottom Line
 
-Use http://10.0.0.1 for customer Insert Coin and Pause Time controls, and http://10.0.0.1/admin (default admin / 123456789) for machine management. If Pause Time vanishes, disable Randomized MAC on your phone; if the portal won't load, turn off mobile data and Private DNS before testing http://neverssl.com.
+Use http://10.0.0.1 for customer Insert Coin and Pause Time controls, and http://10.0.0.1/admin (default admin / 123456789) for machine management. If Pause Time vanishes, disable Randomized MAC on your phone; if the portal won’t load, confirm the hotspot connection and the operator’s documented address.
 
 VB
 
@@ -110,7 +110,7 @@ Senior Technical Support & Network Engineer
 
 Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
 
-Updated Dec 9, 2026
+Updated Dec 13, 2026
 
 ### Default Gateway Directories & Subnets
 

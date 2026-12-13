@@ -26,7 +26,7 @@ Most users searching for a router IP are either fixing a failed login, confused 
 
 Netgear, ASUS, Linksys, Cisco, Verizon Fios, Ubiquiti
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-1-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-1-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -34,7 +34,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-1-1/)
 
 TP-Link, D-Link, Arris, Sky Broadband, Virgin Media
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-0-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-0-1/)
 
 255.255.255.0 (/24 standard local allocation) Class A Private
 
@@ -42,7 +42,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-0-1/)
 
 Xfinity (Comcast), Apple AirPort, Cisco, Spectrum
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/10-0-0-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/10-0-0-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -50,7 +50,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/10-0-0-1/)
 
 AT&T Fiber (BGW320), BT Smart Hub (UK), Plusnet, 2Wire
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-1-254/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-1-254/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -58,7 +58,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-1-254/)
 
 Belkin, SMC, Bell Home Hub (Canada), Philips Hue Bridge
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-2-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-2-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -66,7 +66,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-2-1/)
 
 Huawei, GL.iNet Travel Routers, 4G/5G Mobile Hotspots
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-8-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-8-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -74,7 +74,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-8-1/)
 
 Trendnet, ZyXEL, Motorola Gateway combos
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-10-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-10-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -82,7 +82,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-10-1/)
 
 Buffalo AirStation, DD-WRT Japanese releases
 
-Pass: `root` [Explore & Fix →](https://routeriphub.com/ip/192-168-11-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-11-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -90,7 +90,7 @@ Pass: `root` [Explore & Fix →](https://routeriphub.com/ip/192-168-11-1/)
 
 T-Mobile 5G Home Internet (KVD21, Arcadyan, Sagemcom)
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-12-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-12-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -98,7 +98,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-12-1/)
 
 Xiaomi Mi WiFi, Redmi Routers
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-31-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-31-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -106,7 +106,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-31-1/)
 
 TP-Link Deco Whole Home Mesh Series (X55, XE75, BE85)
 
-Pass: `Managed` [Explore & Fix →](https://routeriphub.com/ip/192-168-68-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-68-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -114,7 +114,7 @@ Pass: `Managed` [Explore & Fix →](https://routeriphub.com/ip/192-168-68-1/)
 
 MikroTik RouterBOARD & RouterOS (hAP, RB series)
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-88-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-88-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -122,7 +122,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-88-1/)
 
 Huawei ONT, Motorola & Arris Cable Modems, Virgin Media Modem Mode
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-100-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-100-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -130,7 +130,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-100-1/)
 
 AVM FRITZ!Box (7590 AX, 6660 Cable, 5590 Fiber)
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-178-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-178-1/)
 
 255.255.255.0 (/24) Class A Private
 
@@ -138,7 +138,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-178-1/)
 
 Apple AirPort Extreme, AirPort Time Capsule, Cisco
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/10-0-1-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/10-0-1-1/)
 
 255.255.255.0 (/24) Class A Private
 
@@ -146,7 +146,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/10-0-1-1/)
 
 Telstra (Australia), Thomson / SpeedTouch, Technicolor
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/10-0-0-138/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/10-0-0-138/)
 
 Client / Extender IP Class C Private
 
@@ -154,7 +154,7 @@ Client / Extender IP Class C Private
 
 Wi-Fi Range Extenders, Secondary Access Points, Repeater Hubs
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-1-2/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-1-2/)
 
 Client / Extender IP Class C Private
 
@@ -162,7 +162,7 @@ Client / Extender IP Class C Private
 
 NETGEAR Wi-Fi Range Extenders (EX, EAX, EXS Series)
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-1-250/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-1-250/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -170,7 +170,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-1-250/)
 
 ASUS, ASUS ROG, TUF Gaming
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-50-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-50-1/)
 
 255.255.252.0 (/22 default eero DHCP pool) Class C Private
 
@@ -178,7 +178,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-50-1/)
 
 Amazon eero Mesh Wi-Fi (eero 6, Pro 6E, Max 7)
 
-Pass: `Managed` [Explore & Fix →](https://routeriphub.com/ip/192-168-4-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-4-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -186,7 +186,7 @@ Pass: `Managed` [Explore & Fix →](https://routeriphub.com/ip/192-168-4-1/)
 
 Google Nest Wifi, Google Wifi
 
-Pass: `Managed` [Explore & Fix →](https://routeriphub.com/ip/192-168-86-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-86-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -194,7 +194,7 @@ Pass: `Managed` [Explore & Fix →](https://routeriphub.com/ip/192-168-86-1/)
 
 Huawei (WiFi AX2, AX3, AX3 Pro, WiFi Mesh)
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-3-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-3-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -202,7 +202,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-3-1/)
 
 Ubiquiti AmpliFi (AmpliFi Alien, HD, Instant)
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-112-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-112-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -210,7 +210,7 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-112-1/)
 
 Cisco Meraki Go (GX20, GX50)
 
-Pass: `Managed` [Explore & Fix →](https://routeriphub.com/ip/192-168-128-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-128-1/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -218,7 +218,7 @@ Pass: `Managed` [Explore & Fix →](https://routeriphub.com/ip/192-168-128-1/)
 
 Zyxel Multy (Multy M1, Multy X, Multy Plus)
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-212-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-212-1/)
 
 255.255.255.0 (/24) Class A Private
 
@@ -226,4 +226,4 @@ Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/192-168-212-1/)
 
 Custom Routers, Modems, Access Points & Enterprise Networks
 
-Pass: `admin` [Explore & Fix →](https://routeriphub.com/ip/10-10-10-1/)
+Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/10-10-10-1/)

@@ -62,7 +62,7 @@ A TP-Link extender is not a second router. It receives your existing Wi-Fi signa
 
 ## Why tplinkrepeater.net Stops Working After Setup
 
-The most common reason `tplinkrepeater.net` stops working is that the extender is no longer in its factory state. Once it connects to your main router in Repeater or [Access Point (AP) mode](https://routeriphub.com/howto/two-routers-access-point-mode/), the router assigns it a new dynamic LAN IP address through DHCP.
+The most common reason `tplinkrepeater.net` stops working is that the extender is no longer in its factory state. Once it connects to your main router in Repeater or [Access Point (AP) mode on supported TP-Link extenders](https://www.tp-link.com/us/support/faq/1401/), the router assigns it a new dynamic LAN IP address through DHCP.
 
 That means the extender may no longer respond at `192.168.0.254`. To find it again, log into your main router and open the **Attached Devices**, **Connected Devices**, or **DHCP Client List** section. Locate the TP-Link extender and enter its assigned IP address directly into your browser.
 

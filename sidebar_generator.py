@@ -270,8 +270,8 @@ def wrap_router_content(content_html, m, all_models=None):
 
     brand_slug = m.get("brand_slug", brand.lower())
     default_ip_slug = default_ip.replace('.', '-')
-    related_links = [
-        (f"All {brand} Routers", f"/brands/{brand_slug}/"),
+    related_links = [(f"All {brand} Routers", f"/brands/{brand_slug}/")] if brand_slug != "pldt" else []
+    related_links += [
         (f"{default_ip} Login Guide", f"/ip/{default_ip_slug}/") if default_ip_slug in VALID_IP_SLUGS else ("All Gateway IP Hubs", "/ip/"),
     ]
     if fb_ip and fb_ip != default_ip:

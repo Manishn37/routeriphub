@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/css/style.css?v=8dc1dbfb">
-  <script src="/js/app.js?v=42ecab06" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=a6fd2097">
+  <script src="/js/app.js?v=7c9ce322" defer></script>
 
   <script type="speculationrules">
   {
@@ -109,7 +109,7 @@
       "inLanguage": "en",
       "mainEntityOfPage": "https://routeriphub.com/howto/install-wifi-extender/",
       "datePublished": "2026-12-09T08:00:00+00:00",
-      "dateModified": "2026-12-09T08:00:00+00:00",
+      "dateModified": "2026-12-13T08:00:00+00:00",
       "author": {
         "@type": "Person",
         "name": "Vikas Behl",
@@ -147,7 +147,7 @@
           "name": "Can a Wi-Fi extender increase my internet speed?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If you want full speed in a distant room, wire the extender over Ethernet in Access Point (AP) Mode instead."
+            "text": "No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If your extender supports Access Point mode, a wired link back to the router avoids the wireless relay hop. Actual speed still depends on the Ethernet port, Wi-Fi link and service plan."
           }
         },
         {
@@ -494,11 +494,11 @@
       <h3>Method C: Universal Browser Setup</h3>
       <ol>
         <li>Join the extender&rsquo;s default Wi-Fi network from a laptop or phone, or plug an Ethernet cable straight into its bottom LAN port.</li>
-        <li>Open Chrome, Safari, Edge, or Firefox, click the top <strong>address bar</strong>, and enter the vendor setup URL printed on the sticker (<a href="/extenders/tplinkrepeater-net/"><code>http://tplinkrepeater.net</code></a> or <code>192.168.0.254</code> for TP-Link, <a href="/extenders/mywifiext-net/"><code>http://www.mywifiext.net</code></a> or <code>mywifiext.local</code> for Netgear, and <a href="/extenders/repeater-asus-com/"><code>http://repeater.asus.com</code></a> or <code><a href="/extenders/extender-linksys-com/">extender.linksys.com</a></code> for ASUS/Linksys).</li>
+        <li>Open Chrome, Safari, Edge, or Firefox, click the top <strong>address bar</strong>, and enter the vendor setup URL printed on the sticker (<a href="/extenders/tplinkrepeater-net/"><code>http://tplinkrepeater.net</code></a> or <code>192.168.0.254</code> for TP-Link, <a href="/extenders/mywifiext-net/"><code>http://www.mywifiext.net</code></a> or <code>mywifiext.local</code> for Netgear, and <code>http://repeater.asus.com</code> if listed in your model’s manual or <code><a href="/extenders/extender-linksys-com/">extender.linksys.com</a></code> for ASUS/Linksys).</li>
         <li>Create an admin password when prompted, scan for your host router&rsquo;s Wi-Fi networks, enter your Wi-Fi password, and click <strong>Finish</strong>.</li>
       </ol>
       <p style="color: var(--text-secondary); line-height: 1.75;">
-        <strong>Can&rsquo;t load <code>mywifiext.net</code> or <code>tplinkrepeater.net</code>?</strong> Those aren&rsquo;t public websites; they only resolve while your device sits directly on the extender&rsquo;s own unconfigured Wi-Fi network with cellular data turned off. Once setup finishes, your main router hands the extender a new DHCP IP address (often <a href="/ip/192-168-1-2/"><code>192.168.1.2</code></a> or similar), so future logins require checking your main router&rsquo;s <strong>Connected Devices</strong> list instead of typing the setup domain.
+        <strong>Can&rsquo;t load <code>mywifiext.net</code> or <code>tplinkrepeater.net</code>?</strong> Those aren&rsquo;t public websites; they only resolve while your device sits directly on the extender&rsquo;s own unconfigured Wi-Fi network with cellular data turned off. Once setup finishes, your main router hands the extender a new DHCP IP address (which can change after pairing), so future logins require checking your main router&rsquo;s <strong>Connected Devices</strong> list instead of typing the setup domain.
       </p>
 
       <h2 id="step-2-match-your-wi-fi-name-or-add-ext">Step 2: Match Your Wi-Fi Name or Add <code>_EXT</code>?</h2>
@@ -532,8 +532,8 @@
             </tr>
             <tr>
               <td><strong>Solid Amber / Orange</strong></td>
-              <td>Fair link, or sitting too close to the router</td>
-              <td>Works fine, though moving one outlet farther may add range.</td>
+              <td>Model-dependent. On some NETGEAR models, amber means a good router link.</td>
+              <td>Check your model’s LED chart before moving the extender.</td>
             </tr>
             <tr>
               <td><strong>Solid Red / Blinking Red</strong></td>
@@ -560,21 +560,21 @@
 
       <h2 id="step-4-repeater-mode-vs-access-point-ap-mode">Step 4: Repeater Mode vs. Access Point (AP) Mode</h2>
       <p style="color: var(--text-secondary); line-height: 1.75;">
-        Standard wireless repeating cuts real-world throughput on single-radio extenders because the radio has to listen to your router and talk to your laptop on the same band. Have a spare Ethernet wall jack in that dead zone? Skip wireless repeating completely.
+        Standard wireless repeating cuts real-world throughput on single-radio extenders because the radio has to listen to your router and talk to your laptop on the same band. If your model supports Access Point mode and you have Ethernet back to the router, you can use a wired uplink. A cable from your laptop or console to the extender alone does not wire the extender back to the router.
       </p>
       <ol>
         <li>Log into the extender&rsquo;s web portal (or Tether/Nighthawk app) and switch <strong>Operation Mode</strong> from <strong>Range Extender</strong> to <strong>Access Point</strong>.</li>
-        <li>Run a Cat5e or Cat6 Ethernet cable from a LAN port on your main router into the Gigabit Ethernet port on the extender.</li>
+        <li>Run an Ethernet cable from your main router or network switch to the extender’s Ethernet port.</li>
         <li>Confirm your Wi-Fi SSID and <strong>WPA3/WPA2-PSK</strong> password, then save.</li>
       </ol>
 
       <figure class="guide-figure">
-        <img src="/images/howto/wifi-extender-ethernet-access-point-mode.webp" width="1264" height="848" loading="lazy" alt="Cat6 Ethernet cable plugged into the bottom Gigabit port of a Wi-Fi extender for Access Point mode">
-        <figcaption>Connecting a Cat6 Ethernet cable into the extender&rsquo;s Gigabit port for full-speed Access Point (AP) Mode.</figcaption>
+        <img src="/images/howto/wifi-extender-ethernet-access-point-mode.webp" width="1264" height="848" loading="lazy" alt="Ethernet cable plugged into a Wi-Fi extender for Access Point mode">
+        <figcaption>An Ethernet cable connects the extender back to the router in Access Point mode.</figcaption>
       </figure>
 
       <p style="color: var(--text-secondary); line-height: 1.75;">
-        Running in <strong>AP Mode</strong> eliminates wireless backhaul loss completely and pushes full wired Gigabit speeds out to the far side of your house.
+        Check the port speed for your hardware revision. The <a href="https://www.tp-link.com/us/home-networking/range-extender/re200/v5/">TP-Link RE200 V5</a> supports AP mode with a 10/100 Mbps Ethernet port. The <a href="https://www.tp-link.com/us/home-networking/range-extender/re715x/v1/">RE715X V1</a> has a Gigabit port. Neither port rating guarantees the speed you’ll see over Wi-Fi.
       </p>
 
       <h2 id="quick-fixes-when-setup-fails-and-how-to-keep-it-fast">Quick Fixes When Setup Fails (and How to Keep It Fast)</h2>
@@ -594,7 +594,7 @@
         </div>
         <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
           <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Can a Wi-Fi extender increase my internet speed?</h3>
-          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If you want full speed in a distant room, wire the extender over Ethernet in Access Point (AP) Mode instead.</p>
+          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If your extender supports Access Point mode, a wired link back to the router avoids the wireless relay hop. Actual speed still depends on the Ethernet port, Wi-Fi link and service plan.</p>
         </div>
         <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
           <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Do I set up a Wi-Fi extender near the router or in the dead zone?</h3>
@@ -613,7 +613,7 @@
         <h2 id="bottom-line">The Bottom Line</h2>
         <div class="bottom-line-callout">
           <p style="font-size: 1.025rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
-            Always configure a new Wi-Fi extender in the same room as your main router first, then move it halfway to your dead zone until the Signal LED turns solid blue or green. If you have an Ethernet jack in the distant room, switch the extender to Access Point (AP) Mode for full wired Gigabit throughput.
+            Start near your router, then choose an outlet that still gets a good signal. Check the LED meaning in your model’s manual. If you have Ethernet back to the router and your extender supports Access Point mode, wired mode avoids the wireless relay hop.
           </p>
         </div>
 
@@ -639,7 +639,7 @@
           <div class="byline-divider"></div>
           <div class="byline-date-group">
             <span class="byline-role">Updated</span>
-            <time datetime="2026-12-09" class="byline-date">Dec 9, 2026</time>
+            <time datetime="2026-12-13" class="byline-date">Dec 13, 2026</time>
           </div>
         </div>
 

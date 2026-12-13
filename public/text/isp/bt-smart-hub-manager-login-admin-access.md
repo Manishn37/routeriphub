@@ -60,22 +60,9 @@ Enter this directly into your browser’s address bar:
 
 Do not enter the address into a search engine. You need the local Hub Manager page, not a web search result.
 
-### 3. Accept the HTTPS security warning if it appears
+### 3. Verify an unexpected browser warning
 
-If your browser shows a message such as **“Your connection is not private,”** select **Advanced**, then choose the option to proceed to `192.168.1.254`.
-
-This warning can appear because the Hub uses a self-signed certificate for its local HTTPS page. Only proceed if you entered the address yourself and are connected to your own home network.
-
-| Browser | What to select |
-| --- | --- |
-| **Chrome** | **Advanced** → **Proceed to 192.168.1.254 (unsafe)** |
-| **Microsoft Edge** | **Advanced** → **Continue to 192.168.1.254 (unsafe)** |
-| **Safari** | **Show Details** → **Visit this website** → **Visit Website** |
-| **Firefox** | **Advanced** → **Accept the Risk and Continue** |
-
-[Image: Browser HTTPS certificate warning screen for 192.168.1.254 showing steps to click Advanced and proceed]
-
-Accepting the self-signed HTTPS certificate warning in web browsers when opening https://192.168.1.254.
+Stop before entering credentials. Check BT’s instructions for your exact Hub and confirm you’re on your own network. If you can’t verify the warning, contact BT support.
 
 ### 4. Enter the admin password
 
@@ -151,7 +138,7 @@ Use:
 
 `https://192.168.1.254`
 
-If your browser shows a security warning, it may be because the Hub uses a self-signed certificate for its local HTTPS page. Only proceed if you entered the address yourself and are connected to your own home network.
+If a security warning appears, stop before entering credentials. Verify the address against your model’s official instructions before continuing.
 
 ### 5. Disable VPN or proxy temporarily
 

@@ -354,8 +354,8 @@ WHY_192_168_1_1_NOT_WORKING_BODY = """
       </p>
 
       <figure class="guide-figure">
-        <img src="/images/howto/why-192-168-1-1-not-working-fixes.webp" width="1200" height="675" fetchpriority="high" alt="Troubleshooting flowchart for 192.168.1.1 not loading: check router Wi-Fi or LAN connection, try 192.168.0.1 or 10.0.0.1, disable VPN, proxy, or private DNS, and check real gateway IP">
-        <figcaption>Top four checks when 192.168.1.1 fails to load: verify local Wi-Fi/LAN, test alternate gateway IPs, disable VPN/proxy/private DNS, and inspect your active default gateway.</figcaption>
+        <img src="/images/howto/access-router-settings-page-steps.webp" width="1200" height="675" fetchpriority="high" alt="Connect to your own router, enter your gateway address in the browser, and verify the router login screen">
+        <figcaption>Connect to your own network and verify your router’s gateway before signing in.</figcaption>
       </figure>
 
       <h2>Quick Answer</h2>
@@ -378,7 +378,7 @@ WHY_192_168_1_1_NOT_WORKING_BODY = """
             </tr>
             <tr>
               <td class="cell-brand">Browser or DNS issue</td>
-              <td>Use another browser or disable VPN, proxy, and private DNS</td>
+              <td>Try another browser and check how your VPN or proxy handles local traffic.</td>
             </tr>
             <tr>
               <td class="cell-brand">Typing mistake</td>
@@ -555,7 +555,7 @@ WHY_192_168_1_1_NOT_WORKING_BODY = """
 
       <h3>4. Check private DNS</h3>
       <p style="color: var(--text-secondary); line-height: 1.7;">
-        On Android, private DNS can sometimes affect local-address access. Temporarily set Private DNS to <strong>Automatic</strong> or <strong>Off</strong>, then try again.
+        Private DNS resolves names, not a numeric IP typed directly into the address bar. Leave it enabled while checking a local IP. If only a setup hostname fails, verify the name or alternate address in your model’s manual.
       </p>
 
       <h3>5. Disable browser extensions</h3>
@@ -788,49 +788,8 @@ WHY_BT_HUB_BODY = """
         In a new browser tab, enter <code>192.168.1.254</code>. You can also use <code>http://bthomehub.home</code>. Type the address directly into the browser&rsquo;s address bar, not into a search engine.
       </p>
 
-      <h3>3. Accept the HTTPS security warning</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        BT Hub Manager uses a secure HTTPS connection. Your browser may show a message saying the connection is not private or secure.
-      </p>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        This warning can be normal for a local Hub Manager page because the Hub uses a self-signed certificate. The connection is still encrypted and safe to proceed with when you reached the address yourself and are on your own home network.
-      </p>
-      <div class="table-responsive">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Browser</th>
-              <th>What to select</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="cell-brand">Chrome</td>
-              <td><strong>Advanced</strong> &rarr; <strong>Proceed to 192.168.1.254 (unsafe)</strong></td>
-            </tr>
-            <tr>
-              <td class="cell-brand">Microsoft Edge</td>
-              <td><strong>Advanced</strong> &rarr; <strong>Continue to 192.168.1.254 (unsafe)</strong></td>
-            </tr>
-            <tr>
-              <td class="cell-brand">Safari</td>
-              <td><strong>Show Details</strong> &rarr; <strong>Visit this website</strong> &rarr; <strong>Visit Website</strong></td>
-            </tr>
-            <tr>
-              <td class="cell-brand">Firefox</td>
-              <td><strong>Advanced</strong> &rarr; <strong>Accept the Risk and Continue</strong></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Only proceed if you entered <code>192.168.1.254</code> directly and you are connected to your own home network.
-      </p>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/bt-hub-manager-https-warning-continue.webp" width="1200" height="675" loading="lazy" alt="Diagram explaining the local BT Hub HTTPS security notice for https://192.168.1.254 and how to choose Advanced then Proceed to 192.168.1.254 safely on your home network">
-        <figcaption>How to handle the expected self-signed certificate prompt for https://192.168.1.254 across Chrome, Edge, Safari, and Firefox when connected locally.</figcaption>
-      </figure>
+      <h3>3. Verify an unexpected browser warning</h3>
+      <p>Stop before entering credentials. Confirm the address in BT’s instructions for your exact Hub and make sure you’re connected to your own network. Ask BT support if you can’t verify the warning.</p>
 
       <h3>4. Enter the admin password</h3>
       <p style="color: var(--text-secondary); line-height: 1.7;">
@@ -1318,11 +1277,11 @@ INSTALL_WIFI_EXTENDER_BODY = """
       <h3>Method C: Universal Browser Setup</h3>
       <ol>
         <li>Join the extender&rsquo;s default Wi-Fi network from a laptop or phone, or plug an Ethernet cable straight into its bottom LAN port.</li>
-        <li>Open Chrome, Safari, Edge, or Firefox, click the top <strong>address bar</strong>, and enter the vendor setup URL printed on the sticker (<a href="/extenders/tplinkrepeater-net/"><code>http://tplinkrepeater.net</code></a> or <code>192.168.0.254</code> for TP-Link, <a href="/extenders/mywifiext-net/"><code>http://www.mywifiext.net</code></a> or <code>mywifiext.local</code> for Netgear, and <a href="/extenders/repeater-asus-com/"><code>http://repeater.asus.com</code></a> or <code>extender.linksys.com</code> for ASUS/Linksys).</li>
+        <li>Open Chrome, Safari, Edge, or Firefox, click the top <strong>address bar</strong>, and enter the vendor setup URL printed on the sticker (<a href="/extenders/tplinkrepeater-net/"><code>http://tplinkrepeater.net</code></a> or <code>192.168.0.254</code> for TP-Link, <a href="/extenders/mywifiext-net/"><code>http://www.mywifiext.net</code></a> or <code>mywifiext.local</code> for Netgear, and <code>http://repeater.asus.com</code> if listed in your model’s manual or <code>extender.linksys.com</code> for ASUS/Linksys).</li>
         <li>Create an admin password when prompted, scan for your host router&rsquo;s Wi-Fi networks, enter your Wi-Fi password, and click <strong>Finish</strong>.</li>
       </ol>
       <p style="color: var(--text-secondary); line-height: 1.75;">
-        <strong>Can&rsquo;t load <code>mywifiext.net</code> or <code>tplinkrepeater.net</code>?</strong> Those aren&rsquo;t public websites; they only resolve while your device sits directly on the extender&rsquo;s own unconfigured Wi-Fi network with cellular data turned off. Once setup finishes, your main router hands the extender a new DHCP IP address (often <a href="/ip/192-168-1-2/"><code>192.168.1.2</code></a> or similar), so future logins require checking your main router&rsquo;s <strong>Connected Devices</strong> list instead of typing the setup domain.
+        <strong>Can&rsquo;t load <code>mywifiext.net</code> or <code>tplinkrepeater.net</code>?</strong> Those aren&rsquo;t public websites; they only resolve while your device sits directly on the extender&rsquo;s own unconfigured Wi-Fi network with cellular data turned off. Once setup finishes, your main router hands the extender a new DHCP IP address (which can change after pairing), so future logins require checking your main router&rsquo;s <strong>Connected Devices</strong> list instead of typing the setup domain.
       </p>
 
       <h2>Step 2: Match Your Wi-Fi Name or Add <code>_EXT</code>?</h2>
@@ -1356,8 +1315,8 @@ INSTALL_WIFI_EXTENDER_BODY = """
             </tr>
             <tr>
               <td><strong>Solid Amber / Orange</strong></td>
-              <td>Fair link, or sitting too close to the router</td>
-              <td>Works fine, though moving one outlet farther may add range.</td>
+              <td>Model-dependent. On some NETGEAR models, amber means a good router link.</td>
+              <td>Check your model’s LED chart before moving the extender.</td>
             </tr>
             <tr>
               <td><strong>Solid Red / Blinking Red</strong></td>
@@ -1384,21 +1343,21 @@ INSTALL_WIFI_EXTENDER_BODY = """
 
       <h2>Step 4: Repeater Mode vs. Access Point (AP) Mode</h2>
       <p style="color: var(--text-secondary); line-height: 1.75;">
-        Standard wireless repeating cuts real-world throughput on single-radio extenders because the radio has to listen to your router and talk to your laptop on the same band. Have a spare Ethernet wall jack in that dead zone? Skip wireless repeating completely.
+        Standard wireless repeating cuts real-world throughput on single-radio extenders because the radio has to listen to your router and talk to your laptop on the same band. If your model supports Access Point mode and you have Ethernet back to the router, you can use a wired uplink. A cable from your laptop or console to the extender alone does not wire the extender back to the router.
       </p>
       <ol>
         <li>Log into the extender&rsquo;s web portal (or Tether/Nighthawk app) and switch <strong>Operation Mode</strong> from <strong>Range Extender</strong> to <strong>Access Point</strong>.</li>
-        <li>Run a Cat5e or Cat6 Ethernet cable from a LAN port on your main router into the Gigabit Ethernet port on the extender.</li>
+        <li>Run an Ethernet cable from your main router or network switch to the extender’s Ethernet port.</li>
         <li>Confirm your Wi-Fi SSID and <strong>WPA3/WPA2-PSK</strong> password, then save.</li>
       </ol>
 
       <figure class="guide-figure">
-        <img src="/images/howto/wifi-extender-ethernet-access-point-mode.webp" width="1264" height="848" loading="lazy" alt="Cat6 Ethernet cable plugged into the bottom Gigabit port of a Wi-Fi extender for Access Point mode">
-        <figcaption>Connecting a Cat6 Ethernet cable into the extender&rsquo;s Gigabit port for full-speed Access Point (AP) Mode.</figcaption>
+        <img src="/images/howto/wifi-extender-ethernet-access-point-mode.webp" width="1264" height="848" loading="lazy" alt="Ethernet cable plugged into a Wi-Fi extender for Access Point mode">
+        <figcaption>An Ethernet cable connects the extender back to the router in Access Point mode.</figcaption>
       </figure>
 
       <p style="color: var(--text-secondary); line-height: 1.75;">
-        Running in <strong>AP Mode</strong> eliminates wireless backhaul loss completely and pushes full wired Gigabit speeds out to the far side of your house.
+        Check the port speed for your hardware revision. The <a href="https://www.tp-link.com/us/home-networking/range-extender/re200/v5/">TP-Link RE200 V5</a> supports AP mode with a 10/100 Mbps Ethernet port. The <a href="https://www.tp-link.com/us/home-networking/range-extender/re715x/v1/">RE715X V1</a> has a Gigabit port. Neither port rating guarantees the speed you’ll see over Wi-Fi.
       </p>
 
       <h2>Quick Fixes When Setup Fails (and How to Keep It Fast)</h2>
@@ -1461,7 +1420,7 @@ LPB_PISO_WIFI_BODY = """
       </p>
       <ol>
         <li>Turn off <strong>Mobile / Cellular Data</strong> completely. Phones routinely try loading <code>10.0.0.1</code> over 4G/5G instead of the local Wi-Fi, which fails immediately.</li>
-        <li>Disable any active VPN, iCloud Private Relay, or Android <strong>Private DNS</strong> (<strong>Settings &gt; Network &amp; internet &gt; Private DNS &gt; Off</strong>). Encrypted DNS blocks the local captive-portal redirect.</li>
+        <li>If the captive-portal prompt does not appear, open the operator’s documented address from the connected Wi-Fi network. A numeric address entered directly does not require a DNS lookup; leave Private DNS enabled.</li>
         <li>Open Chrome or Safari, click the top <strong>address bar</strong>, and type <code>http://10.0.0.1</code> explicitly. Don&rsquo;t use <code>https://10.0.0.1</code> or Google search.</li>
         <li>Still stuck on a blank page? Visit a plain unencrypted site like <code>http://neverssl.com</code> or <code>http://captive.apple.com</code> to force the LPB redirect engine to throw <code>10.0.0.1</code> onto your screen.</li>
         <li>Tap <strong>Pause Time</strong> when you want to freeze your remaining minutes before walking away, or tap <strong>Resume Time</strong> when you return.</li>
@@ -2144,7 +2103,7 @@ GUIDE_POSTS = [
         "short_title": "LPB Piso Wifi 10.0.0.1",
         "excerpt": "Open LPB Piso Wifi at 10.0.0.1 for Insert Coin and Pause Time, or log into 10.0.0.1/admin with default credentials. Fix captive portal loading errors and randomized MAC drops.",
         "date_published": "2026-12-09",
-        "date_modified": "2026-12-09",
+        "date_modified": "2026-12-13",
         "read_time": "6 min read",
         "tags": ["10.0.0.1", "LPB Piso Wifi", "Pause Time", "Captive Portal"],
         "image": "/images/howto/lpb-piso-wifi-10-0-0-1-insert-coin-pause-time.webp",
@@ -2156,7 +2115,7 @@ GUIDE_POSTS = [
             ),
             (
                 "Why won't 10.0.0.1 open on my phone when connected to Piso Wifi?",
-                "Mobile data, active VPNs, or Android Private DNS block local 10.0.0.1 captive redirects. Turn off cellular data and VPNs, disable Private DNS, and open http://10.0.0.1 or http://neverssl.com directly in your browser's address bar.",
+                "Check that you joined the correct hotspot, then open the operator’s documented portal address. A numeric IP does not need DNS; leave Private DNS enabled.",
             ),
             (
                 "Why did my Pause Time button or remaining minutes disappear?",
@@ -2171,7 +2130,7 @@ GUIDE_POSTS = [
                 "No. Pressing the reset button on an external access point (like a Comfast or TP-Link unit) only wipes the AP's bridge configuration. Resetting LPB software requires SSH recovery or reflashing the LPB OS image on the Orange Pi or Raspberry Pi's MicroSD card.",
             ),
         ],
-        "bottom_line": "Use http://10.0.0.1 for customer Insert Coin and Pause Time controls, and http://10.0.0.1/admin (default admin / 123456789) for machine management. If Pause Time vanishes, disable Randomized MAC on your phone; if the portal won't load, turn off mobile data and Private DNS before testing http://neverssl.com.",
+        "bottom_line": "Use http://10.0.0.1 for customer Insert Coin and Pause Time controls, and http://10.0.0.1/admin (default admin / 123456789) for machine management. If Pause Time vanishes, disable Randomized MAC on your phone; if the portal won’t load, confirm the hotspot connection and the operator’s documented address.",
     },
     {
         "slug": "install-wifi-extender",
@@ -2187,7 +2146,7 @@ GUIDE_POSTS = [
         "short_title": "Install a WiFi Extender",
         "excerpt": "Pair your Wi-Fi extender near your main router via WPS, Tether/Nighthawk app, or browser, then move it halfway toward your dead zone until the Signal LED turns solid blue or green.",
         "date_published": "2026-12-09",
-        "date_modified": "2026-12-09",
+        "date_modified": "2026-12-13",
         "read_time": "6 min read",
         "tags": ["Wi-Fi Extender", "WPS Setup", "AP Mode", "Dead Zones"],
         "image": "/images/howto/wifi-extender-initial-setup-near-router.webp",
@@ -2199,7 +2158,7 @@ GUIDE_POSTS = [
             ),
             (
                 "Can a Wi-Fi extender increase my internet speed?",
-                "No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If you want full speed in a distant room, wire the extender over Ethernet in Access Point (AP) Mode instead.",
+                "No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If your extender supports Access Point mode, a wired link back to the router avoids the wireless relay hop. Actual speed still depends on the Ethernet port, Wi-Fi link and service plan.",
             ),
             (
                 "Do I set up a Wi-Fi extender near the router or in the dead zone?",
@@ -2214,7 +2173,7 @@ GUIDE_POSTS = [
                 "Keep the same SSID if both your router and extender support OneMesh or EasyMesh for automatic roaming. On older non-mesh hardware, adding _EXT lets you force stubborn phones onto the stronger extender signal manually.",
             ),
         ],
-        "bottom_line": "Always configure a new Wi-Fi extender in the same room as your main router first, then move it halfway to your dead zone until the Signal LED turns solid blue or green. If you have an Ethernet jack in the distant room, switch the extender to Access Point (AP) Mode for full wired Gigabit throughput.",
+        "bottom_line": "Start near your router, then choose an outlet that still gets a good signal. Check the LED meaning in your model’s manual. If you have Ethernet back to the router and your extender supports Access Point mode, wired mode avoids the wireless relay hop.",
     },
     {
         "slug": "access-my-router-settings-page",
@@ -2277,10 +2236,10 @@ GUIDE_POSTS = [
         "short_title": "192.168.1.1 Not Working",
         "excerpt": "Resolve 192.168.1.1 timeouts and site-unreachable errors by checking your local Wi-Fi or Ethernet link, gateway address, VPN, proxy, private DNS, and router status lights.",
         "date_published": "2026-11-12",
-        "date_modified": "2026-11-12",
+        "date_modified": "2026-12-13",
         "read_time": "6 min read",
         "tags": ["192.168.1.1", "Browser Fixes", "VPN / Proxy", "Gateway"],
-        "image": "/images/howto/why-192-168-1-1-not-working-fixes.webp",
+        "image": "/images/howto/access-router-settings-page-steps.webp",
         "body_html": WHY_192_168_1_1_NOT_WORKING_BODY,
         "faqs": [
             (
@@ -2324,7 +2283,7 @@ GUIDE_POSTS = [
         "short_title": "BT Hub Manager Fixes",
         "excerpt": "Can't open BT Hub Manager at 192.168.1.254 or bthomehub.home? Resolve HTTPS certificate warnings, VPN/proxy blocks, and settings card admin password errors.",
         "date_published": "2026-11-12",
-        "date_modified": "2026-11-12",
+        "date_modified": "2026-12-13",
         "read_time": "6 min read",
         "tags": ["192.168.1.254", "BT Hub Manager", "bthomehub.home", "HTTPS"],
         "image": "/images/howto/bt-hub-manager-192-168-1-254-access-guide.webp",
@@ -2336,7 +2295,7 @@ GUIDE_POSTS = [
             ),
             (
                 "Why does my browser say the BT Hub connection is not private?",
-                "BT Hub Manager uses a self-signed certificate for its HTTPS connection. This browser warning is normal for a local Hub page, and the connection remains encrypted.",
+                "An unexpected browser warning means you should stop before entering credentials. Confirm the address and connection instructions for your exact BT Hub, or contact BT support.",
             ),
             (
                 "What is the default BT Hub admin password?",
@@ -3970,7 +3929,7 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
         "short_title": "Fix Wi-Fi Connected but No Internet",
         "excerpt": "Troubleshoot and fix Wi-Fi connected but no internet on Android and iPhone devices with quick DNS fixes, network resets, router troubleshooting, and forget-network steps.",
         "date_published": "2026-03-28",
-        "date_modified": "2026-03-28",
+        "date_modified": "2026-12-13",
         "read_time": "8 min read",
         "tags": ["Wi-Fi", "Android", "iPhone", "DNS", "Troubleshooting"],
         "image": "/images/howto/wifi-connected-no-internet-troubleshooting.webp",
@@ -4320,23 +4279,23 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
         <li><strong>Verify DHCP Scope Exhaustion:</strong> Ensure your router&rsquo;s DHCP server has spare available IP addresses in its allocation pool (e.g., <code>192.168.1.100</code> to <code>192.168.1.250</code>).</li>
       </ul>
 
-      <h2>Disable VPN or Private DNS</h2>
+      <h2>Check VPN and DNS separately</h2>
       <p>
-        Virtual Private Networks (VPNs) and third-party encrypted DNS configurations route traffic through remote servers. If the remote VPN tunnel fails or the proxy endpoint drops offline, the operating system&rsquo;s &ldquo;kill-switch&rdquo; will silently sever all outbound internet traffic while maintaining an active Wi-Fi radio connection.
+        A VPN can affect network routing; Private DNS resolves website names. If only domain names fail, check whether a recently added DNS provider hostname is reachable. If a verified local numeric IP also fails, look at Wi-Fi and routing instead.
       </p>
 
       <h3>On Android</h3>
       <ol style="line-height: 1.7; margin-left: 1.25rem;">
         <li>Open <strong>Settings</strong> &rarr; <strong>Network &amp; internet</strong> &rarr; <strong>VPN</strong>.</li>
-        <li>If an active VPN connection is listed, tap the gear icon next to it and toggle <strong>Disconnect</strong> or disable <strong>Block connections without VPN</strong>.</li>
-        <li>Return to <strong>Network &amp; internet</strong>, tap <strong>Private DNS</strong>, and set it temporarily to <strong>Off</strong> to see if your custom DNS resolver was timing out.</li>
+        <li>Check whether the VPN can reach your local network. Keep managed VPN settings in place and ask your administrator if needed.</li>
+        <li>If the problem began after setting a custom Private DNS hostname, try <strong>Automatic</strong> and restore your original setting after the test. A local numeric IP does not rely on DNS.</li>
       </ol>
 
       <h3>On iPhone</h3>
       <ol style="line-height: 1.7; margin-left: 1.25rem;">
         <li>Open <strong>Settings</strong> &rarr; <strong>General</strong> &rarr; <strong>VPN &amp; Device Management</strong>.</li>
         <li>Under <strong>VPN</strong>, verify that the status toggle is set to <strong>Not Connected</strong>.</li>
-        <li>If third-party security apps (like Cloudflare WARP, NordVPN, or ExpressVPN) remain installed, tap the info icon and delete the profile temporarily.</li>
+        <li>If the problem is limited to one VPN app, check its connection status and local-network settings. Do not delete a work or school profile.</li>
         <li>Reconnect to your local Wi-Fi and test website loading in Safari.</li>
       </ol>
 

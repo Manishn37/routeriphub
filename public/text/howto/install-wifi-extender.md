@@ -48,10 +48,10 @@ Selecting your host 2.4 GHz and 5 GHz networks and configuring the extended SSID
 ### Method C: Universal Browser Setup
 
 1. Join the extender’s default Wi-Fi network from a laptop or phone, or plug an Ethernet cable straight into its bottom LAN port.
-2. Open Chrome, Safari, Edge, or Firefox, click the top **address bar**, and enter the vendor setup URL printed on the sticker ([`http://tplinkrepeater.net`](https://routeriphub.com/extenders/tplinkrepeater-net/) or `192.168.0.254` for TP-Link, [`http://www.mywifiext.net`](https://routeriphub.com/extenders/mywifiext-net/) or `mywifiext.local` for Netgear, and [`http://repeater.asus.com`](https://routeriphub.com/extenders/repeater-asus-com/) or `extender.linksys.com` for ASUS/Linksys).
+2. Open Chrome, Safari, Edge, or Firefox, click the top **address bar**, and enter the vendor setup URL printed on the sticker ([`http://tplinkrepeater.net`](https://routeriphub.com/extenders/tplinkrepeater-net/) or `192.168.0.254` for TP-Link, [`http://www.mywifiext.net`](https://routeriphub.com/extenders/mywifiext-net/) or `mywifiext.local` for Netgear, and `http://repeater.asus.com` if listed in your model’s manual or `extender.linksys.com` for ASUS/Linksys).
 3. Create an admin password when prompted, scan for your host router’s Wi-Fi networks, enter your Wi-Fi password, and click **Finish**.
 
-**Can’t load `mywifiext.net` or `tplinkrepeater.net`?** Those aren’t public websites; they only resolve while your device sits directly on the extender’s own unconfigured Wi-Fi network with cellular data turned off. Once setup finishes, your main router hands the extender a new DHCP IP address (often [`192.168.1.2`](https://routeriphub.com/ip/192-168-1-2/) or similar), so future logins require checking your main router’s **Connected Devices** list instead of typing the setup domain.
+**Can’t load `mywifiext.net` or `tplinkrepeater.net`?** Those aren’t public websites; they only resolve while your device sits directly on the extender’s own unconfigured Wi-Fi network with cellular data turned off. Once setup finishes, your main router hands the extender a new DHCP IP address (which can change after pairing), so future logins require checking your main router’s **Connected Devices** list instead of typing the setup domain.
 
 ## Step 2: Match Your Wi-Fi Name or Add `_EXT`?
 
@@ -67,7 +67,7 @@ Unplug the configured extender, move it roughly **halfway** between your router 
 | Signal LED Color | What It Means | What to Do Next |
 | --- | --- | --- |
 | **Solid Blue / Green** | Strong backhaul link to your main router | Leave it here; ideal spot. |
-| **Solid Amber / Orange** | Fair link, or sitting too close to the router | Works fine, though moving one outlet farther may add range. |
+| **Solid Amber / Orange** | Model-dependent. On some NETGEAR models, amber means a good router link. | Check your model’s LED chart before moving the extender. |
 | **Solid Red / Blinking Red** | Weak link; too far from your main router | Move it one or two rooms closer to the router until it turns blue/green. |
 | **Off** | No link (or unit is running in wired **[AP Mode](https://routeriphub.com/howto/two-routers-access-point-mode/)**) | Check router proximity in Repeater mode; normal if wired in AP Mode. |
 
@@ -79,17 +79,17 @@ Keep the extender away from microwaves, baby monitors, thick concrete pillars, a
 
 ## Step 4: Repeater Mode vs. Access Point (AP) Mode
 
-Standard wireless repeating cuts real-world throughput on single-radio extenders because the radio has to listen to your router and talk to your laptop on the same band. Have a spare Ethernet wall jack in that dead zone? Skip wireless repeating completely.
+Standard wireless repeating cuts real-world throughput on single-radio extenders because the radio has to listen to your router and talk to your laptop on the same band. If your model supports Access Point mode and you have Ethernet back to the router, you can use a wired uplink. A cable from your laptop or console to the extender alone does not wire the extender back to the router.
 
 1. Log into the extender’s web portal (or Tether/Nighthawk app) and switch **Operation Mode** from **Range Extender** to **Access Point**.
-2. Run a Cat5e or Cat6 Ethernet cable from a LAN port on your main router into the Gigabit Ethernet port on the extender.
+2. Run an Ethernet cable from your main router or network switch to the extender’s Ethernet port.
 3. Confirm your Wi-Fi SSID and **WPA3/WPA2-PSK** password, then save.
 
-[Image: Cat6 Ethernet cable plugged into the bottom Gigabit port of a Wi-Fi extender for Access Point mode]
+[Image: Ethernet cable plugged into a Wi-Fi extender for Access Point mode]
 
-Connecting a Cat6 Ethernet cable into the extender’s Gigabit port for full-speed Access Point (AP) Mode.
+An Ethernet cable connects the extender back to the router in Access Point mode.
 
-Running in **AP Mode** eliminates wireless backhaul loss completely and pushes full wired Gigabit speeds out to the far side of your house.
+Check the port speed for your hardware revision. The [TP-Link RE200 V5](https://www.tp-link.com/us/home-networking/range-extender/re200/v5/) supports AP mode with a 10/100 Mbps Ethernet port. The [RE715X V1](https://www.tp-link.com/us/home-networking/range-extender/re715x/v1/) has a Gigabit port. Neither port rating guarantees the speed you’ll see over Wi-Fi.
 
 ## Quick Fixes When Setup Fails (and How to Keep It Fast)
 
@@ -105,7 +105,7 @@ A Wi-Fi extender receives the existing wireless signal from your main router and
 
 ### Can a Wi-Fi extender increase my internet speed?
 
-No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If you want full speed in a distant room, wire the extender over Ethernet in Access Point (AP) Mode instead.
+No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If your extender supports Access Point mode, a wired link back to the router avoids the wireless relay hop. Actual speed still depends on the Ethernet port, Wi-Fi link and service plan.
 
 ### Do I set up a Wi-Fi extender near the router or in the dead zone?
 
@@ -121,7 +121,7 @@ Keep the same SSID if both your router and extender support OneMesh or EasyMesh 
 
 ## The Bottom Line
 
-Always configure a new Wi-Fi extender in the same room as your main router first, then move it halfway to your dead zone until the Signal LED turns solid blue or green. If you have an Ethernet jack in the distant room, switch the extender to Access Point (AP) Mode for full wired Gigabit throughput.
+Start near your router, then choose an outlet that still gets a good signal. Check the LED meaning in your model’s manual. If you have Ethernet back to the router and your extender supports Access Point mode, wired mode avoids the wireless relay hop.
 
 VB
 
@@ -131,7 +131,7 @@ Senior Technical Support & Network Engineer
 
 Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
 
-Updated Dec 9, 2026
+Updated Dec 13, 2026
 
 ### Default Gateway Directories & Subnets
 

@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/css/style.css?v=8dc1dbfb">
-  <script src="/js/app.js?v=42ecab06" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=a6fd2097">
+  <script src="/js/app.js?v=7c9ce322" defer></script>
 
   <script type="speculationrules">
   {
@@ -109,7 +109,7 @@
       "inLanguage": "en",
       "mainEntityOfPage": "https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/",
       "datePublished": "2026-03-28T08:00:00+00:00",
-      "dateModified": "2026-03-28T08:00:00+00:00",
+      "dateModified": "2026-12-13T08:00:00+00:00",
       "author": {
         "@type": "Person",
         "name": "Vikas Behl",
@@ -745,23 +745,23 @@
         <li><strong>Verify DHCP Scope Exhaustion:</strong> Ensure your router&rsquo;s DHCP server has spare available IP addresses in its allocation pool (e.g., <code>192.168.1.100</code> to <code>192.168.1.250</code>).</li>
       </ul>
 
-      <h2 id="disable-vpn-or-private-dns">Disable VPN or Private DNS</h2>
+      <h2 id="check-vpn-and-dns-separately">Check VPN and DNS separately</h2>
       <p>
-        Virtual Private Networks (VPNs) and third-party encrypted DNS configurations route traffic through remote servers. If the remote VPN tunnel fails or the proxy endpoint drops offline, the operating system&rsquo;s &ldquo;kill-switch&rdquo; will silently sever all outbound internet traffic while maintaining an active Wi-Fi radio connection.
+        A VPN can affect network routing; Private DNS resolves website names. If only domain names fail, check whether a recently added DNS provider hostname is reachable. If a verified local numeric IP also fails, look at Wi-Fi and routing instead.
       </p>
 
       <h3>On Android</h3>
       <ol style="line-height: 1.7; margin-left: 1.25rem;">
         <li>Open <strong>Settings</strong> &rarr; <strong>Network &amp; internet</strong> &rarr; <strong>VPN</strong>.</li>
-        <li>If an active VPN connection is listed, tap the gear icon next to it and toggle <strong>Disconnect</strong> or disable <strong>Block connections without VPN</strong>.</li>
-        <li>Return to <strong>Network &amp; internet</strong>, tap <strong>Private DNS</strong>, and set it temporarily to <strong>Off</strong> to see if your custom DNS resolver was timing out.</li>
+        <li>Check whether the VPN can reach your local network. Keep managed VPN settings in place and ask your administrator if needed.</li>
+        <li>If the problem began after setting a custom Private DNS hostname, try <strong>Automatic</strong> and restore your original setting after the test. A local numeric IP does not rely on DNS.</li>
       </ol>
 
       <h3>On iPhone</h3>
       <ol style="line-height: 1.7; margin-left: 1.25rem;">
         <li>Open <strong>Settings</strong> &rarr; <strong>General</strong> &rarr; <strong>VPN &amp; Device Management</strong>.</li>
         <li>Under <strong>VPN</strong>, verify that the status toggle is set to <strong>Not Connected</strong>.</li>
-        <li>If third-party security apps (like Cloudflare WARP, NordVPN, or ExpressVPN) remain installed, tap the info icon and delete the profile temporarily.</li>
+        <li>If the problem is limited to one VPN app, check its connection status and local-network settings. Do not delete a work or school profile.</li>
         <li>Reconnect to your local Wi-Fi and test website loading in Safari.</li>
       </ol>
 
@@ -906,7 +906,7 @@
           <div class="byline-divider"></div>
           <div class="byline-date-group">
             <span class="byline-role">Updated</span>
-            <time datetime="2026-03-28" class="byline-date">Mar 28, 2026</time>
+            <time datetime="2026-12-13" class="byline-date">Dec 13, 2026</time>
           </div>
         </div>
 
@@ -972,7 +972,7 @@
             Table of Contents
           </h3>
           <ul class="sidebar-toc-list">
-            <li><a href="#quick-diagnostic-table">Quick Diagnostic Table</a></li><li><a href="#first-steps">First Steps</a></li><li><a href="#restart-the-router">Restart the Router</a></li><li><a href="#forget-and-reconnect-to-wi-fi">Forget and Reconnect to Wi-Fi</a></li><li><a href="#check-other-devices">Check Other Devices</a></li><li><a href="#fix-dns-settings">Fix DNS Settings</a></li><li><a href="#reset-network-settings">Reset Network Settings</a></li><li><a href="#check-router-settings">Check Router Settings</a></li><li><a href="#disable-vpn-or-private-dns">Disable VPN or Private DNS</a></li><li><a href="#update-your-phone">Update Your Phone</a></li><li><a href="#when-to-contact-your-internet-provider">When to Contact Your Internet Prov&amp;hellip;</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li><li><a href="#faqs">Frequently Asked Questions</a></li><li><a href="#bottom-line">The Bottom Line</a></li>
+            <li><a href="#quick-diagnostic-table">Quick Diagnostic Table</a></li><li><a href="#first-steps">First Steps</a></li><li><a href="#restart-the-router">Restart the Router</a></li><li><a href="#forget-and-reconnect-to-wi-fi">Forget and Reconnect to Wi-Fi</a></li><li><a href="#check-other-devices">Check Other Devices</a></li><li><a href="#fix-dns-settings">Fix DNS Settings</a></li><li><a href="#reset-network-settings">Reset Network Settings</a></li><li><a href="#check-router-settings">Check Router Settings</a></li><li><a href="#check-vpn-and-dns-separately">Check VPN and DNS separately</a></li><li><a href="#update-your-phone">Update Your Phone</a></li><li><a href="#when-to-contact-your-internet-provider">When to Contact Your Internet Prov&amp;hellip;</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li><li><a href="#faqs">Frequently Asked Questions</a></li><li><a href="#bottom-line">The Bottom Line</a></li>
           </ul>
         </div>
 
