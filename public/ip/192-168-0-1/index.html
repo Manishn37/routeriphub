@@ -494,14 +494,20 @@
 
         </header>
 
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <h2 style="margin: 0 0 0.5rem;">What happens when you open 192.168.0.1?</h2>
+          <p>Connect to your own router’s Wi-Fi or LAN, then <a href="#confirm-gateway-ip">check the gateway on your device</a>. If it shows <code>192.168.0.1</code>, type that number in the browser’s address bar.</p>
+          <ul style="margin: 0 0 0.65rem 1.25rem;">
+            <li><strong>You get web search results:</strong> Retype the address using zero, not the letter O. Use the address bar, not a search box.</li>
+            <li><strong>It times out:</strong> Confirm you’re on the main network, not guest Wi-Fi. If your device lists a different gateway, use that address instead.</li>
+            <li><strong>Another device or a warning appears:</strong> Stop before entering a password. Confirm the router’s identity and use the app if your model is managed there.</li>
+          </ul>
+        </aside>
+
         <figure style="margin: 1.5rem 0 2rem 0;">
           <img src="/images/ip/192-168-0-1-router-admin-login-setup.webp" alt="TP-Link and D-Link router connected via Ethernet to laptop for 192.168.0.1 admin login and setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
           <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Home Wi-Fi router connected via Ethernet to a laptop for direct 192.168.0.1 local gateway management.</figcaption>
         </figure>
-
-        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.0.1</code> is a private gateway IP used by routers from TP-Link, D-Link, Tenda, and select Netgear or cable ISP gateways to host their local admin dashboard. Join your home Wi-Fi or plug in an Ethernet cable, type <code>http://192.168.0.1</code> straight into your browser's address bar (it only resolves on a <code>192.168.0.x</code> LAN), and sign in with your chassis sticker credentials or setup password. If it times out, your router isn't sitting on <code>.0.1</code>.</p>
-        </aside>
 
         <section id="confirm-gateway-ip" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Confirm 192.168.0.1 Is Actually Your Gateway</h2>
@@ -600,7 +606,7 @@
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/tp-link/">TP-Link</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or setup password</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Recent Archer models drop usernames and force a custom password on first login.</td>
                 </tr>
@@ -612,7 +618,7 @@
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Tenda</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code>, blank, or setup password</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer AX units prompt you to set an admin password during setup.</td>
                 </tr>

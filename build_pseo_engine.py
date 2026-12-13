@@ -14003,7 +14003,7 @@ def generate_custom_192_168_1_1_page():
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/tp-link/">TP-Link</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or custom first-run password</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer Archer units drop usernames altogether.</td>
                 </tr>
@@ -14310,14 +14310,20 @@ def generate_custom_192_168_0_1_page():
           {byline_html}
         </header>
 
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <h2 style="margin: 0 0 0.5rem;">What happens when you open 192.168.0.1?</h2>
+          <p>Connect to your own router’s Wi-Fi or LAN, then <a href="#confirm-gateway-ip">check the gateway on your device</a>. If it shows <code>192.168.0.1</code>, type that number in the browser’s address bar.</p>
+          <ul style="margin: 0 0 0.65rem 1.25rem;">
+            <li><strong>You get web search results:</strong> Retype the address using zero, not the letter O. Use the address bar, not a search box.</li>
+            <li><strong>It times out:</strong> Confirm you’re on the main network, not guest Wi-Fi. If your device lists a different gateway, use that address instead.</li>
+            <li><strong>Another device or a warning appears:</strong> Stop before entering a password. Confirm the router’s identity and use the app if your model is managed there.</li>
+          </ul>
+        </aside>
+
         <figure style="margin: 1.5rem 0 2rem 0;">
           <img src="/images/ip/192-168-0-1-router-admin-login-setup.webp" alt="TP-Link and D-Link router connected via Ethernet to laptop for 192.168.0.1 admin login and setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
           <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Home Wi-Fi router connected via Ethernet to a laptop for direct 192.168.0.1 local gateway management.</figcaption>
         </figure>
-
-        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.0.1</code> is a private gateway IP used by routers from TP-Link, D-Link, Tenda, and select Netgear or cable ISP gateways to host their local admin dashboard. Join your home Wi-Fi or plug in an Ethernet cable, type <code>http://192.168.0.1</code> straight into your browser's address bar (it only resolves on a <code>192.168.0.x</code> LAN), and sign in with your chassis sticker credentials or setup password. If it times out, your router isn't sitting on <code>.0.1</code>.</p>
-        </aside>
 
         <section id="confirm-gateway-ip" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Confirm 192.168.0.1 Is Actually Your Gateway</h2>
@@ -14416,7 +14422,7 @@ def generate_custom_192_168_0_1_page():
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/tp-link/">TP-Link</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or setup password</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Recent Archer models drop usernames and force a custom password on first login.</td>
                 </tr>
@@ -14428,7 +14434,7 @@ def generate_custom_192_168_0_1_page():
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Tenda</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code>, blank, or setup password</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer AX units prompt you to set an admin password during setup.</td>
                 </tr>
@@ -14659,7 +14665,7 @@ def generate_custom_192_168_1_254_page():
                 "@type": "HowToStep",
                 "position": 3,
                 "name": "Enter Your Device Access Code",
-                "text": "Open Home Network or Firewall and enter the 10-digit Device Access Code printed on the rear unit sticker (or pull-out settings card on BT Smart Hub 2)."
+                "text": "Use the credential your equipment asks for. AT&T gateways may request the Device Access Code from the label; BT Hub Manager uses the separate admin password on the settings card unless it was changed."
             },
             {
                 "@type": "HowToStep",
@@ -14686,7 +14692,7 @@ def generate_custom_192_168_1_254_page():
                 "name": "Do I need a username for 192.168.1.254?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Usually not on AT&T gateways, which only ask for the Device Access Code printed on the rear sticker. BT, Pace, and Arris units commonly use admin alongside a sticker or pull-out card password."
+                    "text": "Usually not on AT&T gateways, which only ask for the Device Access Code printed on the rear sticker. BT Hub Manager uses the separate admin password on the settings card. Check the model’s instructions for Pace or Arris."
                 }
             },
             {
@@ -14732,14 +14738,20 @@ def generate_custom_192_168_1_254_page():
           {byline_html}
         </header>
 
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <h2 style="margin: 0 0 0.5rem;">AT&amp;T or BT? Check your gateway label first</h2>
+          <p>Connect to your own gateway’s network. If your model lists <code>192.168.1.254</code>, enter it in the browser’s address bar. Choose the instructions that match your equipment:</p>
+          <ul style="margin: 0 0 0.65rem 1.25rem;">
+            <li><strong>AT&amp;T gateway:</strong> When prompted to change a setting, use the <strong>Device Access Code</strong> on the gateway label, unless it was changed. See the <a href="/isp/att-fiber-gateway-login-admin-access/">AT&amp;T gateway guide</a>.</li>
+            <li><strong>BT Smart Hub:</strong> Use the <strong>Hub Manager admin password</strong> on the settings card unless it was changed. It’s separate from the Wi-Fi password. See the <a href="/isp/bt-smart-hub-manager-login-admin-access/">BT Hub Manager guide</a>.</li>
+          </ul>
+          <p style="margin: 0;">Not sure what you have? <a href="#check-gateway-ip">Confirm the gateway address</a> and check your exact model’s documentation before signing in.</p>
+        </aside>
+
         <figure style="margin: 1.5rem 0 2rem 0;">
           <img src="/images/ip/192-168-1-254-router-admin-login-setup.webp" alt="AT&amp;T Fiber gateway on desk connected via Ethernet to laptop for 192.168.1.254 admin login and setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
           <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">AT&amp;T broadband gateway connected to a laptop via Ethernet cable for direct 192.168.1.254 local gateway management.</figcaption>
         </figure>
-
-        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.1.254</code> is a private gateway IP used mostly by ISP-supplied hardware, including AT&amp;T Fiber gateways (BGW320, BGW210), BT Smart Hubs, and select Pace or Arris boxes. Join the gateway's Wi-Fi or wire into a yellow LAN port, type <code>http://192.168.1.254</code> straight into your browser's address bar (local <code>192.168.1.x</code> LAN only), and sign in with the <strong>Device Access Code</strong> printed on the rear sticker (never your Wi-Fi password).</p>
-        </aside>
 
         <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Check If 192.168.1.254 Is Really Your Gateway</h2>
@@ -14819,7 +14831,7 @@ def generate_custom_192_168_1_254_page():
             Flip the gateway around and read the physical sticker first. Or slide out the plastic <strong>settings card</strong> tucked into the back of a <strong>BT Smart Hub 2</strong>. ISP gateways stopped using generic <code>admin/admin</code> logins years ago, replacing them with per-unit codes etched directly onto each chassis.
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-254-gateway-label-device-access-code.webp" alt="Close-up of AT&amp;T gateway rear label showing the unique 10-digit Device Access Code and Wi-Fi password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <img src="/images/ip/192-168-1-254-gateway-label-device-access-code.webp" alt="Close-up of AT&amp;T gateway rear label showing the Device Access Code and Wi-Fi password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
             <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Factory specification sticker showing the unique Device Access Code used to authenticate 192.168.1.254 settings.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
@@ -14837,7 +14849,7 @@ def generate_custom_192_168_1_254_page():
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/att-fiber-gateway-login-admin-access/">AT&amp;T BGW320 &amp; BGW210</a></td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None needed</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><strong>Device Access Code</strong></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the rear/underside unit label (10 digits).</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the unit label unless changed.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">AT&amp;T NVG589 / NVG599</td>
@@ -14847,7 +14859,7 @@ def generate_custom_192_168_1_254_page():
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/bt-smart-hub-manager-login-admin-access/">BT Smart Hub (4 / 5 / Smart Hub 2)</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><strong>Admin password</strong></td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the pull-out settings card on the back/base.</td>
                 </tr>
@@ -14944,7 +14956,7 @@ def generate_custom_192_168_1_254_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Do I need a username for 192.168.1.254?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Usually not on AT&amp;T gateways, which only ask for the <strong>Device Access Code</strong> printed on the rear sticker. BT, Pace, and Arris units commonly use <code>admin</code> alongside a sticker or pull-out card password.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Usually not on AT&amp;T gateways, which only ask for the <strong>Device Access Code</strong> printed on the rear sticker. BT Hub Manager uses the separate admin password on the settings card. Check the model’s instructions for Pace or Arris.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 192.168.1.254 the same as 192.168.1.1?</h3>
