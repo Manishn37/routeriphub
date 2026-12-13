@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>192.168.100.1: Cable Modem Status, ONT Login &amp; Signal Guide</title>
-  <meta name="description" content="Open 192.168.100.1 for Arris SURFboard, Motorola, and Huawei ONT diagnostics. Check default passwords, read DOCSIS signal levels, and fix timeouts.">
+  <meta name="description" content="Open 192.168.100.1 to check cable modem signal levels and event logs. Find your Wi-Fi router settings, or troubleshoot when the modem page won&#x27;t load.">
   <link rel="canonical" href="https://routeriphub.com/ip/192-168-100-1/">
 
   <!-- Favicon Suite -->
@@ -24,7 +24,7 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://routeriphub.com/ip/192-168-100-1/">
   <meta property="og:title" content="192.168.100.1: Cable Modem Status, ONT Login &amp; Signal Guide">
-  <meta property="og:description" content="Open 192.168.100.1 for Arris SURFboard, Motorola, and Huawei ONT diagnostics. Check default passwords, read DOCSIS signal levels, and fix timeouts.">
+  <meta property="og:description" content="Open 192.168.100.1 to check cable modem signal levels and event logs. Find your Wi-Fi router settings, or troubleshoot when the modem page won&#x27;t load.">
   <meta property="og:site_name" content="RouterIPHub">
   <meta property="og:image" content="https://routeriphub.com/images/ip/192-168-100-1-cable-modem-ont-setup.webp">
   <meta property="og:image:secure_url" content="https://routeriphub.com/images/ip/192-168-100-1-cable-modem-ont-setup.webp">
@@ -38,7 +38,7 @@
   <meta name="twitter:site" content="@RouterIPHub">
   <meta name="twitter:creator" content="@RouterIPHub">
   <meta name="twitter:title" content="192.168.100.1: Cable Modem Status, ONT Login &amp; Signal Guide">
-  <meta name="twitter:description" content="Open 192.168.100.1 for Arris SURFboard, Motorola, and Huawei ONT diagnostics. Check default passwords, read DOCSIS signal levels, and fix timeouts.">
+  <meta name="twitter:description" content="Open 192.168.100.1 to check cable modem signal levels and event logs. Find your Wi-Fi router settings, or troubleshoot when the modem page won&#x27;t load.">
   <meta name="twitter:image" content="https://routeriphub.com/images/ip/192-168-100-1-cable-modem-ont-setup.webp">
   <meta name="twitter:image:alt" content="DOCSIS cable modem and fiber ONT connected for 192.168.100.1 diagnostics">
 
@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/css/style.css?v=8dc1dbfb">
-  <script src="/js/app.js?v=42ecab06" defer></script>
+  <link rel="stylesheet" href="/css/style.css?v=a6fd2097">
+  <script src="/js/app.js?v=7c9ce322" defer></script>
 
   <script type="speculationrules">
   {
@@ -105,10 +105,10 @@
     {
       "@type": "TechArticle",
       "headline": "192.168.100.1: Cable Modem Status, ONT Login & Signal Guide",
-      "description": "Open 192.168.100.1 for Arris SURFboard, Motorola, and Huawei ONT diagnostics. Check default passwords, read DOCSIS signal levels, and fix timeouts.",
+      "description": "Open 192.168.100.1 to check cable modem signal levels and event logs. Find your Wi-Fi router settings, or troubleshoot when the modem page won't load.",
       "mainEntityOfPage": "https://routeriphub.com/ip/192-168-100-1/",
       "datePublished": "2026-01-15T08:00:00+00:00",
-      "dateModified": "2026-12-12T02:00:00+00:00",
+      "dateModified": "2026-12-13",
       "author": {
         "@type": "Person",
         "name": "Vikas Behl",
@@ -146,13 +146,13 @@
     {
       "@type": "HowTo",
       "name": "How to Open 192.168.100.1 and Read Cable Modem Signal Levels",
-      "description": "Step-by-step instructions to connect to 192.168.100.1, set a static 192.168.100.10 IP if offline, and check DOCSIS signal levels or Huawei ONT settings.",
+      "description": "Connect to a supported modem or gateway and identify its status or settings page.",
       "step": [
         {
           "@type": "HowToStep",
           "position": 1,
-          "name": "Connect Directly via Ethernet and Disable VPN",
-          "text": "Plug a laptop straight into the modem's Ethernet port if Wi-Fi is blocked, and turn off any active VPN or smartphone Mobile / Cellular Data."
+          "name": "Start on your regular home Wi-Fi",
+          "text": "Use your regular home network first. Try direct Ethernet only if your modem instructions recommend it."
         },
         {
           "@type": "HowToStep",
@@ -163,14 +163,14 @@
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Set Static IP 192.168.100.10 If Offline",
-          "text": "If coax is disconnected and DHCP times out, set your Ethernet IPv4 manually to 192.168.100.10 with subnet mask 255.255.255.0 and reload."
+          "name": "Use the connection method documented for your model",
+          "text": "If Wi-Fi or direct Ethernet fails, confirm the address and any manual IP workaround in your modem instructions."
         },
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Read Signal Levels or Sign In to ONT",
-          "text": "Inspect Downstream Power (-7 to +7 dBmV), Downstream SNR (>= 36 dB), Upstream Power (40 to 50 dBmV), and Event Log T3/T4 timeouts, or sign in on Huawei ONTs."
+          "name": "Identify the page that opens",
+          "text": "For a modem, look for downstream and upstream readings and the event log. Look up your exact model before interpreting the numbers or entering credentials."
         }
       ]
     },
@@ -198,7 +198,7 @@
           "name": "Why won't 192.168.100.1 open over Wi-Fi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Separate wireless routers often block private 192.168.100.x traffic headed out their WAN port. Connect a laptop straight to the modem with an Ethernet cable (and assign static IP 192.168.100.10 if coax is unplugged) to reach it cleanly."
+            "text": "Some setups don\u2019t route requests from Wi-Fi to the modem\u2019s status page. Confirm the address and use direct Ethernet only if your model supports it."
           }
         },
         {
@@ -214,7 +214,7 @@
           "name": "Should I factory reset my modem or ONT to fix 192.168.100.1?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, try power-cycling for 30 seconds and wiring directly via Ethernet first. Resetting a Huawei fiber ONT can erase your ISP's WAN provisioning and knock your internet offline completely."
+            "text": "No. Confirm the model, address, and supported connection method first. For ISP-provided equipment, ask your provider before doing a factory reset."
           }
         }
       ]
@@ -482,30 +482,30 @@
         <div class="byline-divider"></div>
         <div class="byline-date-group">
           <span class="byline-role">Last Updated</span>
-          <time datetime="2026-12-12" class="byline-date">December 2026</time>
+          <time datetime="2026-12-13" class="byline-date">December 13, 2026</time>
         </div>
       </div>
 
         </header>
+
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Checking cable signal levels or event logs?</strong> If your modem manual lists <code>192.168.100.1</code>, type <code>http://192.168.100.1</code> in your browser’s address bar while connected to your home network. <strong>Changing your Wi-Fi name or password?</strong> If you have a separate router, <a href="/find-router-ip/">find your router’s own settings address</a>. The modem’s signal page won’t have those settings.</p>
+        </aside>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
           <img src="/images/ip/192-168-100-1-cable-modem-ont-setup.webp" alt="DOCSIS cable modem and fiber ONT connected via Ethernet to laptop for 192.168.100.1 diagnostics" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
           <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Cable modem connected via Ethernet to a laptop for direct 192.168.100.1 DOCSIS signal and event log diagnostics.</figcaption>
         </figure>
 
-        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.100.1</code> is usually not your Wi-Fi router's admin page. On most DOCSIS cable setups (Arris SURFboard, Motorola, Netgear), <code>192.168.100.1</code> opens the modem's built-in diagnostic screen showing signal levels and event logs, with zero Wi-Fi settings inside. On <strong>Huawei fiber ONTs</strong> or a <strong>Virgin Media Hub in Modem Mode</strong>, it acts as a full login portal instead.</p>
-        </aside>
-
         <section id="modem-or-router" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Modem Status Page or Router Login: Which One Are You Looking At?</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Stop looking for Wi-Fi settings here if you have a standalone cable modem. Before troubleshooting a missing menu, check what actually loads when you open <code>http://192.168.100.1</code> (local <code>192.168.100.x</code> LAN only):
+            Check what loads when you open the address listed for your equipment. The screen will tell you whether you reached the modem’s diagnostics or a device that also manages Wi-Fi.
           </p>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Signal tables, bonded channels, and startup logs appear:</strong> You reached a standalone cable modem (like an <a href="/routers/arris-surfboard-sbg8300/">Arris</a> or Motorola MB8600). Use <code>192.168.100.1</code> strictly for coax diagnostics, then open <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a> to <a href="/howto/change-wifi-password/">change your Wi-Fi password</a> on your router.</li>
-            <li><strong>A username and password prompt loads:</strong> You reached a combined ISP gateway, a <strong>Huawei ONT</strong> (<code>HG8245H</code>, <code>EG8145V5</code>), a bridged <a href="/isp/virgin-media-hub-login-admin-access/">Virgin Media Hub</a>, or an <strong>Arris SB8200</strong> running newer security firmware.</li>
-            <li><strong>Nothing loads at all:</strong> Your wireless router is blocking RFC 1918 requests toward its WAN port, or the coax line is down and the modem stopped issuing local DHCP leases.</li>
+            <li><strong>Signal tables or event logs:</strong> You may be on a standalone modem such as the ARRIS SB8200 or Motorola MB8600. If you have an ARRIS SBG8300 instead, it also handles Wi-Fi unless it is in bridge mode. <a href="https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SB8200-Ethernet-Ports">See the ARRIS model comparison</a>.</li>
+            <li><strong>A sign-in screen:</strong> Match it to the model on the device label. A standalone modem can require a login too. Follow your model’s instructions before entering credentials.</li>
+            <li><strong>Nothing loads:</strong> Confirm you are on your own home network and that the address matches your model. Then try the connection checks below. A timeout alone doesn’t prove a cable fault.</li>
           </ul>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -533,8 +533,8 @@
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None (read-only) or <code>admin</code> (<code>Epuser</code> / <code>telecomadmin</code> on Huawei ONTs)</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Static IP Trick</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Set Ethernet IPv4 to <code>192.168.100.10</code> / <code>255.255.255.0</code> if unreachable offline</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Direct Ethernet fallback</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Follow the modem’s documentation if it calls for a manual IP.</td>
                 </tr>
               </tbody>
             </table>
@@ -544,7 +544,7 @@
         <section id="how-to-open" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to Open 192.168.100.1 (and What to Do When It Times Out)</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Plug a laptop straight into the modem's Ethernet port if your phone won't open <code>192.168.100.1</code> over Wi-Fi. On modem-only boxes like the <strong>Netgear CM1000</strong> or <strong>Arris SB8200</strong>, phones sitting behind a separate Wi-Fi router often get blocked by the router's firewall or subnet isolation.
+            Start on your regular home Wi-Fi. <a href="https://kb.netgear.com/000059644/Log-In-to-the-Cable-Modem-Router">NETGEAR documents access through a Wi-Fi router connected to the modem</a> for models such as the CM1000. Your device does not always need a 192.168.100.x address. If the page won’t open, use direct Ethernet only if the modem’s instructions recommend it; unplugging the router can interrupt internet access for the rest of the home.
           </p>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Turn off any active VPN and switch off <strong>Mobile / Cellular Data</strong> if testing from a phone or tablet.</li>
@@ -553,10 +553,10 @@
             <li>Verify you see either a <strong>DOCSIS Connection Status</strong> table or an ONT login screen before entering any password.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            <strong>Still timing out on a direct Ethernet cable?</strong> When a cable modem loses coax sync completely, it sometimes stops handing out <code>192.168.100.x</code> DHCP addresses. Set your laptop's Ethernet IPv4 settings manually to IP <code>192.168.100.10</code> and subnet mask <code>255.255.255.0</code> (leave gateway blank), reload <code>http://192.168.100.1</code>, and switch your adapter back to automatic DHCP when you're done.
+            <strong>Still timing out over Ethernet?</strong> Check whether your model documents a manual IP workaround. Use its specified settings and restore automatic addressing afterward.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            <strong>Browser throwing a certificate warning?</strong> Chrome and Edge force HTTPS-First rules that rewrite <code>192.168.100.1</code> to <code>https://192.168.100.1</code>. Because modems use self-signed local certificates, the browser flags <code>NET::ERR_CERT_COMMON_NAME_INVALID</code>. Provided you typed the IP yourself on your own cable, click <strong>Advanced &gt; Proceed to 192.168.100.1 (unsafe)</strong> or type <code>http://192.168.100.1</code> explicitly.
+            <strong>Browser showing a certificate warning?</strong> Stop before entering credentials. Check the address, connection method, and expected behavior in your exact model’s documentation. If you cannot verify the prompt, leave the page and contact your ISP or the manufacturer.
           </p>
         </section>
 
@@ -635,35 +635,35 @@
               <thead>
                 <tr style="background: var(--bg-secondary); text-align: left;">
                   <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Diagnostic Metric</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Healthy Target Range</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">What Out-of-Spec Numbers Mean</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">What to compare</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">How to use the reading</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Downstream Power</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>-7</code> to <code>+7 dBmV</code> (acceptable <code>-10</code> to <code>+10</code>)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Too low means loose coax or too many splitters; too high can overload the tuner.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the range for your modem model.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">A low or high reading gives your ISP a starting point for checking signal at the modem.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Downstream SNR (Signal-to-Noise)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>36 dB</code> or higher (minimum <code>33 dB</code>)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Values dropping below <code>33 dB</code> cause packet loss, jitter, and sudden speed crashes.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the channel type and your model’s specifications.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Record the affected channel and whether the reading changes during a dropout.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Upstream Power</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>40</code> to <code>50 dBmV</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Climbing above <code>51&ndash;53 dBmV</code> forces the modem to drop upstream channels and reboot.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use your model’s guidance for the channels in use.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Compare readings when service works and when it drops.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Locked Bonded Channels</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">All provisioned channels <code>Locked</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Unlocked or missing OFDM/OFDMA channels point straight to coax noise.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Your ISP can confirm which channels should be present on your service.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Event Log</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Few or no critical errors</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Repeated <strong>T3</strong> and <strong>T4 Timeouts</strong> or <strong>SYNC Timing Synchronization failure</strong> prove an outside line or tap fault.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Repeated <strong>T3</strong> and <strong>T4 Timeouts</strong> or <strong>SYNC Timing Synchronization failure</strong> are useful clues when they occur at the same time as dropouts.</td>
                 </tr>
               </tbody>
             </table>
@@ -687,7 +687,7 @@
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Fixes When 192.168.100.1 Breaks or Shows Bad Numbers</h2>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
             <li><strong>Page refuses connections after swapping routers:</strong> Power-cycle the cable modem for 30 seconds. Many DOCSIS modems bind <code>192.168.100.1</code> management routing to the previous router's MAC address until restarted.</li>
-            <li><strong>Signals look awful (<code>+52 dBmV</code> upstream or SNR under <code>33 dB</code>):</strong> Remove unused 2-way or 3-way coax splitters, finger-tighten every coax barrel connector, and read the <strong>Event Log</strong> T3/T4 timestamps to your ISP technician.</li>
+            <li><strong>Readings are outside the range for your model:</strong> Write down the channel, power and SNR readings, and the time of the dropout. Share those details and matching <strong>Event Log</strong> entries with your ISP.</li>
             <li><strong>Modem reboots every few hours:</strong> Move the power brick straight into a wall outlet instead of a crowded surge strip, give the vents breathing room, and watch upstream transmit power under load.</li>
             <li><strong>Huawei ONT password rejected:</strong> Many fiber providers overwrite <code>telecomadmin</code> remotely via TR-069; check the base sticker for the customer-level <code>Epuser</code> account or ask your ISP for portal access.</li>
             <li><strong>Typo check:</strong> Watch out for <code>192.168.l00.1</code> (lowercase <code>L</code>), <a href="/ip/192-168-10-1/"><code>192.168.10.1</code></a> (different subnet), <code>192.168.1.100</code> (a client DHCP address), or <code>192.168.100.01</code> (leading zero).</li>
@@ -700,11 +700,11 @@
             Factory resetting a cable modem rarely helps, because signal pages usually need no custom settings, and resetting a <strong>Huawei fiber ONT</strong> can wipe your ISP's <strong>PPPoE</strong>, <strong>VLAN</strong>, and <strong>OMCI</strong> provisioning completely, knocking your house offline until a technician re-pushes the config.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            Only hold the rear recessed <strong>Reset</strong> pinhole for <strong>10 to 15 seconds</strong> when you changed the admin password on a combined gateway or Arris SB8200 and locked yourself out. Keep power connected for three to five minutes afterward while the modem re-locks its downstream and upstream channels, and call your ISP if the <strong>Online</strong> light keeps blinking after ten minutes.
+            If you’re locked out, check your model’s official password-recovery steps. Ask your ISP before resetting provider-issued equipment; a factory reset can erase the settings that keep your service connected.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-100-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on DOCSIS cable modem rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Recessed rear Reset pinhole on a cable modem (only use if locked out of a custom admin password).</figcaption>
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Recessed reset button on a cable modem.</figcaption>
           </figure>
         </section>
 
@@ -721,7 +721,7 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Why won't 192.168.100.1 open over Wi-Fi?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Separate wireless routers often block private <code>192.168.100.x</code> traffic headed out their WAN port. Connect a laptop straight to the modem with an Ethernet cable (and assign static IP <code>192.168.100.10</code> if coax is unplugged) to reach it cleanly.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Some setups don’t route requests from Wi-Fi to the modem’s status page. Confirm the address and use direct Ethernet only if your model supports it.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What is the default password for 192.168.100.1 on an Arris SB8200?</h3>
@@ -729,7 +729,7 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Should I factory reset my modem or ONT to fix 192.168.100.1?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No, try power-cycling for 30 seconds and wiring directly via Ethernet first. Resetting a Huawei fiber ONT can erase your ISP's WAN provisioning and knock your internet offline completely.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. Confirm the model, address, and supported connection method first. For ISP-provided equipment, ask your provider before doing a factory reset.</p>
             </div>
           </div>
         </section>
