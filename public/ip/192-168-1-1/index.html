@@ -494,14 +494,20 @@
 
         </header>
 
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <h2 style="margin: 0 0 0.5rem;">Quick login check</h2>
+          <ol style="margin: 0 0 0.65rem 1.25rem;">
+            <li>Connect to your own router’s Wi-Fi or a LAN port.</li>
+            <li><a href="#check-gateway-ip">Check your device’s gateway</a>. If it shows <code>192.168.1.1</code>, type that address in your browser’s address bar.</li>
+            <li>When the correct sign-in page appears, use the administrator credentials for your exact model.</li>
+          </ol>
+          <p style="margin: 0;">Different gateway? Use the address your device shows. Right address but no page? Follow the <a href="/howto/why-is-192-168-1-1-not-working/">192.168.1.1 troubleshooting guide</a>. If your model uses an app, manage it there.</p>
+        </aside>
+
         <figure style="margin: 1.5rem 0 2rem 0;">
           <img src="/images/ip/192-168-1-1-router-admin-login-setup.webp" alt="Wireless router on desk connected via Ethernet to laptop for 192.168.1.1 admin login and setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
           <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Home Wi-Fi router connected via Ethernet to a laptop for direct 192.168.1.1 local gateway administration.</figcaption>
         </figure>
-
-        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.1.1</code> is a private gateway IP used by routers from ASUS, Linksys, Netgear, and older TP-Link or D-Link lines to host their local admin dashboard. Join your home Wi-Fi or plug in an Ethernet cable, type <code>http://192.168.1.1</code> straight into your browser's address bar (it only resolves on a <code>192.168.1.x</code> LAN), and sign in with the credentials on your router's underside label. If it times out, your network isn't using <code>.1.1</code>.</p>
-        </aside>
 
         <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Check Your Gateway IP Before Guessing</h2>

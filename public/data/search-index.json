@@ -1320,7 +1320,7 @@
     "keywords": "cisco c921-4p 192.168.1.1 cisco-c921-4p password reset gigabit security router"
   },
   {
-    "title": "Synology RT6600ax \u2014 Setup, Login, Wi-Fi Settings & Troubleshooting Guide",
+    "title": "Synology RT6600ax — Setup, Login, Wi-Fi Settings & Troubleshooting Guide",
     "category": "Router Model",
     "badge": "Synology",
     "url": "/routers/synology-rt6600ax/",
@@ -1328,7 +1328,7 @@
     "keywords": "synology rt6600ax setup login wifi srm dsm 192.168.1.1 router.synology.com troubleshooting vlan dual wan"
   },
   {
-    "title": "Synology RT2600ac \u2014 Setup, Login, Wi-Fi Settings & Troubleshooting Guide",
+    "title": "Synology RT2600ac — Setup, Login, Wi-Fi Settings & Troubleshooting Guide",
     "category": "Router Model",
     "badge": "Synology",
     "url": "/routers/synology-rt2600ac/",
@@ -2016,7 +2016,7 @@
     "keywords": "pldt default router login (home wifi & fiber) 192.168.1.1 pldt password reset home wi-fi & fiber gateway"
   },
   {
-    "title": "Xfinity (Comcast) Gateway Login \u2014 10.0.0.1 Admin Access",
+    "title": "Xfinity (Comcast) Gateway Login — 10.0.0.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Xfinity",
     "url": "/isp/xfinity-gateway-login-admin-access/",
@@ -2024,7 +2024,7 @@
     "keywords": "xfinity comcast xfi 10.0.0.1 gateway admin tool bridge mode wifi xb6 xb7 xb8 login password admin access"
   },
   {
-    "title": "AT&T Fiber Gateway Login \u2014 192.168.1.254 Admin Access",
+    "title": "AT&T Fiber Gateway Login — 192.168.1.254 Admin Access",
     "category": "ISP Gateway",
     "badge": "AT&T Fiber",
     "url": "/isp/att-fiber-gateway-login-admin-access/",
@@ -2032,7 +2032,7 @@
     "keywords": "att at&t fiber bgw320 bgw210 192.168.1.254 device access code ip passthrough gateway admin login"
   },
   {
-    "title": "Verizon Fios Gateway Login \u2014 192.168.1.1 Admin Access",
+    "title": "Verizon Fios Gateway Login — 192.168.1.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Verizon Fios",
     "url": "/isp/verizon-fios-gateway-login-admin-access/",
@@ -2040,7 +2040,7 @@
     "keywords": "verizon fios cr1000a g3100 g1100 192.168.1.1 myfiosgateway router admin login password"
   },
   {
-    "title": "Spectrum (Charter) Gateway Login \u2014 192.168.1.1 Admin Access",
+    "title": "Spectrum (Charter) Gateway Login — 192.168.1.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Spectrum (Charter)",
     "url": "/isp/spectrum-router-login-admin-access/",
@@ -2048,7 +2048,7 @@
     "keywords": "spectrum (charter) spectrum-router-login-admin-access 192.168.1.1 gateway admin login password bridge mode"
   },
   {
-    "title": "T-Mobile Home Internet Gateway Login \u2014 192.168.12.1 Admin Access",
+    "title": "T-Mobile Home Internet Gateway Login — 192.168.12.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "T-Mobile Home Internet",
     "url": "/isp/t-mobile-5g-gateway-login-admin-access/",
@@ -2056,7 +2056,7 @@
     "keywords": "t-mobile home internet t-mobile-5g-gateway-login-admin-access 192.168.12.1 gateway admin login password bridge mode"
   },
   {
-    "title": "CenturyLink / Quantum Fiber Gateway Login \u2014 192.168.0.1 Admin Access",
+    "title": "CenturyLink / Quantum Fiber Gateway Login — 192.168.0.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "CenturyLink / Quantum Fiber",
     "url": "/isp/centurylink-modem-login-admin-access/",
@@ -2064,7 +2064,7 @@
     "keywords": "centurylink / quantum fiber centurylink-modem-login-admin-access 192.168.0.1 gateway admin login password bridge mode"
   },
   {
-    "title": "BT (British Telecom) Gateway Login \u2014 192.168.1.254 Admin Access",
+    "title": "BT (British Telecom) Gateway Login — 192.168.1.254 Admin Access",
     "category": "ISP Gateway",
     "badge": "BT (British Telecom)",
     "url": "/isp/bt-smart-hub-manager-login-admin-access/",
@@ -2072,7 +2072,7 @@
     "keywords": "bt (british telecom) bt-smart-hub-manager-login-admin-access 192.168.1.254 gateway admin login password bridge mode"
   },
   {
-    "title": "Virgin Media (UK) Gateway Login \u2014 192.168.0.1 Admin Access",
+    "title": "Virgin Media (UK) Gateway Login — 192.168.0.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Virgin Media (UK)",
     "url": "/isp/virgin-media-hub-login-admin-access/",
@@ -2080,7 +2080,7 @@
     "keywords": "virgin media (uk) virgin-media-hub-login-admin-access 192.168.0.1 gateway admin login password bridge mode"
   },
   {
-    "title": "Sky Broadband (UK) Gateway Login \u2014 192.168.0.1 Admin Access",
+    "title": "Sky Broadband (UK) Gateway Login — 192.168.0.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Sky Broadband (UK)",
     "url": "/isp/sky-broadband-hub-login-admin-access/",
@@ -2088,7 +2088,7 @@
     "keywords": "sky broadband (uk) sky-broadband-hub-login-admin-access 192.168.0.1 gateway admin login password bridge mode"
   },
   {
-    "title": "Telstra (Australia) Gateway Login \u2014 192.168.0.1 Admin Access",
+    "title": "Telstra (Australia) Gateway Login — 192.168.0.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Telstra (Australia)",
     "url": "/isp/telstra-smart-modem-login-admin-access/",
@@ -2108,7 +2108,7 @@
     "category": "Wi-Fi Extender",
     "badge": "TP-Link",
     "url": "/extenders/tplinkrepeater-net/",
-    "snippet": "TP-Link RE series range extender setup guide, default admin password, and 192.168.0.254 fallback IP.",
+    "snippet": "TP-Link extender setup and model-specific fallback. Find the router-assigned address after pairing.",
     "keywords": "tplinkrepeater net tplinkrepeater 192.168.0.254 tp-link extender re220 re315 re505x"
   },
   {
@@ -2120,7 +2120,7 @@
     "keywords": "extenders repeaters wifi boosters mywifiext tplinkrepeater fallback ip pairing"
   },
   {
-    "title": "Router Brands \u2014 Find Your Router Login & Setup Guide",
+    "title": "Router Brands — Find Your Router Login & Setup Guide",
     "category": "Brand Directory",
     "badge": "Brands",
     "url": "/brands/",
@@ -2296,11 +2296,11 @@
     "keywords": "192.168.0.1 192-168-0-1 login admin gateway tp-link, d-link, arris, sky broadband, virgin media"
   },
   {
-    "title": "10.0.0.1 \u2014 Login Admin, Router Setup & Troubleshooting Guide",
+    "title": "10.0.0.1: Xfinity Admin Tool Login and Bridge Mode",
     "category": "Gateway IP",
     "badge": "10.0.0.1",
     "url": "/ip/10-0-0-1/",
-    "snippet": "Can\u2019t open 10.0.0.1? Learn how to log in to your router admin page, fix 10.0.0.1 not loading, find default credentials, change Wi-Fi, and reset.",
+    "snippet": "Compare the Xfinity app and local Admin Tool, enable access where supported, and troubleshoot login and Bridge Mode.",
     "keywords": "10.0.0.1 10-0-0-1 login admin gateway router setup troubleshooting xfinity comcast cisco"
   },
   {
@@ -2360,12 +2360,12 @@
     "keywords": "192.168.31.1 192-168-31-1 login admin gateway xiaomi mi wifi, redmi routers"
   },
   {
-    "title": "192.168.68.1 Default Gateway Hub",
+    "title": "192.168.68.1: TP-Link Deco App and Web Access",
     "category": "Gateway IP",
     "badge": "192.168.68.1",
     "url": "/ip/192-168-68-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on TP-Link Deco Whole Home Mesh Series (X55, XE75, BE85).",
-    "keywords": "192.168.68.1 192-168-68-1 login admin gateway tp-link deco whole home mesh series (x55, xe75, be85)"
+    "snippet": "Use the Deco app for Wi-Fi settings and learn when 192.168.68.1 or tplinkdeco.net opens the limited browser interface on a compatible TP-Link Deco system.",
+    "keywords": "192.168.68.1 192-168-68-1 tp-link deco whole home mesh series (x55, xe75, be85) app login wifi settings"
   },
   {
     "title": "192.168.88.1 Default Gateway Hub",
@@ -2392,12 +2392,12 @@
     "keywords": "192.168.178.1 192-168-178-1 login admin gateway avm fritz!box (7590 ax, 6660 cable, 5590 fiber)"
   },
   {
-    "title": "10.0.1.1 Default Gateway Hub",
+    "title": "10.0.1.1: Manage Apple AirPort in AirPort Utility",
     "category": "Gateway IP",
     "badge": "10.0.1.1",
     "url": "/ip/10-0-1-1/",
-    "snippet": "Class A Private (10.0.0.0/8) - Used on Apple AirPort Extreme, AirPort Time Capsule, Cisco.",
-    "keywords": "10.0.1.1 10-0-1-1 login admin gateway apple airport extreme, airport time capsule, cisco"
+    "snippet": "Use AirPort Utility when 10.0.1.1 is your Apple AirPort’s gateway address. Find your base station, update Wi-Fi settings, and check why it does not appear.",
+    "keywords": "10.0.1.1 10-0-1-1 apple airport extreme, airport time capsule, cisco app login wifi settings"
   },
   {
     "title": "10.0.0.138 Default Gateway Hub",
@@ -2432,20 +2432,20 @@
     "keywords": "192.168.50.1 192-168-50-1 login admin gateway asus, asus rog, tuf gaming"
   },
   {
-    "title": "192.168.4.1 Default Gateway Hub",
+    "title": "192.168.4.1: Change eero Settings in the App",
     "category": "Gateway IP",
     "badge": "192.168.4.1",
     "url": "/ip/192-168-4-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on Amazon eero Mesh Wi-Fi (eero 6, Pro 6E, Max 7).",
-    "keywords": "192.168.4.1 192-168-4-1 login admin gateway amazon eero mesh wi-fi (eero 6, pro 6e, max 7)"
+    "snippet": "Seeing 192.168.4.1 on an eero network? Find the right eero app settings for Wi-Fi and check whether the gateway on your device belongs to another router.",
+    "keywords": "192.168.4.1 192-168-4-1 amazon eero mesh wi-fi (eero 6, pro 6e, max 7) app login wifi settings"
   },
   {
-    "title": "192.168.86.1 Default Gateway Hub",
+    "title": "192.168.86.1: Google and Nest Wifi App Settings",
     "category": "Gateway IP",
     "badge": "192.168.86.1",
     "url": "/ip/192-168-86-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on Google Nest Wifi, Google Wifi.",
-    "keywords": "192.168.86.1 192-168-86-1 login admin gateway google nest wifi, google wifi"
+    "snippet": "Use Google Home to manage Nest Wifi or Google Wifi when 192.168.86.1 appears as your gateway. Find the right Wi-Fi settings and check who manages it.",
+    "keywords": "192.168.86.1 192-168-86-1 google nest wifi, google wifi app login wifi settings"
   },
   {
     "title": "192.168.3.1 Default Gateway Hub",
@@ -2456,12 +2456,12 @@
     "keywords": "192.168.3.1 192-168-3-1 login admin gateway huawei (wifi ax2, ax3, ax3 pro, wifi mesh)"
   },
   {
-    "title": "192.168.112.1 Default Gateway Hub",
+    "title": "192.168.112.1: AmpliFi App or Web Interface?",
     "category": "Gateway IP",
     "badge": "192.168.112.1",
     "url": "/ip/192-168-112-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on Ubiquiti AmpliFi (AmpliFi Alien, HD, Instant).",
-    "keywords": "192.168.112.1 192-168-112-1 login admin gateway ubiquiti amplifi (amplifi alien, hd, instant)"
+    "snippet": "Find out when to use the AmpliFi app or web interface if your gateway is 192.168.112.1. Change Wi-Fi settings and check which device manages the network.",
+    "keywords": "192.168.112.1 192-168-112-1 ubiquiti amplifi (amplifi alien, hd, instant) app login wifi settings"
   },
   {
     "title": "192.168.128.1 Default Gateway Hub",
@@ -2480,11 +2480,11 @@
     "keywords": "192.168.212.1 192-168-212-1 login admin gateway zyxel multy (multy m1, multy x, multy plus)"
   },
   {
-    "title": "10.10.10.1 Login Admin \u2014 Router & Gateway Setup Guide",
+    "title": "10.10.10.1 Login Admin — Router & Gateway Setup Guide",
     "category": "Gateway IP",
     "badge": "10.10.10.1",
     "url": "/ip/10-10-10-1/",
-    "snippet": "Can\u2019t open 10.10.10.1? Learn how to log in to your router or gateway, fix 10.10.10.1 not loading, find default credentials, update Wi-Fi, and reset.",
+    "snippet": "Can’t open 10.10.10.1? Learn how to log in to your router or gateway, fix 10.10.10.1 not loading, find default credentials, update Wi-Fi, and reset.",
     "keywords": "10.10.10.1 10-10-10-1 login admin gateway router modem setup troubleshooting"
   },
   {
@@ -2600,12 +2600,12 @@
     "keywords": "mtu / mss calculator mtu-mss-calculator tool utility networking"
   },
   {
-    "title": "fritz.repeater Not Working? Find Your FRITZ!Repeater\u2019s IP",
+    "title": "fritz.repeater Not Working? Find Your FRITZ!Repeater’s IP",
     "category": "Setup Guide",
     "badge": "Extender Login",
     "url": "/extenders/fritz-repeater-not-working/",
-    "snippet": "Open your FRITZ!Repeater settings from the FRITZ!Box Mesh Overview or find the repeater\u2019s current IP on another router.",
-    "keywords": "fritz.repeater not working? find your fritz!repeater\u2019s ip fritz repeater not working fritz!repeater wi-fi extender troubleshooting"
+    "snippet": "Open your FRITZ!Repeater settings from the FRITZ!Box Mesh Overview or find the repeater’s current IP on another router.",
+    "keywords": "fritz.repeater not working? find your fritz!repeater’s ip fritz repeater not working fritz!repeater wi-fi extender troubleshooting"
   },
   {
     "title": "tplinkmodem.net Not Working? Fix the TP-Link Modem Login",
@@ -2616,12 +2616,12 @@
     "keywords": "tplinkmodem.net not working? fix the tp-link modem login tplinkmodem net not working tp-link modem login troubleshooting"
   },
   {
-    "title": "jiofi.local.html Login: What to Do if It Won\u2019t Open",
+    "title": "jiofi.local.html Login: What to Do if It Won’t Open",
     "category": "Setup Guide",
     "badge": "Hotspot Login",
     "url": "/howto/jiofi-local-html-login/",
     "snippet": "Open the JioFi local settings, find its current router address if the page fails, and change the Wi-Fi password without resetting.",
-    "keywords": "jiofi.local.html login: what to do if it won\u2019t open jiofi local html login jiofi hotspot login jiofi wi-fi"
+    "keywords": "jiofi.local.html login: what to do if it won’t open jiofi local html login jiofi hotspot login jiofi wi-fi"
   },
   {
     "title": "ATTWiFiManager Login: Open Your AT&T Hotspot Settings",
@@ -2656,7 +2656,7 @@
     "keywords": "how to install a wifi extender: a step-by-step guide install wifi extender wi-fi extender wps setup ap mode dead zones"
   },
   {
-    "title": "How Do I Access My Router Settings Page? \u2014 Login & Fixes",
+    "title": "How Do I Access My Router Settings Page? — Login & Fixes",
     "category": "Setup Guide",
     "badge": "Featured Guide",
     "url": "/howto/access-my-router-settings-page/",
@@ -2664,7 +2664,7 @@
     "keywords": "how do i access my router settings page? access my router settings page 192.168.1.1 192.168.0.1 admin panel login fixes"
   },
   {
-    "title": "Why Is 192.168.1.1 Not Working? \u2014 Browser Fixes",
+    "title": "Why Is 192.168.1.1 Not Working? — Browser Fixes",
     "category": "Setup Guide",
     "badge": "Troubleshooting",
     "url": "/howto/why-is-192-168-1-1-not-working/",
@@ -2672,19 +2672,19 @@
     "keywords": "why is 192.168.1.1 not working in my browser? why is 192 168 1 1 not working 192.168.1.1 browser fixes vpn / proxy gateway"
   },
   {
-    "title": "Why Can\u2019t I Access BT Hub Manager? \u2014 Fixes for 192.168.1.254",
+    "title": "Why Can’t I Access BT Hub Manager? — Fixes for 192.168.1.254",
     "category": "Setup Guide",
     "badge": "ISP Hub Fixes",
     "url": "/howto/why-cant-i-access-my-bt-hub-manager/",
     "snippet": "Can't open BT Hub Manager at 192.168.1.254 or bthomehub.home? Resolve HTTPS certificate warnings, VPN/proxy blocks, and settings card admin password errors.",
-    "keywords": "why can\u2019t i access my bt hub manager? why cant i access my bt hub manager 192.168.1.254 bt hub manager bthomehub.home https"
+    "keywords": "why can’t i access my bt hub manager? why cant i access my bt hub manager 192.168.1.254 bt hub manager bthomehub.home https"
   },
   {
-    "title": "Change Tenda WiFi Password \u2014 Reset Without Old Password",
+    "title": "Change Tenda WiFi Password — Reset Without Old Password",
     "category": "Setup Guide",
     "badge": "Tenda Recovery",
     "url": "/howto/change-tenda-wifi-password-without-previous-password/",
-    "snippet": "Recover Tenda router access via the Tenda WiFi app or 192.168.0.1 web login, or perform a safe 8\u201310 second factory reset and set a strong new Wi-Fi password.",
+    "snippet": "Recover Tenda router access via the Tenda WiFi app or 192.168.0.1 web login, or perform a safe 8–10 second factory reset and set a strong new Wi-Fi password.",
     "keywords": "how to change password of tenda wifi without entering the previous password change tenda wifi password without previous password tenda wi-fi password 192.168.0.1 factory reset"
   },
   {

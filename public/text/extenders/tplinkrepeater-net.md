@@ -5,19 +5,19 @@ Canonical HTML: https://routeriphub.com/extenders/tplinkrepeater-net/
 Technical Guide
 
 
-If you searched `tplinkrepeater.net` because your TP-Link extender will not open, you are in the right place. This local setup address is used to configure TP-Link Wi-Fi range extenders, while `192.168.0.254` is the factory-default IP address you can use when the domain does not load.
+If you searched `tplinkrepeater.net` because your TP-Link extender will not open, you are in the right place. This local setup address is used to configure TP-Link Wi-Fi range extenders, while `192.168.0.254` is a fallback on supported models, not a universal login address.
 
 Quick Answer
 
-`tplinkrepeater.net` is the local management address for TP-Link Wi-Fi range extenders, and `192.168.0.254` is its default fallback IP address.
+`tplinkrepeater.net` is the local management address for TP-Link Wi-Fi range extenders, and `192.168.0.254` is a documented fallback on models such as the [TL-WA850RE V2](https://static.tp-link.com/TL-WA850RE%28UK%29_V2_UG_1476515496699z.pdf#page=17). Check the hardware revision on the label before using it.
 
 Connect directly to the extender, enter one of these addresses in the browser address bar, and follow the setup wizard.
 
 | Access Method | Address | When to Use It |
 | --- | --- | --- |
 | **TP-Link setup domain** | `http://tplinkrepeater.net` | First choice for most TP-Link RE-series extenders |
-| **Factory default IP** | `http://192.168.0.254` | Use when the domain does not load |
-| **Secure local address** | `https://tplinkrepeater.net` | Use if the browser redirects to HTTPS or shows a certificate warning |
+| **Factory default IP** | `http://192.168.0.254` | Use during setup only if your model manual lists this address |
+| **Secure local address** | `https://tplinkrepeater.net` | Use only if your manual documents it. Stop before entering credentials if you see an unexpected warning. |
 
 For newer TP-Link extenders, there is usually **no default password**. The first login screen asks you to create an administrator password. Older models, including early AC750 and RE450 revisions, may use `admin` for both the username and password.
 
@@ -64,7 +64,7 @@ A TP-Link extender is not a second router. It receives your existing Wi-Fi signa
 
 The most common reason `tplinkrepeater.net` stops working is that the extender is no longer in its factory state. Once it connects to your main router in Repeater or [Access Point (AP) mode on supported TP-Link extenders](https://www.tp-link.com/us/support/faq/1401/), the router assigns it a new dynamic LAN IP address through DHCP.
 
-That means the extender may no longer respond at `192.168.0.254`. To find it again, log into your main router and open the **Attached Devices**, **Connected Devices**, or **DHCP Client List** section. Locate the TP-Link extender and enter its assigned IP address directly into your browser.
+That means the extender may no longer respond at `192.168.0.254`. To find it again, log into your main router and open the **Attached Devices**, **Connected Devices**, or **DHCP Client List** section. Match the extender’s device name or MAC address to its label. If your router lists the verified extender at `192.168.0.73`, use that address in the browser. That example is not a default IP.
 
 [Image: Network diagram showing tplinkrepeater.net and 192.168.0.254 active before pairing and replaced by main router DHCP after setup]
 
@@ -149,7 +149,7 @@ The most common reasons are that you are connected to the main router instead of
 
 Can I use 192.168.0.254 instead of tplinkrepeater.net?
 
-Yes. `192.168.0.254` is the factory-default IP address for many TP-Link range extenders and can be used when the local domain does not load.
+Only if your exact model manual lists `192.168.0.254`. TP-Link documents it for the TL-WA850RE V2. After pairing, look up the router-assigned address instead.
 
 How do I find my TP-Link extender after setup?
 

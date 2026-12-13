@@ -11,14 +11,15 @@ Most users searching for a router IP are either fixing a failed login, confused 
 
 ## Which Router IP Do You Actually Need?
 
-| Gateway IP Address | Primary Hardware Brands | Default Credentials | Address Role |
+| Gateway IP Address | Primary Hardware Brands | Where to start | Address Role |
 | --- | --- | --- | --- |
-| [**192.168.1.1**](https://routeriphub.com/ip/192-168-1-1/) | Netgear, ASUS, Linksys, Cisco, Ubiquiti | `admin / admin` | Primary Default Gateway |
-| [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) | TP-Link, D-Link, Arris, Sky Broadband | `admin / admin` | Primary Default Gateway |
-| [**10.0.0.1**](https://routeriphub.com/ip/10-0-0-1/) | Comcast Xfinity xFi (XB6/XB7/XB8), Spectrum | `admin / password` | Class A ISP Gateway |
-| [**192.168.1.254**](https://routeriphub.com/ip/192-168-1-254/) | AT&T Fiber (BGW320), BT Smart Hub 2 | `admin / Printed DAC` | Highest Host Gateway |
-| [**192.168.1.2**](https://routeriphub.com/ip/192-168-1-2/) | Client Laptops, Phones, Printers, Extenders | `Varies by Device` | Client Device (Not Router) |
-| [**192.168.100.1**](https://routeriphub.com/ip/192-168-100-1/) | DOCSIS Cable Modems, Fiber ONTs | `admin / admin` | Bridge Mode Diagnostic IP |
+| [**192.168.1.1**](https://routeriphub.com/ip/192-168-1-1/) | Netgear, ASUS, Linksys, Cisco, Ubiquiti | Check the gateway and use the exact model’s sign-in instructions. | Primary Default Gateway |
+| [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) | TP-Link, D-Link, Arris, Sky Broadband | Check the gateway and use the exact model’s sign-in instructions. | Primary Default Gateway |
+| [**10.0.0.1**](https://routeriphub.com/ip/10-0-0-1/) | Supported Xfinity gateways and some other routers | On supported Xfinity gateways, start in the Xfinity app to enable Admin Tool access. | Class A ISP Gateway |
+| [**192.168.1.254**](https://routeriphub.com/ip/192-168-1-254/) | AT&T Fiber (BGW320), BT Smart Hub 2 | AT&T Device Access Code and BT Hub admin password are different. Follow your provider’s guide. | Highest Host Gateway |
+| [**192.168.1.2**](https://routeriphub.com/ip/192-168-1-2/) | Client Laptops, Phones, Printers, Extenders | Identify the device in your router’s connected-device list first. | Client Device (Not Router) |
+| [**192.168.100.1**](https://routeriphub.com/ip/192-168-100-1/) | DOCSIS Cable Modems, Fiber ONTs | For signal levels or event logs, confirm the modem address in its manual. | Bridge Mode Diagnostic IP |
+| [**192.168.1.250**](https://routeriphub.com/ip/192-168-1-250/) | Compatible NETGEAR extenders | Already paired? Look up its current IP in the connected-device list. | Extender setup fallback |
 
 255.255.255.0 (/24) Class C Private
 

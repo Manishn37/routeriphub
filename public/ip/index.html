@@ -377,7 +377,7 @@
             <tr>
               <th>Gateway IP Address</th>
               <th>Primary Hardware Brands</th>
-              <th>Default Credentials</th>
+              <th>Where to start</th>
               <th>Address Role</th>
             </tr>
           </thead>
@@ -385,38 +385,44 @@
             <tr>
               <td><a href="/ip/192-168-1-1/"><strong>192.168.1.1</strong></a></td>
               <td>Netgear, ASUS, Linksys, Cisco, Ubiquiti</td>
-              <td><code>admin / admin</code></td>
+              <td>Check the gateway and use the exact model’s sign-in instructions.</td>
               <td>Primary Default Gateway</td>
             </tr>
             <tr>
               <td><a href="/ip/192-168-0-1/"><strong>192.168.0.1</strong></a></td>
               <td>TP-Link, D-Link, Arris, Sky Broadband</td>
-              <td><code>admin / admin</code></td>
+              <td>Check the gateway and use the exact model’s sign-in instructions.</td>
               <td>Primary Default Gateway</td>
             </tr>
             <tr>
               <td><a href="/ip/10-0-0-1/"><strong>10.0.0.1</strong></a></td>
-              <td>Comcast Xfinity xFi (XB6/XB7/XB8), Spectrum</td>
-              <td><code>admin / password</code></td>
+              <td>Supported Xfinity gateways and some other routers</td>
+              <td>On supported Xfinity gateways, start in the Xfinity app to enable Admin Tool access.</td>
               <td>Class A ISP Gateway</td>
             </tr>
             <tr>
               <td><a href="/ip/192-168-1-254/"><strong>192.168.1.254</strong></a></td>
               <td>AT&amp;T Fiber (BGW320), BT Smart Hub 2</td>
-              <td><code>admin / Printed DAC</code></td>
+              <td>AT&amp;T Device Access Code and BT Hub admin password are different. Follow your provider’s guide.</td>
               <td>Highest Host Gateway</td>
             </tr>
             <tr>
               <td><a href="/ip/192-168-1-2/"><strong>192.168.1.2</strong></a></td>
               <td>Client Laptops, Phones, Printers, Extenders</td>
-              <td><code>Varies by Device</code></td>
+              <td>Identify the device in your router’s connected-device list first.</td>
               <td><span style="color: #9a3412; font-weight: 700;">Client Device (Not Router)</span></td>
             </tr>
             <tr>
               <td><a href="/ip/192-168-100-1/"><strong>192.168.100.1</strong></a></td>
               <td>DOCSIS Cable Modems, Fiber ONTs</td>
-              <td><code>admin / admin</code></td>
+              <td>For signal levels or event logs, confirm the modem address in its manual.</td>
               <td>Bridge Mode Diagnostic IP</td>
+            </tr>
+            <tr>
+              <td><a href="/ip/192-168-1-250/"><strong>192.168.1.250</strong></a></td>
+              <td>Compatible NETGEAR extenders</td>
+              <td>Already paired? Look up its current IP in the connected-device list.</td>
+              <td>Extender setup fallback</td>
             </tr>
           </tbody>
         </table>

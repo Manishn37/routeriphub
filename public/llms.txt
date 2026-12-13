@@ -32,7 +32,7 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [Spectrum Router Admin Guide](https://routeriphub.com/isp/spectrum-router-login-admin-access/): 192.168.1.1 login, My Spectrum app pairing, and Wi-Fi management.
 - [mywifiext.net Netgear Extender Guide](https://routeriphub.com/extenders/mywifiext-net/): Independent NETGEAR setup guide: choose the local hostname for your exact model.
 - [192.168.1.250 Extender IP Guide](https://routeriphub.com/ip/192-168-1-250/): Find the extender’s current address in your router’s device list after pairing.
-- [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link range extender quick setup, 192.168.0.254 fallback, and Tether app pairing.
+- [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link extender setup, documented 192.168.0.254 fallback on supported models, and current IP lookup after pairing.
 
 ## Network Setup & Troubleshooting Guides
 - [fritz.repeater Not Working? Find Your FRITZ!Repeater’s IP](https://routeriphub.com/extenders/fritz-repeater-not-working/): Open your FRITZ!Repeater settings from the FRITZ!Box Mesh Overview or find the repeater’s current IP on another router.
@@ -73,8 +73,8 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [XML Sitemap Index](https://routeriphub.com/sitemap.xml): Comprehensive sitemap index covering all model, brand, IP, ISP, extender, tool, and guide URLs.
 
 ## Gateway Quick Reference
-- [192.168.1.1 Setup Guide](https://routeriphub.com/ip/192-168-1-1/): Default gateway for Netgear, ASUS, Linksys, and Cisco. Factory default credentials: admin / password or admin / admin.
-- [192.168.0.1 Setup Guide](https://routeriphub.com/ip/192-168-0-1/): Default gateway for TP-Link and D-Link. Factory default credentials: admin / admin.
+- [192.168.1.1 Setup Guide](https://routeriphub.com/ip/192-168-1-1/): Check that this is your current gateway, then use the documented login method for your exact router.
+- [192.168.0.1 Setup Guide](https://routeriphub.com/ip/192-168-0-1/): Confirm the gateway and check the sign-in instructions for your exact router model.
 - [10.0.0.1 Setup Guide](https://routeriphub.com/ip/10-0-0-1/): Local gateway on some routers. On supported Xfinity models, use the Admin Tool password set in the Xfinity app.
 - [192.168.1.254 Setup Guide](https://routeriphub.com/ip/192-168-1-254/): Default gateway for AT&T Fiber BGW gateways and BT Smart Hub. Uses printed Device Access Code.
 - [192.168.100.1 Setup & Status Guide](https://routeriphub.com/ip/192-168-100-1/): Cable modem status page and gateway login for Arris SURFboard, Motorola, Netgear, and Huawei ONTs. Downstream/upstream signal diagnostic levels and default passwords.

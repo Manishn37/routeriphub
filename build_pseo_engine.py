@@ -13035,8 +13035,8 @@ def generate_custom_10_10_10_1_page():
 
 def generate_custom_10_0_0_1_page():
     canonical = "https://routeriphub.com/ip/10-0-0-1/"
-    title = "10.0.0.1: Router Admin Login, Setup & Bridge Mode Guide"
-    desc = "Log in to 10.0.0.1 for Xfinity, Cisco, and Arris gateways. Find default passwords, enable Bridge Mode without Double NAT, and fix admin access errors."
+    title = "10.0.0.1: Xfinity Admin Tool Login and Bridge Mode"
+    desc = "Open the Xfinity Admin Tool at 10.0.0.1, learn when to use the Xfinity app, and troubleshoot local login or Bridge Mode without guessing the gateway."
 
     breadcrumbs = [
         ("Home", "/"),
@@ -13050,7 +13050,7 @@ def generate_custom_10_0_0_1_page():
         "description": desc,
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
-        "dateModified": f"{XFINITY_GUIDES_UPDATED}T02:00:00+00:00",
+        "dateModified": "2026-12-13",
         "author": AUTHOR_VIKAS,
         "reviewedBy": REVIEWER_LAB,
         "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"},
@@ -13141,7 +13141,7 @@ def generate_custom_10_0_0_1_page():
         ]
     }
 
-    byline_html = get_byline_html(XFINITY_GUIDES_UPDATED)
+    byline_html = get_byline_html("December 13, 2026")
 
     content = f"""
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
@@ -13153,18 +13153,23 @@ def generate_custom_10_0_0_1_page():
             <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">ISP &amp; Gateway IP</span>
             <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified {CURRENT_MONTH_YEAR}</span>
           </div>
-          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">10.0.0.1: Router Admin Login, Setup &amp; Bridge Mode Guide</h1>
+          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">10.0.0.1: Xfinity Admin Tool Login and Bridge Mode</h1>
           {byline_html}
         </header>
+
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <h2 style="margin: 0 0 0.5rem;">Xfinity app or Admin Tool?</h2>
+          <ul style="margin: 0 0 0.65rem 1.25rem;">
+            <li><strong>Change Wi-Fi or enable Admin Tool access:</strong> Start in the <a href="https://www.xfinity.com/support/articles/admin-tool-access">Xfinity app on supported gateways</a>.</li>
+            <li><strong>Open the local Admin Tool:</strong> Connect to your home network and type <code>10.0.0.1</code> in your browser’s address bar after enabling access, if your model requires it. Use your Admin Tool password, not your Wi-Fi password.</li>
+          </ul>
+          <p style="margin: 0;">Using a different brand? <a href="#check-gateway-ip">Confirm your gateway address</a> and use the login instructions for that model.</p>
+        </aside>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
           <img src="/images/ip/10-0-0-1-router-admin-login-setup.webp" alt="Xfinity xFi gateway connected via Ethernet to laptop for 10.0.0.1 Admin Tool login and Bridge Mode setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
           <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Xfinity / Comcast cable gateway connected via Ethernet for direct 10.0.0.1 Admin Tool management.</figcaption>
         </figure>
-
-        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>10.0.0.1</code> is a private gateway address used by many Xfinity and Rogers gateways and some other routers. Confirm the gateway address on your device first. On supported Xfinity gateways, enable Admin Tool access in the Xfinity app before signing in. Other routers use the credentials documented for their model.</p>
-        </aside>
 
         <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Check If 10.0.0.1 Is Really Your Gateway</h2>
@@ -13865,14 +13870,20 @@ def generate_custom_192_168_1_1_page():
           {byline_html}
         </header>
 
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <h2 style="margin: 0 0 0.5rem;">Quick login check</h2>
+          <ol style="margin: 0 0 0.65rem 1.25rem;">
+            <li>Connect to your own router’s Wi-Fi or a LAN port.</li>
+            <li><a href="#check-gateway-ip">Check your device’s gateway</a>. If it shows <code>192.168.1.1</code>, type that address in your browser’s address bar.</li>
+            <li>When the correct sign-in page appears, use the administrator credentials for your exact model.</li>
+          </ol>
+          <p style="margin: 0;">Different gateway? Use the address your device shows. Right address but no page? Follow the <a href="/howto/why-is-192-168-1-1-not-working/">192.168.1.1 troubleshooting guide</a>. If your model uses an app, manage it there.</p>
+        </aside>
+
         <figure style="margin: 1.5rem 0 2rem 0;">
           <img src="/images/ip/192-168-1-1-router-admin-login-setup.webp" alt="Wireless router on desk connected via Ethernet to laptop for 192.168.1.1 admin login and setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
           <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Home Wi-Fi router connected via Ethernet to a laptop for direct 192.168.1.1 local gateway administration.</figcaption>
         </figure>
-
-        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> <code>192.168.1.1</code> is a private gateway IP used by routers from ASUS, Linksys, Netgear, and older TP-Link or D-Link lines to host their local admin dashboard. Join your home Wi-Fi or plug in an Ethernet cable, type <code>http://192.168.1.1</code> straight into your browser's address bar (it only resolves on a <code>192.168.1.x</code> LAN), and sign in with the credentials on your router's underside label. If it times out, your network isn't using <code>.1.1</code>.</p>
-        </aside>
 
         <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Check Your Gateway IP Before Guessing</h2>
@@ -15145,14 +15156,15 @@ def generate_custom_192_168_1_2_page():
           {byline_html}
         </header>
 
+        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
+          <h2 style="margin: 0 0 0.5rem;">Identify the device before you sign in</h2>
+          <p style="margin: 0;">Open your router’s <strong>Connected Devices</strong> list and look for <code>192.168.1.2</code>. Match the name or hardware address to the device label. For example, if the list shows <strong>Office AP</strong> at <code>192.168.1.2</code>, verify its label before opening the address. The IP does not tell you which device it is or what password to use.</p>
+        </aside>
+
         <figure style="margin: 1.5rem 0 2rem 0;">
           <img src="/images/ip/192-168-1-2-secondary-router-ap-setup.webp" alt="Secondary router and wireless access point connected via Ethernet to main router on 192.168.1.2" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
           <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Secondary wireless access point wired via Ethernet to a primary 192.168.1.1 router for AP Mode operation.</figcaption>
         </figure>
-
-        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <p style="margin: 0; line-height: 1.7; color: var(--text-secondary);"><strong>Quick Summary:</strong> Seeing <code>192.168.1.2</code> in a device list? Find that row in your router’s <strong>Connected Devices</strong> and match the name or MAC address to the device label before opening it. Setting up an access point instead? Use the management address in its manual. The IP alone doesn’t tell you which device it is or what password to use.</p>
-        </aside>
 
         <section id="check-real-gateway" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Check Your Real Gateway Before Touching 192.168.1.2</h2>
@@ -17579,6 +17591,8 @@ def generate_custom_192_168_128_1_page():
 
 
 def generate_ip_pages():
+    from ip_app_guides import GUIDES, render_app_ip
+
     print(f"Generating {len(IP_GATEWAYS)} private gateway IP pages (Intent-First Technical SEO Pattern)...")
     for ip_item in IP_GATEWAYS:
         ip = ip_item["ip"]
@@ -17586,7 +17600,11 @@ def generate_ip_pages():
         ip_dir = os.path.join(PUBLIC_DIR, "ip", slug)
         make_dirs(ip_dir)
 
-        if ip == "192.168.128.1":
+        if ip in GUIDES:
+            with open(os.path.join(ip_dir, "index.html"), "w", encoding="utf-8") as f:
+                f.write(render_app_ip(ip, get_header, get_footer))
+            continue
+        elif ip == "192.168.128.1":
             with open(os.path.join(ip_dir, "index.html"), "w", encoding="utf-8") as f:
                 f.write(generate_custom_192_168_128_1_page())
             continue
@@ -18254,7 +18272,7 @@ def generate_ip_pages():
             <tr>
               <th>Gateway IP Address</th>
               <th>Primary Hardware Brands</th>
-              <th>Default Credentials</th>
+              <th>Where to start</th>
               <th>Address Role</th>
             </tr>
           </thead>
@@ -18262,38 +18280,44 @@ def generate_ip_pages():
             <tr>
               <td><a href="/ip/192-168-1-1/"><strong>192.168.1.1</strong></a></td>
               <td>Netgear, ASUS, Linksys, Cisco, Ubiquiti</td>
-              <td><code>admin / admin</code></td>
+              <td>Check the gateway and use the exact model’s sign-in instructions.</td>
               <td>Primary Default Gateway</td>
             </tr>
             <tr>
               <td><a href="/ip/192-168-0-1/"><strong>192.168.0.1</strong></a></td>
               <td>TP-Link, D-Link, Arris, Sky Broadband</td>
-              <td><code>admin / admin</code></td>
+              <td>Check the gateway and use the exact model’s sign-in instructions.</td>
               <td>Primary Default Gateway</td>
             </tr>
             <tr>
               <td><a href="/ip/10-0-0-1/"><strong>10.0.0.1</strong></a></td>
-              <td>Comcast Xfinity xFi (XB6/XB7/XB8), Spectrum</td>
-              <td><code>admin / password</code></td>
+              <td>Supported Xfinity gateways and some other routers</td>
+              <td>On supported Xfinity gateways, start in the Xfinity app to enable Admin Tool access.</td>
               <td>Class A ISP Gateway</td>
             </tr>
             <tr>
               <td><a href="/ip/192-168-1-254/"><strong>192.168.1.254</strong></a></td>
               <td>AT&amp;T Fiber (BGW320), BT Smart Hub 2</td>
-              <td><code>admin / Printed DAC</code></td>
+              <td>AT&amp;T Device Access Code and BT Hub admin password are different. Follow your provider’s guide.</td>
               <td>Highest Host Gateway</td>
             </tr>
             <tr>
               <td><a href="/ip/192-168-1-2/"><strong>192.168.1.2</strong></a></td>
               <td>Client Laptops, Phones, Printers, Extenders</td>
-              <td><code>Varies by Device</code></td>
+              <td>Identify the device in your router’s connected-device list first.</td>
               <td><span style="color: #9a3412; font-weight: 700;">Client Device (Not Router)</span></td>
             </tr>
             <tr>
               <td><a href="/ip/192-168-100-1/"><strong>192.168.100.1</strong></a></td>
               <td>DOCSIS Cable Modems, Fiber ONTs</td>
-              <td><code>admin / admin</code></td>
+              <td>For signal levels or event logs, confirm the modem address in its manual.</td>
               <td>Bridge Mode Diagnostic IP</td>
+            </tr>
+            <tr>
+              <td><a href="/ip/192-168-1-250/"><strong>192.168.1.250</strong></a></td>
+              <td>Compatible NETGEAR extenders</td>
+              <td>Already paired? Look up its current IP in the connected-device list.</td>
+              <td>Extender setup fallback</td>
             </tr>
           </tbody>
         </table>
@@ -18786,7 +18810,7 @@ def generate_extender_pages():
                 "description": desc,
                 "mainEntityOfPage": canonical,
                 "datePublished": "2026-01-15T08:00:00+00:00",
-                "dateModified": f"{TODAY}T02:00:00+00:00",
+                "dateModified": "2026-12-13",
                 "author": AUTHOR_VIKAS,
             "reviewedBy": REVIEWER_LAB,
                 "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}
@@ -18813,7 +18837,7 @@ def generate_extender_pages():
                         "@type": "HowToStep",
                         "position": 3,
                         "name": "Open the setup page",
-                        "text": "Type http://tplinkrepeater.net, http://192.168.0.254, or https://tplinkrepeater.net into your browser address bar."
+                        "text": "Type the setup address in your model’s manual. Use 192.168.0.254 only if it is documented for the exact hardware revision."
                     },
                     {
                         "@type": "HowToStep",
@@ -18862,7 +18886,7 @@ def generate_extender_pages():
                         "name": "Can I use 192.168.0.254 instead of tplinkrepeater.net?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Yes. 192.168.0.254 is the factory-default IP address for many TP-Link range extenders and can be used when the local domain does not load."
+                            "text": "Only if the manual for your exact extender lists 192.168.0.254. TP-Link documents it for the TL-WA850RE V2. After pairing, look up the router-assigned address instead."
                         }
                     },
                     {
@@ -18886,13 +18910,13 @@ def generate_extender_pages():
       </h1>
 
       <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
-        If you searched <code>tplinkrepeater.net</code> because your TP-Link extender will not open, you are in the right place. This local setup address is used to configure TP-Link Wi-Fi range extenders, while <code>192.168.0.254</code> is the factory-default IP address you can use when the domain does not load.
+        If you searched <code>tplinkrepeater.net</code> because your TP-Link extender will not open, you are in the right place. This local setup address is used to configure TP-Link Wi-Fi range extenders, while <code>192.168.0.254</code> is a fallback on supported models, not a universal login address.
       </p>
 
       <div class="verdict-box" style="margin-bottom: 2rem;">
         <div class="verdict-tag">Quick Answer</div>
         <p style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem; line-height: 1.6;">
-          <code>tplinkrepeater.net</code> is the local management address for TP-Link Wi-Fi range extenders, and <code>192.168.0.254</code> is its default fallback IP address.
+          <code>tplinkrepeater.net</code> is the local management address for TP-Link Wi-Fi range extenders, and <code>192.168.0.254</code> is a documented fallback on models such as the <a href="https://static.tp-link.com/TL-WA850RE%28UK%29_V2_UG_1476515496699z.pdf#page=17">TL-WA850RE V2</a>. Check the hardware revision on the label before using it.
         </p>
         <p style="color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6;">
           Connect directly to the extender, enter one of these addresses in the browser address bar, and follow the setup wizard.
@@ -18916,12 +18940,12 @@ def generate_extender_pages():
               <tr>
                 <td><strong>Factory default IP</strong></td>
                 <td><code>http://192.168.0.254</code></td>
-                <td>Use when the domain does not load</td>
+                <td>Use during setup only if your model manual lists this address</td>
               </tr>
               <tr>
                 <td><strong>Secure local address</strong></td>
                 <td><code>https://tplinkrepeater.net</code></td>
-                <td>Use if the browser redirects to HTTPS or shows a certificate warning</td>
+                <td>Use only if your manual documents it. Stop before entering credentials if you see an unexpected warning.</td>
               </tr>
             </tbody>
           </table>
@@ -19076,7 +19100,7 @@ def generate_extender_pages():
           The most common reason <code>tplinkrepeater.net</code> stops working is that the extender is no longer in its factory state. Once it connects to your main router in Repeater or <a href="https://www.tp-link.com/us/support/faq/1401/">Access Point (AP) mode on supported TP-Link extenders</a>, the router assigns it a new dynamic LAN IP address through DHCP.
         </p>
         <p style="margin: 0;">
-          That means the extender may no longer respond at <code>192.168.0.254</code>. To find it again, log into your main router and open the <strong>Attached Devices</strong>, <strong>Connected Devices</strong>, or <strong>DHCP Client List</strong> section. Locate the TP-Link extender and enter its assigned IP address directly into your browser.
+          That means the extender may no longer respond at <code>192.168.0.254</code>. To find it again, log into your main router and open the <strong>Attached Devices</strong>, <strong>Connected Devices</strong>, or <strong>DHCP Client List</strong> section. Match the extender’s device name or MAC address to its label. If your router lists the verified extender at <code>192.168.0.73</code>, use that address in the browser. That example is not a default IP.
         </p>
       </div>
 
@@ -19207,7 +19231,7 @@ def generate_extender_pages():
         <div class="faq-item">
           <div class="faq-question">Can I use 192.168.0.254 instead of tplinkrepeater.net?</div>
           <p class="faq-answer">
-            Yes. <code>192.168.0.254</code> is the factory-default IP address for many TP-Link range extenders and can be used when the local domain does not load.
+            Only if your exact model manual lists <code>192.168.0.254</code>. TP-Link documents it for the TL-WA850RE V2. After pairing, look up the router-assigned address instead.
           </p>
         </div>
         <div class="faq-item">
@@ -24191,9 +24215,11 @@ def generate_sitemaps():
         return max_lastmod
 
     # 1. ips.xml: Only publish dates for verified editorial revisions.
+    from ip_app_guides import GUIDES, EDITED
     ip_updated = {
         "192-168-1-250": netgear_guides.UPDATED,
-        "10-0-0-1": XFINITY_GUIDES_UPDATED,
+        "10-0-0-1": "2026-12-13",
+        **{ip.replace(".", "-"): EDITED for ip in GUIDES},
         "192-168-100-1": "2026-12-13",
         "192-168-1-1": "2026-12-13",
         "192-168-0-1": "2026-12-13",
@@ -24241,7 +24267,7 @@ def generate_sitemaps():
     ]
     for ext in EXTENDER_PROFILES:
         prio = "0.9" if ext["slug"] == "mywifiext-net" else "0.8"
-        extender_urls.append((f"https://routeriphub.com/extenders/{ext['slug']}/", prio, "monthly", (netgear_guides.UPDATED if ext["slug"] == "mywifiext-net" else get_sitemap_lastmod("extender", ext["slug"]))))
+        extender_urls.append((f"https://routeriphub.com/extenders/{ext['slug']}/", prio, "monthly", (netgear_guides.UPDATED if ext["slug"] == "mywifiext-net" else "2026-12-13" if ext["slug"] == "tplinkrepeater-net" else get_sitemap_lastmod("extender", ext["slug"]))))
     extenders_lastmod = write_sub_sitemap("extenders.xml", extender_urls)
 
     # 6. guides.xml
@@ -24522,7 +24548,7 @@ def update_search_index():
         "category": "Wi-Fi Extender",
         "badge": "TP-Link",
         "url": "/extenders/tplinkrepeater-net/",
-        "snippet": "TP-Link RE series range extender setup guide, default admin password, and 192.168.0.254 fallback IP.",
+        "snippet": "TP-Link extender setup and model-specific fallback. Find the router-assigned address after pairing.",
         "keywords": "tplinkrepeater net tplinkrepeater 192.168.0.254 tp-link extender re220 re315 re505x"
     })
     search_index.append({
@@ -24565,8 +24591,17 @@ def update_search_index():
         })
 
     # 4. IP Gateways
+    from ip_app_guides import GUIDES as APP_GUIDES
     for ip_item in IP_GATEWAYS:
-        if ip_item['ip'] == "10.10.10.1":
+        ip = ip_item["ip"]
+        if ip in APP_GUIDES:
+            guide = APP_GUIDES[ip]
+            search_index.append({
+                "title": guide["title"], "category": "Gateway IP", "badge": ip,
+                "url": f"/ip/{ip_item['slug']}/", "snippet": guide["desc"],
+                "keywords": f"{ip} {ip_item['slug']} {ip_item['brands'].lower()} app login wifi settings",
+            })
+        elif ip == "10.10.10.1":
             search_index.append({
                 "title": "10.10.10.1 Login Admin — Router & Gateway Setup Guide",
                 "category": "Gateway IP",
@@ -24577,11 +24612,11 @@ def update_search_index():
             })
         elif ip_item['ip'] == "10.0.0.1":
             search_index.append({
-                "title": "10.0.0.1 — Login Admin, Router Setup & Troubleshooting Guide",
+                "title": "10.0.0.1: Xfinity Admin Tool Login and Bridge Mode",
                 "category": "Gateway IP",
                 "badge": "10.0.0.1",
                 "url": "/ip/10-0-0-1/",
-                "snippet": "Can’t open 10.0.0.1? Learn how to log in to your router admin page, fix 10.0.0.1 not loading, find default credentials, change Wi-Fi, and reset.",
+                "snippet": "Compare the Xfinity app and local Admin Tool, enable access where supported, and troubleshoot login and Bridge Mode.",
                 "keywords": "10.0.0.1 10-0-0-1 login admin gateway router setup troubleshooting xfinity comcast cisco"
             })
         else:
@@ -24984,7 +25019,7 @@ RouterIPHub indexes {model_count} specific router models, {brand_count} major ha
 - [Spectrum Router Admin Guide](https://routeriphub.com/isp/spectrum-router-login-admin-access/): 192.168.1.1 login, My Spectrum app pairing, and Wi-Fi management.
 - [mywifiext.net Netgear Extender Guide](https://routeriphub.com/extenders/mywifiext-net/): Independent NETGEAR setup guide: choose the local hostname for your exact model.
 - [192.168.1.250 Extender IP Guide](https://routeriphub.com/ip/192-168-1-250/): Find the extender’s current address in your router’s device list after pairing.
-- [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link range extender quick setup, 192.168.0.254 fallback, and Tether app pairing.
+- [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link extender setup, documented 192.168.0.254 fallback on supported models, and current IP lookup after pairing.
 
 ## Network Setup & Troubleshooting Guides
 {guides_llms_section}
@@ -25000,8 +25035,8 @@ RouterIPHub indexes {model_count} specific router models, {brand_count} major ha
 - [XML Sitemap Index](https://routeriphub.com/sitemap.xml): Comprehensive sitemap index covering all model, brand, IP, ISP, extender, tool, and guide URLs.
 
 ## Gateway Quick Reference
-- [192.168.1.1 Setup Guide](https://routeriphub.com/ip/192-168-1-1/): Default gateway for Netgear, ASUS, Linksys, and Cisco. Factory default credentials: admin / password or admin / admin.
-- [192.168.0.1 Setup Guide](https://routeriphub.com/ip/192-168-0-1/): Default gateway for TP-Link and D-Link. Factory default credentials: admin / admin.
+- [192.168.1.1 Setup Guide](https://routeriphub.com/ip/192-168-1-1/): Check that this is your current gateway, then use the documented login method for your exact router.
+- [192.168.0.1 Setup Guide](https://routeriphub.com/ip/192-168-0-1/): Confirm the gateway and check the sign-in instructions for your exact router model.
 - [10.0.0.1 Setup Guide](https://routeriphub.com/ip/10-0-0-1/): Local gateway on some routers. On supported Xfinity models, use the Admin Tool password set in the Xfinity app.
 - [192.168.1.254 Setup Guide](https://routeriphub.com/ip/192-168-1-254/): Default gateway for AT&T Fiber BGW gateways and BT Smart Hub. Uses printed Device Access Code.
 - [192.168.100.1 Setup & Status Guide](https://routeriphub.com/ip/192-168-100-1/): Cable modem status page and gateway login for Arris SURFboard, Motorola, Netgear, and Huawei ONTs. Downstream/upstream signal diagnostic levels and default passwords.
@@ -25027,7 +25062,12 @@ Website: https://routeriphub.com
 
 ## 1. Gateway IP Directory
 """
+    from ip_app_guides import GUIDES as APP_GUIDES
     for ip_item in IP_GATEWAYS:
+        if ip_item["ip"] in APP_GUIDES:
+            guide = APP_GUIDES[ip_item["ip"]]
+            llms_full_txt += f"- [{guide['title']}](https://routeriphub.com/ip/{ip_item['slug']}/): {guide['desc']}\n"
+            continue
         if ip_item["slug"] == "192-168-1-250":
             llms_full_txt += f"- [{netgear_guides.IP_TITLE}](https://routeriphub.com{netgear_guides.IP_URL}): {netgear_guides.IP_DESC}\n"
             continue
