@@ -1391,7 +1391,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             'width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>'
             if reference_only and p.get("image") else ""
         )
-        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working", "fritz-repeater-not-working", "check-router-security-updates"):
+        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working", "fritz-repeater-not-working", "check-router-security-updates", "openwrt-24-10-end-of-life-upgrade"):
             hero_html = (
                 f'<figure><img src="{escape(p["image"])}" alt="{escape(p["image_alt"])}" '
                 'width="1200" height="675" fetchpriority="high" decoding="async" '
@@ -1467,7 +1467,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
                 canonical_post,
                 active_nav="howto",
                 breadcrumbs=[("Home", "/"), ("How-To Guides", "/howto/"), (p["short_title"], p["url"])],
-                schemas_json_ld=[article_schema] if p["slug"] == "check-router-security-updates" else [article_schema, faq_schema],
+                schemas_json_ld=[article_schema] if p["slug"] in ("check-router-security-updates", "openwrt-24-10-end-of-life-upgrade") else [article_schema, faq_schema],
                 og_image=post_og_img,
                 og_image_alt=p.get("image_alt", p["headline"]) if post_og_img else None,
                 og_type="article",

@@ -677,6 +677,18 @@
       "permanent": false
     },
     {
+      "source": "/howto/openwrt-24-10-end-of-life-upgrade/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/openwrt-24-10-end-of-life-upgrade.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/port-forwarding-gaming-servers/",
       "has": [
         {
@@ -3826,6 +3838,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/openwrt-24-10-end-of-life-upgrade/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/openwrt-24-10-end-of-life-upgrade.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/>; rel=\"canonical\""
         }
       ]
     },

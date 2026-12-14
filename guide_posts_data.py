@@ -1484,6 +1484,111 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'openwrt-24-10-end-of-life-upgrade',
+ 'reference_only': True,
+ 'url': '/howto/openwrt-24-10-end-of-life-upgrade/',
+ 'anchor_id': 'openwrt-24-10-end-of-life-upgrade',
+ 'featured': False,
+ 'badge': 'Firmware & Security',
+ 'category': 'Security & DNS',
+ 'category_key': 'security',
+ 'meta_title': 'OpenWrt 24.10 End of Life: How to Upgrade Safely',
+ 'meta_desc': 'OpenWrt 24.10 no longer gets security fixes. Check your router revision, choose the right '
+              'upgrade image, back up your settings, and verify the upgrade.',
+ 'headline': 'OpenWrt 24.10 End of Life: How to Upgrade Safely',
+ 'short_title': 'Upgrade from OpenWrt 24.10',
+ 'excerpt': 'Check your exact hardware revision, choose the correct OpenWrt upgrade image, and verify that '
+            'your connection and settings work after reboot.',
+ 'date_published': '2026-12-14',
+ 'date_modified': '2026-12-14',
+ 'publish_timestamp': '2026-12-14T06:44:11+00:00',
+ 'read_time': '4 min read',
+ 'tags': ['OpenWrt', 'Router Firmware', 'Router Security'],
+ 'image': '/images/howto/openwrt-24-10-end-of-life-upgrade.webp',
+ 'image_alt': 'Home router connected by Ethernet beside the headline OpenWrt 24.10 End of Life: How to '
+              'Upgrade Safely',
+ 'body_html': '<p>If your router still runs OpenWrt 24.10, check whether its <strong>exact model and '
+              'hardware revision</strong> can run a maintained stable release. If it can, back up your '
+              'configuration and follow that device’s upgrade instructions. If the supported release has no '
+              'image for your hardware, stop there. A file for a similarly named router is not a '
+              'substitute.</p>\n'
+              '<p>OpenWrt 24.10 reached end of life in September 2026. The project’s December 8 support '
+              'announcement identified <strong>25.12</strong> as the maintained stable series at that point. '
+              'It also announced a planned final 24.10.9 build that would leave some known security issues '
+              'unfixed. Don’t mistake a newly dated download in the old series for renewed support.</p>\n'
+              '<h2>1. Match the device before you download anything</h2>\n'
+              '<p>Look at the label on the router for the full model and revision. Then sign in to LuCI, '
+              'OpenWrt’s web interface, and note the installed version, device model, and target from the '
+              'status overview. You’re checking the hardware <strong>and</strong> the build already running '
+              'on it.</p>\n'
+              '<p>Enter the full model in the <a href="https://firmware-selector.openwrt.org/" '
+              'target="_blank" rel="noopener nofollow">OpenWrt Firmware Selector</a>. Pick the maintained '
+              'stable series and confirm the exact hardware entry. If the selector shows separate V1 and V2 '
+              'results, don’t choose the first one by habit. If you can’t map your label and installed '
+              'target to one entry, pause and check the device’s installation notes.</p>\n'
+              '<p>For a typical router already running OpenWrt, the upgrade image is labeled '
+              '<strong>SYSUPGRADE</strong>. A <strong>FACTORY</strong> image is commonly intended for a '
+              'first installation from vendor firmware. Some devices have a different upgrade path or '
+              'storage layout, so use the device notes to settle any uncertainty before flashing.</p>\n'
+              '<h2>2. Decide what to keep before you flash</h2>\n'
+              '<p>Download a configuration backup from <strong>System → Backup / Flash Firmware</strong> and '
+              'save it somewhere other than the router. A backup of settings won’t reinstall the old '
+              'firmware. Separately record anything you’d need to get the household back online: the '
+              'router’s LAN address, WAN connection type, ISP VLAN if one is required, Wi-Fi names, and any '
+              'packages you added. Keep passwords and backups private.</p>\n'
+              '<p>Now read the <a href="https://github.com/openwrt/openwrt/releases" target="_blank" '
+              'rel="noopener nofollow">OpenWrt 25.12 release notes and advisories</a> for the version and '
+              'device you chose. OpenWrt says most devices can carry their configuration from 24.10 to '
+              '25.12, but there are exceptions. The Bananapi BPI-R4, for example, has changed network '
+              'interface names and requires upgrading without preserving the configuration. That’s the kind '
+              'of detail the <strong>Keep settings</strong> checkbox can’t decide for you.</p>\n'
+              '<ul>\n'
+              '<li><strong>Keep settings</strong> if the device and release notes say the upgrade supports '
+              'it.</li>\n'
+              '<li><strong>Start fresh</strong> if the notes tell you to. Re-enter your settings '
+              'selectively; don’t immediately restore the full old backup and bring the incompatible network '
+              'configuration back with it.</li>\n'
+              '<li><strong>Check extra packages separately.</strong> Keeping settings doesn’t mean every '
+              'add-on is installed afterward. OpenWrt 25.12 uses <code>apk</code>; commands written for '
+              '<code>opkg</code> on 24.10 aren’t interchangeable.</li>\n'
+              '</ul>\n'
+              '<figure><img src="/images/howto/openwrt-before-you-flash.webp" width="1200" height="675" '
+              'loading="lazy" decoding="async" alt="Before you flash: match the hardware, back up settings, '
+              'and connect by Ethernet."></figure>\n'
+              '<h2>3. Flash by Ethernet and verify the result</h2>\n'
+              '<p>Use a computer connected to a LAN port and choose a time when a brief internet outage is '
+              'tolerable. Check the downloaded file against the published SHA-256 checksum if one is '
+              'provided. In LuCI’s <strong>Backup / Flash Firmware</strong> screen, upload the correct '
+              'upgrade image and review the compatibility check before confirming. If LuCI rejects the '
+              'image, stop and check the device instructions again. Don’t use a force option to get past an '
+              'unexplained mismatch. Leave power and Ethernet connected while the router flashes and '
+              'reboots.</p>\n'
+              '<p>After it comes back, sign in from the wired computer and check the <strong>firmware '
+              'version</strong> in LuCI. Then test that a client can reach the internet, open a website by '
+              'name, and join the intended Wi-Fi network. If you have a guest network, VLAN, or VPN, test '
+              'what you actually use before ending the maintenance window. Seeing a new version number alone '
+              'doesn’t tell you those services came back.</p>\n'
+              '<p>If the router comes up but the old login address doesn’t answer, check the wired '
+              'computer’s current gateway first. That’s quicker and safer than assuming the flash failed and '
+              'reaching for a reset button.</p>',
+ 'faqs': [('Is OpenWrt 24.10 still safe if it says no updates are available?',
+           'The absence of an offered update doesn’t mean the series is supported. Check the maintained '
+           'release list and whether your specific device has a supported image.'),
+          ('Can I use the factory image to upgrade from 24.10?',
+           'Usually you use the sysupgrade image when OpenWrt is already installed. Follow your device’s '
+           'instructions if they specify a different method.'),
+          ('Will the upgrade keep my installed packages?',
+           'Not necessarily. Back up your settings and make a package list separately. Confirm that the '
+           'add-ons you rely on are available for the new release.'),
+          ('Can I jump from OpenWrt 23.05 straight to 25.12?',
+           'OpenWrt does not officially support that direct sysupgrade. Use the documented upgrade path for '
+           'your device rather than applying these 24.10 instructions to an older release.'),
+          ('What if my router has no supported stable image?',
+           'Don’t flash an image for another model or revision. Check the device notes for a supported path. '
+           'If there isn’t one, plan to replace your main router with a supported device.')],
+ 'bottom_line': 'Not sure whether your router runs OpenWrt or its manufacturer’s original firmware? Start '
+                'with <a href="/howto/check-router-security-updates/">Is Your Router Still Getting Security '
+                'Updates?</a> to work out which support source applies to your device.'},
     {'slug': 'check-router-security-updates',
  'reference_only': True,
  'url': '/howto/check-router-security-updates/',

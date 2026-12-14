@@ -1,5 +1,13 @@
 [
   {
+    "title": "OpenWrt 24.10 End of Life: How to Upgrade Safely",
+    "category": "Setup Guide",
+    "badge": "Firmware & Security",
+    "url": "/howto/openwrt-24-10-end-of-life-upgrade/",
+    "snippet": "Check your exact hardware revision, choose the correct OpenWrt upgrade image, and verify that your connection and settings work after reboot.",
+    "keywords": "openwrt 24.10 end of life: how to upgrade safely openwrt 24 10 end of life upgrade openwrt router firmware router security"
+  },
+  {
     "title": "Is Your Router Still Getting Security Updates?",
     "category": "Setup Guide",
     "badge": "Firmware & Security",
