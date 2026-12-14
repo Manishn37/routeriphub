@@ -737,6 +737,18 @@
       "permanent": false
     },
     {
+      "source": "/howto/update-netgear-nighthawk-firmware/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/update-netgear-nighthawk-firmware.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/which-port-plug-router-att-gateway/",
       "has": [
         {
@@ -3948,6 +3960,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/two-routers-access-point-mode/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/update-netgear-nighthawk-firmware/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/update-netgear-nighthawk-firmware.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/update-netgear-nighthawk-firmware/>; rel=\"canonical\""
         }
       ]
     },

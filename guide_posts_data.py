@@ -1484,6 +1484,104 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'update-netgear-nighthawk-firmware',
+ 'reference_only': True,
+ 'body_only': True,
+ 'url': '/howto/update-netgear-nighthawk-firmware/',
+ 'anchor_id': 'update-netgear-nighthawk-firmware',
+ 'featured': False,
+ 'badge': 'Firmware & Security',
+ 'category': 'Security & DNS',
+ 'category_key': 'security',
+ 'meta_title': 'How to Update NETGEAR Nighthawk Router Firmware',
+ 'meta_desc': 'Check your exact Nighthawk model, choose the right NETGEAR firmware, and confirm the update '
+              'took after reboot. Includes app and manual update options.',
+ 'headline': 'How to Update NETGEAR Nighthawk Router Firmware',
+ 'short_title': 'Update Nighthawk Firmware',
+ 'excerpt': 'Find the correct firmware for your exact Nighthawk model, choose an update method, and check '
+            'the installed version after reboot.',
+ 'date_published': '2026-12-14',
+ 'date_modified': '2026-12-14',
+ 'publish_timestamp': '2026-12-14T07:02:03+00:00',
+ 'read_time': '4 min read',
+ 'tags': ['NETGEAR', 'Nighthawk', 'Router Firmware'],
+ 'image': '/images/howto/netgear-nighthawk-firmware-update.webp',
+ 'image_alt': 'A Wi-Fi router and blue Ethernet cable beside the title How to Update NETGEAR Nighthawk '
+              'Router Firmware.',
+ 'body_html': '<p>The Nighthawk app says there’s no update, but a NETGEAR support page shows one. Before '
+              'downloading anything, turn the router over. <strong>The model on the label decides which '
+              'firmware you can use.</strong> The name on the box, like “Nighthawk AX5400,” isn’t specific '
+              'enough.</p>\n'
+              '<p>Take the RAX50 and RAX50v2. They’re both sold as Nighthawk AX6 AX5400 routers, but NETGEAR '
+              'lists different firmware for them. If the label says <strong>RAX50v2</strong>, the download '
+              'must list <strong>RAX50v2</strong>. A file for the original RAX50 doesn’t become compatible '
+              'because it has a recent date or a similar name.</p>\n'
+              '<figure style="max-width:440px;margin:1.25rem auto;"><img '
+              'src="/images/howto/netgear-nighthawk-rax50v2-model-label.webp" width="900" height="1200" '
+              'loading="lazy" decoding="async" alt="Illustrated router underside with its model label '
+              'magnified to show RAX50v2." '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>Example model '
+              'label. Check the label on your own router before downloading firmware.</figcaption></figure>\n'
+              '<h2>Let the router check first</h2>\n'
+              '<p>On a supported model, join your Nighthawk’s Wi‑Fi, open the app, tap the picture of your '
+              'router, and choose <strong>Check for Updates</strong> in Router Settings. If it offers an '
+              'update, use that route. The app selects the file, so there’s nothing for you to match or '
+              'upload.</p>\n'
+              '<p>You can also check from a wired computer. Plug an Ethernet cable into a LAN port on the '
+              'router, not the port labeled <strong>WAN</strong> or <strong>Internet</strong>, and plug the '
+              'other end into your laptop’s Ethernet jack. If your laptop only has USB‑C, use a '
+              'USB‑C-to-Ethernet adapter on the laptop end.</p>\n'
+              '<figure style="max-width:440px;margin:1.25rem auto;"><img '
+              'src="/images/howto/connect-laptop-to-router-lan.webp" width="900" height="1200" '
+              'loading="lazy" decoding="async" alt="Two steps: plug one end of an Ethernet cable into a '
+              'router LAN port, leaving WAN empty; plug the other end into the laptop’s Ethernet jack." '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>Use a LAN port on '
+              'the router. Leave the WAN or Internet connection as it is.</figcaption></figure>\n'
+              '<p>From the wired computer, sign in at <code>routerlogin.net</code>, then look under '
+              '<strong>Advanced → Administration → Router Update</strong>. Some models use <strong>Settings '
+              '→ Administration</strong> or call the screen <strong>Firmware Update</strong>. Select '
+              '<strong>Check</strong>. If the login page won’t open, use the <a '
+              'href="/find-router-ip/">RouterIPHub guide to finding your router’s current address</a> before '
+              'assuming there’s a firmware problem.</p>\n'
+              '<h2>When “no update” and the download page disagree</h2>\n'
+              '<p>Open NETGEAR Support, search the full model from the label, and look under '
+              '<strong>Downloads</strong>. Compare the version shown on your router with the release notes '
+              'for <strong>that same model</strong>. Read the notes before skipping versions: follow any '
+              'required intermediate update or special installation instructions.</p>\n'
+              '<p>Here’s how to read the result:</p>\n'
+              '<div class="table-wrap" style="overflow-x:auto;"><table><thead><tr><th scope="col">What you '
+              'see</th><th scope="col">What to do</th></tr></thead><tbody><tr><td>NETGEAR lists a newer '
+              'release for your exact model, but the router doesn’t offer it.</td><td>Follow that release’s '
+              'manual update instructions.</td></tr><tr><td>The file you found is for a similar model, a '
+              'different revision, or an unclear match.</td><td>Stop. Don’t upload it as a '
+              'test.</td></tr><tr><td>The installed version is current, but the model is marked End of '
+              'Support.</td><td>You’re on the last available version, not necessarily a supported one. See '
+              '<a href="/howto/check-router-security-updates/">how to check whether your router still gets '
+              'security updates</a>.</td></tr></tbody></table></div>\n'
+              '<p>The <a href="https://kb.netgear.com/000071028/December-2026-NETGEAR-Security-Advisory" '
+              'target="_blank" rel="noopener nofollow">December 2026 NETGEAR advisory</a> is a good example '
+              'of why those distinctions matter. For one issue, it lists <strong>V1.0.18.146</strong> for '
+              'the RAX50 and <strong>V1.1.7.40</strong> for the RAX50v2. Those are the versions NETGEAR '
+              'lists as fixing that issue. They’re not a claim about the newest release available today, and '
+              'they aren’t interchangeable.</p>\n'
+              '<h2>If you need to upload the file yourself</h2>\n'
+              '<p>Keep your computer wired to a LAN port and pick a time when a short outage won’t disrupt '
+              'anyone. Download from the exact model’s support page and unzip the archive if needed. In the '
+              'router’s update screen, use <strong>Browse</strong> or <strong>Choose File</strong> to select '
+              'the firmware image identified in the release notes, commonly an <code>.img</code> or '
+              '<code>.chk</code> file. Follow <a '
+              'href="https://kb.netgear.com/app/answers/detail/a_id/23960/~/how-do-i-manually-upgrade-firmware-to-my-netgear-router%3F" '
+              'target="_blank" rel="noopener nofollow">NETGEAR’s manual update instructions</a> and any '
+              'model-specific directions.</p>\n'
+              '<p>If the router rejects the file, go back to the label and the release notes. Don’t try a '
+              'neighboring model’s file. Once the upload starts, leave the power and Ethernet connected and '
+              'let the router finish restarting.</p>\n'
+              '<p><strong>Check the version, not just the Wi‑Fi icon.</strong> Sign back in and read the '
+              'installed firmware version. It should match the release you meant to install. Then open a '
+              'website from a device on your usual Wi‑Fi. If the old version still shows, check the release '
+              'notes and any message in the router’s update screen before attempting another upload.</p>',
+ 'faqs': [],
+ 'bottom_line': ''},
     {'slug': 'openwrt-24-10-end-of-life-upgrade',
  'reference_only': True,
  'url': '/howto/openwrt-24-10-end-of-life-upgrade/',

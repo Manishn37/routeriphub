@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Update NETGEAR Nighthawk Router Firmware",
+    "category": "Setup Guide",
+    "badge": "Firmware & Security",
+    "url": "/howto/update-netgear-nighthawk-firmware/",
+    "snippet": "Find the correct firmware for your exact Nighthawk model, choose an update method, and check the installed version after reboot.",
+    "keywords": "how to update netgear nighthawk router firmware update netgear nighthawk firmware netgear nighthawk router firmware"
+  },
+  {
     "title": "OpenWrt 24.10 End of Life: How to Upgrade Safely",
     "category": "Setup Guide",
     "badge": "Firmware & Security",

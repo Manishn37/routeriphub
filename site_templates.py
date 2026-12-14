@@ -1267,8 +1267,9 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             if len(short_t) > 36:
                 short_t = short_t[:34].rstrip() + "&hellip;"
             toc_links_html.append(f'<li><a href="#{escape(t["id"])}">{escape(short_t)}</a></li>')
-        toc_links_html.append('<li><a href="#faqs">Frequently Asked Questions</a></li>')
-        toc_links_html.append('<li><a href="#bottom-line">The Bottom Line</a></li>')
+        if not p.get('body_only'):
+            toc_links_html.append('<li><a href="#faqs">Frequently Asked Questions</a></li>')
+            toc_links_html.append('<li><a href="#bottom-line">The Bottom Line</a></li>')
 
         related_guides = [g for g in GUIDE_POSTS if g["slug"] != p["slug"] and g.get("category_key") == p.get("category_key")]
         if len(related_guides) < 3:
@@ -1391,7 +1392,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             'width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>'
             if reference_only and p.get("image") else ""
         )
-        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working", "fritz-repeater-not-working", "check-router-security-updates", "openwrt-24-10-end-of-life-upgrade"):
+        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working", "fritz-repeater-not-working", "check-router-security-updates", "openwrt-24-10-end-of-life-upgrade", "update-netgear-nighthawk-firmware"):
             hero_html = (
                 f'<figure><img src="{escape(p["image"])}" alt="{escape(p["image_alt"])}" '
                 'width="1200" height="675" fetchpriority="high" decoding="async" '
@@ -1400,6 +1401,19 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
                 + '</figure>'
             )
 
+        article_end_blocks = "" if p.get("body_only") else f"""        <h2 id="faqs">FAQs</h2>
+        <div style="margin-top: 1rem;">
+          {"".join(faq_cards)}
+        </div>
+
+        <h2 id="bottom-line">The Bottom Line</h2>
+        <div class="bottom-line-callout">
+          <p style="font-size: 1.025rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
+            {p['bottom_line']}
+          </p>
+        </div>
+
+"""
         post_body = f"""
   <main class="container" style="padding-top: 2.25rem; padding-bottom: 4rem;">
     <div class="post-layout">
@@ -1414,19 +1428,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
         {hero_html}
         {body_with_ids}
 
-        <h2 id="faqs">FAQs</h2>
-        <div style="margin-top: 1rem;">
-          {"".join(faq_cards)}
-        </div>
-
-        <h2 id="bottom-line">The Bottom Line</h2>
-        <div class="bottom-line-callout">
-          <p style="font-size: 1.025rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
-            {p['bottom_line']}
-          </p>
-        </div>
-
-        {byline_html}
+{article_end_blocks}        {byline_html}
 
         <nav class="guide-post-nav" aria-label="Guide Post Navigation">
           {prev_card}
@@ -1467,7 +1469,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
                 canonical_post,
                 active_nav="howto",
                 breadcrumbs=[("Home", "/"), ("How-To Guides", "/howto/"), (p["short_title"], p["url"])],
-                schemas_json_ld=[article_schema] if p["slug"] in ("check-router-security-updates", "openwrt-24-10-end-of-life-upgrade") else [article_schema, faq_schema],
+                schemas_json_ld=[article_schema] if p["slug"] in ("check-router-security-updates", "openwrt-24-10-end-of-life-upgrade", "update-netgear-nighthawk-firmware") else [article_schema, faq_schema],
                 og_image=post_og_img,
                 og_image_alt=p.get("image_alt", p["headline"]) if post_og_img else None,
                 og_type="article",
