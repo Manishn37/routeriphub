@@ -90,7 +90,7 @@ Normal HTML pages remain available. Interactive tools are HTML-only.
 - [192.168.3.1 — Router Admin Login, Default Credentials & Setup Guide](https://routeriphub.com/text/ip/192-168-3-1.md) ([HTML](https://routeriphub.com/ip/192-168-3-1/))
 - [192.168.31.1 — Router Admin Login, Default Credentials & Setup Guide](https://routeriphub.com/text/ip/192-168-31-1.md) ([HTML](https://routeriphub.com/ip/192-168-31-1/))
 - [192.168.4.1 — Router Admin Login, Default Credentials & Setup Guide](https://routeriphub.com/text/ip/192-168-4-1.md) ([HTML](https://routeriphub.com/ip/192-168-4-1/))
-- [192.168.50.1: Router Admin Login, Default Credentials & Setup Guide](https://routeriphub.com/text/ip/192-168-50-1.md) ([HTML](https://routeriphub.com/ip/192-168-50-1/))
+- [192.168.50.1 ASUS Router Login and Setup Guide](https://routeriphub.com/text/ip/192-168-50-1.md) ([HTML](https://routeriphub.com/ip/192-168-50-1/))
 - [192.168.68.1 — Router Admin Login, Default Credentials & Setup Guide](https://routeriphub.com/text/ip/192-168-68-1.md) ([HTML](https://routeriphub.com/ip/192-168-68-1/))
 - [192.168.8.1 — Router Admin Login, Default Credentials & Setup Guide](https://routeriphub.com/text/ip/192-168-8-1.md) ([HTML](https://routeriphub.com/ip/192-168-8-1/))
 - [192.168.86.1 — Router Admin Login, Default Credentials & Setup Guide](https://routeriphub.com/text/ip/192-168-86-1.md) ([HTML](https://routeriphub.com/ip/192-168-86-1/))

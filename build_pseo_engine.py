@@ -15899,8 +15899,8 @@ def generate_custom_192_168_100_1_page():
 
 def generate_custom_192_168_50_1_page():
     canonical = "https://routeriphub.com/ip/192-168-50-1/"
-    title = "192.168.50.1: Router Admin Login, Default Credentials & Setup Guide"
-    desc = "192.168.50.1 is the default gateway for ASUS routers running ASUSWRT (also reachable via router.asus.com). Access admin login, default credentials, Wi-Fi settings, and troubleshoot connections."
+    title = "192.168.50.1 ASUS Router Login and Setup Guide"
+    desc = "Log in to your ASUS router at 192.168.50.1, find its current IP if the page won’t open, and manage Wi-Fi and security settings in ASUSWRT."
     
     breadcrumbs = [
         ("Home", "/"),
@@ -16016,18 +16016,9 @@ def generate_custom_192_168_50_1_page():
             <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">ASUS &amp; ASUSWRT Gateway IP</span>
             <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; 10–15 Min Setup</span>
           </div>
-          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.50.1: Router Admin Login, Default Credentials &amp; Setup Guide</h1>
+          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.50.1 ASUS Router Login and Setup Guide</h1>
           {byline_html}
         </header>
-
-        <figure style="margin: 1.5rem 0 2rem 0;">
-          <img src="/images/ip/192-168-50-1-asus-router-admin-setup.webp" alt="ASUS wireless router on wooden desk connected via Ethernet to laptop for 192.168.50.1 admin login and ASUSWRT setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">ASUS wireless router connected to a laptop via Ethernet cable for direct 192.168.50.1 ASUSWRT dashboard administration.</figcaption>
-        </figure>
-
-        <div class="lead-text" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 2rem;">
-          <strong>192.168.50.1 is mainly an ASUS router address, not a generic one.</strong> ASUS routers running ASUSWRT use it as their default LAN IP, and the same page also opens at <code>router.asus.com</code>. A few other routers use it too, usually because someone changed the LAN range. It works only while your device is connected to that router. If it fails, your gateway is probably something else.
-        </div>
 
         <!-- Quick Answer -->
         <section id="quick-answer" style="margin-bottom: 2.5rem;">
@@ -16039,9 +16030,18 @@ def generate_custom_192_168_50_1_page():
             <li>Change the admin password and Wi-Fi password straight away.</li>
           </ol>
           <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Fastest diagnostic step:</strong> Run <code>ipconfig</code> on Windows, or check Wi-Fi details on your phone, and read the <strong>Default Gateway</strong>. If it is not <code>192.168.50.1</code>, use that address instead.
+            <strong>Can’t open 192.168.50.1?</strong> Check your device’s <a href="#find-real-gateway">current gateway address</a>. If the ASUS is in Access Point mode, that address may belong to your main router. Use its connected-device list or <a href="https://www.asus.com/global/support/faq/1050844/">ASUS Device Discovery</a> to find the ASUS unit’s assigned IP.
           </div>
         </section>
+
+        <figure style="margin: 1.5rem 0 2rem 0;">
+          <img src="/images/ip/192-168-50-1-asus-router-admin-setup.webp" alt="ASUS wireless router on wooden desk connected via Ethernet to laptop for 192.168.50.1 admin login and ASUSWRT setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">ASUS wireless router connected to a laptop via Ethernet cable for direct 192.168.50.1 ASUSWRT dashboard administration.</figcaption>
+        </figure>
+
+        <div class="lead-text" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 2rem;">
+          <strong>192.168.50.1 is mainly an ASUS router address, not a generic one.</strong> ASUS routers running ASUSWRT use it as their default LAN IP, and the same page also opens at <code>router.asus.com</code>. A few other routers use it too, usually because someone changed the LAN range. It works only while your device is connected to that router. If it fails, check which address the ASUS router actually uses.
+        </div>
 
         <!-- Quick Reference -->
         <section id="quick-reference" style="margin-bottom: 2.5rem;">
@@ -16127,9 +16127,9 @@ def generate_custom_192_168_50_1_page():
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Try the credentials you set, then reset as a last resort</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Browser warning ("Not secure")</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Local router using self-signed HTTPS certificate</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Normal on local devices; proceed to the page</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">HTTP “Not secure” label or HTTPS certificate warning</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">HTTP is unencrypted; an HTTPS warning means the browser could not verify the certificate</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Do not enter admin credentials on a warning screen. Confirm the local ASUS address and follow <a href="https://www.asus.com/support/faq/1034294/">ASUS’s HTTPS guidance</a>.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Page opens on Ethernet only</td>
@@ -16165,7 +16165,7 @@ def generate_custom_192_168_50_1_page():
             <li><strong>Android:</strong> Go to <em>Wi-Fi &gt; tap your network &gt; Advanced</em> and read <strong>Gateway</strong>.</li>
           </ul>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            If the gateway is not 192.168.50.1 (for example, if it displays <a href="/ip/192-168-1-1/">192.168.1.1</a> or <a href="/ip/192-168-0-1/">192.168.0.1</a>), navigate to that specific address instead.
+            If the ASUS is your main router, try the gateway shown by your device. If the ASUS is in Access Point mode, look for its assigned IP in your main router’s connected-device list or use <a href="https://www.asus.com/global/support/faq/1050844/">ASUS Device Discovery</a>. The gateway address alone may take you to the main router instead of the ASUS.
           </p>
         </section>
 
@@ -16460,10 +16460,10 @@ def generate_custom_192_168_50_1_page():
         <section id="bottom-line" style="margin-bottom: 2.5rem; background: var(--bg-secondary); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-color);">
           <h2 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 0.75rem;">Bottom Line</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            <strong>192.168.50.1 is the default admin address of ASUS routers, also reachable at <code>router.asus.com</code>.</strong> Connect to the router, enter the address in your browser, and sign in with the credentials you set. If it fails, confirm your real gateway IP first.
+            <strong>192.168.50.1 is the default admin address of ASUS routers, also reachable at <code>router.asus.com</code>.</strong> Connect to the router, enter the address in your browser, and sign in with the credentials you set. If it fails, check the gateway or find the ASUS unit’s assigned IP in Access Point mode.
           </p>
           <div style="background: var(--bg-primary); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 6px 6px 0;">
-            <strong>Fastest diagnostic step:</strong> Run <code>ipconfig</code> on Windows, or check Wi-Fi details on your phone, and read the <strong>Default Gateway</strong>. If it is not <code>192.168.50.1</code>, use that address instead.
+            <strong>Can’t open 192.168.50.1?</strong> Check your device’s <a href="#find-real-gateway">current gateway address</a>. If the ASUS is in Access Point mode, that address may belong to your main router. Use its connected-device list or <a href="https://www.asus.com/global/support/faq/1050844/">ASUS Device Discovery</a> to find the ASUS unit’s assigned IP.
           </div>
         </section>
       </article>
