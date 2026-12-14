@@ -1,5 +1,13 @@
 [
   {
+    "title": "Is Your Router Still Getting Security Updates?",
+    "category": "Setup Guide",
+    "badge": "Firmware & Security",
+    "url": "/howto/check-router-security-updates/",
+    "snippet": "Find your exact router model and firmware version, check official security support, and decide whether to update, contact your ISP, or replace it.",
+    "keywords": "is your router still getting security updates? check router security updates router firmware router security openwrt"
+  },
+  {
     "title": "Netgear Nighthawk AX6 (RAX50) Setup Sheet",
     "category": "Router Model",
     "badge": "Netgear",

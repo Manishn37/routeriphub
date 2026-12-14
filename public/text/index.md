@@ -30,6 +30,7 @@ Normal HTML pages remain available. Interactive tools are HTML-only.
 - [Contact RouterIPHub & Submit Hardware Corrections](https://routeriphub.com/text/contact.md) ([HTML](https://routeriphub.com/contact/))
 - [Open Networking Datasets & Machine-Readable APIs](https://routeriphub.com/text/developers.md) ([HTML](https://routeriphub.com/developers/))
 - [Editorial Policy & Hardware Verification Process](https://routeriphub.com/text/editorial-policy.md) ([HTML](https://routeriphub.com/editorial-policy/))
+- [Is Your Router Still Getting Security Updates?](https://routeriphub.com/text/howto/check-router-security-updates.md) ([HTML](https://routeriphub.com/howto/check-router-security-updates/))
 - [Wi-Fi Range Extender Setup: Default IPs, Local Domains & Login Guide](https://routeriphub.com/text/extenders.md) ([HTML](https://routeriphub.com/extenders/))
 - [ap.setup — Wavlink Extender Setup & 192.168.10.1 Login](https://routeriphub.com/text/extenders/ap-setup.md) ([HTML](https://routeriphub.com/extenders/ap-setup/))
 - [dlinkap.local — D-Link Extender Setup & 192.168.0.50 Login](https://routeriphub.com/text/extenders/dlinkap-local.md) ([HTML](https://routeriphub.com/extenders/dlinkap-local/))

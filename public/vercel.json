@@ -557,6 +557,18 @@
       "permanent": false
     },
     {
+      "source": "/howto/check-router-security-updates/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/check-router-security-updates.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/fiber-ont-bridge-mode-setup/",
       "has": [
         {
@@ -3594,6 +3606,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/change-wifi-password/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/check-router-security-updates/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/check-router-security-updates.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/check-router-security-updates/>; rel=\"canonical\""
         }
       ]
     },

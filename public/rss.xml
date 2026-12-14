@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:43:14 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:08:47 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Is Your Router Still Getting Security Updates?</title>
+      <link>https://routeriphub.com/howto/check-router-security-updates/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/check-router-security-updates/</guid>
+      <description>Find your exact router model and firmware version, check official security support, and decide whether to update, contact your ISP, or replace it.</description>
+      <pubDate>Mon, 14 Dec 2026 06:08:47 GMT</pubDate>
+    </item>
     <item>
       <title>fritz.repeater Not Working? Find Your FRITZ!Repeater’s IP</title>
       <link>https://routeriphub.com/extenders/fritz-repeater-not-working/</link>
