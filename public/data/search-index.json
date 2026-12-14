@@ -1,5 +1,13 @@
 [
   {
+    "title": "Jio AirFiber Connected but No Internet? What to Check",
+    "category": "Setup Guide",
+    "badge": "Internet Troubleshooting",
+    "url": "/howto/jio-airfiber-connected-no-internet/",
+    "snippet": "Test two devices near the AirFiber router, isolate a Wi-Fi problem, and use MyJio to check the connection and raise a service request.",
+    "keywords": "jio airfiber connected but no internet? what to check jio airfiber connected no internet jio airfiber myjio wi-fi troubleshooting"
+  },
+  {
     "title": "How to Update NETGEAR Nighthawk Router Firmware",
     "category": "Setup Guide",
     "badge": "Firmware & Security",

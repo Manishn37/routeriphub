@@ -641,6 +641,18 @@
       "permanent": false
     },
     {
+      "source": "/howto/jio-airfiber-connected-no-internet/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/jio-airfiber-connected-no-internet.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/jiofi-local-html-login/",
       "has": [
         {
@@ -3784,6 +3796,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/ipv6-default-gateway-discovery/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/jio-airfiber-connected-no-internet/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/jio-airfiber-connected-no-internet.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/jio-airfiber-connected-no-internet/>; rel=\"canonical\""
         }
       ]
     },

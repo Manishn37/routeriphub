@@ -1484,6 +1484,90 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'jio-airfiber-connected-no-internet',
+ 'reference_only': True,
+ 'body_only': True,
+ 'url': '/howto/jio-airfiber-connected-no-internet/',
+ 'anchor_id': 'jio-airfiber-connected-no-internet',
+ 'featured': False,
+ 'badge': 'Internet Troubleshooting',
+ 'category': 'Troubleshooting',
+ 'category_key': 'troubleshooting',
+ 'meta_title': 'Jio AirFiber Connected but No Internet? What to Check',
+ 'meta_desc': 'Check why Jio AirFiber Wi-Fi connects but internet won’t load. Test a second device, run '
+              'MyJio diagnostics, and know when to raise a service request.',
+ 'headline': 'Jio AirFiber Connected but No Internet? What to Check',
+ 'short_title': 'Fix Jio AirFiber Internet',
+ 'excerpt': 'Test two devices near the AirFiber router, isolate a Wi-Fi problem, and use MyJio to check the '
+            'connection and raise a service request.',
+ 'date_published': '2026-12-14',
+ 'date_modified': '2026-12-14',
+ 'publish_timestamp': '2026-12-14T07:28:32+00:00',
+ 'read_time': '3 min read',
+ 'tags': ['Jio AirFiber', 'MyJio', 'Wi-Fi Troubleshooting'],
+ 'image': '/images/howto/jio-airfiber-no-internet-cover.webp',
+ 'image_alt': 'A phone showing a Wi-Fi icon next to an indoor gateway, beside the Jio AirFiber '
+              'troubleshooting guide title.',
+ 'body_html': '<p>Your phone shows the Wi-Fi icon, but nothing loads. That icon tells you the phone joined '
+              'the router’s network. It doesn’t tell you whether the router can reach the internet.</p>\n'
+              '<p>Before you touch the reset button, try one other device on the same Wi-Fi. What happens on '
+              'that second device tells you where to look next.</p>\n'
+              '<h2>Test two devices near the main router</h2>\n'
+              '<p>Stand near the AirFiber router and connect a phone and a laptop, or two phones, to the '
+              'same home Wi-Fi. On the phones, turn mobile data off just for this test so they can’t quietly '
+              'switch to cellular. Try opening two unrelated websites that aren’t already open.</p>\n'
+              '<figure style="max-width:440px;margin:1.25rem auto;"><img '
+              'src="/images/howto/jio-airfiber-two-device-test.webp" width="900" height="1200" '
+              'loading="lazy" decoding="async" alt="Use two devices on the same Wi-Fi near the router with '
+              'mobile data off. If only one fails, check that device. If both fail, switch to mobile data '
+              'and open MyJio." style="width:100%;height:auto;border-radius:var(--radius-md)"></figure>\n'
+              '<ul><li><strong>One device works.</strong> Leave the router alone for now. On the device that '
+              'fails, turn Wi-Fi off and back on, then reconnect to your home network. If it still fails, '
+              'restart that device. Forget and rejoin the network only if you know the Wi-Fi password.</li>\n'
+              '<li><strong>Both work near the router but fail in one room.</strong> Look at Wi-Fi coverage '
+              'or the extender serving that room. Test the main router’s Wi-Fi before restarting or changing '
+              'anything on the extender.</li>\n'
+              '<li><strong>Both fail next to the router.</strong> A shared problem is more likely. That '
+              'still doesn’t prove there’s an outage in your area. Run the service check in '
+              'MyJio.</li></ul>\n'
+              '<p>If websites work and only one app fails on both devices, troubleshoot the app before '
+              'treating it as an AirFiber outage.</p>\n'
+              '<h2>Switch your phone back to mobile data for MyJio</h2>\n'
+              '<p>Turn off Wi-Fi on the phone temporarily and turn mobile data back on so MyJio can load. '
+              'Open <strong>MyJio</strong> and select your AirFiber account, not your mobile number. At the '
+              'top, look for <strong>Home</strong> or <strong>Fiber</strong>; Jio uses both names in its '
+              'support instructions. Then open <strong>JioCare → Run Diagnostics</strong>, choose the '
+              'internet service, and start the test. <a '
+              'href="https://www.jio.com/help/faq/jiofiber/set-top-box/run-diagnostics/how-can-i-fix-my-jioairfiber-service-using-run-diagnostics/" '
+              'target="_blank" rel="noopener nofollow">Jio’s AirFiber diagnostics guide</a></p>\n'
+              '<figure style="max-width:440px;margin:1.25rem auto;"><img '
+              'src="/images/howto/jio-airfiber-myjio-diagnostics.webp" width="900" height="1200" '
+              'loading="lazy" decoding="async" alt="Illustrated MyJio path: Home or Fiber, then JioCare, Run '
+              'Diagnostics, and choose the internet service." '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"></figure>\n'
+              '<p>Follow the fix MyJio offers. If it asks you to restart the indoor router, let the router '
+              'come back up before testing again on Wi-Fi with mobile data off. Restarting and factory '
+              'resetting are different things. Leave the reset pin, outdoor unit, and rooftop cabling alone '
+              'while you diagnose the problem.</p>\n'
+              '<p>You don’t need a router password for the MyJio check. If you’re separately troubleshooting '
+              'something on your local network, <a href="/find-router-ip/">find the router address your '
+              'device is actually using</a> instead of guessing one. If you’re using a pocket hotspot, the '
+              '<a href="/howto/jiofi-local-html-login/">JioFi login guide</a> covers that product '
+              'separately.</p>\n'
+              '<h2>If the internet comes back, then drops again</h2>\n'
+              '<p>Write down the time it drops and whether both Wi-Fi devices fail together. A photo of the '
+              'router’s lights can help support see what happened. Don’t assume a light colour means the '
+              'same thing on every model. If MyJio reports no problem between dropouts, try it again while '
+              'the connection is down.</p>\n'
+              '<p>When the app detects a fault it can’t fix, choose <strong>Raise a Service '
+              'Request</strong>. If MyJio offers an engineer visit, choose an available slot and finish the '
+              'confirmation. Keep the request number if the app shows one. Tell support you tested two '
+              'devices near the main router with mobile data off, and give the time of the last failure. '
+              'That gives them something specific to investigate. <a '
+              'href="https://www.jio.com/help/faq/jiofiber/set-top-box/run-diagnostics/how-can-i-raise-a-jioairfiber-internet-complaint/" '
+              'target="_blank" rel="noopener nofollow">Jio’s AirFiber service-request instructions</a></p>',
+ 'faqs': [],
+ 'bottom_line': ''},
     {'slug': 'update-netgear-nighthawk-firmware',
  'reference_only': True,
  'body_only': True,

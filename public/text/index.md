@@ -30,6 +30,7 @@ Normal HTML pages remain available. Interactive tools are HTML-only.
 - [Contact RouterIPHub & Submit Hardware Corrections](https://routeriphub.com/text/contact.md) ([HTML](https://routeriphub.com/contact/))
 - [Open Networking Datasets & Machine-Readable APIs](https://routeriphub.com/text/developers.md) ([HTML](https://routeriphub.com/developers/))
 - [Editorial Policy & Hardware Verification Process](https://routeriphub.com/text/editorial-policy.md) ([HTML](https://routeriphub.com/editorial-policy/))
+- [Jio AirFiber Connected but No Internet? What to Check](https://routeriphub.com/text/howto/jio-airfiber-connected-no-internet.md) ([HTML](https://routeriphub.com/howto/jio-airfiber-connected-no-internet/))
 - [How to Update NETGEAR Nighthawk Router Firmware](https://routeriphub.com/text/howto/update-netgear-nighthawk-firmware.md) ([HTML](https://routeriphub.com/howto/update-netgear-nighthawk-firmware/))
 - [OpenWrt 24.10 End of Life: How to Upgrade Safely](https://routeriphub.com/text/howto/openwrt-24-10-end-of-life-upgrade.md) ([HTML](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/))
 - [Is Your Router Still Getting Security Updates?](https://routeriphub.com/text/howto/check-router-security-updates.md) ([HTML](https://routeriphub.com/howto/check-router-security-updates/))

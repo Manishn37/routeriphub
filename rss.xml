@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:02:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:28:40 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Jio AirFiber Connected but No Internet? What to Check</title>
+      <link>https://routeriphub.com/howto/jio-airfiber-connected-no-internet/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/jio-airfiber-connected-no-internet/</guid>
+      <description>Test two devices near the AirFiber router, isolate a Wi-Fi problem, and use MyJio to check the connection and raise a service request.</description>
+      <pubDate>Mon, 14 Dec 2026 07:28:40 GMT</pubDate>
+    </item>
     <item>
       <title>How to Update NETGEAR Nighthawk Router Firmware</title>
       <link>https://routeriphub.com/howto/update-netgear-nighthawk-firmware/</link>
