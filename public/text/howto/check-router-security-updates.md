@@ -72,7 +72,15 @@ Ask whether your specific gateway model still receives security fixes. Automatic
 
 Need to find your device’s settings first? Start with the [RouterIPHub IP address directory](https://routeriphub.com/ip/) and use the guide for the address your own network reports.
 
-RouterIPHub · Based on official support documentation
+VB
+
+Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+
+Senior Technical Support & Network Engineer
+
+Sources ASUS lifecycle guidance and OpenWrt announcements
+
+Updated Dec 14, 2026
 
 ### Default Gateway Directories & Subnets
 

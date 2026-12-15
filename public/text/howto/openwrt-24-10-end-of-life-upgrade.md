@@ -65,7 +65,15 @@ Don’t flash an image for another model or revision. Check the device notes for
 
 Not sure whether your router runs OpenWrt or its manufacturer’s original firmware? Start with [Is Your Router Still Getting Security Updates?](https://routeriphub.com/howto/check-router-security-updates/) to work out which support source applies to your device.
 
-RouterIPHub · Based on official support documentation
+VB
+
+Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+
+Senior Technical Support & Network Engineer
+
+Sources OpenWrt Firmware Selector and release notes
+
+Updated Dec 14, 2026
 
 ### Default Gateway Directories & Subnets
 

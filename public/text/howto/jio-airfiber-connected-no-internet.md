@@ -39,7 +39,15 @@ Write down the time it drops and whether both Wi-Fi devices fail together. A pho
 
 When the app detects a fault it can’t fix, choose **Raise a Service Request**. If MyJio offers an engineer visit, choose an available slot and finish the confirmation. Keep the request number if the app shows one. Tell support you tested two devices near the main router with mobile data off, and give the time of the last failure. That gives them something specific to investigate. [Jio’s AirFiber service-request instructions](https://www.jio.com/help/faq/jiofiber/set-top-box/run-diagnostics/how-can-i-raise-a-jioairfiber-internet-complaint/)
 
-RouterIPHub · Based on official support documentation
+VB
+
+Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+
+Senior Technical Support & Network Engineer
+
+Sources Jio AirFiber support
+
+Updated Dec 14, 2026
 
 ### Default Gateway Directories & Subnets
 

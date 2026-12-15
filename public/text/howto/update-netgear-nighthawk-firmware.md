@@ -49,7 +49,15 @@ If the router rejects the file, go back to the label and the release notes. Don�
 
 **Check the version, not just the Wi‑Fi icon.** Sign back in and read the installed firmware version. It should match the release you meant to install. Then open a website from a device on your usual Wi‑Fi. If the old version still shows, check the release notes and any message in the router’s update screen before attempting another upload.
 
-RouterIPHub · Based on official support documentation
+VB
+
+Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+
+Senior Technical Support & Network Engineer
+
+Sources NETGEAR support and security advisory
+
+Updated Dec 14, 2026
 
 ### Default Gateway Directories & Subnets
 
