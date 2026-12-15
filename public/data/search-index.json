@@ -2854,5 +2854,13 @@
     "url": "/tools/",
     "snippet": "All 8 client-side tools: IP Address Checker, DNS Propagation, Wi-Fi QR generator, CIDR subnet calculator, gateway detector, password generator, port checker, CIDR cheat sheet.",
     "keywords": "tools utilities subnet qr code password generator webrtc probe"
+  },
+  {
+    "title": "Smart Plug Won’t Connect to 2.4 GHz Wi-Fi? Try These Checks",
+    "category": "Setup Guide",
+    "badge": "Smart Home Wi-Fi",
+    "url": "/howto/smart-plug-wont-connect-2-4-ghz-wifi/",
+    "snippet": "Check setup mode if the app can’t find your smart plug, or verify the 2.4 GHz network and password if the plug is found but won’t join.",
+    "keywords": "smart plug won’t connect to 2.4 ghz wi-fi? try these checks smart plug wont connect 2 4 ghz wifi smart plug 2.4 ghz wi-fi troubleshooting"
   }
 ]

@@ -1386,13 +1386,15 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             if verified_hardware_credit or not reference_only
             else '<div class="byline-meta-card">RouterIPHub · Based on official support documentation</div>'
         )
+        if p.get("owner_credit"):
+            byline_html = '<div class="byline-meta-card">Site owner: <a href="/authors/vikas-behl/">Vikas Behl</a> · Based on manufacturer documentation.</div>'
         hero_html = (
             f'<figure><img src="{escape(p["image"])}" '
             f'alt="{escape("Person working on a laptop beside a Wi-Fi router at a wooden desk." if p.get("slug") == "wifi-connected-no-internet-windows" else "A man at a wooden desk rests his head in his hand while looking at a laptop with a connection error. A Wi-Fi router sits behind it.")}" '
             'width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>'
             if reference_only and p.get("image") else ""
         )
-        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working", "fritz-repeater-not-working", "check-router-security-updates", "openwrt-24-10-end-of-life-upgrade", "update-netgear-nighthawk-firmware", "jio-airfiber-connected-no-internet"):
+        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working", "fritz-repeater-not-working", "check-router-security-updates", "openwrt-24-10-end-of-life-upgrade", "update-netgear-nighthawk-firmware", "jio-airfiber-connected-no-internet", "smart-plug-wont-connect-2-4-ghz-wifi"):
             hero_html = (
                 f'<figure><img src="{escape(p["image"])}" alt="{escape(p["image_alt"])}" '
                 'width="1200" height="675" fetchpriority="high" decoding="async" '

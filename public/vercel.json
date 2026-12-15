@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/smart-plug-wont-connect-2-4-ghz-wifi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/smart-plug-wont-connect-2-4-ghz-wifi.md",
+      "permanent": false
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -5239,6 +5251,28 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/howto/smart-plug-wont-connect-2-4-ghz-wifi/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/smart-plug-wont-connect-2-4-ghz-wifi.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/smart-plug-wont-connect-2-4-ghz-wifi/>; rel=\"canonical\""
         }
       ]
     }

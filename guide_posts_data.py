@@ -1196,6 +1196,86 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'smart-plug-wont-connect-2-4-ghz-wifi',
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'url': '/howto/smart-plug-wont-connect-2-4-ghz-wifi/',
+ 'anchor_id': 'smart-plug-wont-connect-2-4-ghz-wifi',
+ 'featured': False,
+ 'badge': 'Smart Home Wi-Fi',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'Smart Plug Won’t Connect to 2.4 GHz Wi-Fi? Try These Checks',
+ 'meta_desc': 'Can’t pair a smart plug? Check setup mode, confirm your 2.4 GHz Wi-Fi and password, and '
+              'finish setup on a mesh network without resetting the router.',
+ 'headline': 'Smart Plug Won’t Connect to 2.4 GHz Wi-Fi? Try These Checks',
+ 'short_title': 'Smart Plug 2.4 GHz Wi-Fi',
+ 'excerpt': 'Check setup mode if the app can’t find your smart plug, or verify the 2.4 GHz network and '
+            'password if the plug is found but won’t join.',
+ 'date_published': '2026-12-15',
+ 'date_modified': '2026-12-15',
+ 'publish_timestamp': '2026-12-15T18:00:17+00:00',
+ 'read_time': '3 min read',
+ 'tags': ['Smart Plug', '2.4 GHz', 'Wi-Fi Troubleshooting'],
+ 'image': '/images/howto/smart-plug-wont-connect-2-4-ghz-wifi.webp',
+ 'image_alt': 'A person holds a phone beside a smart plug in a wall outlet and a home Wi-Fi router.',
+ 'image_caption': 'Start setup near the router. Photo-style example generated with Google Flow.',
+ 'body_html': '<p>If the setup app sees your smart plug but can’t connect it, start with the Wi-Fi band '
+              'and password. If the app can’t find the plug at all, check setup mode first. Those are '
+              'different problems, and neither calls for a router reset.</p>\n'
+              '<h2>The app can’t find the plug</h2>\n'
+              '<p>Plug it into an outlet near the router and set up one new plug at a time. Check the '
+              'model number on the plug, then select that model in the manufacturer’s app. Look up its '
+              'setup light and follow the app’s instructions. Some models use Bluetooth to get started; '
+              'others ask your phone to join a temporary Wi-Fi network broadcast by the plug. A '
+              'temporary network showing “No Internet” isn’t necessarily a problem. If your phone keeps '
+              'leaving it, turn off mobile data briefly and switch it back on after setup.</p>\n'
+              '<p>TP-Link’s <a href="https://www.tp-link.com/us/support/faq/2875/" rel="nofollow '
+              'noopener" target="_blank">Tapo setup troubleshooting</a> covers setup and discovery '
+              'issues. On iPhone or iPad, check <strong>Settings → Privacy &amp; Security → Local '
+              'Network</strong> for the trusted manufacturer app if it can’t find the plug. Use the '
+              'guide for your exact model before holding down a button: a long press can erase existing '
+              'settings.</p>\n'
+              '<figure class="guide-figure"><img '
+              'src="/images/howto/smart-plug-setup-button-closeup.webp" alt="Close-up of a side setup '
+              'button on an example smart plug seated in a wall outlet" width="720" height="540" '
+              'loading="lazy" decoding="async"><figcaption>Check your model for the button location and '
+              'setup-light pattern. Photo-style example generated with Google '
+              'Flow.</figcaption></figure>\n'
+              '<h2>The app sees the plug but can’t join your Wi-Fi</h2>\n'
+              '<ul>\n'
+              '<li><strong>If your router has separate Wi-Fi names:</strong> Select the 2.4 GHz network '
+              'in the plug app. If your plug’s setup instructions ask you to join that network on your '
+              'phone, do that before retrying. Enter the password for that exact network, not the '
+              'router’s admin password.</li>\n'
+              '<li><strong>If all the bands use one name:</strong> Try normal setup first. A shared '
+              'name doesn’t mean that 2.4 GHz is off. If the app can’t finish, see whether your router '
+              'has a temporary 2.4 GHz setup option. On eero, open <strong>Settings → Troubleshooting → '
+              'My device won’t connect → My device is 2.4 GHz only</strong>. Start the temporary pause, '
+              'then retry setup before the timer ends. <a '
+              'href="https://eero.zendesk.com/hc/en-us/articles/360049983772-How-do-I-temporarily-hide-the-5-and-6-GHz-bands" '
+              'rel="nofollow noopener" target="_blank">eero’s instructions</a> say the higher bands '
+              'return automatically after up to ten minutes; other devices may briefly reconnect.</li>\n'
+              '<li><strong>If the plug keeps rejecting the right password:</strong> Test that password '
+              'by joining the same Wi-Fi on another device. Then check the plug’s security requirements '
+              'if your network is WPA3-only. If your router and plug support it, use a '
+              'password-protected IoT network with the compatible security setting. Don’t turn off '
+              'Wi-Fi security or weaken your main network just for the plug.</li>\n'
+              '</ul>\n'
+              '<p>Once it pairs, test it in the outlet you actually plan to use. If it works near the '
+              'router but shows offline in that room, check coverage before pairing again.</p>',
+ 'faqs': [['Does my phone have to stay on 2.4 GHz?',
+           'Usually not. Some apps require it during setup. Afterward, your phone can normally use a '
+           'different band on the same network.'],
+          ['Can I put the plug on guest Wi-Fi?',
+           'It depends on the plug and how your <a href="/howto/guest-wifi-network-setup/">guest '
+           'network</a> separates devices. Cloud control may work while local discovery or a local '
+           'smart-home hub can’t reach it.'],
+          ['Do I need to reset the router after changing my Wi-Fi password?',
+           'No. Update the plug’s saved network through its app, or follow its model-specific Wi-Fi '
+           'setup procedure again.']],
+ 'bottom_line': 'If the app can’t see the plug, check setup mode. If the plug appears but won’t join, '
+                'verify the 2.4 GHz network and its password before changing router settings.'},
     {'slug': 'jio-airfiber-connected-no-internet',
  'reference_only': True,
  'body_only': True,
