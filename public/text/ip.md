@@ -53,19 +53,19 @@ AT&T Fiber (BGW320), BT Smart Hub (UK), Plusnet, 2Wire
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-1-254/)
 
-255.255.255.0 (/24) Class C Private
+255.255.255.0 (/24) RFC 1918 Private IPv4
 
 ### [192.168.2.1](https://routeriphub.com/ip/192-168-2-1/)
 
-Belkin, SMC, Bell Home Hub (Canada), Philips Hue Bridge
+Selected Belkin routers and Bell Home Hub or Giga Hub
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-2-1/)
 
-255.255.255.0 (/24) Class C Private
+255.255.255.0 (/24) RFC 1918 Private IPv4
 
 ### [192.168.8.1](https://routeriphub.com/ip/192-168-8-1/)
 
-Huawei, GL.iNet Travel Routers, 4G/5G Mobile Hotspots
+Selected GL.iNet travel routers and Huawei cellular routers
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-8-1/)
 
@@ -93,11 +93,11 @@ T-Mobile 5G Home Internet (KVD21, Arcadyan, Sagemcom)
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-12-1/)
 
-255.255.255.0 (/24) Class C Private
+255.255.255.0 (/24) RFC 1918 Private IPv4
 
 ### [192.168.31.1](https://routeriphub.com/ip/192-168-31-1/)
 
-Xiaomi Mi WiFi, Redmi Routers
+Selected Xiaomi routers
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-31-1/)
 
@@ -109,11 +109,11 @@ TP-Link Deco Whole Home Mesh Series (X55, XE75, BE85)
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-68-1/)
 
-255.255.255.0 (/24) Class C Private
+255.255.255.0 (/24) RFC 1918 Private IPv4
 
 ### [192.168.88.1](https://routeriphub.com/ip/192-168-88-1/)
 
-MikroTik RouterBOARD & RouterOS (hAP, RB series)
+Selected MikroTik RouterOS devices
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-88-1/)
 
@@ -165,11 +165,11 @@ NETGEAR Wi-Fi Range Extenders (EX, EAX, EXS Series)
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-1-250/)
 
-255.255.255.0 (/24) Class C Private
+255.255.255.0 (/24) RFC 1918 Private IPv4
 
 ### [192.168.50.1](https://routeriphub.com/ip/192-168-50-1/)
 
-ASUS, ASUS ROG, TUF Gaming
+Selected ASUS routers
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-50-1/)
 
@@ -189,11 +189,11 @@ Google Nest Wifi, Google Wifi
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-86-1/)
 
-255.255.255.0 (/24) Class C Private
+255.255.255.0 (/24) RFC 1918 Private IPv4
 
 ### [192.168.3.1](https://routeriphub.com/ip/192-168-3-1/)
 
-Huawei (WiFi AX2, AX3, AX3 Pro, WiFi Mesh)
+Selected Huawei home routers (WiFi AX3, AX2 and others)
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-3-1/)
 
@@ -213,11 +213,11 @@ Cisco Meraki Go (GX20, GX50)
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-128-1/)
 
-255.255.255.0 (/24) Class C Private
+Varies with network configuration RFC 1918 Private IPv4
 
 ### [192.168.212.1](https://routeriphub.com/ip/192-168-212-1/)
 
-Zyxel Multy (Multy M1, Multy X, Multy Plus)
+Selected Zyxel Multy mesh devices
 
 Credentials: Check your model [Explore & Fix →](https://routeriphub.com/ip/192-168-212-1/)
 

@@ -468,22 +468,22 @@ IP_GATEWAYS = [
     {
         "ip": "192.168.2.1",
         "slug": "192-168-2-1",
-        "class_type": "Class C Private (192.168.0.0/16)",
-        "brands": "Belkin, SMC, Bell Home Hub (Canada), Philips Hue Bridge",
-        "default_creds": "admin / [empty] or admin / admin",
+        "class_type": "RFC 1918 Private IPv4 (192.168.0.0/16)",
+        "brands": "Selected Belkin routers and Bell Home Hub or Giga Hub",
+        "default_creds": "Model-specific; use the administrator password for the exact model",
         "subnet_mask": "255.255.255.0 (/24)",
         "usable_range": "192.168.2.2 - 192.168.2.254",
-        "summary": "192.168.2.1 is common across Belkin routers and Bell Canada Home Hub gateways to avoid conflicts with 192.168.1.1 modems."
+        "summary": "192.168.2.1 is a documented local management address for some Belkin and Bell modem routers."
     },
     {
         "ip": "192.168.8.1",
         "slug": "192-168-8-1",
-        "class_type": "Class C Private (192.168.0.0/16)",
-        "brands": "Huawei, GL.iNet Travel Routers, 4G/5G Mobile Hotspots",
-        "default_creds": "admin / admin",
+        "class_type": "RFC 1918 Private IPv4 (192.168.0.0/16)",
+        "brands": "Selected GL.iNet travel routers and Huawei cellular routers",
+        "default_creds": "GL.iNet: set at first setup; Huawei: check the nameplate or use the password you set",
         "subnet_mask": "255.255.255.0 (/24)",
         "usable_range": "192.168.8.2 - 192.168.8.254",
-        "summary": "Standard gateway IP for portable travel routers, OpenWrt pocket gateways, and cellular LTE/5G USB dongles."
+        "summary": "Some GL.iNet travel routers and Huawei cellular routers use 192.168.8.1."
     },
     {
         "ip": "192.168.10.1",
@@ -518,12 +518,12 @@ IP_GATEWAYS = [
     {
         "ip": "192.168.31.1",
         "slug": "192-168-31-1",
-        "class_type": "Class C Private (192.168.0.0/16)",
-        "brands": "Xiaomi Mi WiFi, Redmi Routers",
-        "default_creds": "admin / set on first boot via miwifi.com",
+        "class_type": "RFC 1918 Private IPv4 (192.168.0.0/16)",
+        "brands": "Selected Xiaomi routers",
+        "default_creds": "Use the administrator password set during setup",
         "subnet_mask": "255.255.255.0 (/24)",
         "usable_range": "192.168.31.2 - 192.168.31.254",
-        "summary": "192.168.31.1 is the standard gateway IP across all Xiaomi and Redmi Wi-Fi routers (miwifi.com)."
+        "summary": "Xiaomi documents 192.168.31.1 for some routers, including the Router AC1200."
     },
     {
         "ip": "192.168.68.1",
@@ -538,12 +538,12 @@ IP_GATEWAYS = [
     {
         "ip": "192.168.88.1",
         "slug": "192-168-88-1",
-        "class_type": "Class C Private (192.168.0.0/16)",
-        "brands": "MikroTik RouterBOARD & RouterOS (hAP, RB series)",
-        "default_creds": "admin / [empty]",
+        "class_type": "RFC 1918 Private IPv4 (192.168.0.0/16)",
+        "brands": "Selected MikroTik RouterOS devices",
+        "default_creds": "Check device, packaging or model manual for the factory login",
         "subnet_mask": "255.255.255.0 (/24)",
         "usable_range": "192.168.88.2 - 192.168.88.254",
-        "summary": "The factory default gateway across every MikroTik RouterOS device, managed via WinBox or web interface (router.lan)."
+        "summary": "Many MikroTik home-router profiles use 192.168.88.1 on the local network."
     },
     {
         "ip": "192.168.100.1",
@@ -608,12 +608,12 @@ IP_GATEWAYS = [
     {
         "ip": "192.168.50.1",
         "slug": "192-168-50-1",
-        "class_type": "Class C Private (192.168.0.0/16)",
-        "brands": "ASUS, ASUS ROG, TUF Gaming",
-        "default_creds": "admin / admin (or set in AsusWRT)",
+        "class_type": "RFC 1918 Private IPv4 (192.168.0.0/16)",
+        "brands": "Selected ASUS routers",
+        "default_creds": "Use the login set in ASUS Quick Internet Setup, or check the exact model label and manual",
         "subnet_mask": "255.255.255.0 (/24)",
         "usable_range": "192.168.50.2 - 192.168.50.254",
-        "summary": "192.168.50.1 is the dedicated default gateway IP address for ASUS ROG and TUF Gaming routers, hosting the AsusWRT / ROG Gaming Center web dashboard."
+        "summary": "ASUS lists 192.168.50.1 as an example local management address. Check the current address on your network."
     },
     {
         "ip": "192.168.4.1",
@@ -638,12 +638,12 @@ IP_GATEWAYS = [
     {
         "ip": "192.168.3.1",
         "slug": "192-168-3-1",
-        "class_type": "Class C Private (192.168.0.0/16)",
-        "brands": "Huawei (WiFi AX2, AX3, AX3 Pro, WiFi Mesh)",
-        "default_creds": "admin / (configured during Huawei HiLink setup)",
+        "class_type": "RFC 1918 Private IPv4 (192.168.0.0/16)",
+        "brands": "Selected Huawei home routers (WiFi AX3, AX2 and others)",
+        "default_creds": "Use the login password you set during setup",
         "subnet_mask": "255.255.255.0 (/24)",
         "usable_range": "192.168.3.2 - 192.168.3.254",
-        "summary": "192.168.3.1 is the standard default gateway IP for Huawei Wi-Fi routers and mobile broadband hotspots, hosting the Huawei AI Life / HiLink web portal."
+        "summary": "Huawei documents 192.168.3.1 for supported home Wi-Fi routers; check the model’s own management instructions."
     },
     {
         "ip": "192.168.112.1",
@@ -668,12 +668,12 @@ IP_GATEWAYS = [
     {
         "ip": "192.168.212.1",
         "slug": "192-168-212-1",
-        "class_type": "Class C Private (192.168.0.0/16)",
-        "brands": "Zyxel Multy (Multy M1, Multy X, Multy Plus)",
-        "default_creds": "admin / 1234 (or printed on label)",
-        "subnet_mask": "255.255.255.0 (/24)",
-        "usable_range": "192.168.212.2 - 192.168.212.254",
-        "summary": "192.168.212.1 is the default gateway IP for Zyxel Multy whole-home mesh Wi-Fi series, accessible via web browser or the Zyxel Multy mobile app."
+        "class_type": "RFC 1918 Private IPv4 (192.168.0.0/16)",
+        "brands": "Selected Zyxel Multy mesh devices",
+        "default_creds": "Use the administrator credentials you set or follow the model manual",
+        "subnet_mask": "Varies with network configuration",
+        "usable_range": "Varies with network configuration",
+        "summary": "Some Zyxel Multy devices use 192.168.212.1 or 192.168.212.5 in Standard Mode, and a router-assigned address in Bridge Mode."
     },
     {
         "ip": "10.10.10.1",

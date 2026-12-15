@@ -11960,81 +11960,99 @@ IP_INTENT_METADATA = {
     },
     "192.168.2.1": {
         "variant": "troubleshooting",
-        "primary_brand": "Belkin & Bell Canada Home Hub",
-        "primary_cause": "the manufacturer intentionally offset the subnet to .2.1 to prevent IP address clashes with upstream 192.168.1.1 broadband modems",
-        "target_audience": "Belkin Wi-Fi routers, Bell Canada Home Hub gateways, and Philips Hue Bridge",
-        "verdict": "Belkin and Bell Canada assign 192.168.2.1 to prevent Double NAT conflicts with upstream modems. If it fails, check if you are connected directly to the Belkin LAN rather than the upstream modem.",
-        "default_user": "admin",
-        "default_pass": "[Leave Blank] or admin",
-        "web_alias": "router.belkin.com",
-        "device_types": "Belkin Dual-Band routers, Bell Fibe Home Hub, Philips Hue Zigbee Bridges",
+        "curated_hardware": True,
+        "primary_brand": "Belkin and Bell",
+        "primary_cause": "using the wrong local address or a sign-in method for another model",
+        "target_audience": "supported Belkin routers and Bell modem routers",
+        "verdict": "192.168.2.1 is documented for some Belkin routers and Bell modem routers.",
+        "credential_guidance": "Use the password you set. On an unchanged Bell Home Hub 3000, use the serial number on the back. On a Home Hub 4000, Giga Hub, or Giga Hub 2.0, find the password under Modem Management on the front display.",
+        "default_user": "Model-specific",
+        "default_pass": "Check the exact model",
+        "web_alias": "bell.ca/mymodem on supported Bell models",
+        "device_types": "Selected Belkin routers and Bell Home Hub or Giga Hub",
+        "description": "Find the right 192.168.2.1 login for your Belkin or Bell model, including Home Hub 3000 and Giga Hub.",
         "common_devices": "Smart home hubs, Philips Hue lighting bridges, Bell Fibe TV set-top boxes, laptops",
-        "typos": ["192.168.2.l", "192.168.2.1.", "http//192.168.2.1", "192.168.2.1:8080"]
+        "typos": ["192.168.2.l", "192.168.2.1.", "http//192.168.2.1"]
     },
     "192.168.8.1": {
         "variant": "troubleshooting",
-        "primary_brand": "GL.iNet & Huawei 4G/5G Hotspots",
-        "primary_cause": "the travel router's captive portal is conflicting with hotel or airport public Wi-Fi, or cellular tethering is disconnected",
-        "target_audience": "GL.iNet OpenWrt Travel Routers (Beryl, Slate, Flint) and Huawei Mobile Wi-Fi",
-        "verdict": "192.168.8.1 is the global default for portable OpenWrt travel routers and cellular 4G/5G hotspots. If unreached, reconnect to the travel router's private Wi-Fi SSID (e.g. GL-AXT1800-XXX).",
-        "default_user": "admin / root",
-        "default_pass": "admin (or set on first boot)",
-        "web_alias": "gl-inet.com/admin",
-        "device_types": "GL.iNet Pocket Travel Routers, Huawei LTE Dongles, Mobile Hotspots",
+        "curated_hardware": True,
+        "primary_brand": "GL.iNet and Huawei Cellular Routers",
+        "primary_cause": "using the wrong local Wi-Fi or login method for your model",
+        "target_audience": "GL.iNet travel routers and Huawei cellular routers",
+        "verdict": "GL.iNet documents 192.168.8.1 for Beryl AX and Slate AX. It is also used by supported Huawei cellular routers but is not an OpenWrt-wide default.",
+        "credential_guidance": "Set the GL.iNet web admin password on first setup or use the one you created. Root is an SSH username, not a browser login. For a Huawei cellular router, check the nameplate for the address and sign-in instructions.",
+        "default_user": "Follow the model prompt",
+        "default_pass": "GL.iNet: set during setup; Huawei: check nameplate",
+        "web_alias": "Check the exact model",
+        "device_types": "Selected GL.iNet travel routers and Huawei cellular routers",
+        "description": "Find the right 192.168.8.1 login for a GL.iNet travel router or Huawei cellular router. Check the model and current address.",
         "common_devices": "Travel laptops, Steam Deck, Nintendo Switch, smartphones, travel streaming dongles",
-        "typos": ["192.168.8.l", "192.168.8.1.", "http//192.168.8.1", "192.168.8.1:80"]
+        "typos": ["192.168.8.l", "192.168.8.1.", "http//192.168.8.1"]
     },
     "192.168.10.1": {
+        "description": "Confirm 192.168.10.1 on supported TRENDnet models, find the unique admin password on your router label, and verify your local gateway.",
+        "credential_guidance": "The TEW-827DRU and TEW-829DRU manuals specify username admin and a unique administrator password printed on the device. Use your changed password if applicable. Some other TRENDnet models use a different address or HTTPS.",
+        "curated_hardware": True,
         "variant": "troubleshooting",
-        "primary_brand": "Trendnet & ZyXEL Commercial Gateways",
-        "primary_cause": "management access is restricted to specific physical LAN ports or blocked across guest VLANs",
-        "target_audience": "Trendnet, ZyXEL, and multi-WAN balancing business routers",
-        "verdict": "Commercial routers using 192.168.10.1 frequently isolate the web management console to LAN Port 1 or management VLAN 1. Verify you are not connected via a guest network.",
+        "primary_brand": "TRENDnet Routers",
+        "primary_cause": "the current router address differs or you are on a guest network",
+        "target_audience": "TRENDnet TEW-827DRU and TEW-829DRU",
+        "verdict": "TRENDnet documents 192.168.10.1 for the TEW-827DRU and TEW-829DRU. The number does not identify the model. Match the hardware label before opening the console.",
         "default_user": "admin",
-        "default_pass": "admin",
-        "web_alias": "trendnetrouter.com",
-        "device_types": "Trendnet TEW series, ZyXEL ZyWALL VPN Firewalls",
+        "default_pass": "Unique administrator password printed on the device",
+        "web_alias": "http://tew-827dru or http://tew-829dru (model-specific)",
+        "device_types": "TRENDnet TEW-827DRU and TEW-829DRU",
         "common_devices": "VoIP desk phones, PoE network switches, office laser printers, server consoles",
         "typos": ["192.168.10.l", "192.168.10.1.", "http//192.168.10.1"]
     },
     "192.168.11.1": {
+        "description": "Find the Buffalo AirStation admin page at 192.168.11.1, check your setup card, and locate a changed address without a factory reset.",
+        "credential_guidance": "Use the administrator login shown on the Buffalo setup card for your exact model, or the credentials you changed. The Wi-Fi encryption key is separate. Older AirStations and alternate firmware can differ.",
+        "curated_hardware": True,
         "variant": "troubleshooting",
         "primary_brand": "Buffalo AirStation",
-        "primary_cause": "the physical hardware switch on the bottom of the AirStation is set to 'AP' (Access Point) or 'WB' (Wireless Bridge) instead of 'Router'",
-        "target_audience": "Buffalo AirStation Wi-Fi routers and DD-WRT OEM firmware",
-        "verdict": "Buffalo AirStation hardware includes a physical mode toggle switch. When switched to AP or WB, the internal routing engine and 192.168.11.1 web portal are automatically disabled.",
-        "default_user": "root / admin",
-        "default_pass": "[Leave Blank] or password",
-        "web_alias": "airstation",
-        "device_types": "Buffalo AirStation HighPower series, DD-WRT powered gateways",
+        "primary_cause": "the AirStation address changed or your device is on the wrong network",
+        "target_audience": "Buffalo AirStation models and firmware documented for this address",
+        "verdict": "Buffalo documents 192.168.11.1 as a factory management address in its AirStation setup guide. If the router address changed or the AirStation is operating as an access point, check the upstream router’s device list or use Buffalo’s AirStation Settings Tool. Do not change its operating mode just to sign in.",
+        "default_user": "Use the username shown on your setup card or manual",
+        "default_pass": "Use the setup-card management password or your changed password",
+        "web_alias": "Find the current address with the AirStation Settings Tool if it changed",
+        "device_types": "Buffalo AirStation models; older hardware and alternate firmware may differ",
         "common_devices": "Desktop PCs, network attached storage (LinkStation), smart TVs",
         "typos": ["192.168.11.l", "192.168.11.1.", "http//192.168.11.1"]
     },
     "192.168.12.1": {
+        "description": "Use 192.168.12.1 or T-Life for your T-Mobile gateway. Check your model’s web settings, admin sign-in, and recovery instructions.",
+        "credential_guidance": "Use the gateway admin credentials from your label or setup materials if the web interface asks. Do not assume the Wi-Fi password is the same as the administrator password.",
+        "curated_hardware": True,
         "variant": "troubleshooting",
         "primary_brand": "T-Mobile 5G Home Internet",
-        "primary_cause": "T-Mobile 5G gateways provide a read-only diagnostic web portal; all Wi-Fi password changes and network settings require the official T-Mobile mobile app",
-        "target_audience": "T-Mobile 5G Home Internet (Arcadyan KVD21, Sagemcom Fast 5688W, Sercomm)",
-        "verdict": "192.168.12.1 is strictly a diagnostic status page showing 5G cellular signal bands (RSRP/RSRQ/SINR). You cannot change Wi-Fi settings via the browser; you MUST use the T-Life (T-Mobile Internet) app.",
-        "default_user": "admin",
-        "default_pass": "Printed on gateway base sticker",
+        "primary_cause": "the client is not on the gateway network or your model uses a different settings interface",
+        "target_audience": "U.S. T-Mobile Home Internet gateways with a local web interface",
+        "verdict": "192.168.12.1 opens the local web interface on supported U.S. T-Mobile gateways. Options vary by model and firmware. T-Mobile documents desktop Wi-Fi editing on the Nokia 5G21 under Network > Wi-Fi Networks; check the exact model guide or use T-Life.",
+        "default_user": "Check the gateway label if the interface asks",
+        "default_pass": "Gateway administrator password from the label or setup materials",
         "web_alias": "T-Life App / T-Mobile Internet App",
-        "device_types": "T-Mobile 5G Gateway (KVD21, Fast 5688W, G4AR)",
+        "device_types": "Supported U.S. T-Mobile gateways, including Nokia 5G21, Arcadyan KVD21 and Sagemcom FAST 5688W",
         "common_devices": "Laptops, gaming consoles, smart TVs, smartphones, smart home appliances",
         "typos": ["192.168.12.l", "192.168.12.1.", "http//192.168.12.1"]
     },
     "192.168.31.1": {
         "variant": "troubleshooting",
-        "primary_brand": "Xiaomi & Redmi Routers",
-        "primary_cause": "the router is in factory unconfigured state or DNS redirection to miwifi.com failed",
-        "target_audience": "Xiaomi Mi WiFi Routers (AX3000, AX9000, BE7000) and Redmi Routers",
-        "verdict": "Xiaomi routers default to 192.168.31.1. On first boot, the router will redirect to miwifi.com. If the page fails, connect to the unencrypted 'Xiaomi_XXXX' Wi-Fi beacon first.",
-        "default_user": "admin",
-        "default_pass": "Configured by user during first boot setup wizard",
-        "web_alias": "miwifi.com / Mi Home App",
-        "device_types": "Xiaomi Mi AIoT Router, Redmi Gaming Routers, Wi-Fi 7 BE series",
+        "curated_hardware": True,
+        "primary_brand": "Xiaomi Routers",
+        "primary_cause": "using a different gateway or the wrong setup address",
+        "target_audience": "supported Xiaomi routers such as Router AC1200",
+        "verdict": "Xiaomi’s Router AC1200 instructions list 192.168.31.1 or router.miwifi.com during setup. Check the exact model for its local setup address.",
+        "credential_guidance": "Join the setup Wi-Fi named on the label. Follow your model’s setup prompt, or use the administrator password you set earlier.",
+        "default_user": "Follow the model prompt",
+        "default_pass": "Set during setup or previously configured",
+        "web_alias": "router.miwifi.com on supported models",
+        "device_types": "Selected Xiaomi routers",
+        "description": "Find the right local setup address and administrator sign-in for a supported Xiaomi router using 192.168.31.1.",
         "common_devices": "Xiaomi Smart Home sensors, robot vacuums, smart cameras, mobile devices",
-        "typos": ["192.168.31.l", "192.168.31.1.", "http//192.168.31.1", "miwifi.com"]
+        "typos": ["192.168.31.l", "192.168.31.1.", "http//192.168.31.1"]
     },
     "192.168.68.1": {
         "variant": "troubleshooting",
@@ -12051,16 +12069,19 @@ IP_INTENT_METADATA = {
     },
     "192.168.88.1": {
         "variant": "troubleshooting",
-        "primary_brand": "MikroTik RouterBOARD & RouterOS",
-        "primary_cause": "MikroTik default firewall drops WebFig requests on WAN ports, or Web service (port 80) is disabled in favor of WinBox (port 8291)",
-        "target_audience": "MikroTik RouterOS devices (hAP ax3, RB5009, CCR series, Cloud Core)",
-        "verdict": "MikroTik factory defaults have NO password (blank) for user 'admin'. You must connect your PC to LAN Port 2 or higher (Port 1 is configured as an isolated WAN interface).",
-        "default_user": "admin",
-        "default_pass": "[Leave Blank] (No password on factory reset)",
-        "web_alias": "router.lan / WinBox (Port 8291)",
-        "device_types": "MikroTik hAP, Chateau LTE, Cloud Router Switch (CRS)",
+        "curated_hardware": True,
+        "primary_brand": "MikroTik RouterOS",
+        "primary_cause": "using a port or management method not supported by your router’s configuration",
+        "target_audience": "MikroTik devices with a supported RouterOS management profile",
+        "verdict": "Many MikroTik home-router profiles use 192.168.88.1 on the LAN. Use the port and WebFig or WinBox method listed in your model’s quick guide.",
+        "credential_guidance": "Use the factory login on the device, packaging or quick guide if supplied. Leave the password blank only when the model guide says to, and set a password when prompted.",
+        "default_user": "Check device instructions",
+        "default_pass": "Use the printed factory login if supplied",
+        "web_alias": "WebFig or WinBox, as documented for the model",
+        "device_types": "Selected MikroTik home routers, RouterBOARD devices and switches",
+        "description": "Find the correct MikroTik management port, WebFig or WinBox method, and model-specific login for 192.168.88.1.",
         "common_devices": "Managed access points, enterprise switches, home lab server racks",
-        "typos": ["192.168.88.l", "192.168.88.1.", "http//192.168.88.1", "192.168.88.1:8291"]
+        "typos": ["192.168.88.l", "192.168.88.1.", "http//192.168.88.1"]
     },
     "192.168.100.1": {
         "variant": "troubleshooting",
@@ -12076,15 +12097,18 @@ IP_INTENT_METADATA = {
         "typos": ["192.168.100.l", "192.168.100.1.", "http//192.168.100.1"]
     },
     "192.168.178.1": {
+        "description": "Open FRITZ!Box locally using its documented address, find the device password, and use model-specific account recovery before resetting.",
+        "credential_guidance": "Enter the FRITZ!Box password you set, or the device password from its label if unchanged. This is not the Wi-Fi key. If a named FRITZ!Box user is requested, use that account; there is no universal admin username.",
+        "curated_hardware": True,
         "variant": "troubleshooting",
-        "primary_brand": "AVM FRITZ!Box (Germany & Europe)",
-        "primary_cause": "local mDNS resolution for 'fritz.box' failed or user entered incorrect printed sticker password",
-        "target_audience": "AVM FRITZ!Box (7590 AX, 6660 Cable, 5590 Fiber, 4060)",
-        "verdict": "192.168.178.1 is the universal default gateway across all AVM FRITZ!Box hardware in Europe. The router requires the unique randomized FRITZ!Box-Kennwort printed on the base sticker.",
-        "default_user": "admin (or no username required)",
-        "default_pass": "Unique randomized password printed on underside label",
-        "web_alias": "http://fritz.box",
-        "device_types": "FRITZ!Box DSL/Cable/Fiber Gateways, FRITZ!Repeater units",
+        "primary_brand": "AVM FRITZ!Box",
+        "primary_cause": "the FRITZ!Box is in IP-client mode or its local address changed",
+        "target_audience": "FRITZ!Box models in factory router mode",
+        "verdict": "FRITZ!Box documents fritz.box and 192.168.178.1 for supported routers in factory router mode. If the box is an IP client or its address changed, use its assigned or configured management address. Join your own main network, not guest Wi-Fi. If you forgot the password, try the FRITZ!Box recovery email if Push Service was set up. If that is unavailable, follow the model’s documented recovery procedure rather than a generic pinhole reset.",
+        "default_user": "Use your FRITZ!Box user if the screen asks",
+        "default_pass": "FRITZ!Box device password from the label, or your changed password; not the Wi-Fi key",
+        "web_alias": "fritz.box (documented router-mode address)",
+        "device_types": "FRITZ!Box DSL, cable and fiber routers; provider and IP-client configurations can differ",
         "common_devices": "DECT cordless phones, European smart plugs, home computers, laptops",
         "typos": ["192.168.178.l", "192.168.178.1.", "http//192.168.178.1", "fritz.box"]
     },
@@ -12102,15 +12126,18 @@ IP_INTENT_METADATA = {
         "typos": ["10.0.1.l", "10.0.1.1.", "http//10.0.1.1"]
     },
     "10.0.0.138": {
+        "description": "Check whether 10.0.0.138 applies to your Telstra or Thomson modem. Find the current Smart Modem address and model-specific sign-in details.",
+        "credential_guidance": "Telstra documents username admin. Gen 3 and Gen 4 use the Wi-Fi password printed on the modem; Gen 2 and 1.1 use Telstra when unchanged. Arcadyan LH1000 and Technicolor DJA0231 are Gen 2. Other providers and older Thomson modems can differ.",
+        "curated_hardware": True,
         "variant": "troubleshooting",
-        "primary_brand": "Telstra (Australia) & Technicolor",
-        "primary_cause": "the Telstra Smart Modem is operating on 4G cellular backup or Technicolor Telnet port lock",
-        "target_audience": "Telstra Smart Modem Gen 2/3 (Australia) and Thomson / Technicolor modems",
-        "verdict": "10.0.0.138 is the standard default gateway for Telstra broadband in Australia. If it fails to load, ensure you are not connected via a third-party VPN and try navigating to http://telstra.gateway.",
+        "primary_brand": "Legacy Telstra and Thomson DSL Modems",
+        "primary_cause": "the modem uses a different management address",
+        "target_audience": "Telstra Smart Modems and older Thomson DSL modems",
+        "verdict": "Some older Telstra configurations use 10.0.0.138 or http://telstra.gateway. For current Smart Modem login and settings, Telstra documents http://mymodem or http://192.168.0.1. Confirm your exact modem and its active gateway first.",
         "default_user": "admin",
-        "default_pass": "admin (or Telstra printed password)",
-        "web_alias": "http://telstra.gateway",
-        "device_types": "Telstra NBN Smart Modems, Technicolor TG series gateways",
+        "default_pass": "Telstra on Gen 2 or 1.1; printed Wi-Fi password on Gen 3 or 4; other models vary",
+        "web_alias": "http://mymodem (current Telstra guide); http://telstra.gateway (older configurations)",
+        "device_types": "Selected Telstra and older Thomson DSL modems",
         "common_devices": "Australian NBN FTTP/FTTC connections, Foxtel IQ set-top boxes, laptops, smartphones",
         "typos": ["10.0.0.138.", "http//10.0.0.138", "telstra.gateway"]
     },
@@ -12142,16 +12169,18 @@ IP_INTENT_METADATA = {
     },
     "192.168.50.1": {
         "variant": "troubleshooting",
-        "primary_brand": "ASUS ROG & TUF Gaming",
-        "primary_cause": "browser auto-forcing HTTPS on router.asus.com or entering incorrect login credentials set during initial AsusWRT setup",
-        "target_audience": "ASUS ROG Rapture, ASUS RT-AX, and TUF Gaming series",
-        "verdict": "192.168.50.1 is the dedicated default IP address for ASUS ROG and TUF gaming routers running AsusWRT. If it fails to load, ensure you are connected to the ASUS gaming Wi-Fi or visit http://router.asus.com over plain HTTP without an active VPN tunnel.",
-        "default_user": "admin",
-        "default_pass": "admin (or password chosen during AsusWRT wizard)",
-        "web_alias": "router.asus.com / asusrouter.com",
-        "device_types": "ROG Rapture GT-AXE16000, GT-AX11000 Pro, RT-AX88U, TUF Gaming AX6000",
+        "primary_brand": "ASUS ASUSWRT Routers",
+        "primary_cause": "using the wrong network, management address or configured login",
+        "target_audience": "ASUS routers that document 192.168.50.1",
+        "verdict": "ASUS documents 192.168.50.1 as an example local management address. The actual address and sign-in method vary.",
+        "credential_guidance": "Use the administrator username and password set in Quick Internet Setup, or follow the label and manual if the exact model provides factory credentials.",
+        "default_user": "Set in Quick Internet Setup",
+        "default_pass": "Set during setup or check exact model label",
+        "web_alias": "www.asusrouter.com on supported models",
+        "device_types": "Selected ASUS ASUSWRT routers",
+        "description": "Sign in to compatible ASUS routers and find the management address actually used on your network.",
         "common_devices": "Gaming PCs, PS5, Xbox Series X, Nintendo Switch, smartphones, gaming laptops",
-        "typos": ["192.168.50.l", "192.168.50.1.", "http//192.168.50.1", "router.asus.com"]
+        "typos": ["192.168.50.l", "192.168.50.1.", "http//192.168.50.1"]
     },
     "192.168.4.1": {
         "variant": "troubleshooting",
@@ -12181,14 +12210,17 @@ IP_INTENT_METADATA = {
     },
     "192.168.3.1": {
         "variant": "troubleshooting",
-        "primary_brand": "Huawei Wi-Fi Routers & 4G/5G Gateways",
-        "primary_cause": "entering incorrect login password configured during Huawei HiLink setup or browser auto-upgrading to HTTPS",
-        "target_audience": "Huawei WiFi AX3 Pro, AX2, WiFi Mesh 7, and 4G/5G CPE Gateways",
-        "verdict": "192.168.3.1 is the factory default IP address for Huawei consumer Wi-Fi routers and mobile broadband modems. Enter http://192.168.3.1 in plain HTTP or use the Huawei AI Life app to access router administration.",
-        "default_user": "admin",
-        "default_pass": "admin (or password created during initial HiLink wizard)",
-        "web_alias": "http://192.168.3.1 / Huawei AI Life App",
-        "device_types": "Huawei WiFi AX3, AX3 Pro, AX2, WiFi Mesh 3/7, 5G CPE Pro",
+        "curated_hardware": True,
+        "primary_brand": "Huawei Home Wi-Fi Routers",
+        "primary_cause": "using a different gateway or the wrong login password",
+        "target_audience": "supported Huawei home routers such as WiFi AX3 and AX2",
+        "verdict": "Huawei documents 192.168.3.1 for supported home routers. Some cellular Huawei gateways instead use 192.168.8.1; check your model’s label.",
+        "credential_guidance": "On first setup, follow Huawei’s web setup or AI Life instructions and set the login password. If already configured, use the login password you set.",
+        "default_user": "Follow the model prompt",
+        "default_pass": "Set during setup or previously configured",
+        "web_alias": "HUAWEI AI Life on supported models",
+        "device_types": "Selected Huawei WiFi AX3 and AX2 home routers",
+        "description": "Use Huawei’s documented web or AI Life setup and find your current admin address if 192.168.3.1 does not open.",
         "common_devices": "Smartphones, laptops, tablets, smart home appliances, smart displays",
         "typos": ["192.168.3.l", "192.168.3.1.", "http//192.168.3.1"]
     },
@@ -12207,27 +12239,29 @@ IP_INTENT_METADATA = {
     },
     "192.168.128.1": {
         "variant": "troubleshooting",
-        "primary_brand": "Cisco Meraki Go",
-        "primary_cause": "Cisco Meraki Go hardware is managed via the Meraki Go Cloud; the local 192.168.128.1 IP only hosts a local diagnostic page (my.meraki.com)",
-        "target_audience": "Cisco Meraki Go Router Firewall Plus (GX20, GX50) and indoor/outdoor APs",
-        "verdict": "192.168.128.1 is the default LAN subnet for Cisco Meraki Go cloud-managed security gateways. The local web interface at http://192.168.128.1 or http://my.meraki.com provides basic uplink troubleshooting; full configuration is handled in the Meraki Go mobile app or web portal.",
-        "default_user": "Meraki Go Account Email",
-        "default_pass": "Meraki Go Cloud Password",
-        "web_alias": "http://my.meraki.com / Meraki Go Portal",
-        "device_types": "Meraki Go GX20, GX50 Security Gateway, GR12 Access Point",
+        "primary_brand": "Sprint Pocket Wi-Fi (ZTE MF975S)",
+        "primary_cause": "the client is not connected to its own hotspot or the device uses a different local address",
+        "target_audience": "Sprint-branded ZTE MF975S and other devices whose documentation lists this address",
+        "verdict": "Sprint documents 192.168.128.1 or myhotspot for the ZTE MF975S. Meraki Go users should look up the actual hardware IP and follow Cisco instructions for the local status page.",
+        "default_user": "No username field on the Sprint MF975S Web UI",
+        "default_pass": "password on the Sprint MF975S, if unchanged",
+        "web_alias": "http://myhotspot (Sprint MF975S only)",
+        "device_types": "Sprint Pocket Wi-Fi ZTE MF975S",
         "common_devices": "Point-of-sale terminals, office laptops, VoIP phones, guest Wi-Fi clients",
         "typos": ["192.168.128.l", "192.168.128.1.", "http//192.168.128.1", "my.meraki.com"]
     },
     "192.168.212.1": {
         "variant": "troubleshooting",
-        "primary_brand": "Zyxel Multy Mesh Systems",
-        "primary_cause": "typing HTTPS instead of HTTP or attempting login before the Multy satellite nodes complete pairing",
-        "target_audience": "Zyxel Multy M1 (WSQ20), Multy X (WSQ50), and Multy Plus whole-home mesh",
-        "verdict": "192.168.212.1 is the default gateway IP address assigned to Zyxel Multy mesh Wi-Fi systems. Access the setup page at http://192.168.212.1 or manage via the Zyxel Multy mobile app.",
-        "default_user": "admin",
-        "default_pass": "1234 (or printed on Multy base sticker)",
-        "web_alias": "http://zyxel.local / Zyxel Multy App",
-        "device_types": "Zyxel Multy M1 (AX1800), Multy X AC3000 Tri-Band, Multy Plus",
+        "primary_brand": "Zyxel Multy Mesh",
+        "primary_cause": "using a default address on a model or mode that uses a different one",
+        "target_audience": "Zyxel Multy systems with a documented web interface",
+        "verdict": "Some Zyxel Multy systems use 192.168.212.1 or 192.168.212.5 in Standard Mode. In Bridge (AP) Mode use the current router-assigned address.",
+        "credential_guidance": "Use the administrator credentials you set or the exact model’s first-time instructions.",
+        "default_user": "Check model documentation",
+        "default_pass": "Check model documentation",
+        "web_alias": "Zyxel Multy app or documented local address",
+        "device_types": "Selected Zyxel Multy systems",
+        "description": "Find the correct Zyxel Multy management address. 192.168.212.1 applies to some models in Standard Mode.",
         "common_devices": "Smart TVs, streaming devices, laptops, mobile phones, security cameras",
         "typos": ["192.168.212.l", "192.168.212.1.", "http//192.168.212.1"]
     }
@@ -12239,6 +12273,9 @@ IP_INTENT_METADATA = {
 
 
 IP_HARDWARE_CATALOG = {
+    "192.168.3.1": [
+        {"model": "Huawei WiFi AX3, AX3 Pro and AX2", "user": "Follow your model’s web or AI Life setup", "pass": "Set during first setup or use the password you chose", "wifi": "Home Wi-Fi router", "link": "https://consumer.huawei.com/ca/support/content/en-us15806375/", "link_text": "Huawei setup instructions &rarr;"}
+    ],
     "192.168.1.250": [
         {"model": "NETGEAR EX3700 AC750 Wi-Fi Range Extender", "user": "admin", "pass": "password", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/extenders/mywifiext-net/", "link_text": "Extender Guide &rarr;"},
         {"model": "NETGEAR EX6120 AC1200 Dual-Band Extender", "user": "admin", "pass": "password", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/extenders/mywifiext-net/", "link_text": "Extender Guide &rarr;"},
@@ -12250,56 +12287,31 @@ IP_HARDWARE_CATALOG = {
         {"model": "NETGEAR EXS25 Nighthawk BE9300 Wi-Fi 7 Extender", "user": "admin", "pass": "password", "wifi": "Wi-Fi 7 (802.11be)", "link": "/extenders/mywifiext-net/", "link_text": "Extender Guide &rarr;"}
     ],
     "192.168.2.1": [
-        {"model": "Belkin N300 Wireless Router (F9K1002)", "user": "admin", "pass": "[Leave Blank]", "wifi": "Wi-Fi 4 (802.11n)", "link": "/ip/192-168-2-1/", "link_text": "Belkin Setup &rarr;"},
-        {"model": "Belkin N600 Dual-Band Router (F9K1102)", "user": "admin", "pass": "[Leave Blank]", "wifi": "Wi-Fi 4 (802.11n)", "link": "/ip/192-168-2-1/", "link_text": "Belkin Setup &rarr;"},
-        {"model": "Belkin RT3200 Wi-Fi 6 Router (E8450)", "user": "admin", "pass": "admin", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/ip/192-168-2-1/", "link_text": "Belkin Setup &rarr;"},
-        {"model": "Belkin AC1200 Dual-Band Wi-Fi 5 Router", "user": "admin", "pass": "password", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/192-168-2-1/", "link_text": "Belkin Setup &rarr;"},
-        {"model": "Bell Canada Home Hub 3000 (Sagemcom FAST 5566)", "user": "admin", "pass": "admin", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/isp/", "link_text": "ISP Hub &rarr;"},
-        {"model": "Bell Canada Giga Hub (Wi-Fi 6E Optical Gateway)", "user": "admin", "pass": "Printed on Label", "wifi": "Wi-Fi 6E (802.11axe)", "link": "/isp/", "link_text": "ISP Hub &rarr;"},
-        {"model": "SMC Barricade Broadband Router (SMC7004VBR)", "user": "admin", "pass": "smcadmin", "wifi": "Fast Ethernet / 802.11g", "link": "/ip/192-168-2-1/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Edimax BR-6428nS Wireless Router (BR Series)", "user": "admin", "pass": "1234", "wifi": "Wi-Fi 4 (802.11n)", "link": "/ip/192-168-2-1/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Philips Hue Bridge 2.0 (HomeKit Gateway)", "user": "[Pairing Button]", "pass": "[N/A]", "wifi": "Zigbee / Ethernet Hub", "link": "/ip/192-168-2-1/", "link_text": "Setup Guide &rarr;"}
+        {"model": "Bell Home Hub 3000", "user": "Use the admin password prompt", "pass": "Rear-label serial number, if unchanged", "wifi": "Wi-Fi gateway", "link": "https://support.bell.ca/internet/connection-help/how_to_use_modem_gui?step=5", "link_text": "Bell modem instructions &rarr;"},
+        {"model": "Bell Home Hub 4000, Giga Hub and Giga Hub 2.0", "user": "Use the admin password prompt", "pass": "Front display: Modem Management, if unchanged", "wifi": "Wi-Fi gateway", "link": "https://support.bell.ca/internet/connection-help/how_to_use_modem_gui?step=5", "link_text": "Bell modem instructions &rarr;"},
+        {"model": "Belkin F5D7632uk4", "user": "Password-only prompt in this model’s manual", "pass": "Blank only if never set", "wifi": "Wireless G modem router", "link": "https://s3.belkin.com/support/dl/p74725uk_f5d7632uk4_manrev.pdf#page=23", "link_text": "Belkin model manual &rarr;"}
     ],
     "192.168.8.1": [
-        {"model": "GL.iNet Beryl AX (GL-MT3000) Pocket Travel Router", "user": "admin", "pass": "admin (First Boot)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/gl-inet/", "link_text": "GL.iNet Hub &rarr;"},
-        {"model": "GL.iNet Slate AX (GL-AXT1800) Gigabit Travel Router", "user": "admin", "pass": "admin (First Boot)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/gl-inet/", "link_text": "GL.iNet Hub &rarr;"},
-        {"model": "GL.iNet Flint 2 (GL-MT6000) Dual-Band Router", "user": "admin", "pass": "admin (First Boot)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/gl-inet/", "link_text": "GL.iNet Hub &rarr;"},
-        {"model": "Huawei B535 4G LTE Router 3 Pro", "user": "admin", "pass": "admin", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/brands/huawei/", "link_text": "Huawei Hub &rarr;"},
-        {"model": "Huawei B818 4G Router Prime (Cat 19)", "user": "admin", "pass": "admin (Sticker)", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/brands/huawei/", "link_text": "Huawei Hub &rarr;"},
-        {"model": "Huawei 5G CPE Pro 2 (H122-373)", "user": "admin", "pass": "Printed Password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/huawei/", "link_text": "Huawei Hub &rarr;"},
-        {"model": "GL.iNet Puli AX (GL-XE3000) 5G Cellular Gateway", "user": "admin", "pass": "admin (First Boot)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/gl-inet/", "link_text": "GL.iNet Hub &rarr;"}
+        {"model": "GL.iNet Beryl AX (GL-MT3000)", "user": "Web Admin Panel", "pass": "Create a password on first setup", "wifi": "Wi-Fi 6 travel router", "link": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/", "link_text": "Manufacturer guide &rarr;"},
+        {"model": "GL.iNet Slate AX (GL-AXT1800)", "user": "Web Admin Panel", "pass": "Create a password on first setup", "wifi": "Wi-Fi 6 travel router", "link": "https://docs.gl-inet.com/en/4/user_guide/gl-axt1800/first_time_setup/", "link_text": "Manufacturer guide &rarr;"},
+        {"model": "Huawei 4G Router 3 Pro and 5G CPE Pro 2", "user": "Check the device nameplate", "pass": "Use your configured password or see the nameplate", "wifi": "Cellular Wi-Fi gateway", "link": "https://consumer.huawei.com/en/support/content/en-us00761328/", "link_text": "Manufacturer guide &rarr;"}
     ],
     "192.168.10.1": [
-        {"model": "Trendnet TEW-827DRU AC2600 StreamBoost Router", "user": "admin", "pass": "admin", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/192-168-10-1/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Trendnet TEW-829DRU AC3000 Tri-Band Commercial Router", "user": "admin", "pass": "admin", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/192-168-10-1/", "link_text": "Setup Guide &rarr;"},
-        {"model": "ZyXEL USG FLEX 100 Unified Security Gateway", "user": "admin", "pass": "1234", "wifi": "Gigabit Ethernet / VPN", "link": "/brands/zyxel/", "link_text": "ZyXEL Hub &rarr;"},
-        {"model": "ZyXEL Armor G5 Multi-Gigabit Wi-Fi 6 Router", "user": "admin", "pass": "Printed Password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/zyxel/", "link_text": "ZyXEL Hub &rarr;"},
-        {"model": "Motorola MG7700 AC1900 Cable Gateway Combo", "user": "admin", "pass": "motorola", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/192-168-10-1/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Trendnet TW100-S4W1CA 4-Port Broadband Router", "user": "admin", "pass": "admin", "wifi": "Fast Ethernet", "link": "/ip/192-168-10-1/", "link_text": "Setup Guide &rarr;"}
+        {"model": "TRENDnet TEW-827DRU", "user": "admin", "pass": "Unique administrator password on label", "wifi": "Wi-Fi 5 (802.11ac)", "link": "https://downloads.trendnet.com/TEW-827DRU/manual/UG_TEW-827DRU%28v1%29.pdf#page=13", "link_text": "TRENDnet manual &rarr;"},
+        {"model": "TRENDnet TEW-829DRU", "user": "admin", "pass": "Unique administrator password on label", "wifi": "Wi-Fi 5 (802.11ac)", "link": "https://downloads.trendnet.com/TEW-829DRU/manual/UG_TEW-829DRU%28v1%29-20200914.pdf#page=15", "link_text": "TRENDnet manual &rarr;"}
     ],
     "192.168.11.1": [
-        {"model": "Buffalo AirStation WXR-5700AX7S Wi-Fi 6 Gaming Router", "user": "admin", "pass": "password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/ip/192-168-11-1/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Buffalo AirStation Extreme AC1900 (WZR-1750DHPD)", "user": "admin", "pass": "password", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/192-168-11-1/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Buffalo AirStation HighPower (WZR-HP-G450H)", "user": "root", "pass": "[Leave Blank]", "wifi": "Wi-Fi 4 (802.11n)", "link": "/ip/192-168-11-1/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Buffalo AirStation WSR-3200AX4S Dual-Band Router", "user": "admin", "pass": "password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/ip/192-168-11-1/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Buffalo AirStation WXR-1900DHP3 Gigabit Router", "user": "admin", "pass": "password", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/192-168-11-1/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Buffalo WSR-2533DHP2 High-Spec Wi-Fi Router", "user": "admin", "pass": "password", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/192-168-11-1/", "link_text": "Setup Guide &rarr;"}
+        {"model": "Buffalo AirStation WXR-5700AX7S (Japan)", "user": "Setup card", "pass": "Setup card if unchanged", "wifi": "Wi-Fi 6 (802.11ax)", "link": "https://www.buffalo.jp/support/faq/detail/124144460.html", "link_text": "Buffalo setup card guide &rarr;"},
+        {"model": "Buffalo AirStation WSR-3200AX4S (Japan)", "user": "Setup card", "pass": "Setup card if unchanged", "wifi": "Wi-Fi 6 (802.11ax)", "link": "https://www.buffalo.jp/support/faq/detail/124146906.html", "link_text": "Buffalo setup card guide &rarr;"},
+        {"model": "Buffalo AirStation WSR-2533DHP2 (Japan)", "user": "Setup card", "pass": "Setup card if unchanged", "wifi": "Wi-Fi 5 (802.11ac)", "link": "https://www.buffalo.jp/support/faq/detail/124144460.html", "link_text": "Buffalo setup card guide &rarr;"}
     ],
     "192.168.12.1": [
-        {"model": "T-Mobile 5G Gateway (Arcadyan KVD21)", "user": "admin", "pass": "Printed Sticker PIN", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/isp/t-mobile-5g-gateway-login-admin-access/", "link_text": "T-Mobile Hub &rarr;"},
-        {"model": "T-Mobile 5G Gateway (Sagemcom Fast 5688W)", "user": "admin", "pass": "Printed Sticker PIN", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/isp/t-mobile-5g-gateway-login-admin-access/", "link_text": "T-Mobile Hub &rarr;"},
-        {"model": "T-Mobile 5G Gateway (Sercomm G4SE)", "user": "admin", "pass": "Printed Sticker PIN", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/isp/t-mobile-5g-gateway-login-admin-access/", "link_text": "T-Mobile Hub &rarr;"},
-        {"model": "T-Mobile 5G Gateway (Nokia 5G21 'Silver Trashcan')", "user": "admin", "pass": "Printed Sticker PIN", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/isp/t-mobile-5g-gateway-login-admin-access/", "link_text": "T-Mobile Hub &rarr;"},
-        {"model": "T-Mobile Home Internet G4AR External Antenna Gateway", "user": "admin", "pass": "Printed Sticker PIN", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/isp/t-mobile-5g-gateway-login-admin-access/", "link_text": "T-Mobile Hub &rarr;"},
-        {"model": "Inseego Wavemaker 5G Indoor Router (FX2000)", "user": "admin", "pass": "Printed Password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/isp/t-mobile-5g-gateway-login-admin-access/", "link_text": "T-Mobile Hub &rarr;"}
+        {"model": "T-Mobile Nokia 5G21", "user": "Check gateway label", "pass": "Check gateway label", "wifi": "Wi-Fi 6 (802.11ax)", "link": "https://www.t-mobile.com/support/home-internet/nokia-gateway.html", "link_text": "T-Mobile guide &rarr;"},
+        {"model": "T-Mobile Arcadyan KVD21", "user": "If prompted, check gateway label", "pass": "Check gateway label", "wifi": "Wi-Fi 6 (802.11ax)", "link": "https://www.t-mobile.com/support/home-internet/arcadyan-gateway.html", "link_text": "T-Mobile guide &rarr;"},
+        {"model": "T-Mobile Sagemcom FAST 5688W", "user": "If prompted, check gateway label", "pass": "Check gateway label", "wifi": "Wi-Fi 6 (802.11ax)", "link": "https://www.t-mobile.com/support/public-files/attachments/hint-gateway/Sagemcom%205G%20Gateway%20User%20Guide_English.pdf", "link_text": "T-Mobile manual &rarr;"}
     ],
     "192.168.31.1": [
-        {"model": "Xiaomi Mi Router AX9000 Tri-Band Gaming Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "", "link_text": ""},
-        {"model": "Xiaomi Router BE7000 Multi-Gigabit Wi-Fi 7 Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 7 (802.11be)", "link": "", "link_text": ""},
-        {"model": "Xiaomi Router AX3000 NE Dual-Band Wi-Fi 6", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "", "link_text": ""},
-        {"model": "Redmi Gaming Router AX5400 Dual-Band Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "", "link_text": ""},
-        {"model": "Xiaomi Mi Router AX6000 AIoT Flagship Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 6 (802.11ax)", "link": "", "link_text": ""},
-        {"model": "Redmi Router AC2100 Dual-Core Router", "user": "admin", "pass": "Set on First Boot", "wifi": "Wi-Fi 5 (802.11ac)", "link": "", "link_text": ""}
+        {"model": "Xiaomi Router AC1200", "user": "Follow the setup prompt", "pass": "Set during first-time setup", "wifi": "Wi-Fi 5 router", "link": "https://www.mi.com/my/support/faq/details/KA-226613/", "link_text": "Xiaomi model instructions &rarr;"}
     ],
     "192.168.68.1": [
         {"model": "TP-Link Deco X55 AX3000 Whole Home Mesh System", "user": "TP-Link ID", "pass": "Cloud Account Password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/tp-link/", "link_text": "TP-Link Hub &rarr;"},
@@ -12310,12 +12322,8 @@ IP_HARDWARE_CATALOG = {
         {"model": "TP-Link Deco Voice X20 Mesh with Smart Speaker", "user": "TP-Link ID", "pass": "Cloud Account Password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/tp-link/", "link_text": "TP-Link Hub &rarr;"}
     ],
     "192.168.88.1": [
-        {"model": "MikroTik hAP ax3 (C53UiG+5HPaxD2HPaxD) Router", "user": "admin", "pass": "[Leave Blank]", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/mikrotik/", "link_text": "MikroTik Hub &rarr;"},
-        {"model": "MikroTik RB5009UG+S+IN Heavy-Duty Home Lab Router", "user": "admin", "pass": "[Leave Blank]", "wifi": "Gigabit / 10G SFP+", "link": "/brands/mikrotik/", "link_text": "MikroTik Hub &rarr;"},
-        {"model": "MikroTik hEX S (RB760iGS) Gigabit Ethernet Router", "user": "admin", "pass": "[Leave Blank]", "wifi": "Gigabit / SFP Cage", "link": "/brands/mikrotik/", "link_text": "MikroTik Hub &rarr;"},
-        {"model": "MikroTik Chateau 5G ax Dual-Band Cellular Router", "user": "admin", "pass": "[Leave Blank]", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/mikrotik/", "link_text": "MikroTik Hub &rarr;"},
-        {"model": "MikroTik Cloud Router Switch (CRS305-1G-4S+IN)", "user": "admin", "pass": "[Leave Blank]", "wifi": "10Gbps SFP+ Fiber", "link": "/brands/mikrotik/", "link_text": "MikroTik Hub &rarr;"},
-        {"model": "MikroTik cAP ax Dual-Band Ceiling Access Point", "user": "admin", "pass": "[Leave Blank]", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/mikrotik/", "link_text": "MikroTik Hub &rarr;"}
+        {"model": "MikroTik hAP ax³", "user": "Follow the hardware guide", "pass": "Use the factory credentials on the supplied label if present", "wifi": "Wi-Fi 6 router", "link": "https://help.mikrotik.com/docs/spaces/UM/pages/150601820/hAP%2Bax%C2%B3", "link_text": "MikroTik model guide &rarr;"},
+        {"model": "MikroTik devices with a supported RouterOS default profile", "user": "Follow the model’s quick guide", "pass": "Check the label, packaging, or quick guide", "wifi": "Varies by model", "link": "https://manual.mikrotik.com/docs/getting-started/configuration-management/default-configuration-passwords/", "link_text": "Manufacturer guide &rarr;"}
     ],
     "192.168.100.1": [
         {"model": "Motorola SURFboard SB8200 DOCSIS 3.1 Cable Modem", "user": "admin", "pass": "motorola", "wifi": "Gigabit Ethernet (Bridge)", "link": "/ip/192-168-100-1/", "link_text": "Diagnostics &rarr;"},
@@ -12326,12 +12334,12 @@ IP_HARDWARE_CATALOG = {
         {"model": "Arris Touchstone CM8200 DOCSIS 3.1 Ultra-Fast Modem", "user": "admin", "pass": "password", "wifi": "Gigabit Ethernet (Bridge)", "link": "/ip/192-168-100-1/", "link_text": "Diagnostics &rarr;"}
     ],
     "192.168.178.1": [
-        {"model": "AVM FRITZ!Box 7590 AX Flagship VDSL/Wi-Fi 6 Router", "user": "admin", "pass": "FRITZ!Box-Kennwort (Sticker)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"},
-        {"model": "AVM FRITZ!Box 6660 Cable DOCSIS 3.1 Cable Gateway", "user": "admin", "pass": "FRITZ!Box-Kennwort (Sticker)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"},
-        {"model": "AVM FRITZ!Box 5590 Fiber Integrated AON/GPON Router", "user": "admin", "pass": "FRITZ!Box-Kennwort (Sticker)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"},
-        {"model": "AVM FRITZ!Box 4060 Tri-Band Wi-Fi 6 Router", "user": "admin", "pass": "FRITZ!Box-Kennwort (Sticker)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"},
-        {"model": "AVM FRITZ!Box 7530 AX Compact VDSL/Mesh Router", "user": "admin", "pass": "FRITZ!Box-Kennwort (Sticker)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"},
-        {"model": "AVM FRITZ!Box 6850 5G Cellular Home Gateway", "user": "admin", "pass": "FRITZ!Box-Kennwort (Sticker)", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"}
+        {"model": "AVM FRITZ!Box 7590 AX Flagship VDSL/Wi-Fi 6 Router", "user": "Named FRITZ!Box user if requested", "pass": "Device label if unchanged", "wifi": "Wi-Fi 6 (802.11ax)", "link": "https://uk.fritz.com/service/knowledge-base/dok/FRITZ-Box-7590-AX/285_Forgot-password-for-the-FRITZ-Box-user-interface/", "link_text": "AVM password recovery &rarr;"},
+        {"model": "AVM FRITZ!Box 6660 Cable DOCSIS 3.1 Cable Gateway", "user": "Named FRITZ!Box user if requested", "pass": "Device label if unchanged", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"},
+        {"model": "AVM FRITZ!Box 5590 Fiber Integrated AON/GPON Router", "user": "Named FRITZ!Box user if requested", "pass": "Device label if unchanged", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"},
+        {"model": "AVM FRITZ!Box 4060 Tri-Band Wi-Fi 6 Router", "user": "Named FRITZ!Box user if requested", "pass": "Device label if unchanged", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"},
+        {"model": "AVM FRITZ!Box 7530 AX Compact VDSL/Mesh Router", "user": "Named FRITZ!Box user if requested", "pass": "Device label if unchanged", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"},
+        {"model": "AVM FRITZ!Box 6850 5G Cellular Home Gateway", "user": "Named FRITZ!Box user if requested", "pass": "Device label if unchanged", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/brands/avm-fritzbox/", "link_text": "FRITZ!Box Hub &rarr;"}
     ],
     "10.0.1.1": [
         {"model": "Apple AirPort Extreme 802.11ac (6th Gen Tower)", "user": "admin", "pass": "Configured in AirPort Utility", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/10-0-1-1/", "link_text": "Setup Guide &rarr;"},
@@ -12342,12 +12350,7 @@ IP_HARDWARE_CATALOG = {
         {"model": "Cisco Meraki Go GR10 Dual-Band Access Point", "user": "admin", "pass": "Meraki Cloud App", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/brands/cisco/", "link_text": "Cisco Hub &rarr;"}
     ],
     "10.0.0.138": [
-        {"model": "Telstra Smart Modem Gen 3 (Arcadyan LH1000)", "user": "admin", "pass": "admin (Telstra Printed)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/ip/10-0-0-138/", "link_text": "Telstra Hub &rarr;"},
-        {"model": "Telstra Smart Modem Gen 2 (Technicolor DJA0231)", "user": "admin", "pass": "admin (Telstra Printed)", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/10-0-0-138/", "link_text": "Telstra Hub &rarr;"},
-        {"model": "Thomson TG585 v7 ADSL2+ Wireless Gateway", "user": "Administrator", "pass": "[Leave Blank]", "wifi": "802.11g / b", "link": "/ip/10-0-0-138/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Technicolor TG799vac Dual-Band Voice Gateway", "user": "admin", "pass": "admin", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/10-0-0-138/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Thomson SpeedTouch 530 Ethernet ADSL Modem", "user": "Administrator", "pass": "[Leave Blank]", "wifi": "Fast Ethernet", "link": "/ip/10-0-0-138/", "link_text": "Setup Guide &rarr;"},
-        {"model": "Telstra Gateway Max (Netgear C6300TL DOCSIS)", "user": "admin", "pass": "password", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/ip/10-0-0-138/", "link_text": "Telstra Hub &rarr;"}
+        {"model": "Thomson TG585 v7 (A1 configuration)", "user": "Check the provider guide", "pass": "Check the provider guide", "wifi": "802.11b/g", "link": "https://www.a1.net/final/de/media/pdf/SLR_MAC_OS_10-5_TG585_RZ.pdf#page=6", "link_text": "A1 guide &rarr;"}
     ],
     "192.168.1.2": [
         {"model": "Netgear Nighthawk Mesh Satellite (MS60 Wi-Fi 6)", "user": "admin", "pass": "Syncs with Router", "wifi": "Wi-Fi 6 Mesh Satellite", "link": "/brands/netgear/", "link_text": "Netgear Hub &rarr;"},
@@ -12364,16 +12367,10 @@ IP_HARDWARE_CATALOG = {
         {"model": "Ubiquiti AmpliFi Gamer's Edition (AFi-G)", "user": "admin", "pass": "admin (or AmpliFi App)", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/brands/ubiquiti/", "link_text": "Ubiquiti Hub &rarr;"}
     ],
     "192.168.128.1": [
-        {"model": "Cisco Meraki Go Router Firewall Plus (GX20)", "user": "Meraki Go Email", "pass": "Cloud Password", "wifi": "Gigabit Ethernet Firewall", "link": "/brands/cisco/", "link_text": "Cisco Hub &rarr;"},
-        {"model": "Cisco Meraki Go Security Gateway (GX50)", "user": "Meraki Go Email", "pass": "Cloud Password", "wifi": "Gigabit Ethernet Firewall", "link": "/brands/cisco/", "link_text": "Cisco Hub &rarr;"},
-        {"model": "Cisco Meraki Go Indoor Access Point (GR12)", "user": "Meraki Go Email", "pass": "Cloud Password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/cisco/", "link_text": "Cisco Hub &rarr;"},
-        {"model": "Cisco Meraki Go Outdoor Access Point (GR62)", "user": "Meraki Go Email", "pass": "Cloud Password", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/brands/cisco/", "link_text": "Cisco Hub &rarr;"}
+        {"model": "Sprint Pocket Wi-Fi (ZTE MF975S)", "user": "Not requested", "pass": "password if unchanged", "wifi": "Wi-Fi hotspot", "link": "https://www.pcsforpeople.org/wp-content/uploads/2019/04/pcsforpeople-ztemf975s.pdf#page=62", "link_text": "Sprint Pocket Wi-Fi manual &rarr;"}
     ],
     "192.168.212.1": [
-        {"model": "Zyxel Multy M1 Whole Home Mesh WiFi System (WSQ20)", "user": "admin", "pass": "1234 (Sticker)", "wifi": "Wi-Fi 6 (802.11ax)", "link": "/routers/zyxel-multy-m1/", "link_text": "Model Guide &rarr;"},
-        {"model": "Zyxel Multy X AC3000 Tri-Band Mesh System (WSQ50)", "user": "admin", "pass": "1234 (Sticker)", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/routers/zyxel-multy-x/", "link_text": "Model Guide &rarr;"},
-        {"model": "Zyxel Multy Plus AC3000 Business Mesh (WSQ60)", "user": "admin", "pass": "1234 (Sticker)", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/brands/zyxel/", "link_text": "Zyxel Hub &rarr;"},
-        {"model": "Zyxel Multy Mini AC1750 Mesh Add-on", "user": "admin", "pass": "1234 (Sticker)", "wifi": "Wi-Fi 5 (802.11ac)", "link": "/brands/zyxel/", "link_text": "Zyxel Hub &rarr;"}
+        {"model": "Zyxel Multy (supported devices in Standard Mode)", "user": "Check the model guide", "pass": "Use your configured administrator password", "wifi": "Mesh Wi-Fi system", "link": "https://www.zyxel.com/web-help-app/MultyWiFiSeries/MultyApp2.6.0/h_Trouble_Access_Login.html", "link_text": "Manufacturer guide &rarr;"}
     ]
 }
 
@@ -12411,19 +12408,19 @@ def generate_custom_10_10_10_1_page():
                 "@type": "HowToStep",
                 "position": 1,
                 "name": "Connect to Router or Gateway Network",
-                "text": "Connect to the router or modem by Wi-Fi or Ethernet. Turn off mobile data and any active VPN."
+                "text": "Connect to your own router or modem by Wi-Fi or Ethernet."
             },
             {
                 "@type": "HowToStep",
                 "position": 2,
                 "name": "Enter 10.10.10.1 in Browser Address Bar",
-                "text": "Type http://10.10.10.1 into the browser address bar, not the search engine bar. Press Enter."
+                "text": "Confirm 10.10.10.1 is the correct local address, then open the management address and protocol documented for your model."
             },
             {
                 "@type": "HowToStep",
                 "position": 3,
                 "name": "Sign In with Credentials",
-                "text": "Sign in with the default username and password printed on the device label, or your customized administrator password."
+                "text": "Sign in with your own administrator credentials or those documented on the correct model’s label or setup materials."
             },
             {
                 "@type": "HowToStep",
@@ -12480,7 +12477,7 @@ def generate_custom_10_10_10_1_page():
                 "name": "What if I forgot the admin password?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Check the label and any setup sheet. If those fail, factory reset the device."
+                    "text": "Check the exact model’s password recovery instructions or ask the provider or network administrator. Reset only as a last resort, following the procedure for that model and revision."
                 }
             }
         ]
@@ -12515,7 +12512,7 @@ def generate_custom_10_10_10_1_page():
         <section id="quick-answer" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Answer</h2>
           <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Connect to the router or modem by Wi-Fi or Ethernet. Turn off mobile data and any VPN.</li>
+            <li>Connect to your own router or modem by Wi-Fi or Ethernet.</li>
             <li>Type <code>10.10.10.1</code> into the <strong>address bar</strong>, not the search bar.</li>
             <li>Sign in with the username and password from the device label, or the ones you set.</li>
             <li>Change the admin password and Wi-Fi password straight away.</li>
@@ -12538,20 +12535,20 @@ def generate_custom_10_10_10_1_page():
               </thead>
               <tbody>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login URL</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://10.10.10.1</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Local management address</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>10.10.10.1</code> if confirmed; use the documented protocol</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical devices</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Some ISP gateways, business routers, travel routers, and custom-configured networks</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common username</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Administrator username</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Not determined by the IP address</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code>, <code>password</code>, or a label password (varies)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Administrator password</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use your own credentials or the exact model’s setup instructions</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Main settings</td>
@@ -12592,7 +12589,7 @@ def generate_custom_10_10_10_1_page():
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Search results appear instead of the login page</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">IP typed in the search bar</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Retype it in the address bar with <code>http://</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the address bar and the protocol documented for your model</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Another device's page opens</td>
@@ -12607,7 +12604,7 @@ def generate_custom_10_10_10_1_page():
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login fails</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Changed or wrong password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the label, then reset as a last resort</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the model guide and try documented password recovery first</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Loads on Ethernet but not Wi-Fi</td>
@@ -12658,7 +12655,7 @@ def generate_custom_10_10_10_1_page():
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Connect by Wi-Fi or Ethernet.</li>
             <li>Open any browser (Chrome, Edge, Safari, Firefox).</li>
-            <li>Enter <code>http://10.10.10.1</code> in the address bar.</li>
+            <li>Enter the documented local management address in the address bar. If the page or certificate warning is unexpected, stop and verify the model and instructions before signing in.</li>
             <li>Sign in with your credentials.</li>
           </ol>
 
@@ -12670,14 +12667,14 @@ def generate_custom_10_10_10_1_page():
           <h3 style="font-size: 1.2rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem;">iPhone &amp; iPad</h3>
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Open <em>Settings &gt; Wi-Fi</em> and join the network.</li>
-            <li>Open Safari and enter <code>10.10.10.1</code> into the address bar.</li>
+            <li>Open Safari and enter the documented local management address in the address bar.</li>
             <li>Sign in with your admin credentials.</li>
           </ol>
 
           <h3 style="font-size: 1.2rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem;">Android</h3>
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Open <em>Settings &gt; Wi-Fi</em> and join the network.</li>
-            <li>Open Chrome and enter <code>10.10.10.1</code> into the address bar.</li>
+            <li>Open Chrome and enter the documented local management address in the address bar.</li>
             <li>Sign in with your admin credentials.</li>
           </ol>
 
@@ -12690,54 +12687,7 @@ def generate_custom_10_10_10_1_page():
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Credentials</h2>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Check the physical label on the device first. These are common defaults, not guarantees:
-          </p>
-
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/10-10-10-1-gateway-label-default-password.webp" alt="Hardware specification label sticker on router showing default IP 10.10.10.1, default credentials, and serial number" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Device underside sticker showing default admin username, password, and serial number.</figcaption>
-          </figure>
-
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
-            <table class="data-table" style="width: 100%; border-collapse: collapse;">
-              <thead>
-                <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Device type</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Username</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Home routers</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or <code>password</code></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">ISP gateways</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Printed on the label</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Business and enterprise routers</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varies</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Set during deployment</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Travel and portable routers</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code>, or set at first use</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Custom-configured devices</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Set by the owner</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Set by the owner</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-top: 1rem;">
-            Newer devices often force you to create a personalized password at first login. Always replace any factory default password immediately.
+            There is no default username or password tied to 10.10.10.1. Follow the instructions for the exact model and hardware revision, use a label or setup card only where the manufacturer says to, and use your changed administrator login if applicable.
           </p>
         </section>
 
@@ -12763,14 +12713,14 @@ def generate_custom_10_10_10_1_page():
             <li>Connect the modem's Ethernet port to the router's <strong>WAN</strong> port.</li>
             <li>Power on the modem first and wait for the broadband line to settle.</li>
             <li>Power on the router and connect your computer to it.</li>
-            <li>Open <code>http://10.10.10.1</code> and complete the setup wizard.</li>
+            <li>Open the management address and protocol in your router’s setup guide, then run its setup wizard.</li>
           </ol>
 
           <h3 style="font-size: 1.2rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem;">Modem-router combo or ISP gateway</h3>
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Connect the incoming broadband line (coax, fiber, or DSL) as your ISP instructs.</li>
             <li>Power on and wait several minutes for status lights to turn solid.</li>
-            <li>Connect via Wi-Fi or Ethernet and open <code>http://10.10.10.1</code> if that is the gateway address.</li>
+            <li>Connect via Wi-Fi or Ethernet and use the local management address and protocol your ISP documents.</li>
             <li>Follow the ISP activation steps if the unit asks for provisioning.</li>
           </ol>
 
@@ -12786,7 +12736,7 @@ def generate_custom_10_10_10_1_page():
         <section id="change-wifi" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Change Wi-Fi Name and Password</h2>
           <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Log in at <code>http://10.10.10.1</code>.</li>
+            <li>Sign in at the documented local management address.</li>
             <li>Open <strong>Wireless</strong>, <strong>Wi-Fi Settings</strong>, or <strong>WLAN</strong>.</li>
             <li>Select the 2.4 GHz or 5 GHz band.</li>
             <li>Enter a new SSID and password.</li>
@@ -12839,13 +12789,13 @@ def generate_custom_10_10_10_1_page():
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid var(--accent);">
             <h3 style="font-size: 1.15rem; font-weight: 700; margin: 0 0 0.5rem 0;">1. 10.10.10.1 will not load</h3>
             <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary); line-height: 1.6;"><strong>Cause:</strong> You are on the wrong network, your gateway IP is different, or a VPN is intercepting local traffic.</p>
-            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Disconnect any active VPN and mobile data, confirm your gateway IP via <code>ipconfig</code>, and retry.</p>
+            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Confirm your gateway IP via <code>ipconfig</code> on Windows or network settings on your device. If a managed VPN blocks access, ask its administrator or use another authorized device.</p>
           </div>
 
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid #f59e0b;">
             <h3 style="font-size: 1.15rem; font-weight: 700; margin: 0 0 0.5rem 0;">2. Password not accepted</h3>
             <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary); line-height: 1.6;"><strong>Cause:</strong> The administrator password was customized, or the label shows the Wi-Fi key rather than the admin password.</p>
-            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Look for a separate admin password on the device label. If there is none or it fails, reset the device.</p>
+            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Look for a separate admin password in your model’s setup materials. If your changed login fails, check the manufacturer’s recovery instructions or contact your provider before resetting.</p>
           </div>
 
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid #ef4444;">
@@ -12871,24 +12821,11 @@ def generate_custom_10_10_10_1_page():
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Reset</h2>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Use this recovery procedure only when you cannot recover administrator access:
+            Check your exact model and hardware revision. Try the manufacturer's password recovery options first, or contact the ISP or network administrator for a managed device. Do not reset a device you do not administer.
           </p>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Leave the device powered on.</li>
-            <li>Hold the recessed <strong>Reset</strong> button for <strong>10 to 15 seconds</strong> with a paperclip.</li>
-            <li>Wait several minutes for the unit to restart and stabilize its LEDs.</li>
-            <li>Log in with the default credentials on the label. The gateway address may revert to factory default, so check the label.</li>
-            <li>Set up the network configuration again.</li>
-          </ol>
-
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/10-10-10-1-factory-reset-button-pinhole.webp" alt="Close-up macro photo of a hand using a paperclip to press the recessed factory reset button on a router" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Pressing the recessed Reset button for 10-15 seconds using a paperclip restores factory defaults.</figcaption>
-          </figure>
-
-          <div style="background: rgba(239, 68, 68, 0.08); border-left: 4px solid #ef4444; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Warning:</strong> A reset completely erases Wi-Fi settings, custom LAN IPs, and port forwards. It may also erase ISP credentials, so note them first.
-          </div>
+          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
+            If a factory reset is necessary, back up or record settings if you can and follow only the manufacturer's procedure for that model. There is no universal reset-button timing for equipment at this address. A reset can erase Wi-Fi, LAN and provider settings and interrupt service.
+          </p>
         </section>
 
         <!-- Common Misspellings -->
@@ -12929,7 +12866,7 @@ def generate_custom_10_10_10_1_page():
             </div>
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">What if I forgot the admin password?</h3>
-              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Check the label and any setup sheet. If those fail, factory reset the device.</p>
+              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Check the exact model’s password recovery instructions or ask the provider or network administrator. Reset only as a last resort, following the procedure for that model and revision.</p>
             </div>
           </div>
         </section>
@@ -12964,7 +12901,7 @@ def generate_custom_10_10_10_1_page():
             <li><a href="#change-lan-ip" style="color: var(--text-secondary); text-decoration: none;">&rarr; Change LAN Subnet</a></li>
             <li><a href="#port-forwarding" style="color: var(--text-secondary); text-decoration: none;">&rarr; Port Forwarding Rules</a></li>
             <li><a href="#troubleshooting" style="color: var(--text-secondary); text-decoration: none;">&rarr; Troubleshooting</a></li>
-            <li><a href="#factory-reset" style="color: var(--text-secondary); text-decoration: none;">&rarr; Factory Reset Guide</a></li>
+            <li><a href="#factory-reset" style="color: var(--text-secondary); text-decoration: none;">&rarr; Password Recovery and Factory Reset</a></li>
             <li><a href="#faqs" style="color: var(--text-secondary); text-decoration: none;">&rarr; Frequently Asked Questions</a></li>
           </ul>
         </div>
@@ -12986,11 +12923,11 @@ def generate_custom_10_10_10_1_page():
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">Default Username:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">admin</td>
+              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">Model or owner-specific</td>
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">Default Password:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">admin / password</td>
+              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">Model or owner-specific</td>
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">Primary Use:</td>
@@ -13015,7 +12952,6 @@ def generate_custom_10_10_10_1_page():
           <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.88rem; line-height: 1.7;">
             <li style="margin-bottom: 0.5rem;"><a href="/howto/access-my-router-settings-page/" style="color: var(--text-secondary); text-decoration: none;">&rarr; Access Router Settings Page</a></li>
             <li style="margin-bottom: 0.5rem;"><a href="/howto/change-wifi-password/" style="color: var(--text-secondary); text-decoration: none;">&rarr; Change Wi-Fi Password</a></li>
-            <li style="margin-bottom: 0.5rem;"><a href="/howto/30-second-hard-factory-reset/" style="color: var(--text-secondary); text-decoration: none;">&rarr; 30-Second Hard Factory Reset</a></li>
             <li style="margin-bottom: 0.5rem;"><a href="/howto/why-is-192-168-1-1-not-working/" style="color: var(--text-secondary); text-decoration: none;">&rarr; Why 192.168.1.1 Fails to Open</a></li>
           </ul>
         </div>
@@ -15900,25 +15836,25 @@ def generate_custom_192_168_50_1_page():
     howto_schema = {
         "@type": "HowTo",
         "name": "How to Log In to 192.168.50.1 ASUS Router Admin Page",
-        "description": "Step-by-step instructions to log into 192.168.50.1 (router.asus.com), access the ASUSWRT web dashboard, configure Wi-Fi, and resolve connection errors.",
+        "description": "Step-by-step instructions to log into 192.168.50.1 (www.asusrouter.com), access the ASUSWRT web dashboard, configure Wi-Fi, and resolve connection errors.",
         "step": [
             {
                 "@type": "HowToStep",
                 "position": 1,
                 "name": "Connect to ASUS Network",
-                "text": "Connect to your ASUS router via Wi-Fi or Ethernet cable. Turn off cellular data and disconnect any active VPN."
+                "text": "Connect to your ASUS router through Wi-Fi or an Ethernet port documented for setup."
             },
             {
                 "@type": "HowToStep",
                 "position": 2,
-                "name": "Enter 192.168.50.1 or router.asus.com",
-                "text": "Type http://192.168.50.1 or http://router.asus.com into the browser address bar, not the search engine query bar. Press Enter."
+                "name": "Enter 192.168.50.1 or www.asusrouter.com",
+                "text": "Type the ASUS management address documented for your model into the browser’s address bar, not a search box."
             },
             {
                 "@type": "HowToStep",
                 "position": 3,
                 "name": "Sign In to ASUSWRT",
-                "text": "Sign in with your configured administrator username and password, or use the default admin credentials found on the router sticker."
+                "text": "Use the username and password you chose during Quick Internet Setup. Follow the setup wizard or your exact model’s label and manual for an unconfigured router."
             },
             {
                 "@type": "HowToStep",
@@ -15943,15 +15879,15 @@ def generate_custom_192_168_50_1_page():
                 "name": "What is 192.168.50.1?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "It is a private IPv4 address, best known as the default LAN IP of ASUS routers."
+                    "text": "It is a private IPv4 address that ASUS documents as a local management address on some routers."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Is 192.168.50.1 the same as router.asus.com?",
+                "name": "Is 192.168.50.1 the same as www.asusrouter.com?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "On ASUS routers, yes. Both open the exact same ASUSWRT web administration dashboard."
+                    "text": "Both can open the same settings on supported models. Use the address and protocol documented for yours. In access point mode, the ASUS may have a different assigned IP."
                 }
             },
             {
@@ -15967,7 +15903,7 @@ def generate_custom_192_168_50_1_page():
                 "name": "Is it safe?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, from inside your own network. The risk comes from weak passwords and outdated firmware."
+                    "text": "A private address alone does not prove you reached your ASUS router. Verify the device and do not enter credentials on an unexpected login page or browser certificate warning."
                 }
             },
             {
@@ -15975,7 +15911,7 @@ def generate_custom_192_168_50_1_page():
                 "name": "What if I forgot my router password?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Try the credentials you set during initial setup. If they are lost, factory reset the router and run the setup wizard again."
+                    "text": "Try the credentials you set. If you still cannot recover access, follow your exact model’s reset instructions only as a last resort."
                 }
             }
         ]
@@ -16001,10 +15937,9 @@ def generate_custom_192_168_50_1_page():
         <section id="quick-answer" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Answer</h2>
           <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Connect to the router by Wi-Fi or Ethernet. Turn off mobile data and any VPN.</li>
-            <li>Type <code>192.168.50.1</code> or <code>router.asus.com</code> into the <strong>address bar</strong>, not the search bar.</li>
-            <li>Sign in with the username and password you created, or the defaults on the label.</li>
-            <li>Change the admin password and Wi-Fi password straight away.</li>
+            <li>Connect to the ASUS router by Wi-Fi or Ethernet. If a personal VPN or mobile data interferes, pause it temporarily, then restore it.</li>
+            <li>Type the address documented for your model, such as <code>192.168.50.1</code> or <code>www.asusrouter.com</code>, into the browser’s <strong>address bar</strong>.</li>
+            <li>Sign in with the username and password you set, or follow the setup wizard and the instructions for your model.</li>
           </ol>
           <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
             <strong>Can’t open 192.168.50.1?</strong> Check your device’s <a href="#find-real-gateway">current gateway address</a>. If the ASUS is in Access Point mode, that address may belong to your main router. Use its connected-device list or <a href="https://www.asus.com/global/support/faq/1050844/">ASUS Device Discovery</a> to find the ASUS unit’s assigned IP.
@@ -16017,7 +15952,7 @@ def generate_custom_192_168_50_1_page():
         </figure>
 
         <div class="lead-text" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 2rem;">
-          <strong>192.168.50.1 is mainly an ASUS router address, not a generic one.</strong> ASUS routers running ASUSWRT use it as their default LAN IP, and the same page also opens at <code>router.asus.com</code>. A few other routers use it too, usually because someone changed the LAN range. It works only while your device is connected to that router. If it fails, check which address the ASUS router actually uses.
+          <strong>192.168.50.1 is a local management address on some ASUS routers.</strong> <a href="https://www.asus.com/support/faq/1005263/" rel="nofollow">ASUS’s Web GUI guide</a> also lists <code>www.asusrouter.com</code>. Check your model’s instructions or find the current address if setup changed it.
         </div>
 
         <!-- Quick Reference -->
@@ -16034,23 +15969,23 @@ def generate_custom_192_168_50_1_page():
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login URL</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://192.168.50.1</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://192.168.50.1</code>The address listed in your model manual or currently used by your ASUS</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Alternate URL</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://router.asus.com</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://www.asusrouter.com</code><code>www.asusrouter.com</code> on supported models</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical devices</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">ASUS RT, GT, ZenWiFi, and ROG routers</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common username</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Administrator username</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The username you set, or check the exact model’s instructions</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> on older units, otherwise the one you created</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Administrator password</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The password you set, or check the exact model’s instructions</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Interface</td>
@@ -16084,14 +16019,14 @@ def generate_custom_192_168_50_1_page():
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check your gateway IP, then reconnect</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>router.asus.com</code> fails but the IP works</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>www.asusrouter.com</code> fails but the IP works</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">DNS or browser resolver issue</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the direct IP address <code>http://192.168.50.1</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the confirmed local IP and protocol documented for the model</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Search results appear instead of the login page</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">IP typed into the browser search engine box</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Retype it in the address bar with <code>http://</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Type the documented URL into the browser address bar</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Setup wizard appears instead of a login</td>
@@ -16122,7 +16057,7 @@ def generate_custom_192_168_50_1_page():
         <section id="what-is-192-168-50-1" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What Is 192.168.50.1?</h2>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            It is a private IPv4 address in the <code>192.168.x.x</code> range. ASUS specifically engineered its modern routers to use <code>192.168.50.1</code> as their default subnet so that home installations are significantly less likely to clash with the ubiquitous <code>192.168.1.x</code> and <code>192.168.0.x</code> ranges used by broadband ISP modems and fiber gateways.
+            It is a private IPv4 address used for local management on some ASUS models. It is not fixed across ASUS routers or operating modes.
           </p>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
             Think of it as the control panel of your ASUS network. The same IP address on another private network belongs to a completely separate local device.
@@ -16154,7 +16089,7 @@ def generate_custom_192_168_50_1_page():
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Connect by Wi-Fi or Ethernet.</li>
             <li>Open any browser (Chrome, Edge, Safari, Firefox).</li>
-            <li>Enter <code>http://192.168.50.1</code> or <code>http://router.asus.com</code>.</li>
+            <li>Enter the management address and protocol documented for your model.</li>
             <li>Sign in with your credentials.</li>
           </ol>
 
@@ -16166,14 +16101,14 @@ def generate_custom_192_168_50_1_page():
           <h3 style="font-size: 1.2rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem;">iPhone &amp; iPad</h3>
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Open <em>Settings &gt; Wi-Fi</em> and join your ASUS network.</li>
-            <li>Open Safari and enter <code>192.168.50.1</code>.</li>
+            <li>Open Safari and enter the confirmed ASUS management address.</li>
             <li>Sign in with your admin credentials.</li>
           </ol>
 
           <h3 style="font-size: 1.2rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem;">Android</h3>
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Open <em>Settings &gt; Wi-Fi</em> and join your ASUS network.</li>
-            <li>Open Chrome and enter <code>192.168.50.1</code>.</li>
+            <li>Open Chrome and enter the confirmed ASUS management address.</li>
             <li>Sign in with your admin credentials.</li>
           </ol>
 
@@ -16185,51 +16120,7 @@ def generate_custom_192_168_50_1_page():
         <!-- Default Credentials -->
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Credentials</h2>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Check the physical label on your router first:
-          </p>
-
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-50-1-asus-router-label-credentials.webp" alt="Hardware specification label on ASUS router showing default IP 192.168.50.1, router.asus.com, default credentials, and serial number" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Router underside sticker showing default admin username, password, and serial number.</figcaption>
-          </figure>
-
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
-            <table class="data-table" style="width: 100%; border-collapse: collapse;">
-              <thead>
-                <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Situation</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Username</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">New or reset ASUS router</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Often <code>admin</code>, or you are prompted to create a password during setup</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Router you already configured</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The username you set</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The password you set</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Older ASUS units</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Other brands using this IP</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varies</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the device label</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-top: 1rem;">
-            Newer ASUS firmware versions enforce creating a unique username and strong password during initial setup. Always replace any factory default credentials immediately.
-          </p>
+          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">Use the username and password you set when you configured the router. If it is new or has been reset, follow <a href="https://www.asus.com/uk/support/faq/1044663/" rel="nofollow">ASUS Quick Internet Setup</a> and create the login when prompted. If your exact model supplies factory credentials, use the device label or its manual.</p>
         </section>
 
         <!-- First Setup -->
@@ -16238,7 +16129,7 @@ def generate_custom_192_168_50_1_page():
           <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Connect your modem or fiber ONT to the router's blue/yellow <strong>WAN (Internet) port</strong> using an Ethernet cable.</li>
             <li>Power on the modem first and wait for its online lights to settle, then power on the ASUS router.</li>
-            <li>Connect your computer or phone to the router via Ethernet or default Wi-Fi, then open <code>http://router.asus.com</code>.</li>
+            <li>Connect your computer or phone to the router via Ethernet or default Wi-Fi, then open <code>http://www.asusrouter.com</code>.</li>
             <li>Follow the Quick Internet Setup (QIS) wizard and allow it to automatically detect your broadband connection type (Automatic IP, PPPoE, etc.).</li>
             <li>Set your custom Wi-Fi network name (SSID), Wi-Fi password, and router administrator login credentials.</li>
             <li>Check for and install the latest firmware updates when prompted.</li>
@@ -16262,7 +16153,7 @@ def generate_custom_192_168_50_1_page():
         <section id="change-wifi" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Change Wi-Fi Name and Password</h2>
           <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Log in at <code>http://192.168.50.1</code> or <code>http://router.asus.com</code>.</li>
+            <li>Log in at your confirmed ASUS management address.</li>
             <li>Open <strong>Wireless &gt; General</strong> from the left-hand navigation menu.</li>
             <li>Select the 2.4 GHz, 5 GHz, or 6 GHz band (or unified Smart Connect).</li>
             <li>Enter your new <strong>Network Name (SSID)</strong> and <strong>WPA Pre-Shared Key</strong>.</li>
@@ -16339,25 +16230,25 @@ def generate_custom_192_168_50_1_page():
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid var(--accent);">
             <h3 style="font-size: 1.15rem; font-weight: 700; margin: 0 0 0.5rem 0;">1. 192.168.50.1 will not load</h3>
             <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary); line-height: 1.6;"><strong>Cause:</strong> You are on the wrong network, your gateway IP is different, or a VPN is active.</p>
-            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Disconnect any active VPN and mobile data, confirm your gateway IP via <code>ipconfig</code>, and retry using <code>http://router.asus.com</code>.</p>
+            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Confirm your gateway or look up the ASUS address in Access Point mode. If a personal VPN or mobile data interferes, pause it temporarily and restore it after checking.</p>
           </div>
 
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid #f59e0b;">
             <h3 style="font-size: 1.15rem; font-weight: 700; margin: 0 0 0.5rem 0;">2. Cannot log in</h3>
             <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary); line-height: 1.6;"><strong>Cause:</strong> The administrator password was customized or entered incorrectly.</p>
-            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Try the custom username and password you created during initial setup. If lost, perform a hardware factory reset.</p>
+            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Try the username and password you created during setup. Consult <a href="https://www.asus.com/support/faq/1044653/" rel="nofollow">ASUS’s login recovery guidance</a> before considering a reset.</p>
           </div>
 
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid #ef4444;">
             <h3 style="font-size: 1.15rem; font-weight: 700; margin: 0 0 0.5rem 0;">3. Double NAT</h3>
             <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary); line-height: 1.6;"><strong>Cause:</strong> Your ASUS router sits behind an ISP gateway, and both devices are actively performing NAT routing.</p>
-            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Enable Bridge Mode or IP Passthrough on the ISP gateway, or switch your ASUS router to pure Access Point (AP) mode under <em>Administration &gt; Operation Mode</em>.</p>
+            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Double NAT does not necessarily prevent local login. If your network needs a different setup, consult both device manuals and check with the ISP before changing its gateway mode.</p>
           </div>
 
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid #f59e0b;">
             <h3 style="font-size: 1.15rem; font-weight: 700; margin: 0 0 0.5rem 0;">4. No internet after setup</h3>
             <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary); line-height: 1.6;"><strong>Cause:</strong> Incorrect WAN connection type, a loose Ethernet cable, or an ISP MAC binding restriction.</p>
-            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Check the WAN cable, restart the modem and ASUS router in order, and clone your computer's MAC address under <em>WAN &gt; Internet Connection &gt; MAC Clone</em> if your ISP requires it.</p>
+            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Check the WAN cable and the connection type specified by your ISP. Change the MAC address setting only if your ISP tells you to.</p>
           </div>
 
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid #ef4444;">
@@ -16370,24 +16261,8 @@ def generate_custom_192_168_50_1_page():
         <!-- Factory Reset -->
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Reset</h2>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Use this recovery procedure only when you cannot regain administrator access:
-          </p>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Leave the router powered on.</li>
-            <li>Press and hold the recessed <strong>Reset</strong> button on the rear panel for <strong>5 to 10 seconds</strong> until the power LED starts blinking slowly.</li>
-            <li>Release the button and wait 2 to 3 minutes for the router to reboot completely.</li>
-            <li>Open <code>http://router.asus.com</code> or <code>http://192.168.50.1</code> and complete the Quick Internet Setup wizard.</li>
-          </ol>
-
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-50-1-factory-reset-button-pinhole.webp" alt="Close-up macro photo of a hand pressing the reset button on an ASUS router" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Pressing the Reset button for 5 to 10 seconds until the power LED blinks restores factory default settings.</figcaption>
-          </figure>
-
-          <div style="background: rgba(239, 68, 68, 0.08); border-left: 4px solid #ef4444; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Warning:</strong> A reset completely erases all Wi-Fi settings, port forwarding rules, and your custom router login. Back up your settings first under <em>Administration &gt; Restore/Save/Upload Setting</em> if you still have administrative access.
-          </div>
+          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">A factory reset clears your custom Wi-Fi and router settings and may interrupt internet service. Try to recover access first and back up your settings if you can. If the router belongs to your provider, check with them before resetting.</p>
+          <p style="line-height: 1.8; color: var(--text-secondary);">If a reset is necessary, follow <a href="https://www.asus.com/global/support/faq/1000925/" rel="nofollow">ASUS’s reset guidance</a> and the exact procedure for your model. Do not assume that reset-button timing or LED behavior applies across models.</p>
         </section>
 
         <!-- Common Misspellings -->
@@ -16400,8 +16275,8 @@ def generate_custom_192_168_50_1_page():
             <li><code>192.168.50.1.1</code> &mdash; An invalid five-octet IP address.</li>
             <li><code>192.168.5o.1</code> &mdash; Typing the letter <code>o</code> instead of the digit <code>0</code>.</li>
             <li><code>192.168.050.1</code> &mdash; An unneeded leading zero rejected by web browsers.</li>
-            <li><code>192.168.5.1</code> or <code>192.168.0.1</code> &mdash; Different Class C private gateways (<a href="/ip/192-168-0-1/">192.168.0.1 guide</a>).</li>
-            <li><code>router.asus.net</code> &mdash; An incorrect domain suffix; use <code>router.asus.com</code>.</li>
+            <li><code>192.168.5.1</code> or <code>192.168.0.1</code> &mdash; Different private gateway addresses (<a href="/ip/192-168-0-1/">192.168.0.1 guide</a>).</li>
+            <li><code>router.asus.net</code> &mdash; An incorrect domain suffix; use <code>www.asusrouter.com</code>.</li>
             <li><code>192.168.1.1</code> &mdash; A different default router gateway (<a href="/ip/192-168-1-1/">192.168.1.1 guide</a>).</li>
           </ul>
         </section>
@@ -16412,11 +16287,11 @@ def generate_custom_192_168_50_1_page():
           <div class="faq-list" style="display: flex; flex-direction: column; gap: 1rem;">
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">What is 192.168.50.1?</h3>
-              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">It is a private IPv4 address, best known as the default LAN IP of ASUS routers.</p>
+              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">It is a private IPv4 address that ASUS documents as a local management address on some routers.</p>
             </div>
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
-              <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">Is 192.168.50.1 the same as router.asus.com?</h3>
-              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">On ASUS routers, yes. Both open the exact same ASUSWRT web administration dashboard.</p>
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">Is 192.168.50.1 the same as www.asusrouter.com?</h3>
+              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Both can open the same settings on supported models. Use the address and protocol documented for yours. In access point mode, the ASUS may have a different assigned IP.</p>
             </div>
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">Can I open it from outside my home?</h3>
@@ -16424,11 +16299,11 @@ def generate_custom_192_168_50_1_page():
             </div>
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">Is it safe?</h3>
-              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Yes, from inside your own network. The risk comes from weak passwords and outdated firmware.</p>
+              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">A private address alone does not prove you reached your ASUS router. Verify the device and do not enter credentials on an unexpected login page or browser certificate warning.</p>
             </div>
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">What if I forgot my router password?</h3>
-              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Try the credentials you set during setup. If they are lost, factory reset the router and set it up again.</p>
+              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Try the credentials you set. If you still cannot recover access, follow your exact model’s reset instructions only as a last resort.</p>
             </div>
           </div>
         </section>
@@ -16437,7 +16312,7 @@ def generate_custom_192_168_50_1_page():
         <section id="bottom-line" style="margin-bottom: 2.5rem; background: var(--bg-secondary); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-color);">
           <h2 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 0.75rem;">Bottom Line</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            <strong>192.168.50.1 is the default admin address of ASUS routers, also reachable at <code>router.asus.com</code>.</strong> Connect to the router, enter the address in your browser, and sign in with the credentials you set. If it fails, check the gateway or find the ASUS unit’s assigned IP in Access Point mode.
+            <strong>192.168.50.1 is a common ASUS management address, not a universal one.</strong> Connect to the router, enter the address in your browser, and sign in with the credentials you set. If it fails, check the gateway or find the ASUS unit’s assigned IP in Access Point mode.
           </p>
           <div style="background: var(--bg-primary); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 6px 6px 0;">
             <strong>Can’t open 192.168.50.1?</strong> Check your device’s <a href="#find-real-gateway">current gateway address</a>. If the ASUS is in Access Point mode, that address may belong to your main router. Use its connected-device list or <a href="https://www.asus.com/global/support/faq/1050844/">ASUS Device Discovery</a> to find the ASUS unit’s assigned IP.
@@ -16477,23 +16352,11 @@ def generate_custom_192_168_50_1_page():
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">Web Domain:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">router.asus.com</td>
+              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">www.asusrouter.com</td>
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">OS / Interface:</td>
               <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">ASUSWRT / ROG</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Subnet Mask:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">255.255.255.0</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Default Username:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">admin</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Default Password:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">admin / custom</td>
             </tr>
           </table>
         </div>
@@ -16535,8 +16398,8 @@ def generate_custom_192_168_50_1_page():
 
 def generate_custom_192_168_212_1_page():
     canonical = "https://routeriphub.com/ip/192-168-212-1/"
-    title = "192.168.212.1 Router Login: Default Username, Password & Setup (USA)"
-    desc = "Log in at 192.168.212.1, find the default credentials, fix the page not loading, and secure your router. Includes a reset and setup checklist."
+    title = "192.168.212.1 Zyxel Multy Login and Address Guide"
+    desc = "Find the correct Zyxel Multy management address. 192.168.212.1 applies to some models in Standard Mode; Bridge Mode uses an assigned address."
 
     breadcrumbs = [
         ("Home", "/"),
@@ -16547,7 +16410,7 @@ def generate_custom_192_168_212_1_page():
     tech_schema = {
         "@context": "https://schema.org",
         "@type": "TechArticle",
-        "headline": "192.168.212.1 — Router Admin Login, Default Credentials & Setup Guide",
+        "headline": "192.168.212.1 Zyxel Multy Login and Address Guide",
         "description": desc,
         "author": {
             "@type": "Person",
@@ -16569,32 +16432,32 @@ def generate_custom_192_168_212_1_page():
     howto_schema = {
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": "How to Log In to 192.168.212.1 Router Admin Gateway",
-        "description": "Step-by-step instructions for connecting to and accessing the 192.168.212.1 administration dashboard.",
+        "name": "How to Find and Sign In to Your Zyxel Multy",
+        "description": "Check the Zyxel Multy model and operating mode to find its local management address.",
         "step": [
             {
                 "@type": "HowToStep",
                 "position": 1,
                 "name": "Connect to the Network",
-                "text": "Connect your device to the router via Wi-Fi or Ethernet cable. Turn off mobile cellular data and any active VPN."
+                "text": "Connect to the Multy network or an Ethernet port documented for local setup."
             },
             {
                 "@type": "HowToStep",
                 "position": 2,
                 "name": "Open Web Browser",
-                "text": "Open a web browser and enter http://192.168.212.1 into the top address bar, not into a search engine query box."
+                "text": "Type the management address documented for your model, or the assigned address for a bridged Multy, into the browser’s address bar."
             },
             {
                 "@type": "HowToStep",
                 "position": 3,
                 "name": "Verify Product Branding",
-                "text": "Check the product brand and model name on the sign-in screen before typing your login credentials."
+                "text": "Confirm you are on the correct device. Stop before entering credentials on an unexpected login or certificate warning."
             },
             {
                 "@type": "HowToStep",
                 "position": 4,
                 "name": "Enter Credentials",
-                "text": "Enter the username and password printed on the router label sticker (default is typically admin / 1234 or admin / admin)."
+                "text": "Use the administrator credentials you set, or follow the exact model’s first-time login instructions."
             },
             {
                 "@type": "HowToStep",
@@ -16619,18 +16482,18 @@ def generate_custom_192_168_212_1_page():
             },
             {
                 "@type": "Question",
-                "name": "Which brand uses 192.168.212.1?",
+                "name": "Which Zyxel Multy devices use 192.168.212.1?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "ZyXEL is the brand most often linked to it (notably Multy mesh systems and select wireless routers). Confirm against your own physical device label."
+                    "text": "Some Zyxel Multy models use 192.168.212.1 or 192.168.212.5 in Standard Mode. A bridged Multy uses its assigned address instead."
                 }
             },
             {
                 "@type": "Question",
-                "name": "What is the default password?",
+                "name": "Which password should I use?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Check the sticker first. If nothing is printed, admin / 1234 and admin / admin are the most frequently listed pairs."
+                    "text": "Use the administrator password you set or follow your Multy model’s first-time login instructions. The IP address does not determine the password."
                 }
             },
             {
@@ -16638,7 +16501,7 @@ def generate_custom_192_168_212_1_page():
                 "name": "Can I use this IP from my phone?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, if the phone is on the router's Wi-Fi and mobile data is off."
+                    "text": "Yes, if the phone is connected to the network where the Multy is managed. If cellular fallback interferes, pause it temporarily."
                 }
             },
             {
@@ -16646,7 +16509,7 @@ def generate_custom_192_168_212_1_page():
                 "name": "Why does it work at home but not at my office?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Each network has its own gateway. Your office router will use a different address."
+                    "text": "Different networks can reuse the same private address for different devices. Confirm the device you are managing before signing in."
                 }
             }
         ]
@@ -16669,10 +16532,10 @@ def generate_custom_192_168_212_1_page():
       <article class="article-content">
         <header style="margin-bottom: 2rem;">
           <h1 style="font-size: 2.1rem; font-weight: 800; line-height: 1.25; margin-bottom: 1rem; color: var(--text-primary);">
-            192.168.212.1 — Router Admin Login, Default Credentials &amp; Setup Guide
+            192.168.212.1 Zyxel Multy Login and Address Guide
           </h1>
           <p style="font-size: 1.1rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            192.168.212.1 is a private IPv4 address that a few routers use as their admin gateway. Type <code>http://192.168.212.1</code> into a browser while connected to that router's network. Then sign in with the username and password printed on the device label. If the label is missing, the most commonly listed default pair is <code>admin</code> / <code>1234</code>.
+            Some Zyxel Multy devices use <code>192.168.212.1</code> or <code>192.168.212.5</code> in Standard Mode. Check your model’s manual before signing in. In Bridge (AP) Mode, find the Multy’s current address in the main router’s connected-device list.
           </p>
         </header>
 
@@ -16696,31 +16559,15 @@ def generate_custom_192_168_212_1_page():
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login URL</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="http://192.168.212.1" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">http://192.168.212.1</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="http://192.168.212.1" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">http://192.168.212.1</a>Use the address documented for your model or the assigned address in Bridge Mode</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Associated Brands</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">ZyXEL (Multy M1/X/Plus mesh, NBG series wireless routers)</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Default Username</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Default Password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>1234</code> (or check the physical sticker on the router underside)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Selected Zyxel Multy models</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Address Block</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">RFC 1918 Private IPv4 (Class C 192.168.0.0/16)</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Subnet Mask</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">255.255.255.0 (/24)</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Usable DHCP Range</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">192.168.212.2 &ndash; 192.168.212.254 (253 host devices)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">RFC 1918 Private IPv4 (192.168.0.0/16)</td>
                 </tr>
               </tbody>
             </table>
@@ -16730,37 +16577,29 @@ def generate_custom_192_168_212_1_page():
         <!-- What is 192.168.212.1? -->
         <section id="what-is" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What is 192.168.212.1?</h2>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            192.168.212.1 is a private address inside the 192.168.0.0/16 block that RFC 1918 reserves for internal networks. It is never routed on the public internet. Your router listens on it from inside your home or office LAN, so the address only works while you are connected to that router.
-          </p>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            The 192.168.0.0/16 block holds 65,536 addresses. Most consumer routers ship on <code>192.168.0.1</code> or <code>192.168.1.1</code>. 192.168.212.1 is unusual. If your router uses it, one of three things happened: the manufacturer chose it, an ISP or installer changed it, or someone customized the LAN subnet.
-          </p>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Router directories link the address mostly to ZyXEL devices. Some lists name many other brands, and those lists often go unverified against model manuals. Trust the sticker on your own unit over any brand list online.
-          </p>
+          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">This private IPv4 address is not routed over the public internet. <a href="https://www.zyxel.com/web-help-app/MultyWiFiSeries/MultyApp2.6.0/h_Trouble_Access_Login.html" rel="nofollow">Zyxel’s Multy guide</a> lists <code>192.168.212.1</code> and <code>192.168.212.5</code> for different Multy models in Standard Mode. The IP does not identify the brand or the password on another network.</p>
         </section>
 
         <!-- How to log in at 192.168.212.1 -->
         <section id="how-to-login" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">How to log in at 192.168.212.1</h2>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            You can reach the admin page in about two minutes. You need a device on the router's network and a web browser.
+            Use the web interface only if your model documents one. Connect to the network where your Multy is managed.
           </p>
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li><strong>Connect to the router</strong> by Wi-Fi or an Ethernet cable. Ethernet is more reliable for setup.</li>
-            <li><strong>Open a browser</strong> and enter <code>http://192.168.212.1</code> in the address bar, not the search box.</li>
-            <li><strong>Check the product name</strong> on the sign-in page before you type any credentials.</li>
-            <li><strong>Enter the username and password</strong> from the device label.</li>
+            <li><strong>Open a browser</strong> and enter your model’s documented management address or the Multy’s assigned IP in the address bar, not the search box.</li>
+            <li><strong>Verify the device.</strong> Stop before entering credentials if the sign-in page is unexpected or the browser shows a certificate warning.</li>
+            <li><strong>Use the administrator credentials you set</strong> or follow the first-time instructions for your exact model.</li>
             <li><strong>Click Log In</strong> to open the dashboard.</li>
           </ol>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            If the model's manual names HTTPS or a specific port, use that exact URL. Some firmware refuses plain HTTP.
+            Use the protocol and port documented for the model. HTTP is unencrypted; use it only if the manual specifies it, on your own trusted local network.
           </p>
 
           <figure style="margin: 1.5rem 0 2rem 0;">
             <img src="/images/howto/browser-address-bar-vs-search-bar-192-168-212-1.webp" alt="Browser address bar versus search bar comparison when typing 192.168.212.1" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Always type 192.168.212.1 into the browser address bar at the top, not into the search engine query box.</figcaption>
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Type the address confirmed for your Multy into the address bar, not the search box.</figcaption>
           </figure>
 
           <h3 style="font-size: 1.2rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.5rem;">Steps by Platform</h3>
@@ -16768,19 +16607,19 @@ def generate_custom_192_168_212_1_page():
             <div style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-primary);">Windows / Mac PC</h4>
               <p style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin: 0;">
-                Plug an Ethernet cable from your computer into LAN Port 1 on the router, open Chrome, Edge, or Safari, and navigate to <code>http://192.168.212.1</code>.
+                Use an Ethernet port documented for local setup or join the correct Wi-Fi network. Open the management address in your browser.
               </p>
             </div>
             <div style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-primary);">iPhone / iPad</h4>
               <p style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin: 0;">
-                Connect to the router Wi-Fi under <em>Settings &gt; Wi-Fi</em>, turn off Mobile Data in Cellular settings, open Safari, and go to <code>192.168.212.1</code>.
+                Join the Multy network under <em>Settings &gt; Wi-Fi</em>, then open the confirmed management address in Safari.
               </p>
             </div>
             <div style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-primary);">Android Smartphone</h4>
               <p style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin: 0;">
-                Swipe down to turn off Mobile Data. Join the router Wi-Fi network, launch Google Chrome, and enter <code>http://192.168.212.1</code> directly in the URL bar.
+                Join the Multy network and open the confirmed management address in the browser’s address bar.
               </p>
             </div>
           </div>
@@ -16789,60 +16628,8 @@ def generate_custom_192_168_212_1_page():
         <!-- Default username and password -->
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default username and password</h2>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Default credentials depend on the model and firmware, and the label on the device overrides any list. For this address, the commonly reported pairs are short.
-          </p>
-
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-212-1-router-label-default-password.webp" alt="Hardware specification label sticker on Zyxel router showing default IP 192.168.212.1, admin credentials, MAC address, and serial number" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Router underside sticker displaying default credentials, MAC address, and factory gateway IP.</figcaption>
-          </figure>
-
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
-            <table class="data-table" style="width: 100%; border-collapse: collapse;">
-              <thead>
-                <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Username</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Notes</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>1234</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Typical for ZyXEL wireless routers</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The most common generic default</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><em>(blank)</em></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Seen on some firmware</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>password</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Seen on some firmware</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>root</code> or <code>user</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">varies</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Reported on a few models</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-top: 1rem;">
-            Try the pairs one at a time. Stop after three or four failures, because repeated guessing can lock some firmware for several minutes. A blank field in a public list is a database entry. It does not prove the real password is empty.
-          </p>
-          <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Important Distinction:</strong> Your Wi-Fi password and your admin password are separate credentials. The Wi-Fi password connects devices to the network. The admin password opens the settings page.
-          </div>
+          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">No username or password is implied by this address. Use the administrator credentials you set, or follow your exact Multy model’s first-time sign-in instructions. The password printed for joining Wi-Fi may not be the administrator password.</p>
+          <p style="line-height: 1.8; color: var(--text-secondary);">If you configured the device in the Multy app, check <a href="https://www.zyxel.com/web-help-app/MultyWiFiSeries/MultyApp2.6.0/h_Trouble_Access_Login.html" rel="nofollow">Zyxel’s model-specific login instructions</a> before trying a default.</p>
         </section>
 
         <!-- Fix: 192.168.212.1 won't load -->
@@ -16852,15 +16639,15 @@ def generate_custom_192_168_212_1_page():
             Most failures come from a wrong address or the wrong network. Work through these checks in order, and stop when the page loads.
           </p>
           <ul style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Confirm the gateway.</strong> Your router may not use this IP at all. On Windows, run <code>ipconfig</code> and read the Default Gateway line. On a Mac, open System Settings, Network, then Details, then TCP/IP, and read the Router field.</li>
-            <li><strong>Check the network.</strong> Mobile data and a VPN both route traffic away from the LAN. Turn them off.</li>
+            <li><strong>Confirm the mode and address.</strong> In Standard Mode, the Multy may be the gateway shown on your active connection. In Bridge Mode, check the main router’s connected-device list for the Multy’s assigned address.</li>
+            <li><strong>Check the network.</strong> Join the correct Wi-Fi. If a personal VPN or cellular fallback interferes, pause it temporarily and restore it when done.</li>
             <li><strong>Type it correctly.</strong> Four numbers, three dots, no spaces. Typing <code>192.168.21.1</code> is a common slip.</li>
             <li><strong>Try another browser.</strong> A private window rules out cached redirects and extensions.</li>
             <li><strong>Use a cable.</strong> A weak Wi-Fi link can drop the admin page halfway through loading.</li>
-            <li><strong>Restart the router.</strong> Power it off for 30 seconds, then retry.</li>
+            <li><strong>Restart the Multy if needed.</strong> Expect a short interruption; a restart does not erase settings.</li>
           </ul>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            If the gateway shown on your computer is <code>192.168.1.1</code>, <code>192.168.0.1</code> or <code>192.168.2.1</code>, use that address instead. Some ISP modems use <code>192.168.100.1</code>. The gateway your computer reports decides, and it wins over any guide.
+            The gateway your computer reports might be an upstream router, not the Multy you want to manage. Use the main router’s connected-device list in Bridge Mode.
           </p>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.5rem;">
             If you run two routers in a chain, such as an ISP gateway plus your own, the address you reach depends on which router your device is plugged into. Connect directly to the one you want to configure.
@@ -16896,35 +16683,15 @@ def generate_custom_192_168_212_1_page():
         <!-- Reset the router to factory settings -->
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Reset the router to factory settings</h2>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            A factory reset restores the default IP and credentials, and it erases every custom setting. Use it only when you cannot recover the admin password.
-          </p>
-          <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Leave the router powered on.</li>
-            <li>Find the small recessed Reset button on the back.</li>
-            <li>Hold it with a paperclip for about 10 seconds, until the lights flash.</li>
-            <li>Wait two minutes for the reboot.</li>
-            <li>Log in at the default address with the label credentials.</li>
-          </ol>
-
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-212-1-factory-reset-button-pinhole.webp" alt="Close-up macro photo of a hand using a paperclip to press the recessed factory reset pinhole button on a router back panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Holding down the recessed reset button with an unbent paperclip for 10 seconds to restore factory defaults.</figcaption>
-          </figure>
-
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Write down your ISP login details first, because you must re-enter them after a reset. Reset times differ by model, so check the manual if 10 seconds does nothing.
-          </p>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            If the router came from your ISP, the provider may manage its password remotely. In that case only the ISP can tell you the current password or reset the unit.
-          </p>
+          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">Look up the model’s recovery instructions before trying a factory reset. A reset erases custom settings and can interrupt internet service. If the device came from your ISP, check with them before resetting.</p>
+          <p style="line-height: 1.8; color: var(--text-secondary);">When a reset is necessary, follow the exact model’s manual. Do not assume a particular button, hold time, or LED pattern applies to your Multy.</p>
         </section>
 
         <!-- Is it safe to use default credentials? -->
         <section id="security" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Is it safe to use default credentials?</h2>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            No. Default usernames and passwords are published on dozens of public directories. Anyone on your network can try them in seconds.
+            Avoid leaving shared factory credentials in place. Set a unique administrator password when your model’s setup lets you do so.
           </p>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
             Leaving defaults in place is the most common router mistake. Change the admin login on day one. Then check the connected-devices list monthly for names you don't recognize.
@@ -16943,30 +16710,30 @@ def generate_custom_192_168_212_1_page():
             </details>
 
             <details style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1rem 1.25rem;">
-              <summary style="font-weight: 700; cursor: pointer; color: var(--text-primary); font-size: 1.05rem;">Which brand uses 192.168.212.1?</summary>
+              <summary style="font-weight: 700; cursor: pointer; color: var(--text-primary); font-size: 1.05rem;">Which Zyxel Multy devices use 192.168.212.1?</summary>
               <p style="margin-top: 0.75rem; line-height: 1.7; color: var(--text-secondary); font-size: 0.95rem;">
-                ZyXEL is the brand most often linked to it. Confirm against your own device label.
+                Some Zyxel Multy models use 192.168.212.1 or 192.168.212.5 in Standard Mode. A bridged Multy uses its assigned address instead.
               </p>
             </details>
 
             <details style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1rem 1.25rem;">
-              <summary style="font-weight: 700; cursor: pointer; color: var(--text-primary); font-size: 1.05rem;">What is the default password?</summary>
+              <summary style="font-weight: 700; cursor: pointer; color: var(--text-primary); font-size: 1.05rem;">Which password should I use?</summary>
               <p style="margin-top: 0.75rem; line-height: 1.7; color: var(--text-secondary); font-size: 0.95rem;">
-                Check the sticker first. If nothing is printed, <code>admin</code> / <code>1234</code> and <code>admin</code> / <code>admin</code> are the most frequently listed pairs.
+                Use the administrator password you set or follow your Multy model’s first-time login instructions. The IP address does not determine the password.
               </p>
             </details>
 
             <details style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1rem 1.25rem;">
               <summary style="font-weight: 700; cursor: pointer; color: var(--text-primary); font-size: 1.05rem;">Can I use this IP from my phone?</summary>
               <p style="margin-top: 0.75rem; line-height: 1.7; color: var(--text-secondary); font-size: 0.95rem;">
-                Yes, if the phone is on the router's Wi-Fi and mobile data is off.
+                Yes, if the phone is connected to the network where the Multy is managed. If cellular fallback interferes, pause it temporarily.
               </p>
             </details>
 
             <details style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1rem 1.25rem;">
               <summary style="font-weight: 700; cursor: pointer; color: var(--text-primary); font-size: 1.05rem;">Why does it work at home but not at my office?</summary>
               <p style="margin-top: 0.75rem; line-height: 1.7; color: var(--text-secondary); font-size: 0.95rem;">
-                Each network has its own gateway. Your office router will use a different address.
+                Different networks can reuse the same private address for different devices. Confirm the device you are managing before signing in.
               </p>
             </details>
           </div>
@@ -16999,19 +16766,7 @@ def generate_custom_192_168_212_1_page():
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">Primary Brand:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">ZyXEL</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Subnet Mask:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">255.255.255.0</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Default User:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">admin</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Default Pass:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">1234</td>
+              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">Selected Zyxel Multy models</td>
             </tr>
           </table>
         </div>
@@ -17032,7 +16787,6 @@ def generate_custom_192_168_212_1_page():
           <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.88rem; line-height: 1.7;">
             <li style="margin-bottom: 0.5rem;"><a href="/howto/access-my-router-settings-page/" style="color: var(--text-secondary); text-decoration: none;">&rarr; Access Router Settings Page</a></li>
             <li style="margin-bottom: 0.5rem;"><a href="/howto/change-wifi-password/" style="color: var(--text-secondary); text-decoration: none;">&rarr; Change Wi-Fi Password</a></li>
-            <li style="margin-bottom: 0.5rem;"><a href="/howto/30-second-hard-factory-reset/" style="color: var(--text-secondary); text-decoration: none;">&rarr; 30-Second Hard Factory Reset</a></li>
             <li style="margin-bottom: 0.5rem;"><a href="/howto/why-is-192-168-1-1-not-working/" style="color: var(--text-secondary); text-decoration: none;">&rarr; Why 192.168.1.1 Fails to Open</a></li>
           </ul>
         </div>
@@ -17054,7 +16808,7 @@ def generate_custom_192_168_212_1_page():
 def generate_custom_192_168_128_1_page():
     canonical = "https://routeriphub.com/ip/192-168-128-1/"
     title = "192.168.128.1 Router Login: Default Username, Password & Setup (USA)"
-    desc = "Log in at 192.168.128.1, find default credentials for ZTE hotspots and other devices, fix the page not loading, and lock down your router."
+    desc = "Open the Sprint ZTE MF975S Web UI at 192.168.128.1, check its documented login, and find the right management address for other devices."
 
     breadcrumbs = [
         ("Home", "/"),
@@ -17081,20 +16835,20 @@ def generate_custom_192_168_128_1_page():
             "@id": canonical
         },
         "datePublished": "2026-11-22T00:00:00+00:00",
-        "dateModified": "2026-11-22T00:00:00+00:00"
+        "dateModified": f"{TODAY}T00:00:00+00:00"
     }
 
     howto_schema = {
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": "How to Log In to 192.168.128.1 Router & Hotspot Admin Gateway",
-        "description": "Step-by-step instructions for connecting to and accessing the 192.168.128.1 administration portal.",
+        "name": "How to Log In to a Sprint ZTE MF975S Hotspot",
+        "description": "How to connect to the Sprint MF975S and open its documented local Web UI.",
         "step": [
             {
                 "@type": "HowToStep",
                 "position": 1,
                 "name": "Connect to Network",
-                "text": "Connect your phone, tablet, or laptop to the router or mobile hotspot network over Wi-Fi or USB/Ethernet cable."
+                "text": "Connect to your own Sprint MF975S hotspot over Wi-Fi or USB."
             },
             {
                 "@type": "HowToStep",
@@ -17106,13 +16860,13 @@ def generate_custom_192_168_128_1_page():
                 "@type": "HowToStep",
                 "position": 3,
                 "name": "Verify Device Interface",
-                "text": "Wait for the sign-in page to load, then confirm that the product branding matches your hotspot or router."
+                "text": "Check that the page is the Sprint Pocket Wi-Fi dashboard before entering a password."
             },
             {
                 "@type": "HowToStep",
                 "position": 4,
                 "name": "Enter Credentials",
-                "text": "Enter the username and password from the device label or manual (on ZTE MF975S, leave username blank and enter password)."
+                "text": "Select Login and enter the Web UI password. The Sprint MF975S has a password-only prompt."
             },
             {
                 "@type": "HowToStep",
@@ -17140,7 +16894,7 @@ def generate_custom_192_168_128_1_page():
                 "name": "Which devices use 192.168.128.1?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "ZTE hotspots such as the Sprint MF975S, some Franklin Wireless units, and Cisco Meraki Go gateways. Check your label."
+                    "text": "Sprint documents this address for the ZTE MF975S. Another device may use the same address; check its exact model and documentation."
                 }
             },
             {
@@ -17148,15 +16902,15 @@ def generate_custom_192_168_128_1_page():
                 "name": "What is the default password?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "For the ZTE MF975S, a blank username and the password password are the commonly listed pair. Other devices often use admin / admin."
+                    "text": "Sprint documents password as the factory Web UI password for the MF975S. The prompt does not ask for a username. Use your changed password if you set one."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Why does a Meraki Go gateway have no password?",
+                "name": "Does Meraki Go have a local login?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Meraki Go manages it through the cloud app, so local credentials are not the primary method."
+                    "text": "Some local status tabs ask for credentials. Use the device serial number with no password if no local password was set, or admin with the password configured in the Meraki Go app."
                 }
             },
             {
@@ -17190,7 +16944,7 @@ def generate_custom_192_168_128_1_page():
             192.168.128.1 — Router Admin Login, Default Credentials &amp; Setup Guide
           </h1>
           <p style="font-size: 1.1rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            192.168.128.1 is a private IPv4 gateway address. ZTE mobile hotspots, including the Sprint-branded MF975S, use it as their admin page. Connect to the device, open <code>http://192.168.128.1</code> in a browser, and sign in with the credentials on the label. On the MF975S, the commonly listed login is a blank username with the password <code>password</code>.
+            If you have the Sprint-branded ZTE MF975S Pocket Wi-Fi, connect to your own hotspot and open <code>http://192.168.128.1</code> or <code>http://myhotspot</code>. Select Login and enter the Web UI password. The prompt has no username field. Sprint documents <code>password</code> as the factory default for this model only.
           </p>
         </header>
 
@@ -17218,27 +16972,27 @@ def generate_custom_192_168_128_1_page():
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Primary Devices</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">ZTE Mobile Hotspots (MF975S, Sprint MiFi), Franklin Wireless, Cisco Meraki Go (GX20, GX50)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Sprint Pocket Wi-Fi (ZTE MF975S)</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Default Username</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>(blank)</code> or <code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Not requested on the Sprint MF975S</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Default Password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or <code>admin</code> (check device label)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> on the Sprint MF975S, if unchanged</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Address Block</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">RFC 1918 Private IPv4 (Class C 192.168.0.0/16)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">RFC 1918 private IPv4 (192.168.0.0/16)</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Subnet Mask</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">255.255.255.0 (/24)</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Usable DHCP Range</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">192.168.128.2 &ndash; 192.168.128.254 (253 client hosts)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Possible Client Addresses in a /24</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">192.168.128.2 &ndash; 192.168.128.254 if .1 is the gateway; the DHCP pool is separately configured</td>
                 </tr>
               </tbody>
             </table>
@@ -17255,15 +17009,10 @@ def generate_custom_192_168_128_1_page():
             Millions of networks reuse this exact address. Two homes can both have a router at 192.168.128.1 without any conflict, because neither one is visible from outside.
           </p>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            The address is far less common than <code>192.168.1.1</code> or <code>192.168.0.1</code>. Three device families are tied to it:
+            Sprint lists this address in its <a href="https://www.pcsforpeople.org/wp-content/uploads/2019/04/pcsforpeople-ztemf975s.pdf#page=62" rel="nofollow noopener" target="_blank">Pocket Wi-Fi user guide</a>. A private address alone does not tell you the brand or model.
           </p>
-          <ul style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>ZTE hotspots.</strong> The ZTE MF975S Sprint hotspot and similar MiFi units use it as the admin gateway.</li>
-            <li><strong>Franklin Wireless devices.</strong> Some hotspot and modem listings show it for this brand.</li>
-            <li><strong>Cisco Meraki Go gateways.</strong> The GX20 and GX50 cloud-managed gateways default to the 192.168.128.0/24 subnet, with usable addresses from .2 to .254.</li>
-          </ul>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Other lists add Comtrend and Aztech routers, but those claims are thinner. Treat any brand list as a starting point and confirm against your own device.
+            For Meraki Go, find the device's actual IP in the app, or follow <a href="https://documentation.meraki.com/Go/Operate_and_Maintain/User_Guides/Local_Status_Page_for_Meraki_Go_Hardware" rel="nofollow noopener" target="_blank">Cisco's local status page guide</a>. Do not assume its local address is 192.168.128.1.
           </p>
         </section>
 
@@ -17277,11 +17026,11 @@ def generate_custom_192_168_128_1_page():
             <li><strong>Connect to the router or hotspot network.</strong> Join via Wi-Fi or USB tethering.</li>
             <li><strong>Open a browser</strong> and type <code>http://192.168.128.1</code> in the address bar. Do not use the search box.</li>
             <li><strong>Wait for the sign-in page,</strong> then check that the product name matches your device.</li>
-            <li><strong>Enter the username and password</strong> from the label or manual.</li>
+            <li><strong>Select Login.</strong> On the Sprint MF975S, enter its Web UI password; there is no username field.</li>
             <li><strong>Click Login</strong> to open the dashboard.</li>
           </ol>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Some devices accept <code>https://</code> as well. Try it if the plain address refuses to load.
+            This HTTP address is documented for the Sprint MF975S on its own local network. For other models, follow the vendor’s documented address and protocol. Do not enter a password if the page or certificate warning is unexpected.
           </p>
 
           <figure style="margin: 1.5rem 0 2rem 0;">
@@ -17316,58 +17065,14 @@ def generate_custom_192_168_128_1_page():
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default username and password</h2>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            The label on your device overrides every list below. Defaults vary by brand and firmware, and carriers sometimes change them.
+            Use your changed Web UI password if applicable. Defaults vary by exact model, firmware and carrier; do not guess from the address.
           </p>
 
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-128-1-device-label-default-password.webp" alt="Hardware specification label sticker on ZTE mobile hotspot underside showing default IP 192.168.128.1, default password, IMEI, and SSID" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Mobile hotspot specification sticker showing default admin password, Wi-Fi credentials, and IMEI.</figcaption>
-          </figure>
-
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
-            <table class="data-table" style="width: 100%; border-collapse: collapse;">
-              <thead>
-                <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Device</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Username</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">ZTE MF975S (Sprint hotspot)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><em>(blank)</em></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>password</code></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">ZTE hotspots, other models</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>admin</code></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Generic router at this IP</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>admin</code> or <code>password</code></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Cisco Meraki Go GX20 / GX50</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Managed in the Meraki Go app</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Zyxel (other models)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>1234</code></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
           <p style="line-height: 1.8; color: var(--text-secondary); margin-top: 1rem;">
-            Leave the username field empty when the table shows blank. For the Meraki Go gateways, there is no local login to guess. Settings live in the Meraki Go mobile app and cloud dashboard, so the browser page may not offer a password prompt at all.
+            The Sprint MF975S uses a password-only prompt. Its documented default is <code>password</code> if you have not changed it.
           </p>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-top: 1rem;">
-            One public database reports <code>admin</code> / <code>admin</code> as the most frequent pair for this address, at about 26 percent of entries. Take that figure as a rough guide only. It comes from an unverified aggregate.
+            Cisco documents a separate Meraki Go local status login. The Configure and Ethernet tabs use the device serial number as the username with no password if none was set, or <code>admin</code> and the local password configured in the app.
           </p>
           <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
             <strong>Important Credential Distinction:</strong> Your Wi-Fi password and your admin password are separate. The first lets devices join. The second opens the settings page.
@@ -17382,17 +17087,17 @@ def generate_custom_192_168_128_1_page():
           </p>
           <ul style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li><strong>Check the real gateway.</strong> On Windows, run <code>ipconfig</code> and read the Default Gateway line. On a Mac, open System Settings, Network, Details, TCP/IP, and read the Router field. If it shows another address, use that one.</li>
-            <li><strong>Turn off mobile data and VPN.</strong> Both can send the request outside your local network.</li>
+            <li><strong>Check your network connection.</strong> Stay on the hotspot’s Wi-Fi. If a managed VPN blocks local access, ask its administrator or use another authorized device.</li>
             <li><strong>Retype the address.</strong> Four numbers and three dots. <code>192.168.138.1</code> and <code>192.168.128.1</code> are easy to confuse.</li>
             <li><strong>Switch browsers.</strong> A private window skips cached redirects and extensions.</li>
             <li><strong>Move closer or use a cable.</strong> Hotspots drop connections at the edge of range.</li>
             <li><strong>Restart the device.</strong> Power it off for 30 seconds, then retry.</li>
           </ul>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            If you own a Meraki Go gateway, stop here and use the app. The local page is not the main control surface. Hotspot users on a US carrier should also know that some carriers lock parts of the menu, so a missing setting is not always a fault.
+            For Meraki Go, use the app to locate your device and the Cisco guide above for local status and troubleshooting.
           </p>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.5rem;">
-            When the page loads but your password fails, try a factory reset. The steps are below.
+            If the page loads but your password fails, check whether you changed the Web UI password, whether you are entering the Wi-Fi key by mistake, and whether the carrier offers recovery.
           </p>
 
           <!-- Hotspot Web GUI Graphic -->
@@ -17426,26 +17131,10 @@ def generate_custom_192_168_128_1_page():
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Reset to factory settings</h2>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            A reset restores the default IP and credentials and wipes every custom setting. Use it when you can no longer recover the admin password.
-          </p>
-          <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Keep the device powered on.</li>
-            <li>Find the Reset pinhole. On many hotspots it sits under the battery cover or on the side.</li>
-            <li>Press and hold it with a paperclip for about 10 seconds.</li>
-            <li>Wait up to two minutes while the device reboots.</li>
-            <li>Log in at 192.168.128.1 with the label credentials.</li>
-          </ol>
-
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-128-1-factory-reset-button-pinhole.webp" alt="Close-up macro photo of a hand using a paperclip to press the recessed factory reset pinhole button on a mobile hotspot" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Pressing the recessed reset pinhole button with a paperclip to restore factory settings.</figcaption>
-          </figure>
-
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Note your Wi-Fi name and any custom settings first, because they vanish. If a Meraki Go gateway is the problem, a local reset may not remove it from your cloud account. Release it in the Meraki Go app as well.
+            Try the documented recovery options before factory resetting. A reset erases custom settings and can interrupt carrier service. If the hotspot was supplied by a carrier, ask them for the reset procedure for the exact model and firmware.
           </p>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            If a carrier supplied the unit, call them. They can confirm the current default password or replace the device.
+            Do not use a generic pinhole hold time or release a Meraki Go device from its account to fix a local sign-in problem.
           </p>
         </section>
 
@@ -17453,7 +17142,7 @@ def generate_custom_192_168_128_1_page():
         <section id="security" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Is it safe to keep default credentials?</h2>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            No. Default usernames and passwords for this address are published on many public sites. Anyone on your network can try <code>admin</code> / <code>admin</code> in seconds.
+            No. Default credentials are specific to devices, not addresses. If you still use the documented factory Web UI password on your MF975S, replace it with one you do not reuse.
           </p>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
             Change the admin login on day one. Then check the connected-devices list each month. If a name looks unfamiliar, change the Wi-Fi password straight away.
@@ -17474,21 +17163,21 @@ def generate_custom_192_168_128_1_page():
             <details style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1rem 1.25rem;">
               <summary style="font-weight: 700; cursor: pointer; color: var(--text-primary); font-size: 1.05rem;">Which devices use 192.168.128.1?</summary>
               <p style="margin-top: 0.75rem; line-height: 1.7; color: var(--text-secondary); font-size: 0.95rem;">
-                ZTE hotspots such as the Sprint MF975S, some Franklin Wireless units, and Cisco Meraki Go gateways. Check your label.
+                Sprint documents this address for the ZTE MF975S. Another device may use the same address; check its exact model and documentation.
               </p>
             </details>
 
             <details style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1rem 1.25rem;">
               <summary style="font-weight: 700; cursor: pointer; color: var(--text-primary); font-size: 1.05rem;">What is the default password?</summary>
               <p style="margin-top: 0.75rem; line-height: 1.7; color: var(--text-secondary); font-size: 0.95rem;">
-                For the ZTE MF975S, a blank username and the password <code>password</code> are the commonly listed pair. Other devices often use <code>admin</code> / <code>admin</code>.
+                Sprint documents <code>password</code> as the factory Web UI password for the MF975S. The prompt does not ask for a username. Use your changed password if you set one.
               </p>
             </details>
 
             <details style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1rem 1.25rem;">
-              <summary style="font-weight: 700; cursor: pointer; color: var(--text-primary); font-size: 1.05rem;">Why does a Meraki Go gateway have no password?</summary>
+              <summary style="font-weight: 700; cursor: pointer; color: var(--text-primary); font-size: 1.05rem;">Does Meraki Go have a local login?</summary>
               <p style="margin-top: 0.75rem; line-height: 1.7; color: var(--text-secondary); font-size: 0.95rem;">
-                Meraki Go manages it through the cloud app, so local credentials are not the primary method.
+                Some local status tabs ask for credentials. Use the device serial number with no password if no local password was set, or admin with the password configured in the Meraki Go app.
               </p>
             </details>
 
@@ -17528,7 +17217,7 @@ def generate_custom_192_168_128_1_page():
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">Primary Brand:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">ZTE / Cisco Meraki</td>
+              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">Sprint ZTE MF975S</td>
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">Subnet Mask:</td>
@@ -17536,11 +17225,11 @@ def generate_custom_192_168_128_1_page():
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">Default User:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">(blank) / admin</td>
+              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">Not requested</td>
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">Default Pass:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">password / admin</td>
+              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">password, if unchanged</td>
             </tr>
           </table>
         </div>
@@ -17561,7 +17250,6 @@ def generate_custom_192_168_128_1_page():
           <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.88rem; line-height: 1.7;">
             <li style="margin-bottom: 0.5rem;"><a href="/howto/access-my-router-settings-page/" style="color: var(--text-secondary); text-decoration: none;">&rarr; Access Router Settings Page</a></li>
             <li style="margin-bottom: 0.5rem;"><a href="/howto/change-wifi-password/" style="color: var(--text-secondary); text-decoration: none;">&rarr; Change Wi-Fi Password</a></li>
-            <li style="margin-bottom: 0.5rem;"><a href="/howto/30-second-hard-factory-reset/" style="color: var(--text-secondary); text-decoration: none;">&rarr; 30-Second Hard Factory Reset</a></li>
             <li style="margin-bottom: 0.5rem;"><a href="/howto/why-is-192-168-1-1-not-working/" style="color: var(--text-secondary); text-decoration: none;">&rarr; Why 192.168.1.1 Fails to Open</a></li>
           </ul>
         </div>
@@ -17569,7 +17257,7 @@ def generate_custom_192_168_128_1_page():
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
           <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
-            Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on ZTE MF975S mobile hotspots and Cisco Meraki Go systems under controlled lab conditions.
+            This guide uses the Sprint Pocket Wi-Fi manual and Cisco Meraki documentation linked above.
           </p>
         </div>
       </aside>
@@ -17650,6 +17338,8 @@ def generate_ip_pages():
         })
 
         is_correction = meta["variant"] == "correction"
+        curated_hardware = bool(meta.get("curated_hardware")) and ip in IP_HARDWARE_CATALOG
+        credential_guidance = meta.get("credential_guidance")
 
                 # 1. Page Title & Contrarian H1 Formulas
         if ip == "192.168.1.250":
@@ -17672,6 +17362,7 @@ def generate_ip_pages():
             desc = f"Log in to your router at {ip}. Find the documented management address, admin sign-in and recovery options for {meta['primary_brand']}."
             if len(desc) > 158:
                 desc = f"Fix {ip} router login timeouts. Check the documented local address, admin sign-in and recovery steps."
+            desc = meta.get("description", desc)
 
         # Schemas
         tech_schema = {
@@ -17747,7 +17438,9 @@ def generate_ip_pages():
         ]
 
         # 2. Hardware models matching this IP (Populate Table 2 with specific distinct hardware rows)
-        ip_models = [m for m in ROUTER_MODELS if m["default_ip"] == ip]
+        # Verified guide-specific rows must not mix with the general directory,
+        # whose model records may cover different revisions or setup methods.
+        ip_models = [] if curated_hardware else [m for m in ROUTER_MODELS if m["default_ip"] == ip]
         model_rows = ""
         # If models exist in ROUTER_MODELS, include them
         for m in ip_models[:8]:
@@ -17761,10 +17454,12 @@ def generate_ip_pages():
         # If fewer than 6 models, supplement from IP_HARDWARE_CATALOG
         if len(ip_models) < 6 and ip in IP_HARDWARE_CATALOG:
             for item in IP_HARDWARE_CATALOG[ip]:
-                reference_html = f'<a href="{escape(item["link"])}" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.3rem 0.65rem;">{item["link_text"]}</a>' if item["link"] else "Check model documentation"
+                link_rel = ' rel="nofollow"' if curated_hardware and item["link"].startswith("https://") else ""
+                reference_html = f'<a href="{escape(item["link"])}"{link_rel} class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.3rem 0.65rem;">{item["link_text"]}</a>' if item["link"] else "Check model documentation"
+                sign_in_hint = f'<br><small>{escape(item["pass"])}</small>' if curated_hardware and item.get("pass") else ""
                 model_rows += f"""
             <tr>
-              <td><strong>{escape(item['model'])}</strong></td>
+              <td><strong>{escape(item['model'])}</strong>{sign_in_hint}</td>
               <td><span style="font-size: 0.825rem; color: var(--text-muted);">{escape(item['wifi'])}</span></td>
               <td>{reference_html}</td>
             </tr>
@@ -17798,6 +17493,12 @@ def generate_ip_pages():
         </div>
             """
         else:
+            generic_verdict = f"{ip} may be a local management address, but the address alone does not identify the router."
+            verdict = meta.get("verdict", generic_verdict) if curated_hardware else generic_verdict
+            model_sign_in = (
+                f'\n          <p style="color: var(--text-secondary); margin-bottom: 0.75rem; line-height: 1.6;">{escape(credential_guidance)}</p>'
+                if credential_guidance else ""
+            )
             intro_html = f"""
         <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
           <strong>{escape(ip)} not working?</strong> If your browser displays <em>"This site can’t be reached"</em>, <em>"Connection timed out"</em>, or redirects you to a Google search results page instead of your router admin console, check the device and management method before you try to sign in.
@@ -17807,8 +17508,8 @@ def generate_ip_pages():
         <div class="verdict-box">
           <div class="verdict-tag">Diagnostic Verdict &amp; Resolution</div>
           <p style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem; line-height: 1.6;">
-            {escape(ip)} may be a local management address, but the address alone does not identify the router.
-          </p>
+            {escape(verdict)}
+          </p>{model_sign_in}
           <p style="color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.6;">
             Confirm your model’s management address and scheme or official app before signing in. Never bypass an unexpected security warning or enter credentials on an unverified page. Start with the documented sign-in or password recovery method.
           </p>

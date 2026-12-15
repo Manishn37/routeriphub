@@ -145,25 +145,25 @@
     {
       "@type": "HowTo",
       "name": "How to Log In to 192.168.50.1 ASUS Router Admin Page",
-      "description": "Step-by-step instructions to log into 192.168.50.1 (router.asus.com), access the ASUSWRT web dashboard, configure Wi-Fi, and resolve connection errors.",
+      "description": "Step-by-step instructions to log into 192.168.50.1 (www.asusrouter.com), access the ASUSWRT web dashboard, configure Wi-Fi, and resolve connection errors.",
       "step": [
         {
           "@type": "HowToStep",
           "position": 1,
           "name": "Connect to ASUS Network",
-          "text": "Connect to your ASUS router via Wi-Fi or Ethernet cable. Turn off cellular data and disconnect any active VPN."
+          "text": "Connect to your ASUS router through Wi-Fi or an Ethernet port documented for setup."
         },
         {
           "@type": "HowToStep",
           "position": 2,
-          "name": "Enter 192.168.50.1 or router.asus.com",
-          "text": "Type http://192.168.50.1 or http://router.asus.com into the browser address bar, not the search engine query bar. Press Enter."
+          "name": "Enter 192.168.50.1 or www.asusrouter.com",
+          "text": "Type the ASUS management address documented for your model into the browser\u2019s address bar, not a search box."
         },
         {
           "@type": "HowToStep",
           "position": 3,
           "name": "Sign In to ASUSWRT",
-          "text": "Sign in with your configured administrator username and password, or use the default admin credentials found on the router sticker."
+          "text": "Use the username and password you chose during Quick Internet Setup. Follow the setup wizard or your exact model\u2019s label and manual for an unconfigured router."
         },
         {
           "@type": "HowToStep",
@@ -187,15 +187,15 @@
           "name": "What is 192.168.50.1?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a private IPv4 address, best known as the default LAN IP of ASUS routers."
+            "text": "It is a private IPv4 address that ASUS documents as a local management address on some routers."
           }
         },
         {
           "@type": "Question",
-          "name": "Is 192.168.50.1 the same as router.asus.com?",
+          "name": "Is 192.168.50.1 the same as www.asusrouter.com?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On ASUS routers, yes. Both open the exact same ASUSWRT web administration dashboard."
+            "text": "Both can open the same settings on supported models. Use the address and protocol documented for yours. In access point mode, the ASUS may have a different assigned IP."
           }
         },
         {
@@ -211,7 +211,7 @@
           "name": "Is it safe?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, from inside your own network. The risk comes from weak passwords and outdated firmware."
+            "text": "A private address alone does not prove you reached your ASUS router. Verify the device and do not enter credentials on an unexpected login page or browser certificate warning."
           }
         },
         {
@@ -219,7 +219,7 @@
           "name": "What if I forgot my router password?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Try the credentials you set during initial setup. If they are lost, factory reset the router and run the setup wizard again."
+            "text": "Try the credentials you set. If you still cannot recover access, follow your exact model\u2019s reset instructions only as a last resort."
           }
         }
       ]
@@ -497,10 +497,9 @@
         <section id="quick-answer" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Answer</h2>
           <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Connect to the router by Wi-Fi or Ethernet. Turn off mobile data and any VPN.</li>
-            <li>Type <code>192.168.50.1</code> or <code>router.asus.com</code> into the <strong>address bar</strong>, not the search bar.</li>
-            <li>Sign in with the username and password you created, or the defaults on the label.</li>
-            <li>Change the admin password and Wi-Fi password straight away.</li>
+            <li>Connect to the ASUS router by Wi-Fi or Ethernet. If a personal VPN or mobile data interferes, pause it temporarily, then restore it.</li>
+            <li>Type the address documented for your model, such as <code>192.168.50.1</code> or <code>www.asusrouter.com</code>, into the browser’s <strong>address bar</strong>.</li>
+            <li>Sign in with the username and password you set, or follow the setup wizard and the instructions for your model.</li>
           </ol>
           <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
             <strong>Can’t open 192.168.50.1?</strong> Check your device’s <a href="#find-real-gateway">current gateway address</a>. If the ASUS is in Access Point mode, that address may belong to your main router. Use its connected-device list or <a href="https://www.asus.com/global/support/faq/1050844/">ASUS Device Discovery</a> to find the ASUS unit’s assigned IP.
@@ -513,7 +512,7 @@
         </figure>
 
         <div class="lead-text" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 2rem;">
-          <strong>192.168.50.1 is mainly an ASUS router address, not a generic one.</strong> ASUS routers running ASUSWRT use it as their default LAN IP, and the same page also opens at <code>router.asus.com</code>. A few other routers use it too, usually because someone changed the LAN range. It works only while your device is connected to that router. If it fails, check which address the ASUS router actually uses.
+          <strong>192.168.50.1 is a local management address on some ASUS routers.</strong> <a href="https://www.asus.com/support/faq/1005263/" rel="nofollow">ASUS’s Web GUI guide</a> also lists <code>www.asusrouter.com</code>. Check your model’s instructions or find the current address if setup changed it.
         </div>
 
         <!-- Quick Reference -->
@@ -530,23 +529,23 @@
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login URL</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://192.168.50.1</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://192.168.50.1</code>The address listed in your model manual or currently used by your ASUS</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Alternate URL</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://router.asus.com</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://www.asusrouter.com</code><code>www.asusrouter.com</code> on supported models</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical devices</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">ASUS RT, GT, ZenWiFi, and ROG routers</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common username</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Administrator username</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The username you set, or check the exact model’s instructions</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> on older units, otherwise the one you created</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Administrator password</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The password you set, or check the exact model’s instructions</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Interface</td>
@@ -580,14 +579,14 @@
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check your gateway IP, then reconnect</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>router.asus.com</code> fails but the IP works</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><code>www.asusrouter.com</code> fails but the IP works</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">DNS or browser resolver issue</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the direct IP address <code>http://192.168.50.1</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the confirmed local IP and protocol documented for the model</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Search results appear instead of the login page</td>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">IP typed into the browser search engine box</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Retype it in the address bar with <code>http://</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Type the documented URL into the browser address bar</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Setup wizard appears instead of a login</td>
@@ -618,7 +617,7 @@
         <section id="what-is-192-168-50-1" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What Is 192.168.50.1?</h2>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            It is a private IPv4 address in the <code>192.168.x.x</code> range. ASUS specifically engineered its modern routers to use <code>192.168.50.1</code> as their default subnet so that home installations are significantly less likely to clash with the ubiquitous <code>192.168.1.x</code> and <code>192.168.0.x</code> ranges used by broadband ISP modems and fiber gateways.
+            It is a private IPv4 address used for local management on some ASUS models. It is not fixed across ASUS routers or operating modes.
           </p>
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
             Think of it as the control panel of your ASUS network. The same IP address on another private network belongs to a completely separate local device.
@@ -650,7 +649,7 @@
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Connect by Wi-Fi or Ethernet.</li>
             <li>Open any browser (Chrome, Edge, Safari, Firefox).</li>
-            <li>Enter <code>http://192.168.50.1</code> or <code>http://router.asus.com</code>.</li>
+            <li>Enter the management address and protocol documented for your model.</li>
             <li>Sign in with your credentials.</li>
           </ol>
 
@@ -662,14 +661,14 @@
           <h3 style="font-size: 1.2rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem;">iPhone &amp; iPad</h3>
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Open <em>Settings &gt; Wi-Fi</em> and join your ASUS network.</li>
-            <li>Open Safari and enter <code>192.168.50.1</code>.</li>
+            <li>Open Safari and enter the confirmed ASUS management address.</li>
             <li>Sign in with your admin credentials.</li>
           </ol>
 
           <h3 style="font-size: 1.2rem; font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem;">Android</h3>
           <ol style="margin: 0.5rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Open <em>Settings &gt; Wi-Fi</em> and join your ASUS network.</li>
-            <li>Open Chrome and enter <code>192.168.50.1</code>.</li>
+            <li>Open Chrome and enter the confirmed ASUS management address.</li>
             <li>Sign in with your admin credentials.</li>
           </ol>
 
@@ -681,51 +680,7 @@
         <!-- Default Credentials -->
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Credentials</h2>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Check the physical label on your router first:
-          </p>
-
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-50-1-asus-router-label-credentials.webp" alt="Hardware specification label on ASUS router showing default IP 192.168.50.1, router.asus.com, default credentials, and serial number" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Router underside sticker showing default admin username, password, and serial number.</figcaption>
-          </figure>
-
-          <div style="overflow-x: auto; margin: 1.25rem 0;">
-            <table class="data-table" style="width: 100%; border-collapse: collapse;">
-              <thead>
-                <tr style="background: var(--bg-secondary); text-align: left;">
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Situation</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Username</th>
-                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">New or reset ASUS router</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Often <code>admin</code>, or you are prompted to create a password during setup</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Router you already configured</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The username you set</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The password you set</td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Older ASUS units</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                </tr>
-                <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Other brands using this IP</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varies</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the device label</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-top: 1rem;">
-            Newer ASUS firmware versions enforce creating a unique username and strong password during initial setup. Always replace any factory default credentials immediately.
-          </p>
+          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">Use the username and password you set when you configured the router. If it is new or has been reset, follow <a href="https://www.asus.com/uk/support/faq/1044663/" rel="nofollow">ASUS Quick Internet Setup</a> and create the login when prompted. If your exact model supplies factory credentials, use the device label or its manual.</p>
         </section>
 
         <!-- First Setup -->
@@ -734,7 +689,7 @@
           <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Connect your modem or fiber ONT to the router's blue/yellow <strong>WAN (Internet) port</strong> using an Ethernet cable.</li>
             <li>Power on the modem first and wait for its online lights to settle, then power on the ASUS router.</li>
-            <li>Connect your computer or phone to the router via Ethernet or default Wi-Fi, then open <code>http://router.asus.com</code>.</li>
+            <li>Connect your computer or phone to the router via Ethernet or default Wi-Fi, then open <code>http://www.asusrouter.com</code>.</li>
             <li>Follow the Quick Internet Setup (QIS) wizard and allow it to automatically detect your broadband connection type (Automatic IP, PPPoE, etc.).</li>
             <li>Set your custom Wi-Fi network name (SSID), Wi-Fi password, and router administrator login credentials.</li>
             <li>Check for and install the latest firmware updates when prompted.</li>
@@ -758,7 +713,7 @@
         <section id="change-wifi" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Change Wi-Fi Name and Password</h2>
           <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Log in at <code>http://192.168.50.1</code> or <code>http://router.asus.com</code>.</li>
+            <li>Log in at your confirmed ASUS management address.</li>
             <li>Open <strong>Wireless &gt; General</strong> from the left-hand navigation menu.</li>
             <li>Select the 2.4 GHz, 5 GHz, or 6 GHz band (or unified Smart Connect).</li>
             <li>Enter your new <strong>Network Name (SSID)</strong> and <strong>WPA Pre-Shared Key</strong>.</li>
@@ -835,25 +790,25 @@
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid var(--accent);">
             <h3 style="font-size: 1.15rem; font-weight: 700; margin: 0 0 0.5rem 0;">1. 192.168.50.1 will not load</h3>
             <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary); line-height: 1.6;"><strong>Cause:</strong> You are on the wrong network, your gateway IP is different, or a VPN is active.</p>
-            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Disconnect any active VPN and mobile data, confirm your gateway IP via <code>ipconfig</code>, and retry using <code>http://router.asus.com</code>.</p>
+            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Confirm your gateway or look up the ASUS address in Access Point mode. If a personal VPN or mobile data interferes, pause it temporarily and restore it after checking.</p>
           </div>
 
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid #f59e0b;">
             <h3 style="font-size: 1.15rem; font-weight: 700; margin: 0 0 0.5rem 0;">2. Cannot log in</h3>
             <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary); line-height: 1.6;"><strong>Cause:</strong> The administrator password was customized or entered incorrectly.</p>
-            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Try the custom username and password you created during initial setup. If lost, perform a hardware factory reset.</p>
+            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Try the username and password you created during setup. Consult <a href="https://www.asus.com/support/faq/1044653/" rel="nofollow">ASUS’s login recovery guidance</a> before considering a reset.</p>
           </div>
 
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid #ef4444;">
             <h3 style="font-size: 1.15rem; font-weight: 700; margin: 0 0 0.5rem 0;">3. Double NAT</h3>
             <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary); line-height: 1.6;"><strong>Cause:</strong> Your ASUS router sits behind an ISP gateway, and both devices are actively performing NAT routing.</p>
-            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Enable Bridge Mode or <a href="/howto/fiber-ont-bridge-mode-setup/">IP Passthrough</a> on the ISP gateway, or switch your ASUS router to pure Access Point (AP) mode under <em>Administration &gt; Operation Mode</em>.</p>
+            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Double NAT does not necessarily prevent local login. If your network needs a different setup, consult both device manuals and check with the ISP before changing its gateway mode.</p>
           </div>
 
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid #f59e0b;">
             <h3 style="font-size: 1.15rem; font-weight: 700; margin: 0 0 0.5rem 0;">4. No internet after setup</h3>
             <p style="margin: 0 0 0.5rem 0; color: var(--text-secondary); line-height: 1.6;"><strong>Cause:</strong> Incorrect WAN connection type, a loose Ethernet cable, or an ISP MAC binding restriction.</p>
-            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Check the WAN cable, restart the modem and ASUS router in order, and clone your computer's MAC address under <em>WAN &gt; Internet Connection &gt; MAC Clone</em> if your ISP requires it.</p>
+            <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><strong>Fix:</strong> Check the WAN cable and the connection type specified by your ISP. Change the MAC address setting only if your ISP tells you to.</p>
           </div>
 
           <div style="margin-bottom: 1.5rem; background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border-left: 4px solid #ef4444;">
@@ -866,24 +821,8 @@
         <!-- Factory Reset -->
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Reset</h2>
-          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
-            Use this recovery procedure only when you cannot regain administrator access:
-          </p>
-          <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Leave the router powered on.</li>
-            <li>Press and hold the recessed <strong>Reset</strong> button on the rear panel for <strong>5 to 10 seconds</strong> until the power LED starts blinking slowly.</li>
-            <li>Release the button and wait 2 to 3 minutes for the router to reboot completely.</li>
-            <li>Open <code>http://router.asus.com</code> or <code>http://192.168.50.1</code> and complete the Quick Internet Setup wizard.</li>
-          </ol>
-
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-50-1-factory-reset-button-pinhole.webp" alt="Close-up macro photo of a hand pressing the reset button on an ASUS router" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Pressing the Reset button for 5 to 10 seconds until the power LED blinks restores factory default settings.</figcaption>
-          </figure>
-
-          <div style="background: rgba(239, 68, 68, 0.08); border-left: 4px solid #ef4444; padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin-top: 1rem;">
-            <strong>Warning:</strong> A reset completely erases all Wi-Fi settings, port forwarding rules, and your custom router login. Back up your settings first under <em>Administration &gt; Restore/Save/Upload Setting</em> if you still have administrative access.
-          </div>
+          <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">A factory reset clears your custom Wi-Fi and router settings and may interrupt internet service. Try to recover access first and back up your settings if you can. If the router belongs to your provider, check with them before resetting.</p>
+          <p style="line-height: 1.8; color: var(--text-secondary);">If a reset is necessary, follow <a href="https://www.asus.com/global/support/faq/1000925/" rel="nofollow">ASUS’s reset guidance</a> and the exact procedure for your model. Do not assume that reset-button timing or LED behavior applies across models.</p>
         </section>
 
         <!-- Common Misspellings -->
@@ -896,8 +835,8 @@
             <li><code>192.168.50.1.1</code> &mdash; An invalid five-octet IP address.</li>
             <li><code>192.168.5o.1</code> &mdash; Typing the letter <code>o</code> instead of the digit <code>0</code>.</li>
             <li><code>192.168.050.1</code> &mdash; An unneeded leading zero rejected by web browsers.</li>
-            <li><code>192.168.5.1</code> or <code>192.168.0.1</code> &mdash; Different Class C private gateways (<a href="/ip/192-168-0-1/">192.168.0.1 guide</a>).</li>
-            <li><code>router.asus.net</code> &mdash; An incorrect domain suffix; use <code>router.asus.com</code>.</li>
+            <li><code>192.168.5.1</code> or <code>192.168.0.1</code> &mdash; Different private gateway addresses (<a href="/ip/192-168-0-1/">192.168.0.1 guide</a>).</li>
+            <li><code>router.asus.net</code> &mdash; An incorrect domain suffix; use <code>www.asusrouter.com</code>.</li>
             <li><code>192.168.1.1</code> &mdash; A different default router gateway (<a href="/ip/192-168-1-1/">192.168.1.1 guide</a>).</li>
           </ul>
         </section>
@@ -908,11 +847,11 @@
           <div class="faq-list" style="display: flex; flex-direction: column; gap: 1rem;">
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">What is 192.168.50.1?</h3>
-              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">It is a private IPv4 address, best known as the default LAN IP of ASUS routers.</p>
+              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">It is a private IPv4 address that ASUS documents as a local management address on some routers.</p>
             </div>
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
-              <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">Is 192.168.50.1 the same as router.asus.com?</h3>
-              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">On ASUS routers, yes. Both open the exact same ASUSWRT web administration dashboard.</p>
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">Is 192.168.50.1 the same as www.asusrouter.com?</h3>
+              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Both can open the same settings on supported models. Use the address and protocol documented for yours. In access point mode, the ASUS may have a different assigned IP.</p>
             </div>
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">Can I open it from outside my home?</h3>
@@ -920,11 +859,11 @@
             </div>
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">Is it safe?</h3>
-              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Yes, from inside your own network. The risk comes from weak passwords and outdated firmware.</p>
+              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">A private address alone does not prove you reached your ASUS router. Verify the device and do not enter credentials on an unexpected login page or browser certificate warning.</p>
             </div>
             <div class="faq-card" style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.25rem;">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">What if I forgot my router password?</h3>
-              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Try the credentials you set during setup. If they are lost, factory reset the router and set it up again.</p>
+              <p style="margin: 0; line-height: 1.6; color: var(--text-secondary);">Try the credentials you set. If you still cannot recover access, follow your exact model’s reset instructions only as a last resort.</p>
             </div>
           </div>
         </section>
@@ -933,7 +872,7 @@
         <section id="bottom-line" style="margin-bottom: 2.5rem; background: var(--bg-secondary); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-color);">
           <h2 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 0.75rem;">Bottom Line</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            <strong>192.168.50.1 is the default admin address of ASUS routers, also reachable at <code>router.asus.com</code>.</strong> Connect to the router, enter the address in your browser, and sign in with the credentials you set. If it fails, check the gateway or find the ASUS unit’s assigned IP in Access Point mode.
+            <strong>192.168.50.1 is a common ASUS management address, not a universal one.</strong> Connect to the router, enter the address in your browser, and sign in with the credentials you set. If it fails, check the gateway or find the ASUS unit’s assigned IP in Access Point mode.
           </p>
           <div style="background: var(--bg-primary); border-left: 4px solid var(--accent); padding: 1rem 1.25rem; border-radius: 0 6px 6px 0;">
             <strong>Can’t open 192.168.50.1?</strong> Check your device’s <a href="#find-real-gateway">current gateway address</a>. If the ASUS is in Access Point mode, that address may belong to your main router. Use its connected-device list or <a href="https://www.asus.com/global/support/faq/1050844/">ASUS Device Discovery</a> to find the ASUS unit’s assigned IP.
@@ -973,23 +912,11 @@
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">Web Domain:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">router.asus.com</td>
+              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">www.asusrouter.com</td>
             </tr>
             <tr>
               <td style="padding: 0.4rem 0; color: var(--text-muted);">OS / Interface:</td>
               <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">ASUSWRT / ROG</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Subnet Mask:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">255.255.255.0</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Default Username:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">admin</td>
-            </tr>
-            <tr>
-              <td style="padding: 0.4rem 0; color: var(--text-muted);">Default Password:</td>
-              <td style="padding: 0.4rem 0; font-weight: 600; text-align: right;">admin / custom</td>
             </tr>
           </table>
         </div>
