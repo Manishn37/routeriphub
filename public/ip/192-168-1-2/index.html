@@ -31,7 +31,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="675">
   <meta property="og:image:type" content="image/webp">
-  <meta property="og:image:alt" content="Secondary router and access point setup on 192.168.1.2 LAN subnet">
+  <meta property="og:image:alt" content="Illustration showing how to check the default gateway and match a connected device before signing in at 192.168.1.2.">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
@@ -40,7 +40,7 @@
   <meta name="twitter:title" content="192.168.1.2: Secondary Router, AP Login &amp; Setup Guide">
   <meta name="twitter:description" content="Find out which device owns 192.168.1.2 on your network, log in to secondary routers or access points, fix DHCP IP conflicts, and set up AP mode cleanly.">
   <meta name="twitter:image" content="https://routeriphub.com/images/ip/192-168-1-2-secondary-router-ap-setup.webp">
-  <meta name="twitter:image:alt" content="Secondary router and access point setup on 192.168.1.2 LAN subnet">
+  <meta name="twitter:image:alt" content="Illustration showing how to check the default gateway and match a connected device before signing in at 192.168.1.2.">
 
   <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
   <script>
@@ -494,8 +494,8 @@
         </aside>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
-          <img src="/images/ip/192-168-1-2-secondary-router-ap-setup.webp" alt="Secondary router and wireless access point connected via Ethernet to main router on 192.168.1.2" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Secondary wireless access point wired via Ethernet to a primary 192.168.1.1 router for AP Mode operation.</figcaption>
+          <img src="/images/ip/192-168-1-2-secondary-router-ap-setup.webp" alt="Illustration showing how to check the default gateway and match a connected device before signing in at 192.168.1.2." width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The gateway identifies your router; use its Connected Devices list to confirm what uses 192.168.1.2.</figcaption>
         </figure>
 
         <section id="check-real-gateway" style="margin-bottom: 2.5rem;">
@@ -515,8 +515,8 @@
 
           <h3 id="find-owner" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">How to See Exactly What Owns <code>192.168.1.2</code></h3>
           <figure style="margin: 1.25rem 0;">
-            <img src="/images/ip/192-168-1-2-router-admin-dashboard-dhcp-clients.webp" alt="Primary router DHCP Clients table showing device hostname and MAC address assigned to 192.168.1.2" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Primary router DHCP Clients list identifying the MAC address and hostname bound to 192.168.1.2.</figcaption>
+            <img src="/images/ip/192-168-1-2-router-admin-dashboard-dhcp-clients.webp" alt="Example: the primary router at 192.168.1.1 lists an office access point at 192.168.1.2." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Check your actual gateway and match 192.168.1.2 to a device in its list before using that address.</figcaption>
           </figure>
           <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Log into your primary router (usually <code>http://192.168.1.1</code>).</li>
@@ -590,8 +590,8 @@
             Check the sticker on the underside of whatever hardware answered at <code>192.168.1.2</code> before guessing logins. Newer network gear rarely ships with <code>admin/admin</code> anymore:
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-2-device-label-default-password.webp" alt="Close-up of secondary access point bottom label showing MAC address and default login credentials" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Hardware label on a secondary access point / range extender showing its MAC address and factory credentials.</figcaption>
+            <img src="/images/ip/192-168-1-2-device-label-default-password.webp" alt="Illustrative device label highlighting the model and hardware revision fields, with no credential or address values." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Use the model and hardware revision on your own device to find the right setup manual.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">

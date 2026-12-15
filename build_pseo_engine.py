@@ -14763,8 +14763,8 @@ def generate_custom_192_168_1_254_page():
             Flip the gateway around and read the physical sticker first. Or slide out the plastic <strong>settings card</strong> tucked into the back of a <strong>BT Smart Hub 2</strong>. ISP gateways stopped using generic <code>admin/admin</code> logins years ago, replacing them with per-unit codes etched directly onto each chassis.
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-254-gateway-label-device-access-code.webp" alt="Close-up of AT&amp;T gateway rear label showing the Device Access Code and Wi-Fi password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Factory specification sticker showing the unique Device Access Code used to authenticate 192.168.1.254 settings.</figcaption>
+            <img src="/images/ip/192-168-1-254-gateway-label-device-access-code.webp" alt="AT&amp;T settings use the Device Access Code when prompted; BT Hub Manager uses the admin password from the settings card unless changed." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Use the credential from your own equipment or the one you set. The Device Access Code and Hub Manager password are not Wi-Fi keys.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -15100,8 +15100,8 @@ def generate_custom_192_168_1_2_page():
         </aside>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
-          <img src="/images/ip/192-168-1-2-secondary-router-ap-setup.webp" alt="Secondary router and wireless access point connected via Ethernet to main router on 192.168.1.2" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Secondary wireless access point wired via Ethernet to a primary 192.168.1.1 router for AP Mode operation.</figcaption>
+          <img src="/images/ip/192-168-1-2-secondary-router-ap-setup.webp" alt="Illustration showing how to check the default gateway and match a connected device before signing in at 192.168.1.2." width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The gateway identifies your router; use its Connected Devices list to confirm what uses 192.168.1.2.</figcaption>
         </figure>
 
         <section id="check-real-gateway" style="margin-bottom: 2.5rem;">
@@ -15121,8 +15121,8 @@ def generate_custom_192_168_1_2_page():
 
           <h3 id="find-owner" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">How to See Exactly What Owns <code>192.168.1.2</code></h3>
           <figure style="margin: 1.25rem 0;">
-            <img src="/images/ip/192-168-1-2-router-admin-dashboard-dhcp-clients.webp" alt="Primary router DHCP Clients table showing device hostname and MAC address assigned to 192.168.1.2" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Primary router DHCP Clients list identifying the MAC address and hostname bound to 192.168.1.2.</figcaption>
+            <img src="/images/ip/192-168-1-2-router-admin-dashboard-dhcp-clients.webp" alt="Example: the primary router at 192.168.1.1 lists an office access point at 192.168.1.2." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Check your actual gateway and match 192.168.1.2 to a device in its list before using that address.</figcaption>
           </figure>
           <ol style="margin: 0.75rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Log into your primary router (usually <code>http://192.168.1.1</code>).</li>
@@ -15196,8 +15196,8 @@ def generate_custom_192_168_1_2_page():
             Check the sticker on the underside of whatever hardware answered at <code>192.168.1.2</code> before guessing logins. Newer network gear rarely ships with <code>admin/admin</code> anymore:
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-2-device-label-default-password.webp" alt="Close-up of secondary access point bottom label showing MAC address and default login credentials" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Hardware label on a secondary access point / range extender showing its MAC address and factory credentials.</figcaption>
+            <img src="/images/ip/192-168-1-2-device-label-default-password.webp" alt="Illustrative device label highlighting the model and hardware revision fields, with no credential or address values." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Use the model and hardware revision on your own device to find the right setup manual.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -15378,7 +15378,7 @@ def generate_custom_192_168_1_2_page():
     </div>
   </main>
 """
-    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-1-2-secondary-router-ap-setup.webp", og_image_alt="Secondary router and access point setup on 192.168.1.2 LAN subnet", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-1-2-secondary-router-ap-setup.webp", og_image_alt="Illustration showing how to check the default gateway and match a connected device before signing in at 192.168.1.2.", og_type="article") + content + get_footer()
 
 
 def generate_custom_192_168_100_1_page():
@@ -15577,8 +15577,8 @@ def generate_custom_192_168_100_1_page():
             Some cable modems show status without signing in. Others require a separate management login. Use the exact model’s instructions and your current password if you changed it.
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-100-1-modem-ont-label-credentials.webp" alt="Close-up of cable modem and ONT bottom sticker showing serial number and default login details" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Underside specification label showing serial number digits and ONT/modem default access credentials.</figcaption>
+            <img src="/images/ip/192-168-100-1-modem-ont-label-credentials.webp" alt="Illustrated modem login steps: find the model, check the documentation for its firmware and provider, then follow the documented sign-in method." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Modem sign-in varies by model, firmware and internet provider. Check the documentation for your own device instead of guessing a password.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -15638,8 +15638,8 @@ def generate_custom_192_168_100_1_page():
             If your internet keeps dropping, opening <code>192.168.100.1</code> before calling your ISP gives you hard numbers so support can't brush you off with another reboot script. Check these five lines under <strong>Connection</strong> or <strong>Status</strong>:
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-100-1-modem-signal-status-dashboard.webp" alt="192.168.100.1 DOCSIS cable modem signal status dashboard showing downstream SNR and upstream power levels" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">DOCSIS Connection Status page at 192.168.100.1 displaying downstream power, SNR, and upstream bonded channels.</figcaption>
+            <img src="/images/ip/192-168-100-1-modem-signal-status-dashboard.webp" alt="Checklist for recording downstream power, signal-to-noise ratio, upstream transmit power and relevant event log entries." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">These are fields to look for, not example readings. Compare them with your exact modem and provider’s guidance.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -15706,8 +15706,8 @@ def generate_custom_192_168_100_1_page():
             If you’re locked out, check your model’s official password-recovery steps. Ask your ISP before resetting provider-issued equipment; a factory reset can erase the settings that keep your service connected.
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-100-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on DOCSIS cable modem rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Recessed reset button on a cable modem.</figcaption>
+            <img src="/images/ip/192-168-100-1-factory-reset-button-pinhole.webp" alt="Checklist recommending the model’s status-page or recovery instructions before any factory reset." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Factory resets can erase custom settings and interrupt service. Check your model’s recovery guidance or contact your provider first.</figcaption>
           </figure>
         </section>
 
