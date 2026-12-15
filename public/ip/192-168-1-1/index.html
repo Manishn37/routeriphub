@@ -204,7 +204,7 @@
           "name": "What's the default username and password for 192.168.1.1?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Older units commonly use admin / admin or admin / password, while newer Wi-Fi 6 and Wi-Fi 7 routers print a unique admin password on the underside sticker or ask you to set one during first-time setup. Always check your physical unit label first."
+            "text": "There is no username or password for the address itself. Use the administrator credentials you set or the sign-in method documented for your exact model."
           }
         },
         {
@@ -220,7 +220,7 @@
           "name": "What if I forgot my 192.168.1.1 password?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Check the chassis sticker in case the factory password was never changed, or try three failed logins on supported Netgear Nighthawk models to trigger serial-number recovery. If neither works, hold the recessed rear Reset pinhole for 10 to 15 seconds while the router is powered on to restore factory defaults."
+            "text": "Try your model\u2019s documented admin password recovery first. If it is unavailable or fails, check your provider\u2019s guidance if applicable and follow the exact model\u2019s reset instructions only as a last resort."
           }
         }
       ]
@@ -580,12 +580,12 @@
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>routerlogin.net</code> (Netgear), <code>tplinkwifi.net</code> (TP-Link), <code>asusrouter.com</code> (ASUS)</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical Legacy Login</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> / <code>admin</code> or <code>admin</code> / blank</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Admin sign-in</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the login documented for the exact model</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds while powered on</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the exact model’s reset instructions</td>
                 </tr>
               </tbody>
             </table>
@@ -601,8 +601,8 @@
             Most Wi-Fi 6 and Wi-Fi 7 hardware abandoned hardcoded <code>admin/admin</code> logins years ago after automated botnets started hijacking unpatched home routers, opting instead for a random password per unit or forcing a custom passphrase during initial setup. Still, on older boxes or unconfigured units, here's where common brands start:
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-1-router-label-default-password.webp" alt="Close-up of router bottom specification label showing 192.168.1.1 admin username and default password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Factory specification sticker showing default admin credentials and Wi-Fi passphrase separately.</figcaption>
+            <img src="/images/ip/192-168-1-1-router-label-default-password.webp" alt="Diagram: find the model and hardware version on a router label, then look up its admin sign-in instructions. The Wi-Fi key is for joining the network." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The label helps you identify the exact model and revision. Check that model’s guide for admin sign-in.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -635,9 +635,9 @@
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/tp-link/">TP-Link</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> (or none)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or custom first-run password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer Archer units drop usernames altogether.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the exact model</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password you created during setup on documented Archer C6 versions</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://www.tp-link.com/us/user-guides/Archer-A6%26C6_V2/chapter-3-log-into-your-router">Archer C6 V2</a> and <a href="https://static.tp-link.com/upload/manual/2024/202412/20241211/1910013879_Archer%20C6%28US%29_UG_REV4.0.1.pdf#page=16">US V4</a> document creating a management password.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/d-link/">D-Link</a></td>
@@ -698,22 +698,16 @@
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Recovering or Factory Resetting When Locked Out</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Check whether your router supports password recovery before nuking your setup. On Netgear Nighthawk models like the <a href="/routers/netgear-nighthawk-rax50/"><strong>RAX50</strong></a>, entering a wrong password (or clicking <strong>Cancel</strong>) three times at <code>routerlogin.net</code> or <code>192.168.1.1</code> triggers a recovery screen where typing the chassis <strong>serial number</strong> and answering your two setup security questions lets you change the admin password without touching your Wi-Fi.
+            If you enabled password recovery on a supported NETGEAR router, use the <a href="https://kb.netgear.com/24220/How-to-reset-your-NETGEAR-router-admin-password">documented recovery procedure</a> before considering a factory reset.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            No recovery option, or forgot your security answers? Then a factory reset is your only path in. Write down any ISP <strong>PPPoE</strong> username or VLAN ID first if your fiber or DSL line requires them.
+            Before a factory reset, save the settings you need and check with your provider if the router uses ISP-specific settings.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on wireless router rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory defaults.</figcaption>
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
           </figure>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Leave the router plugged into wall power and turned on.</li>
-            <li>Locate the recessed <strong>Reset</strong> pinhole on the back panel. Ignore the larger <strong>WPS</strong> or <strong>Wi-Fi</strong> buttons beside it.</li>
-            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it for 10 to 15 seconds</strong>. Letting go after two seconds only triggers a warm reboot without wiping old passwords.</li>
-            <li>Release the pin when the Power or Status LED starts flashing rapidly, then wait three to five minutes for the boot sequence to settle.</li>
-            <li>Join the factory Wi-Fi SSID printed on the sticker, open <code>http://192.168.1.1</code>, and confirm the setup wizard appears.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">A reset can erase your internet and Wi-Fi settings. If recovery is unavailable, follow the manufacturer’s reset and setup instructions for your exact model.</p>
         </section>
 
         <section id="faqs" style="margin-bottom: 2.5rem;">
@@ -729,7 +723,7 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What's the default username and password for 192.168.1.1?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Older units commonly use <code>admin</code> / <code>admin</code> or <code>admin</code> / <code>password</code>, while newer Wi-Fi 6 and Wi-Fi 7 routers print a unique admin password on the underside sticker or ask you to set one during first-time setup. Always check your physical unit label first.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">There is no username or password for the address itself. Use the administrator credentials you set or the sign-in method documented for your exact model.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Do I need internet access to open 192.168.1.1?</h3>
@@ -737,7 +731,7 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I forgot my 192.168.1.1 password?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check the chassis sticker in case the factory password was never changed, or try three failed logins on supported Netgear Nighthawk models to trigger serial-number recovery. If neither works, hold the recessed rear <strong>Reset</strong> pinhole for 10 to 15 seconds while the router is powered on to restore factory defaults.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Try your model’s documented admin password recovery first. If it is unavailable or fails, check your provider’s guidance if applicable and follow the exact model’s reset instructions only as a last resort.</p>
             </div>
           </div>
         </section>

@@ -13252,8 +13252,8 @@ def generate_custom_10_0_0_1_page():
             For supported Xfinity models, use the Admin Tool password set in the app. If access was enabled before February 2026, the labeled Admin Tool password may still work. For other brands or older equipment, check the model documentation. Do not assume the Wi-Fi password is the Admin Tool password.
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/10-0-0-1-gateway-label-default-password.webp" alt="Close-up of Xfinity cable gateway bottom label showing default login credentials and Wi-Fi passphrase" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Gateway underside label showing factory Wi-Fi credentials and hardware Admin Tool password separately.</figcaption>
+            <img src="/images/ip/10-0-0-1-gateway-label-default-password.webp" alt="Xfinity Admin Tool access path in the app, followed by when to use an app-set password or check the gateway label." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The app toggle is available on compatible gateways such as XB6, XB7, XB8 and XB10. Follow the password prompt for your setup.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -13301,13 +13301,13 @@ def generate_custom_10_0_0_1_page():
         <section id="first-settings" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">First Settings, Wi-Fi Edits &amp; App Redirects</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Most owners log into <code>10.0.0.1</code>, inspect their signal levels, and skip basic security hardening. Leaving <code>admin</code> / <code>password</code> active lets anyone sitting on your Wi-Fi open firewall holes or hijack your local DNS.
+            The device administration password is separate from your Wi-Fi key. If a gateway still uses a weak legacy password, change it using the method your model supports.
           </p>
           <ul style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Swap out <code>admin/password</code> immediately</strong> for a unique 14+ character passphrase different from your Wi-Fi key (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
+            <li>Use a unique Admin Tool password separate from your Wi-Fi key. On supported Xfinity gateways, manage it in the Xfinity app.</li>
             <li><strong>Confirm WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong> when older smart plugs drop off) with a 12+ character Wi-Fi password.</li>
             <li><strong>Turn off Remote Management and WPS</strong> unless you explicitly need them.</li>
-            <li><strong>Leave coax/fiber firmware updates alone.</strong> ISP gateways pull firmware patches automatically overnight; cutting power mid-flash can brick the modem side.</li>
+            <li>For provider-managed hardware, ask your provider about firmware updates. Do not interrupt an update in progress.</li>
           </ul>
 
           <h3 id="wifi-and-app-redirects" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Updating Wi-Fi Name, Password &amp; Port Forwarding</h3>
@@ -13325,16 +13325,16 @@ def generate_custom_10_0_0_1_page():
             Enabling Bridge Mode turns off the gateway's router, DHCP server, and built-in Wi-Fi so your own ASUS, Eero, or TP-Link router handles everything without <strong>Double NAT</strong> (verify anytime with our <a href="/tools/cgnat-double-nat-checker/">CGNAT &amp; Double NAT Checker</a>). Before toggling it, check two things that trip up most Xfinity setups:
           </p>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Unpair any Xfinity xFi Pods first.</strong> Pods rely on the gateway's built-in router; if active xFi Pods stay linked to your account, <strong>Bridge Mode</strong> inside <code>10.0.0.1</code> either grays out or quietly flips itself back to <strong>Disabled</strong> after reboot.</li>
+            <li><a href="https://www.xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode">Xfinity says Bridge Mode is unavailable with activated Xfinity WiFi Extenders</a>. Confirm your setup is eligible before changing anything.</li>
             <li><strong>Have your personal router ready.</strong> Turning Bridge Mode on kills the gateway's Wi-Fi immediately.</li>
           </ul>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/10-0-0-1-router-admin-dashboard-bridge-mode.webp" alt="10.0.0.1 Xfinity Gateway At a Glance dashboard showing Bridge Mode toggle" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Enabling Bridge Mode under Gateway &gt; At a Glance inside the 10.0.0.1 Admin Tool.</figcaption>
+            <img src="/images/ip/10-0-0-1-router-admin-dashboard-bridge-mode.webp" alt="Xfinity Bridge Mode path: Gateway, At a Glance, then Enable. The warning says private Wi-Fi and routing switch off." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">This is the menu path, not a screenshot. Bridge Mode turns off private Wi-Fi and routing on the gateway.</figcaption>
           </figure>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Log into <code>http://10.0.0.1</code> and open <strong>Gateway &gt; At a Glance</strong> in the left menu.</li>
-            <li>Find <strong>Bridge Mode</strong>, toggle it to <strong>Enable</strong>, and confirm the warning prompt.</li>
+            <li>Select <strong>Enable</strong> beside <strong>Bridge Mode</strong> and confirm the warning.</li>
             <li>Wait for the gateway to restart if prompted.</li>
             <li>Connect your personal router’s WAN port to an Ethernet port on the gateway, then finish setup on your personal router.</li>
           </ol>
@@ -13349,7 +13349,7 @@ def generate_custom_10_0_0_1_page():
             <li><strong>Page times out completely:</strong> You're probably on cellular data, behind a VPN, or plugged into your personal downstream router instead of the ISP gateway. Confirm your <strong>Default Gateway</strong> with <code>ipconfig</code> first.</li>
             <li><strong>Browser lands on Google or Bing:</strong> You typed into a search box or skipped <code>http://</code>. Enter <code>http://10.0.0.1</code> cleanly in the top URL bar.</li>
             <li><strong>Redirected to the Xfinity app:</strong> Normal behavior for Wi-Fi edits and Port Forwarding on XB6/XB7/XB8 firmware; turn on <strong>Admin Tool online access</strong> in the app if the login page itself is blocked.</li>
-            <li><strong>Bridge Mode grays out or won't stick:</strong> Unplug and remove every xFi Pod from your Xfinity account, reboot the gateway, and try again.</li>
+            <li><strong>Bridge Mode is unavailable:</strong> Check eligibility and Admin Tool access with Xfinity. Do not remove extenders just to test the setting.</li>
             <li><strong>Typo check:</strong> Watch out for <code>10.0.0.l</code> (lowercase <code>L</code>), <code>10.0.0.1.1</code> (extra digit), <code>10.0.01</code> (missing dot), or <code>10.1.1.1</code> (different private subnet).</li>
           </ul>
         </section>
@@ -13832,7 +13832,7 @@ def generate_custom_192_168_1_1_page():
                 "name": "What's the default username and password for 192.168.1.1?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Older units commonly use admin / admin or admin / password, while newer Wi-Fi 6 and Wi-Fi 7 routers print a unique admin password on the underside sticker or ask you to set one during first-time setup. Always check your physical unit label first."
+                    "text": "There is no username or password for the address itself. Use the administrator credentials you set or the sign-in method documented for your exact model."
                 }
             },
             {
@@ -13848,7 +13848,7 @@ def generate_custom_192_168_1_1_page():
                 "name": "What if I forgot my 192.168.1.1 password?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Check the chassis sticker in case the factory password was never changed, or try three failed logins on supported Netgear Nighthawk models to trigger serial-number recovery. If neither works, hold the recessed rear Reset pinhole for 10 to 15 seconds while the router is powered on to restore factory defaults."
+                    "text": "Try your model’s documented admin password recovery first. If it is unavailable or fails, check your provider’s guidance if applicable and follow the exact model’s reset instructions only as a last resort."
                 }
             }
         ]
@@ -13956,12 +13956,12 @@ def generate_custom_192_168_1_1_page():
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>routerlogin.net</code> (Netgear), <code>tplinkwifi.net</code> (TP-Link), <code>asusrouter.com</code> (ASUS)</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical Legacy Login</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> / <code>admin</code> or <code>admin</code> / blank</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Admin sign-in</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the login documented for the exact model</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds while powered on</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the exact model’s reset instructions</td>
                 </tr>
               </tbody>
             </table>
@@ -13977,8 +13977,8 @@ def generate_custom_192_168_1_1_page():
             Most Wi-Fi 6 and Wi-Fi 7 hardware abandoned hardcoded <code>admin/admin</code> logins years ago after automated botnets started hijacking unpatched home routers, opting instead for a random password per unit or forcing a custom passphrase during initial setup. Still, on older boxes or unconfigured units, here's where common brands start:
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-1-router-label-default-password.webp" alt="Close-up of router bottom specification label showing 192.168.1.1 admin username and default password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Factory specification sticker showing default admin credentials and Wi-Fi passphrase separately.</figcaption>
+            <img src="/images/ip/192-168-1-1-router-label-default-password.webp" alt="Diagram: find the model and hardware version on a router label, then look up its admin sign-in instructions. The Wi-Fi key is for joining the network." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The label helps you identify the exact model and revision. Check that model’s guide for admin sign-in.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -14011,9 +14011,9 @@ def generate_custom_192_168_1_1_page():
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/tp-link/">TP-Link</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or custom first-run password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer Archer units drop usernames altogether.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the exact model</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password you created during setup on documented Archer C6 versions</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://www.tp-link.com/us/user-guides/Archer-A6%26C6_V2/chapter-3-log-into-your-router">Archer C6 V2</a> and <a href="https://static.tp-link.com/upload/manual/2024/202412/20241211/1910013879_Archer%20C6%28US%29_UG_REV4.0.1.pdf#page=16">US V4</a> document creating a management password.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/d-link/">D-Link</a></td>
@@ -14074,22 +14074,16 @@ def generate_custom_192_168_1_1_page():
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Recovering or Factory Resetting When Locked Out</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Check whether your router supports password recovery before nuking your setup. On Netgear Nighthawk models like the <a href="/routers/netgear-nighthawk-rax50/"><strong>RAX50</strong></a>, entering a wrong password (or clicking <strong>Cancel</strong>) three times at <code>routerlogin.net</code> or <code>192.168.1.1</code> triggers a recovery screen where typing the chassis <strong>serial number</strong> and answering your two setup security questions lets you change the admin password without touching your Wi-Fi.
+            If you enabled password recovery on a supported NETGEAR router, use the <a href="https://kb.netgear.com/24220/How-to-reset-your-NETGEAR-router-admin-password">documented recovery procedure</a> before considering a factory reset.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            No recovery option, or forgot your security answers? Then a factory reset is your only path in. Write down any ISP <strong>PPPoE</strong> username or VLAN ID first if your fiber or DSL line requires them.
+            Before a factory reset, save the settings you need and check with your provider if the router uses ISP-specific settings.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on wireless router rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory defaults.</figcaption>
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
           </figure>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Leave the router plugged into wall power and turned on.</li>
-            <li>Locate the recessed <strong>Reset</strong> pinhole on the back panel. Ignore the larger <strong>WPS</strong> or <strong>Wi-Fi</strong> buttons beside it.</li>
-            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it for 10 to 15 seconds</strong>. Letting go after two seconds only triggers a warm reboot without wiping old passwords.</li>
-            <li>Release the pin when the Power or Status LED starts flashing rapidly, then wait three to five minutes for the boot sequence to settle.</li>
-            <li>Join the factory Wi-Fi SSID printed on the sticker, open <code>http://192.168.1.1</code>, and confirm the setup wizard appears.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">A reset can erase your internet and Wi-Fi settings. If recovery is unavailable, follow the manufacturer’s reset and setup instructions for your exact model.</p>
         </section>
 
         <section id="faqs" style="margin-bottom: 2.5rem;">
@@ -14105,7 +14099,7 @@ def generate_custom_192_168_1_1_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What's the default username and password for 192.168.1.1?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Older units commonly use <code>admin</code> / <code>admin</code> or <code>admin</code> / <code>password</code>, while newer Wi-Fi 6 and Wi-Fi 7 routers print a unique admin password on the underside sticker or ask you to set one during first-time setup. Always check your physical unit label first.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">There is no username or password for the address itself. Use the administrator credentials you set or the sign-in method documented for your exact model.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Do I need internet access to open 192.168.1.1?</h3>
@@ -14113,7 +14107,7 @@ def generate_custom_192_168_1_1_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I forgot my 192.168.1.1 password?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check the chassis sticker in case the factory password was never changed, or try three failed logins on supported Netgear Nighthawk models to trigger serial-number recovery. If neither works, hold the recessed rear <strong>Reset</strong> pinhole for 10 to 15 seconds while the router is powered on to restore factory defaults.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Try your model’s documented admin password recovery first. If it is unavailable or fails, check your provider’s guidance if applicable and follow the exact model’s reset instructions only as a last resort.</p>
             </div>
           </div>
         </section>
@@ -14280,7 +14274,7 @@ def generate_custom_192_168_0_1_page():
                 "name": "Can I open 192.168.0.1 from outside my home?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "No. Private IP addresses don't route across the public internet unless you enable remote WAN management, which exposes your router to automated scans. Keep remote management off and use a WireGuard or OpenVPN tunnel if you need remote access."
+                    "text": "Not directly over the public internet. Leave WAN web administration disabled. If you need remote administration, use a separately configured, secure connection to your own network."
                 }
             },
             {
@@ -14288,7 +14282,7 @@ def generate_custom_192_168_0_1_page():
                 "name": "Is 192.168.0.1 safe to use?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, inside your own home Wi-Fi or wired LAN. Real security risks come from leaving factory admin/admin logins active or skipping firmware updates, not from opening the local IP itself."
+                    "text": "It is a private IP address, not proof of which device you reached. On your own network, verify the router’s address and expected sign-in screen before entering credentials."
                 }
             },
             {
@@ -14296,7 +14290,7 @@ def generate_custom_192_168_0_1_page():
                 "name": "What if I forgot my 192.168.0.1 admin password?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Check the bottom chassis sticker first in case the original password still works. If someone changed it and lost the passphrase, hold the recessed rear Reset pinhole for 10 to 15 seconds while powered on to revert to factory defaults."
+                    "text": "Try your model’s documented admin password recovery first. If it is unavailable or fails, check your provider’s guidance if applicable and follow the exact model’s reset instructions only as a last resort."
                 }
             }
         ]
@@ -14396,12 +14390,12 @@ def generate_custom_192_168_0_1_page():
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>tplinkwifi.net</code> (TP-Link), <code>dlinkrouter.local</code> (D-Link), <code>tendawifi.com</code> (Tenda)</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical Legacy Login</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> / <code>admin</code> or <code>admin</code> / blank</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Admin sign-in</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the login documented for the exact model</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds while powered on</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the exact model’s reset instructions</td>
                 </tr>
               </tbody>
             </table>
@@ -14414,8 +14408,8 @@ def generate_custom_192_168_0_1_page():
             Flip the router over and check the sticker first. Or pull out the setup card from the box. Newer Wi-Fi 6 and Wi-Fi 7 routers rarely accept generic <code>admin/admin</code> logins anymore, opting instead for a random password per unit or forcing a custom passphrase during initial setup.
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-0-1-router-label-default-password.webp" alt="Close-up of router bottom specification label showing 192.168.0.1 default username and admin password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Underside router specification sticker listing the default admin login separately from the Wi-Fi passphrase.</figcaption>
+            <img src="/images/ip/192-168-0-1-router-label-default-password.webp" alt="Diagram comparing first-time router setup with signing in to an already configured router." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The setup password prompt varies by model and revision. Don’t assume the Wi-Fi key is the admin password.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -14430,9 +14424,9 @@ def generate_custom_192_168_0_1_page():
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/tp-link/">TP-Link</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or setup password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Recent Archer models drop usernames and force a custom password on first login.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the exact model</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password you created during setup on documented Archer C6 versions</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://www.tp-link.com/us/user-guides/Archer-A6%26C6_V2/chapter-3-log-into-your-router">Archer C6 V2</a> and <a href="https://static.tp-link.com/upload/manual/2024/202412/20241211/1910013879_Archer%20C6%28US%29_UG_REV4.0.1.pdf#page=16">US V4</a> document creating a management password.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/d-link/">D-Link</a></td>
@@ -14442,9 +14436,9 @@ def generate_custom_192_168_0_1_page():
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Tenda</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code>, blank, or setup password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer AX units prompt you to set an admin password during setup.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the exact model</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the password you set or the model’s documented default</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The username and sign-in method depend on model and firmware.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/netgear/">Netgear</a></td>
@@ -14485,7 +14479,7 @@ def generate_custom_192_168_0_1_page():
             <li><strong>Set a dedicated admin password first.</strong> Make it 14+ characters and completely different from your Wi-Fi key (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
             <li><strong>Pick WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong> if older smart plugs refuse to connect).</li>
             <li><strong>Update router firmware</strong> under <strong>System Tools &gt; Firmware Upgrade</strong> (TP-Link) or <strong>Management &gt; Upgrade</strong> (D-Link). Takes three minutes and closes real security holes.</li>
-            <li><strong>Turn off Remote Management and WPS.</strong> Keep WAN web access shut off unless you run a proper WireGuard or OpenVPN server, and disable WPS PIN entry once wireless printers are paired.</li>
+            <li>Leave WAN web administration disabled, even if you use a separate secure remote-access service. Turn off WPS when you do not need it.</li>
           </ul>
 
           <h3 id="wifi-and-port-forwarding" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Updating Wi-Fi and Port Forwarding</h3>
@@ -14515,15 +14509,9 @@ def generate_custom_192_168_0_1_page():
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-0-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on TP-Link or D-Link router rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory defaults.</figcaption>
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
           </figure>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Leave the router plugged into wall power and turned on.</li>
-            <li>Find the tiny recessed <strong>Reset</strong> pinhole on the back panel. Ignore the larger <strong>WPS</strong> or <strong>Wi-Fi</strong> buttons beside it.</li>
-            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it for 10 to 15 seconds</strong>. Letting go after two seconds only reboots the router without clearing old passwords.</li>
-            <li>Release the pin when the front Power or System LED flashes rapidly, then wait two to four minutes for the boot sequence to finish.</li>
-            <li>Join the factory Wi-Fi SSID printed on the sticker, open <code>http://192.168.0.1</code>, and confirm the setup wizard appears.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">Try password recovery first. If you must reset, check the provider’s requirements and use the reset instructions for your exact model. Reconfigure it as directed by the manufacturer.</p>
         </section>
 
         <section id="faqs" style="margin-bottom: 2.5rem;">
@@ -14539,15 +14527,15 @@ def generate_custom_192_168_0_1_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Can I open 192.168.0.1 from outside my home?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. Private IP addresses don't route across the public internet unless you enable remote WAN management, which exposes your router to automated scans. Keep remote management off and use a WireGuard or OpenVPN tunnel if you need remote access.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Not directly over the public internet. Leave WAN web administration disabled. If you need remote administration, use a separately configured, secure connection to your own network.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 192.168.0.1 safe to use?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Yes, inside your own home Wi-Fi or wired LAN. Real security risks come from leaving factory <code>admin/admin</code> logins active or skipping firmware updates, not from opening the local IP itself.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">It is a private IP address, not proof of which device you reached. On your own network, verify the router’s address and expected sign-in screen before entering credentials.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I forgot my 192.168.0.1 admin password?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check the bottom chassis sticker first in case the original password still works. If someone changed it and lost the passphrase, hold the recessed rear <strong>Reset</strong> pinhole for 10 to 15 seconds while powered on to revert to factory defaults.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Try your model’s documented admin password recovery first. If it is unavailable or fails, check your provider’s guidance if applicable and follow the exact model’s reset instructions only as a last resort.</p>
             </div>
           </div>
         </section>
@@ -14724,7 +14712,7 @@ def generate_custom_192_168_1_254_page():
                 "name": "What if I lost my gateway's Device Access Code?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Check the sticker on the back or bottom of the unit, or look for the pull-out settings card on BT Smart Hubs. If someone changed the code and forgot it, hold the recessed rear Reset pinhole for 15 seconds while powered on to revert to the printed code."
+                    "text": "For AT&T, check the Device Access Code on the gateway label if it was not changed. For BT, check the Hub Manager admin password on the settings card. If the credentials were changed and forgotten, follow your provider’s recovery instructions before considering a factory reset."
                 }
             }
         ]
@@ -14826,7 +14814,7 @@ def generate_custom_192_168_1_254_page():
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds while powered on</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the provider’s procedure for your exact gateway</td>
                 </tr>
               </tbody>
             </table>
@@ -14915,14 +14903,14 @@ def generate_custom_192_168_1_254_page():
             <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Configuring Allocation Mode to Passthrough and Passthrough Mode to DHCPS-fixed in the 192.168.1.254 Firewall tab.</figcaption>
           </figure>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Wire your personal router's <strong>WAN</strong> port into <strong>Port 1 (the blue 5 Gbps multi-gig port)</strong> on the back of a BGW320 (or any yellow LAN port on a BGW210).</li>
+            <li>Connect your personal router’s WAN port to a supported Ethernet LAN port on the AT&amp;T gateway. On a BGW320, use the documented 5 Gbps LAN port if your router and plan can take advantage of it.</li>
             <li>Log into <code>http://192.168.1.254</code> and open <strong>Firewall &gt; IP Passthrough</strong>.</li>
             <li>Set <strong>Allocation Mode</strong> to <strong>Passthrough</strong>, <strong>Passthrough Mode</strong> to <strong>DHCPS-fixed</strong>, and select your personal router's WAN MAC address under <strong>Passthrough Fixed MAC Address</strong>, then hit <strong>Save</strong>.</li>
-            <li>Clean up interference: go to <strong>Firewall &gt; Packet Filter</strong> and disable packet filters, then open <strong>Home Network &gt; Wi-Fi</strong> and switch <strong>Wi-Fi Operation</strong> to <strong>Off</strong> on both 2.4 GHz and 5 GHz radios so the gateway stops competing with your personal router.</li>
-            <li>Reboot the <strong>BGW320 first</strong> and wait for its solid white/green service light, then reboot your personal router so it pulls the public WAN IP cleanly.</li>
+            <li>Keep the existing firewall and packet-filter settings in place. Turning off the gateway’s Wi-Fi is optional and will disconnect devices using that Wi-Fi.</li>
+            <li>After saving, follow the <a href="https://www.att.com/support/article/internet/KM1322413/">AT&amp;T restart instructions</a> and check your personal router’s WAN status.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            <strong>Running a residential BT Smart Hub 2?</strong> Standard residential Smart Hub 2 firmware has <strong>no official Bridge or Modem Mode toggle</strong> inside <code>192.168.1.254</code>. If you have BT Full Fibre (FTTP) and don't rely on BT Digital Voice, unplug the Smart Hub 2 completely and plug your personal router straight into the <strong>Openreach ONT</strong> instead.
+            On BT, confirm the options for your Hub model and service before replacing the provider’s equipment. <a href="https://www.bt.com/help/home-phone/digital-voice--how-do-i-set-up-my-service-">BT Digital Voice uses the supported Hub setup</a>. If you need better Wi-Fi, consider using your own equipment in access point mode with the BT Hub still connected.
           </p>
         </section>
 
@@ -14940,19 +14928,13 @@ def generate_custom_192_168_1_254_page():
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Resetting a 192.168.1.254 Gateway</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            A factory reset wipes custom Wi-Fi names, IP Passthrough bindings, port forwards, and any edited Access Code, restoring the factory sticker defaults. Save this for when you're permanently locked out, because AT&amp;T fiber gateways with built-in ONTs can take five to eight minutes to re-authenticate over TR-069 afterward.
+            A factory reset can erase Wi-Fi settings, port forwards, IP Passthrough and a changed access code. Check your provider’s recovery options and record the settings you need before considering it.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-254-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on ISP gateway rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory Device Access Code credentials.</figcaption>
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
           </figure>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Keep the gateway plugged into wall power and turned on.</li>
-            <li>Find the recessed <strong>Reset</strong> pinhole on the back panel.</li>
-            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it down for 10 to 15 seconds</strong>. Letting go after two seconds only triggers a soft reboot without clearing your Access Code.</li>
-            <li>Release the pin when the front status light flashes red or restarts, then step away for 5 to 8 minutes while the unit re-syncs with your ISP.</li>
-            <li>Reconnect with the factory SSID and key printed on the sticker, open <code>http://192.168.1.254</code>, and reconfigure IP Passthrough or Wi-Fi from scratch.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">Use the official reset steps for your exact equipment: <a href="https://www.att.com/support/article/internet/KM1010361/">AT&amp;T gateway reset</a> or <a href="https://www.bt.com/help/broadband/manage-service/how-do-i-reset-my-bt-hub-to-its-factory-settings">BT Hub reset</a>. Sharing an IP address does not mean the reset steps are the same.</p>
         </section>
 
         <section id="faqs" style="margin-bottom: 2.5rem;">
@@ -14976,7 +14958,7 @@ def generate_custom_192_168_1_254_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I lost my gateway's Device Access Code?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check the sticker on the back or bottom of the unit, or look for the pull-out settings card on BT Smart Hubs. If someone changed the code and forgot it, hold the recessed rear <strong>Reset</strong> pinhole for 15 seconds while powered on to revert to the printed code.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">For AT&amp;T, check the Device Access Code on the gateway label if it was not changed. For BT, check the Hub Manager admin password on the settings card. If the credentials were changed and forgotten, follow your provider’s recovery instructions before considering a factory reset.</p>
             </div>
           </div>
         </section>
@@ -15130,7 +15112,7 @@ def generate_custom_192_168_1_2_page():
                 "name": "Is 192.168.1.2 my main router login?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Almost never. Check your Default Gateway via ipconfig (Windows) or Wi-Fi settings (macOS/iOS/Android); most main routers sit at 192.168.1.1, 192.168.0.1, or 10.0.0.1 instead."
+                    "text": "It can be, but the address is not reserved for routers. Check the default gateway shown by your device instead of assuming the router uses an address ending in .1 or .2."
                 }
             },
             {
@@ -15138,7 +15120,7 @@ def generate_custom_192_168_1_2_page():
                 "name": "How do I find out which device is using 192.168.1.2?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Log into your primary router (usually 192.168.1.1) and open Connected Devices or DHCP Clients to check the hostname and MAC address bound to 192.168.1.2, or run arp -a in Command Prompt."
+                    "text": "Open your main router’s verified settings address and check Connected Devices or DHCP Clients. Match the device name or exact hardware address to the equipment before signing in. On Windows, arp -a shows cached local mappings, not a complete device list."
                 }
             },
             {
@@ -15154,7 +15136,7 @@ def generate_custom_192_168_1_2_page():
                 "name": "How do I connect to a device at 192.168.1.2 with no router attached?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Plug your computer straight into the device with an Ethernet cable, manually set your adapter's IPv4 to 192.168.1.10 with subnet mask 255.255.255.0, open http://192.168.1.2, and switch back to DHCP afterward."
+                    "text": "Check whether your exact model supports a direct connection. Follow its documented cabling, address and temporary manual IP settings if required. Restore automatic addressing when finished."
                 }
             }
         ]
@@ -15210,7 +15192,7 @@ def generate_custom_192_168_1_2_page():
             <li>Log into your primary router (usually <code>http://192.168.1.1</code>).</li>
             <li>Open <strong>Connected Devices</strong>, <strong>Client List</strong>, or <strong>DHCP Clients</strong> (on ASUS routers, click <strong>Network Map &gt; Clients</strong>).</li>
             <li>Find <code>192.168.1.2</code> and read its hostname and MAC address (you can look up the manufacturer in our <a href="/tools/mac-vendor-lookup/">MAC Address Vendor &amp; OUI Lookup</a>).</li>
-            <li>No browser access? Run <code>arp -a</code> in Windows Command Prompt or macOS Terminal and check whether <code>192.168.1.2</code> shows a valid MAC address. If an unknown device holds it, change your Wi-Fi passphrase right away.</li>
+            <li>On Windows, <code>arp -a</code> can show cached mappings for devices your computer has reached. A missing entry does not prove that an address is unused. Confirm an unfamiliar device against the equipment you own before changing your network settings.</li>
           </ol>
         </section>
 
@@ -15264,8 +15246,8 @@ def generate_custom_192_168_1_2_page():
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>, <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>, <a href="/ip/192-168-1-254/"><code>192.168.1.254</code></a>, <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a></td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Direct Ethernet Static IP</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>192.168.1.10</code> / <code>255.255.255.0</code> (when no DHCP server is active)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Direct Ethernet Setup</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the exact model’s settings only if direct setup is supported.</td>
                 </tr>
               </tbody>
             </table>
@@ -15330,12 +15312,12 @@ def generate_custom_192_168_1_2_page():
         <section id="ap-setup" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Setting Up 192.168.1.2 as a Second Router or Access Point</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            If you're configuring an extra router at <code>192.168.1.2</code> to extend Wi-Fi into another room over Ethernet, don't just plug it in and leave DHCP turned on. Leaving both routers handing out addresses causes <strong>IP conflicts</strong> and <strong>Double NAT</strong>, and a static address inside an active DHCP pool can conflict unless the router explicitly reserves or excludes it. (See our full <a href="/howto/two-routers-access-point-mode/">Connect Two Routers in AP Mode</a> guide.)
+            If you want to extend Wi-Fi with a wired second unit, use its access point mode if available. Competing DHCP servers on one LAN can conflict; double NAT is a separate issue that occurs when both devices route and translate addresses. See our <a href="/howto/two-routers-access-point-mode/">guide to access point mode</a>.
           </p>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Narrow your main router's DHCP pool first:</strong> Log into <code>192.168.1.1</code>, open <strong>LAN &gt; DHCP Server</strong>, and change the <strong>Starting IP Address</strong> from <code>192.168.1.2</code> to <code>192.168.1.20</code> (leaving <code>.2</code> through <code>.19</code> free for static APs, NAS boxes, and printers).</li>
-            <li><strong>Switch the second unit to AP Mode (or disable DHCP):</strong> Log into the second unit, turn on <strong>Access Point Mode</strong> under <strong>Operation Mode</strong> if supported, or manually switch its <strong>DHCP Server</strong> to <strong>Off</strong> and set its static <strong>LAN IP</strong> to <code>192.168.1.2</code> with gateway <code>192.168.1.1</code>.</li>
-            <li><strong>Wire LAN-to-LAN (if not using dedicated AP Mode):</strong> Run a Cat5e/Cat6 cable from a <strong>LAN</strong> port on your main router into a <strong>LAN</strong> port on the second unit; skipping the second unit's WAN port avoids Double NAT completely.</li>
+            <li><strong>Choose the management address:</strong> Start with a DHCP-assigned address. If it needs to stay the same, use a DHCP reservation supported by the main router. If your AP instructions require a manual address, choose an unused address in the same subnet outside the automatic pool.</li>
+            <li><strong>Choose the documented operating mode:</strong> Enable Access Point Mode if supported. Disable DHCP on the second unit only if its vendor’s manual AP setup requires it.</li>
+            <li><strong>Use the documented uplink port:</strong> In dedicated AP mode, follow your model instructions. For supported manual LAN-to-LAN setups, connect LAN ports as the vendor directs. <a href="https://www.tp-link.com/us/support/faq/1384/">TP-Link documents both setup styles</a>.</li>
             <li><strong>Match Wi-Fi security:</strong> Open <strong>Wireless Settings</strong>, set <strong>WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong>), save, and apply any pending firmware updates.</li>
           </ol>
         </section>
@@ -15343,10 +15325,10 @@ def generate_custom_192_168_1_2_page():
         <section id="troubleshooting" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Why 192.168.1.2 Still Won't Open (or Opens the Wrong Device)</h2>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
-            <li><strong>Page times out completely:</strong> Nothing on your network holds <code>.1.2</code> right now, you're sitting on <code>192.168.0.x</code> or <code>10.0.0.x</code>, or a VPN is active. Check <code>ipconfig</code> and your main router's DHCP client table first.</li>
-            <li><strong>A printer or camera opens instead of your AP:</strong> Your main router's DHCP server leased <code>192.168.1.2</code> to a different client after a reboot. Reserve static IPs outside the DHCP pool (<code>.2</code>&ndash;<code>.19</code>) so hardware addresses never drift.</li>
+            <li><strong>Page times out completely:</strong> Check whether you are on the right network and whether your router lists the expected device. The device may be offline or may not offer a web interface at that address.</li>
+            <li><strong>A printer or camera opens instead of your AP:</strong> Stop before signing in. Use the main router’s device list to identify the access point’s current address and confirm its name or hardware address.</li>
             <li><strong>IP address conflict:</strong> Check which devices are using the address. Use a DHCP reservation if supported, or choose an unused static address outside the automatic pool according to your router’s manual.</li>
-            <li><strong>Secondary extender unreachable:</strong> Plug a laptop straight into the extender via Ethernet, set static IP <code>192.168.1.10</code>, and retry <code>http://192.168.1.2</code>.</li>
+            <li><strong>Secondary extender unreachable:</strong> Check the exact model’s supported management method. Use a direct Ethernet connection or temporary manual address only if the manufacturer documents it.</li>
             <li><strong>Typo check:</strong> Watch out for <code>192.168.l.2</code> (lowercase <code>L</code>), <code>192.168.1.2.1</code> (extra octet), <code>192.168.01.2</code> (leading zero), or <a href="/ip/192-168-2-1/"><code>192.168.2.1</code></a> (a completely separate subnet).</li>
           </ul>
         </section>
@@ -15358,14 +15340,9 @@ def generate_custom_192_168_1_2_page():
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-2-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on secondary access point rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed Reset pinhole on the secondary unit (verify you aren't resetting your main 192.168.1.1 router).</figcaption>
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
           </figure>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Keep only the locked secondary unit powered on (unplug its Ethernet link to the main router temporarily if you want to isolate it).</li>
-            <li>Find the recessed <strong>Reset</strong> pinhole on the back or bottom panel.</li>
-            <li>Press inward with a straightened paperclip and <strong>hold it for 10 to 15 seconds</strong> until the status LEDs flash (compact range extenders may reboot after 1 to 5 seconds; check the unit label).</li>
-            <li>Wait two to three minutes for the factory SSID to broadcast again, then reconfigure its static IP (<code>192.168.1.2</code>), turn off its DHCP server, and reconnect it to your main LAN.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">Check the secondary device’s documented recovery options first. If a reset is necessary, identify the device by its label and follow its exact instructions. It may lose pairing and custom settings.</p>
         </section>
 
         <section id="faqs" style="margin-bottom: 2.5rem;">
@@ -15377,11 +15354,11 @@ def generate_custom_192_168_1_2_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 192.168.1.2 my main router login?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Almost never. Check your <strong>Default Gateway</strong> via <code>ipconfig</code> (Windows) or Wi-Fi settings (macOS/iOS/Android); most main routers sit at <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>, <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>, or <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a> instead.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">It can be, but the address is not reserved for routers. Check the default gateway shown by your device instead of assuming the router uses an address ending in .1 or .2.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">How do I find out which device is using 192.168.1.2?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Log into your primary router (usually <code>192.168.1.1</code>) and open <strong>Connected Devices</strong> or <strong>DHCP Clients</strong> to check the hostname and MAC address bound to <code>192.168.1.2</code>, or run <code>arp -a</code> in Command Prompt.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Open your main router’s verified settings address and check Connected Devices or DHCP Clients. Match the device name or exact hardware address to the equipment before signing in. On Windows, arp -a shows cached local mappings, not a complete device list.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Why did 192.168.1.2 stop loading or open a different device?</h3>
@@ -15389,7 +15366,7 @@ def generate_custom_192_168_1_2_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">How do I connect to a device at 192.168.1.2 with no router attached?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Plug your computer straight into the device with an Ethernet cable, manually set your adapter's IPv4 to <code>192.168.1.10</code> with subnet mask <code>255.255.255.0</code>, open <code>http://192.168.1.2</code>, and switch back to DHCP afterward.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check whether your exact model supports a direct connection. Follow its documented cabling, address and temporary manual IP settings if required. Restore automatic addressing when finished.</p>
             </div>
           </div>
         </section>
@@ -15556,7 +15533,7 @@ def generate_custom_192_168_100_1_page():
                 "name": "What is the default password for 192.168.100.1 on an Arris SB8200?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Most read-only modems need no password at all, though newer firmware on the Arris SB8200 uses username admin and either password or the last 8 digits of the serial number printed on the white bottom sticker."
+                    "text": "ARRIS documents more than one initial Web Manager password for the SB8200. Follow its model instructions, and use the password you set if it was changed."
                 }
             },
             {
@@ -15628,7 +15605,7 @@ def generate_custom_192_168_100_1_page():
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical Username</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None (read-only) or <code>admin</code> (<code>Epuser</code> / <code>telecomadmin</code> on Huawei ONTs)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varies by device and provider. Check the exact model.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Direct Ethernet fallback</td>
@@ -15661,7 +15638,7 @@ def generate_custom_192_168_100_1_page():
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Usernames and Passwords</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            Many older cable modems show live signal tables with no password at all. Newer DOCSIS 3.1 firmware and fiber ONTs lock the diagnostic page behind a login prompt, so check your unit's underside sticker first:
+            Some cable modems show status without signing in. Others require a separate management login. Use the exact model’s instructions and your current password if you changed it.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-100-1-modem-ont-label-credentials.webp" alt="Close-up of cable modem and ONT bottom sticker showing serial number and default login details" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
@@ -15680,27 +15657,27 @@ def generate_custom_192_168_100_1_page():
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/arris/">Arris SURFboard (SB8200, S33, S34)</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or <strong>last 8 digits of serial number</strong></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer ISP firmware switched from <code>password</code> to the last 8 serial digits on the white base sticker.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> for the documented Web Manager</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the current password or the documented initial value for your unit</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://arris.my.salesforce-sites.com/consumers/kA5Qi0000003S0SKAU">ARRIS SB8200</a> and <a href="https://arris.my.salesforce-sites.com/consumers/articles/knowledge/S33-Troubleshooting-Internet-Connection">S33/S34</a> documentation describes initial variants, including the last eight serial digits.</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/motorola/">Motorola Cable Modems (MB8600 / MB8611)</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>motorola</code> or <code>password</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the bottom label if customized.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/motorola/">Motorola MB8600</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> on MB8600</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the password you set or the documented MB8600 default</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://en-us.support.motorola.com/app/answers/detail/a_id/177990/~/mb8600-%7C-frequently-asked-questions">Motorola MB8600 instructions</a>. Other models may differ.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/netgear/">Netgear Cable Modems (CM1000 / CM2000)</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or printed sticker key</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">CM2000 and newer models print a unique password on the base.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> where documented</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">For CM2000, create a password when prompted or use the one already set</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://kb.netgear.com/000059644/How-do-I-log-in-to-my-NETGEAR-cable-modem">NETGEAR says the CM2000 has no default password.</a> Follow the manual for other models.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/huawei/">Huawei Fiber ONTs (<code>HG8245H</code>, <code>EG8145V5</code>)</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>Epuser</code> (or <code>telecomadmin</code>)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>userEp</code> (or <code>admintelecom</code>)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">User login is case-sensitive (<code>Epuser</code> / <code>userEp</code>); ISPs frequently lock or change <code>telecomadmin</code> on provisioning.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use provider-approved access</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use provider-approved access</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the device label and instructions from your ISP.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/virgin-media-hub-login-admin-access/">Virgin Media Hub (Modem Mode)</a></td>
@@ -15770,24 +15747,16 @@ def generate_custom_192_168_100_1_page():
 
         <section id="wifi-settings" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Changing Wi-Fi Settings (Huawei ONTs &amp; Gateways Only)</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Standalone DOCSIS modems don't broadcast Wi-Fi, so skip this step if you only see signal charts. If <code>192.168.100.1</code> opens a <strong>Huawei HG8245H / EG8145V5</strong> or combined fiber gateway instead:
-          </p>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Sign in with your user credentials (such as <code>Epuser</code> / <code>userEp</code> or the sticker password).</li>
-            <li>Open <strong>WLAN</strong> (or <strong>Wi-Fi &gt; Basic Network Settings</strong>).</li>
-            <li>Edit the 2.4 GHz and 5 GHz SSID names and passphrases (stick to 12+ characters; generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
-            <li>Set encryption to <strong>WPA2-PSK (AES)</strong> or <strong>WPA3-Personal</strong>, click <strong>Apply</strong>, and reconnect your phone using the updated key.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">A standalone cable modem does not provide Wi-Fi. Use the separate router’s own settings if you have one. For a combined gateway or provider-issued fiber unit, follow the provider’s instructions for changing Wi-Fi.</p>
         </section>
 
         <section id="troubleshooting" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Fixes When 192.168.100.1 Breaks or Shows Bad Numbers</h2>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
-            <li><strong>Page refuses connections after swapping routers:</strong> Power-cycle the cable modem for 30 seconds. Many DOCSIS modems bind <code>192.168.100.1</code> management routing to the previous router's MAC address until restarted.</li>
+            <li><strong>Page refuses connections after swapping routers:</strong> Check your modem model’s instructions for reaching the status page through a router or direct Ethernet. If a restart is recommended, expect a temporary internet outage.</li>
             <li><strong>Readings are outside the range for your model:</strong> Write down the channel, power and SNR readings, and the time of the dropout. Share those details and matching <strong>Event Log</strong> entries with your ISP.</li>
-            <li><strong>Modem reboots every few hours:</strong> Move the power brick straight into a wall outlet instead of a crowded surge strip, give the vents breathing room, and watch upstream transmit power under load.</li>
-            <li><strong>Huawei ONT password rejected:</strong> Many fiber providers overwrite <code>telecomadmin</code> remotely via TR-069; check the base sticker for the customer-level <code>Epuser</code> account or ask your ISP for portal access.</li>
+            <li><strong>Modem reboots every few hours:</strong> Check that the original power supply and connections are secure and the vents are clear. Check for an outage and share timestamps or event logs with your ISP.</li>
+            <li><strong>Provider-issued ONT won’t sign in:</strong> Ask your ISP how to access supported customer settings. Do not try service accounts or reset the unit.</li>
             <li><strong>Typo check:</strong> Watch out for <code>192.168.l00.1</code> (lowercase <code>L</code>), <a href="/ip/192-168-10-1/"><code>192.168.10.1</code></a> (different subnet), <code>192.168.1.100</code> (a client DHCP address), or <code>192.168.100.01</code> (leading zero).</li>
           </ul>
         </section>
@@ -15795,7 +15764,7 @@ def generate_custom_192_168_100_1_page():
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Don't Reset a Modem Just to Read Signal Levels</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Factory resetting a cable modem rarely helps, because signal pages usually need no custom settings, and resetting a <strong>Huawei fiber ONT</strong> can wipe your ISP's <strong>PPPoE</strong>, <strong>VLAN</strong>, and <strong>OMCI</strong> provisioning completely, knocking your house offline until a technician re-pushes the config.
+            Do not factory-reset a modem just to read signal levels. A reset can erase settings needed for service, particularly on provider-issued equipment.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
             If you’re locked out, check your model’s official password-recovery steps. Ask your ISP before resetting provider-issued equipment; a factory reset can erase the settings that keep your service connected.
@@ -15823,7 +15792,7 @@ def generate_custom_192_168_100_1_page():
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What is the default password for 192.168.100.1 on an Arris SB8200?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Most read-only modems need no password at all, though newer firmware on the <strong>Arris SB8200</strong> uses username <code>admin</code> and either <code>password</code> or the <strong>last 8 digits of the serial number</strong> printed on the white bottom sticker.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">ARRIS documents more than one initial Web Manager password for the SB8200. Follow its model instructions, and use the password you set if it was changed.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Should I factory reset my modem or ONT to fix 192.168.100.1?</h3>

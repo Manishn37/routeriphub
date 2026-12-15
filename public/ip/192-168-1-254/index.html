@@ -214,7 +214,7 @@
           "name": "What if I lost my gateway's Device Access Code?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Check the sticker on the back or bottom of the unit, or look for the pull-out settings card on BT Smart Hubs. If someone changed the code and forgot it, hold the recessed rear Reset pinhole for 15 seconds while powered on to revert to the printed code."
+            "text": "For AT&T, check the Device Access Code on the gateway label if it was not changed. For BT, check the Hub Manager admin password on the settings card. If the credentials were changed and forgotten, follow your provider\u2019s recovery instructions before considering a factory reset."
           }
         }
       ]
@@ -568,7 +568,7 @@
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds while powered on</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the provider’s procedure for your exact gateway</td>
                 </tr>
               </tbody>
             </table>
@@ -657,14 +657,14 @@
             <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Configuring Allocation Mode to Passthrough and Passthrough Mode to DHCPS-fixed in the 192.168.1.254 Firewall tab.</figcaption>
           </figure>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Wire your personal router's <strong>WAN</strong> port into <strong>Port 1 (the blue 5 Gbps multi-gig port)</strong> on the back of a BGW320 (or any yellow LAN port on a BGW210).</li>
+            <li>Connect your personal router’s WAN port to a supported Ethernet LAN port on the AT&amp;T gateway. On a BGW320, use the documented 5 Gbps LAN port if your router and plan can take advantage of it.</li>
             <li>Log into <code>http://192.168.1.254</code> and open <strong>Firewall &gt; IP Passthrough</strong>.</li>
             <li>Set <strong>Allocation Mode</strong> to <strong>Passthrough</strong>, <strong>Passthrough Mode</strong> to <strong>DHCPS-fixed</strong>, and select your personal router's WAN MAC address under <strong>Passthrough Fixed MAC Address</strong>, then hit <strong>Save</strong>.</li>
-            <li>Clean up interference: go to <strong>Firewall &gt; Packet Filter</strong> and disable packet filters, then open <strong>Home Network &gt; Wi-Fi</strong> and switch <strong>Wi-Fi Operation</strong> to <strong>Off</strong> on both 2.4 GHz and 5 GHz radios so the gateway stops competing with your personal router.</li>
-            <li>Reboot the <strong>BGW320 first</strong> and wait for its solid white/green service light, then reboot your personal router so it pulls the public WAN IP cleanly.</li>
+            <li>Keep the existing firewall and packet-filter settings in place. Turning off the gateway’s Wi-Fi is optional and will disconnect devices using that Wi-Fi.</li>
+            <li>After saving, follow the <a href="https://www.att.com/support/article/internet/KM1322413/">AT&amp;T restart instructions</a> and check your personal router’s WAN status.</li>
           </ol>
           <p style="line-height: 1.7; color: var(--text-secondary);">
-            <strong>Running a residential BT Smart Hub 2?</strong> Standard residential Smart Hub 2 firmware has <strong>no official Bridge or Modem Mode toggle</strong> inside <code>192.168.1.254</code>. If you have BT Full Fibre (FTTP) and don't rely on BT Digital Voice, unplug the Smart Hub 2 completely and plug your personal router straight into the <strong>Openreach ONT</strong> instead.
+            On BT, confirm the options for your Hub model and service before replacing the provider’s equipment. <a href="https://www.bt.com/help/home-phone/digital-voice--how-do-i-set-up-my-service-">BT Digital Voice uses the supported Hub setup</a>. If you need better Wi-Fi, consider using your own equipment in access point mode with the BT Hub still connected.
           </p>
         </section>
 
@@ -682,19 +682,13 @@
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Factory Resetting a 192.168.1.254 Gateway</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            A factory reset wipes custom Wi-Fi names, IP Passthrough bindings, port forwards, and any edited Access Code, restoring the factory sticker defaults. Save this for when you're permanently locked out, because AT&amp;T fiber gateways with built-in ONTs can take five to eight minutes to re-authenticate over TR-069 afterward.
+            A factory reset can erase Wi-Fi settings, port forwards, IP Passthrough and a changed access code. Check your provider’s recovery options and record the settings you need before considering it.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-254-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on ISP gateway rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory Device Access Code credentials.</figcaption>
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
           </figure>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Keep the gateway plugged into wall power and turned on.</li>
-            <li>Find the recessed <strong>Reset</strong> pinhole on the back panel.</li>
-            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it down for 10 to 15 seconds</strong>. Letting go after two seconds only triggers a soft reboot without clearing your Access Code.</li>
-            <li>Release the pin when the front status light flashes red or restarts, then step away for 5 to 8 minutes while the unit re-syncs with your ISP.</li>
-            <li>Reconnect with the factory SSID and key printed on the sticker, open <code>http://192.168.1.254</code>, and reconfigure IP Passthrough or Wi-Fi from scratch.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">Use the official reset steps for your exact equipment: <a href="https://www.att.com/support/article/internet/KM1010361/">AT&amp;T gateway reset</a> or <a href="https://www.bt.com/help/broadband/manage-service/how-do-i-reset-my-bt-hub-to-its-factory-settings">BT Hub reset</a>. Sharing an IP address does not mean the reset steps are the same.</p>
         </section>
 
         <section id="faqs" style="margin-bottom: 2.5rem;">
@@ -718,7 +712,7 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I lost my gateway's Device Access Code?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check the sticker on the back or bottom of the unit, or look for the pull-out settings card on BT Smart Hubs. If someone changed the code and forgot it, hold the recessed rear <strong>Reset</strong> pinhole for 15 seconds while powered on to revert to the printed code.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">For AT&amp;T, check the Device Access Code on the gateway label if it was not changed. For BT, check the Hub Manager admin password on the settings card. If the credentials were changed and forgotten, follow your provider’s recovery instructions before considering a factory reset.</p>
             </div>
           </div>
         </section>

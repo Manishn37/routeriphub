@@ -190,7 +190,7 @@
           "name": "Is 192.168.1.2 my main router login?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Almost never. Check your Default Gateway via ipconfig (Windows) or Wi-Fi settings (macOS/iOS/Android); most main routers sit at 192.168.1.1, 192.168.0.1, or 10.0.0.1 instead."
+            "text": "It can be, but the address is not reserved for routers. Check the default gateway shown by your device instead of assuming the router uses an address ending in .1 or .2."
           }
         },
         {
@@ -198,7 +198,7 @@
           "name": "How do I find out which device is using 192.168.1.2?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Log into your primary router (usually 192.168.1.1) and open Connected Devices or DHCP Clients to check the hostname and MAC address bound to 192.168.1.2, or run arp -a in Command Prompt."
+            "text": "Open your main router\u2019s verified settings address and check Connected Devices or DHCP Clients. Match the device name or exact hardware address to the equipment before signing in. On Windows, arp -a shows cached local mappings, not a complete device list."
           }
         },
         {
@@ -214,7 +214,7 @@
           "name": "How do I connect to a device at 192.168.1.2 with no router attached?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Plug your computer straight into the device with an Ethernet cable, manually set your adapter's IPv4 to 192.168.1.10 with subnet mask 255.255.255.0, open http://192.168.1.2, and switch back to DHCP afterward."
+            "text": "Check whether your exact model supports a direct connection. Follow its documented cabling, address and temporary manual IP settings if required. Restore automatic addressing when finished."
           }
         }
       ]
@@ -522,7 +522,7 @@
             <li>Log into your primary router (usually <code>http://192.168.1.1</code>).</li>
             <li>Open <strong>Connected Devices</strong>, <strong>Client List</strong>, or <strong>DHCP Clients</strong> (on ASUS routers, click <strong>Network Map &gt; Clients</strong>).</li>
             <li>Find <code>192.168.1.2</code> and read its hostname and MAC address (you can look up the manufacturer in our <a href="/tools/mac-vendor-lookup/">MAC Address Vendor &amp; OUI Lookup</a>).</li>
-            <li>No browser access? Run <code>arp -a</code> in Windows Command Prompt or macOS Terminal and check whether <code>192.168.1.2</code> shows a valid MAC address. If an unknown device holds it, change your Wi-Fi passphrase right away.</li>
+            <li>On Windows, <code>arp -a</code> can show cached mappings for devices your computer has reached. A missing entry does not prove that an address is unused. Confirm an unfamiliar device against the equipment you own before changing your network settings.</li>
           </ol>
         </section>
 
@@ -576,8 +576,8 @@
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>, <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>, <a href="/ip/192-168-1-254/"><code>192.168.1.254</code></a>, <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a></td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Direct Ethernet Static IP</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>192.168.1.10</code> / <code>255.255.255.0</code> (when no DHCP server is active)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Direct Ethernet Setup</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the exact model’s settings only if direct setup is supported.</td>
                 </tr>
               </tbody>
             </table>
@@ -642,12 +642,12 @@
         <section id="ap-setup" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Setting Up 192.168.1.2 as a Second Router or Access Point</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            If you're configuring an extra router at <code>192.168.1.2</code> to extend Wi-Fi into another room over Ethernet, don't just plug it in and leave DHCP turned on. Leaving both routers handing out addresses causes <strong>IP conflicts</strong> and <strong>Double NAT</strong>, and a static address inside an active DHCP pool can conflict unless the router explicitly reserves or excludes it. (See our full <a href="/howto/two-routers-access-point-mode/">Connect Two Routers in AP Mode</a> guide.)
+            If you want to extend Wi-Fi with a wired second unit, use its access point mode if available. Competing DHCP servers on one LAN can conflict; double NAT is a separate issue that occurs when both devices route and translate addresses. See our <a href="/howto/two-routers-access-point-mode/">guide to access point mode</a>.
           </p>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Narrow your main router's DHCP pool first:</strong> Log into <code>192.168.1.1</code>, open <strong>LAN &gt; DHCP Server</strong>, and change the <strong>Starting IP Address</strong> from <code>192.168.1.2</code> to <code>192.168.1.20</code> (leaving <code>.2</code> through <code>.19</code> free for static APs, NAS boxes, and printers).</li>
-            <li><strong>Switch the second unit to AP Mode (or disable DHCP):</strong> Log into the second unit, turn on <strong>Access Point Mode</strong> under <strong>Operation Mode</strong> if supported, or manually switch its <strong>DHCP Server</strong> to <strong>Off</strong> and set its static <strong>LAN IP</strong> to <code>192.168.1.2</code> with gateway <code>192.168.1.1</code>.</li>
-            <li><strong>Wire LAN-to-LAN (if not using dedicated AP Mode):</strong> Run a Cat5e/Cat6 cable from a <strong>LAN</strong> port on your main router into a <strong>LAN</strong> port on the second unit; skipping the second unit's WAN port avoids Double NAT completely.</li>
+            <li><strong>Choose the management address:</strong> Start with a DHCP-assigned address. If it needs to stay the same, use a DHCP reservation supported by the main router. If your AP instructions require a manual address, choose an unused address in the same subnet outside the automatic pool.</li>
+            <li><strong>Choose the documented operating mode:</strong> Enable Access Point Mode if supported. Disable DHCP on the second unit only if its vendor’s manual AP setup requires it.</li>
+            <li><strong>Use the documented uplink port:</strong> In dedicated AP mode, follow your model instructions. For supported manual LAN-to-LAN setups, connect LAN ports as the vendor directs. <a href="https://www.tp-link.com/us/support/faq/1384/">TP-Link documents both setup styles</a>.</li>
             <li><strong>Match Wi-Fi security:</strong> Open <strong>Wireless Settings</strong>, set <strong>WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong>), save, and apply any pending firmware updates.</li>
           </ol>
         </section>
@@ -655,10 +655,10 @@
         <section id="troubleshooting" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Why 192.168.1.2 Still Won't Open (or Opens the Wrong Device)</h2>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
-            <li><strong>Page times out completely:</strong> Nothing on your network holds <code>.1.2</code> right now, you're sitting on <code>192.168.0.x</code> or <code>10.0.0.x</code>, or a VPN is active. Check <code>ipconfig</code> and your main router's DHCP client table first.</li>
-            <li><strong>A printer or camera opens instead of your AP:</strong> Your main router's DHCP server leased <code>192.168.1.2</code> to a different client after a reboot. Reserve static IPs outside the DHCP pool (<code>.2</code>&ndash;<code>.19</code>) so hardware addresses never drift.</li>
+            <li><strong>Page times out completely:</strong> Check whether you are on the right network and whether your router lists the expected device. The device may be offline or may not offer a web interface at that address.</li>
+            <li><strong>A printer or camera opens instead of your AP:</strong> Stop before signing in. Use the main router’s device list to identify the access point’s current address and confirm its name or hardware address.</li>
             <li><strong>IP address conflict:</strong> Check which devices are using the address. Use a DHCP reservation if supported, or choose an unused static address outside the automatic pool according to your router’s manual.</li>
-            <li><strong>Secondary extender unreachable:</strong> Plug a laptop straight into the extender via Ethernet, set static IP <code>192.168.1.10</code>, and retry <code>http://192.168.1.2</code>.</li>
+            <li><strong>Secondary extender unreachable:</strong> Check the exact model’s supported management method. Use a direct Ethernet connection or temporary manual address only if the manufacturer documents it.</li>
             <li><strong>Typo check:</strong> Watch out for <code>192.168.l.2</code> (lowercase <code>L</code>), <code>192.168.1.2.1</code> (extra octet), <code>192.168.01.2</code> (leading zero), or <a href="/ip/192-168-2-1/"><code>192.168.2.1</code></a> (a completely separate subnet).</li>
           </ul>
         </section>
@@ -670,14 +670,9 @@
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-1-2-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on secondary access point rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed Reset pinhole on the secondary unit (verify you aren't resetting your main 192.168.1.1 router).</figcaption>
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
           </figure>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Keep only the locked secondary unit powered on (unplug its Ethernet link to the main router temporarily if you want to isolate it).</li>
-            <li>Find the recessed <strong>Reset</strong> pinhole on the back or bottom panel.</li>
-            <li>Press inward with a straightened paperclip and <strong>hold it for 10 to 15 seconds</strong> until the status LEDs flash (compact range extenders may reboot after 1 to 5 seconds; check the unit label).</li>
-            <li>Wait two to three minutes for the factory SSID to broadcast again, then reconfigure its static IP (<code>192.168.1.2</code>), turn off its DHCP server, and reconnect it to your main LAN.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">Check the secondary device’s documented recovery options first. If a reset is necessary, identify the device by its label and follow its exact instructions. It may lose pairing and custom settings.</p>
         </section>
 
         <section id="faqs" style="margin-bottom: 2.5rem;">
@@ -689,11 +684,11 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 192.168.1.2 my main router login?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Almost never. Check your <strong>Default Gateway</strong> via <code>ipconfig</code> (Windows) or Wi-Fi settings (macOS/iOS/Android); most main routers sit at <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>, <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>, or <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a> instead.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">It can be, but the address is not reserved for routers. Check the default gateway shown by your device instead of assuming the router uses an address ending in .1 or .2.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">How do I find out which device is using 192.168.1.2?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Log into your primary router (usually <code>192.168.1.1</code>) and open <strong>Connected Devices</strong> or <strong>DHCP Clients</strong> to check the hostname and MAC address bound to <code>192.168.1.2</code>, or run <code>arp -a</code> in Command Prompt.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Open your main router’s verified settings address and check Connected Devices or DHCP Clients. Match the device name or exact hardware address to the equipment before signing in. On Windows, arp -a shows cached local mappings, not a complete device list.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Why did 192.168.1.2 stop loading or open a different device?</h3>
@@ -701,7 +696,7 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">How do I connect to a device at 192.168.1.2 with no router attached?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Plug your computer straight into the device with an Ethernet cable, manually set your adapter's IPv4 to <code>192.168.1.10</code> with subnet mask <code>255.255.255.0</code>, open <code>http://192.168.1.2</code>, and switch back to DHCP afterward.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check whether your exact model supports a direct connection. Follow its documented cabling, address and temporary manual IP settings if required. Restore automatic addressing when finished.</p>
             </div>
           </div>
         </section>

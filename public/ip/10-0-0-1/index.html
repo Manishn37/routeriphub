@@ -589,8 +589,8 @@
             For supported Xfinity models, use the Admin Tool password set in the app. If access was enabled before February 2026, the labeled Admin Tool password may still work. For other brands or older equipment, check the model documentation. Do not assume the Wi-Fi password is the Admin Tool password.
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/10-0-0-1-gateway-label-default-password.webp" alt="Close-up of Xfinity cable gateway bottom label showing default login credentials and Wi-Fi passphrase" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Gateway underside label showing factory Wi-Fi credentials and hardware Admin Tool password separately.</figcaption>
+            <img src="/images/ip/10-0-0-1-gateway-label-default-password.webp" alt="Xfinity Admin Tool access path in the app, followed by when to use an app-set password or check the gateway label." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The app toggle is available on compatible gateways such as XB6, XB7, XB8 and XB10. Follow the password prompt for your setup.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -638,13 +638,13 @@
         <section id="first-settings" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">First Settings, Wi-Fi Edits &amp; App Redirects</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Most owners log into <code>10.0.0.1</code>, inspect their signal levels, and skip basic security hardening. Leaving <code>admin</code> / <code>password</code> active lets anyone sitting on your Wi-Fi open firewall holes or hijack your local DNS.
+            The device administration password is separate from your Wi-Fi key. If a gateway still uses a weak legacy password, change it using the method your model supports.
           </p>
           <ul style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Swap out <code>admin/password</code> immediately</strong> for a unique 14+ character passphrase different from your Wi-Fi key (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
+            <li>Use a unique Admin Tool password separate from your Wi-Fi key. On supported Xfinity gateways, manage it in the Xfinity app.</li>
             <li><strong>Confirm WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong> when older smart plugs drop off) with a 12+ character Wi-Fi password.</li>
             <li><strong>Turn off Remote Management and WPS</strong> unless you explicitly need them.</li>
-            <li><strong>Leave coax/fiber firmware updates alone.</strong> ISP gateways pull firmware patches automatically overnight; cutting power mid-flash can brick the modem side.</li>
+            <li>For provider-managed hardware, ask your provider about firmware updates. Do not interrupt an update in progress.</li>
           </ul>
 
           <h3 id="wifi-and-app-redirects" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Updating Wi-Fi Name, Password &amp; Port Forwarding</h3>
@@ -662,16 +662,16 @@
             Enabling Bridge Mode turns off the gateway's router, DHCP server, and built-in Wi-Fi so your own ASUS, Eero, or TP-Link router handles everything without <strong>Double NAT</strong> (verify anytime with our <a href="/tools/cgnat-double-nat-checker/">CGNAT &amp; Double NAT Checker</a>). Before toggling it, check two things that trip up most Xfinity setups:
           </p>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li><strong>Unpair any Xfinity xFi Pods first.</strong> Pods rely on the gateway's built-in router; if active xFi Pods stay linked to your account, <strong>Bridge Mode</strong> inside <code>10.0.0.1</code> either grays out or quietly flips itself back to <strong>Disabled</strong> after reboot.</li>
+            <li><a href="https://www.xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode">Xfinity says Bridge Mode is unavailable with activated Xfinity WiFi Extenders</a>. Confirm your setup is eligible before changing anything.</li>
             <li><strong>Have your personal router ready.</strong> Turning Bridge Mode on kills the gateway's Wi-Fi immediately.</li>
           </ul>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/10-0-0-1-router-admin-dashboard-bridge-mode.webp" alt="10.0.0.1 Xfinity Gateway At a Glance dashboard showing Bridge Mode toggle" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Enabling Bridge Mode under Gateway &gt; At a Glance inside the 10.0.0.1 Admin Tool.</figcaption>
+            <img src="/images/ip/10-0-0-1-router-admin-dashboard-bridge-mode.webp" alt="Xfinity Bridge Mode path: Gateway, At a Glance, then Enable. The warning says private Wi-Fi and routing switch off." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">This is the menu path, not a screenshot. Bridge Mode turns off private Wi-Fi and routing on the gateway.</figcaption>
           </figure>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Log into <code>http://10.0.0.1</code> and open <strong>Gateway &gt; At a Glance</strong> in the left menu.</li>
-            <li>Find <strong>Bridge Mode</strong>, toggle it to <strong>Enable</strong>, and confirm the warning prompt.</li>
+            <li>Select <strong>Enable</strong> beside <strong>Bridge Mode</strong> and confirm the warning.</li>
             <li>Wait for the gateway to restart if prompted.</li>
             <li>Connect your personal router’s WAN port to an Ethernet port on the gateway, then finish setup on your personal router.</li>
           </ol>
@@ -686,7 +686,7 @@
             <li><strong>Page times out completely:</strong> You're probably on cellular data, behind a VPN, or plugged into your personal downstream router instead of the ISP gateway. Confirm your <strong>Default Gateway</strong> with <code>ipconfig</code> first.</li>
             <li><strong>Browser lands on Google or Bing:</strong> You typed into a search box or skipped <code>http://</code>. Enter <code>http://10.0.0.1</code> cleanly in the top URL bar.</li>
             <li><strong>Redirected to the Xfinity app:</strong> Normal behavior for Wi-Fi edits and Port Forwarding on XB6/XB7/XB8 firmware; turn on <strong>Admin Tool online access</strong> in the app if the login page itself is blocked.</li>
-            <li><strong>Bridge Mode grays out or won't stick:</strong> Unplug and remove every xFi Pod from your Xfinity account, reboot the gateway, and try again.</li>
+            <li><strong>Bridge Mode is unavailable:</strong> Check eligibility and Admin Tool access with Xfinity. Do not remove extenders just to test the setting.</li>
             <li><strong>Typo check:</strong> Watch out for <code>10.0.0.l</code> (lowercase <code>L</code>), <code>10.0.0.1.1</code> (extra digit), <code>10.0.01</code> (missing dot), or <code>10.1.1.1</code> (different private subnet).</li>
           </ul>
         </section>

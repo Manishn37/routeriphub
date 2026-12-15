@@ -206,7 +206,7 @@
           "name": "What is the default password for 192.168.100.1 on an Arris SB8200?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most read-only modems need no password at all, though newer firmware on the Arris SB8200 uses username admin and either password or the last 8 digits of the serial number printed on the white bottom sticker."
+            "text": "ARRIS documents more than one initial Web Manager password for the SB8200. Follow its model instructions, and use the password you set if it was changed."
           }
         },
         {
@@ -530,7 +530,7 @@
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical Username</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">None (read-only) or <code>admin</code> (<code>Epuser</code> / <code>telecomadmin</code> on Huawei ONTs)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varies by device and provider. Check the exact model.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Direct Ethernet fallback</td>
@@ -563,7 +563,7 @@
         <section id="default-credentials" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Default Usernames and Passwords</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            Many older cable modems show live signal tables with no password at all. Newer DOCSIS 3.1 firmware and fiber ONTs lock the diagnostic page behind a login prompt, so check your unit's underside sticker first:
+            Some cable modems show status without signing in. Others require a separate management login. Use the exact model’s instructions and your current password if you changed it.
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-100-1-modem-ont-label-credentials.webp" alt="Close-up of cable modem and ONT bottom sticker showing serial number and default login details" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
@@ -582,27 +582,27 @@
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/arris/">Arris SURFboard (SB8200, S33, S34)</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or <strong>last 8 digits of serial number</strong></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer ISP firmware switched from <code>password</code> to the last 8 serial digits on the white base sticker.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> for the documented Web Manager</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the current password or the documented initial value for your unit</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://arris.my.salesforce-sites.com/consumers/kA5Qi0000003S0SKAU">ARRIS SB8200</a> and <a href="https://arris.my.salesforce-sites.com/consumers/articles/knowledge/S33-Troubleshooting-Internet-Connection">S33/S34</a> documentation describes initial variants, including the last eight serial digits.</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/motorola/">Motorola Cable Modems (MB8600 / MB8611)</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>motorola</code> or <code>password</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the bottom label if customized.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/motorola/">Motorola MB8600</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> on MB8600</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the password you set or the documented MB8600 default</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://en-us.support.motorola.com/app/answers/detail/a_id/177990/~/mb8600-%7C-frequently-asked-questions">Motorola MB8600 instructions</a>. Other models may differ.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/netgear/">Netgear Cable Modems (CM1000 / CM2000)</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>password</code> or printed sticker key</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">CM2000 and newer models print a unique password on the base.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> where documented</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">For CM2000, create a password when prompted or use the one already set</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://kb.netgear.com/000059644/How-do-I-log-in-to-my-NETGEAR-cable-modem">NETGEAR says the CM2000 has no default password.</a> Follow the manual for other models.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/huawei/">Huawei Fiber ONTs (<code>HG8245H</code>, <code>EG8145V5</code>)</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>Epuser</code> (or <code>telecomadmin</code>)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>userEp</code> (or <code>admintelecom</code>)</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">User login is case-sensitive (<code>Epuser</code> / <code>userEp</code>); ISPs frequently lock or change <code>telecomadmin</code> on provisioning.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use provider-approved access</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use provider-approved access</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the device label and instructions from your ISP.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/virgin-media-hub-login-admin-access/">Virgin Media Hub (Modem Mode)</a></td>
@@ -672,24 +672,16 @@
 
         <section id="wifi-settings" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Changing Wi-Fi Settings (Huawei ONTs &amp; Gateways Only)</h2>
-          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Standalone DOCSIS modems don't broadcast Wi-Fi, so skip this step if you only see signal charts. If <code>192.168.100.1</code> opens a <strong>Huawei HG8245H / EG8145V5</strong> or combined fiber gateway instead:
-          </p>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Sign in with your user credentials (such as <code>Epuser</code> / <code>userEp</code> or the sticker password).</li>
-            <li>Open <strong>WLAN</strong> (or <strong>Wi-Fi &gt; Basic Network Settings</strong>).</li>
-            <li>Edit the 2.4 GHz and 5 GHz SSID names and passphrases (stick to 12+ characters; generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
-            <li>Set encryption to <strong>WPA2-PSK (AES)</strong> or <strong>WPA3-Personal</strong>, click <strong>Apply</strong>, and reconnect your phone using the updated key.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">A standalone cable modem does not provide Wi-Fi. Use the separate router’s own settings if you have one. For a combined gateway or provider-issued fiber unit, follow the provider’s instructions for changing Wi-Fi.</p>
         </section>
 
         <section id="troubleshooting" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Fixes When 192.168.100.1 Breaks or Shows Bad Numbers</h2>
           <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
-            <li><strong>Page refuses connections after swapping routers:</strong> Power-cycle the cable modem for 30 seconds. Many DOCSIS modems bind <code>192.168.100.1</code> management routing to the previous router's MAC address until restarted.</li>
+            <li><strong>Page refuses connections after swapping routers:</strong> Check your modem model’s instructions for reaching the status page through a router or direct Ethernet. If a restart is recommended, expect a temporary internet outage.</li>
             <li><strong>Readings are outside the range for your model:</strong> Write down the channel, power and SNR readings, and the time of the dropout. Share those details and matching <strong>Event Log</strong> entries with your ISP.</li>
-            <li><strong>Modem reboots every few hours:</strong> Move the power brick straight into a wall outlet instead of a crowded surge strip, give the vents breathing room, and watch upstream transmit power under load.</li>
-            <li><strong>Huawei ONT password rejected:</strong> Many fiber providers overwrite <code>telecomadmin</code> remotely via TR-069; check the base sticker for the customer-level <code>Epuser</code> account or ask your ISP for portal access.</li>
+            <li><strong>Modem reboots every few hours:</strong> Check that the original power supply and connections are secure and the vents are clear. Check for an outage and share timestamps or event logs with your ISP.</li>
+            <li><strong>Provider-issued ONT won’t sign in:</strong> Ask your ISP how to access supported customer settings. Do not try service accounts or reset the unit.</li>
             <li><strong>Typo check:</strong> Watch out for <code>192.168.l00.1</code> (lowercase <code>L</code>), <a href="/ip/192-168-10-1/"><code>192.168.10.1</code></a> (different subnet), <code>192.168.1.100</code> (a client DHCP address), or <code>192.168.100.01</code> (leading zero).</li>
           </ul>
         </section>
@@ -697,7 +689,7 @@
         <section id="factory-reset" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Don't Reset a Modem Just to Read Signal Levels</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
-            Factory resetting a cable modem rarely helps, because signal pages usually need no custom settings, and resetting a <strong>Huawei fiber ONT</strong> can wipe your ISP's <strong>PPPoE</strong>, <strong>VLAN</strong>, and <strong>OMCI</strong> provisioning completely, knocking your house offline until a technician re-pushes the config.
+            Do not factory-reset a modem just to read signal levels. A reset can erase settings needed for service, particularly on provider-issued equipment.
           </p>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
             If you’re locked out, check your model’s official password-recovery steps. Ask your ISP before resetting provider-issued equipment; a factory reset can erase the settings that keep your service connected.
@@ -725,7 +717,7 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What is the default password for 192.168.100.1 on an Arris SB8200?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Most read-only modems need no password at all, though newer firmware on the <strong>Arris SB8200</strong> uses username <code>admin</code> and either <code>password</code> or the <strong>last 8 digits of the serial number</strong> printed on the white bottom sticker.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">ARRIS documents more than one initial Web Manager password for the SB8200. Follow its model instructions, and use the password you set if it was changed.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Should I factory reset my modem or ONT to fix 192.168.100.1?</h3>

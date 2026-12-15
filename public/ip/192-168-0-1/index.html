@@ -204,7 +204,7 @@
           "name": "Can I open 192.168.0.1 from outside my home?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Private IP addresses don't route across the public internet unless you enable remote WAN management, which exposes your router to automated scans. Keep remote management off and use a WireGuard or OpenVPN tunnel if you need remote access."
+            "text": "Not directly over the public internet. Leave WAN web administration disabled. If you need remote administration, use a separately configured, secure connection to your own network."
           }
         },
         {
@@ -212,7 +212,7 @@
           "name": "Is 192.168.0.1 safe to use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, inside your own home Wi-Fi or wired LAN. Real security risks come from leaving factory admin/admin logins active or skipping firmware updates, not from opening the local IP itself."
+            "text": "It is a private IP address, not proof of which device you reached. On your own network, verify the router\u2019s address and expected sign-in screen before entering credentials."
           }
         },
         {
@@ -220,7 +220,7 @@
           "name": "What if I forgot my 192.168.0.1 admin password?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Check the bottom chassis sticker first in case the original password still works. If someone changed it and lost the passphrase, hold the recessed rear Reset pinhole for 10 to 15 seconds while powered on to revert to factory defaults."
+            "text": "Try your model\u2019s documented admin password recovery first. If it is unavailable or fails, check your provider\u2019s guidance if applicable and follow the exact model\u2019s reset instructions only as a last resort."
           }
         }
       ]
@@ -572,12 +572,12 @@
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>tplinkwifi.net</code> (TP-Link), <code>dlinkrouter.local</code> (D-Link), <code>tendawifi.com</code> (Tenda)</td>
                 </tr>
                 <tr>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Typical Legacy Login</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> / <code>admin</code> or <code>admin</code> / blank</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Admin sign-in</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the login documented for the exact model</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Reset Pinhole Hold</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">10 to 15 seconds while powered on</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the exact model’s reset instructions</td>
                 </tr>
               </tbody>
             </table>
@@ -590,8 +590,8 @@
             Flip the router over and check the sticker first. Or pull out the setup card from the box. Newer Wi-Fi 6 and Wi-Fi 7 routers rarely accept generic <code>admin/admin</code> logins anymore, opting instead for a random password per unit or forcing a custom passphrase during initial setup.
           </p>
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-0-1-router-label-default-password.webp" alt="Close-up of router bottom specification label showing 192.168.0.1 default username and admin password" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Underside router specification sticker listing the default admin login separately from the Wi-Fi passphrase.</figcaption>
+            <img src="/images/ip/192-168-0-1-router-label-default-password.webp" alt="Diagram comparing first-time router setup with signing in to an already configured router." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The setup password prompt varies by model and revision. Don’t assume the Wi-Fi key is the admin password.</figcaption>
           </figure>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -606,9 +606,9 @@
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/tp-link/">TP-Link</a></td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> or setup password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Recent Archer models drop usernames and force a custom password on first login.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the exact model</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Password you created during setup on documented Archer C6 versions</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://www.tp-link.com/us/user-guides/Archer-A6%26C6_V2/chapter-3-log-into-your-router">Archer C6 V2</a> and <a href="https://static.tp-link.com/upload/manual/2024/202412/20241211/1910013879_Archer%20C6%28US%29_UG_REV4.0.1.pdf#page=16">US V4</a> document creating a management password.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/d-link/">D-Link</a></td>
@@ -618,9 +618,9 @@
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Tenda</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">No username for BT Hub Manager</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code>, blank, or setup password</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Newer AX units prompt you to set an admin password during setup.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check the exact model</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use the password you set or the model’s documented default</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">The username and sign-in method depend on model and firmware.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/netgear/">Netgear</a></td>
@@ -661,7 +661,7 @@
             <li><strong>Set a dedicated admin password first.</strong> Make it 14+ characters and completely different from your Wi-Fi key (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
             <li><strong>Pick WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong> if older smart plugs refuse to connect).</li>
             <li><strong>Update router firmware</strong> under <strong>System Tools &gt; Firmware Upgrade</strong> (TP-Link) or <strong>Management &gt; Upgrade</strong> (D-Link). Takes three minutes and closes real security holes.</li>
-            <li><strong>Turn off Remote Management and WPS.</strong> Keep WAN web access shut off unless you run a proper WireGuard or OpenVPN server, and disable WPS PIN entry once wireless printers are paired.</li>
+            <li>Leave WAN web administration disabled, even if you use a separate secure remote-access service. Turn off WPS when you do not need it.</li>
           </ul>
 
           <h3 id="wifi-and-port-forwarding" style="font-size: 1.15rem; font-weight: 700; margin: 1.25rem 0 0.75rem;">Updating Wi-Fi and Port Forwarding</h3>
@@ -691,15 +691,9 @@
           </p>
           <figure style="margin: 1.5rem 0;">
             <img src="/images/ip/192-168-0-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on TP-Link or D-Link router rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed rear Reset pinhole for 10 to 15 seconds to restore factory defaults.</figcaption>
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
           </figure>
-          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
-            <li>Leave the router plugged into wall power and turned on.</li>
-            <li>Find the tiny recessed <strong>Reset</strong> pinhole on the back panel. Ignore the larger <strong>WPS</strong> or <strong>Wi-Fi</strong> buttons beside it.</li>
-            <li>Push a straightened paperclip inward until it clicks, and <strong>hold it for 10 to 15 seconds</strong>. Letting go after two seconds only reboots the router without clearing old passwords.</li>
-            <li>Release the pin when the front Power or System LED flashes rapidly, then wait two to four minutes for the boot sequence to finish.</li>
-            <li>Join the factory Wi-Fi SSID printed on the sticker, open <code>http://192.168.0.1</code>, and confirm the setup wizard appears.</li>
-          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary);">Try password recovery first. If you must reset, check the provider’s requirements and use the reset instructions for your exact model. Reconfigure it as directed by the manufacturer.</p>
         </section>
 
         <section id="faqs" style="margin-bottom: 2.5rem;">
@@ -715,15 +709,15 @@
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Can I open 192.168.0.1 from outside my home?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. Private IP addresses don't route across the public internet unless you enable remote WAN management, which exposes your router to automated scans. Keep remote management off and use a WireGuard or OpenVPN tunnel if you need remote access.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Not directly over the public internet. Leave WAN web administration disabled. If you need remote administration, use a separately configured, secure connection to your own network.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Is 192.168.0.1 safe to use?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Yes, inside your own home Wi-Fi or wired LAN. Real security risks come from leaving factory <code>admin/admin</code> logins active or skipping firmware updates, not from opening the local IP itself.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">It is a private IP address, not proof of which device you reached. On your own network, verify the router’s address and expected sign-in screen before entering credentials.</p>
             </div>
             <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
               <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">What if I forgot my 192.168.0.1 admin password?</h3>
-              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Check the bottom chassis sticker first in case the original password still works. If someone changed it and lost the passphrase, hold the recessed rear <strong>Reset</strong> pinhole for 10 to 15 seconds while powered on to revert to factory defaults.</p>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Try your model’s documented admin password recovery first. If it is unavailable or fails, check your provider’s guidance if applicable and follow the exact model’s reset instructions only as a last resort.</p>
             </div>
           </div>
         </section>
