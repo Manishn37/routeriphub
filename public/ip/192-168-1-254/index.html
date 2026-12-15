@@ -652,10 +652,6 @@
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
             Plugging your own ASUS, Eero, or TP-Link router behind an AT&amp;T gateway without turning on <strong><a href="/howto/fiber-ont-bridge-mode-setup/">IP Passthrough</a></strong> creates <strong>Double NAT</strong>, breaking VPN tunnels, console open-NAT lobbies, and port forwards (verify anytime with our <a href="/tools/cgnat-double-nat-checker/">CGNAT &amp; Double NAT Checker</a>). Because AT&amp;T boxes lack a simple modem-only toggle, set it up like this on a <strong>BGW320</strong> or <strong>BGW210</strong>:
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-254-router-admin-dashboard-ip-passthrough.webp" alt="192.168.1.254 AT&amp;T Gateway IP Passthrough DHCPS-fixed settings screen" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Configuring Allocation Mode to Passthrough and Passthrough Mode to DHCPS-fixed in the 192.168.1.254 Firewall tab.</figcaption>
-          </figure>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Connect your personal router’s WAN port to a supported Ethernet LAN port on the AT&amp;T gateway. On a BGW320, use the documented 5 Gbps LAN port if your router and plan can take advantage of it.</li>
             <li>Log into <code>http://192.168.1.254</code> and open <strong>Firewall &gt; IP Passthrough</strong>.</li>
@@ -684,10 +680,6 @@
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
             A factory reset can erase Wi-Fi settings, port forwards, IP Passthrough and a changed access code. Check your provider’s recovery options and record the settings you need before considering it.
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-254-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on ISP gateway rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
-          </figure>
           <p style="line-height: 1.7; color: var(--text-secondary);">Use the official reset steps for your exact equipment: <a href="https://www.att.com/support/article/internet/KM1010361/">AT&amp;T gateway reset</a> or <a href="https://www.bt.com/help/broadband/manage-service/how-do-i-reset-my-bt-hub-to-its-factory-settings">BT Hub reset</a>. Sharing an IP address does not mean the reset steps are the same.</p>
         </section>
 

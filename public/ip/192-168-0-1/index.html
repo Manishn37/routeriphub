@@ -31,7 +31,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="675">
   <meta property="og:image:type" content="image/webp">
-  <meta property="og:image:alt" content="TP-Link and D-Link router connected for 192.168.0.1 admin login and setup">
+  <meta property="og:image:alt" content="Wired local connection diagram: router LAN port to Ethernet cable to computer, using a compatible Ethernet adapter if needed.">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
@@ -40,7 +40,7 @@
   <meta name="twitter:title" content="192.168.0.1: Router Login, Default Passwords &amp; Setup Guide">
   <meta name="twitter:description" content="Log in to 192.168.0.1 for TP-Link, D-Link, Netgear, and Tenda routers. Check default passwords, fix SSL or IP conflicts, and reset your router safely.">
   <meta name="twitter:image" content="https://routeriphub.com/images/ip/192-168-0-1-router-admin-login-setup.webp">
-  <meta name="twitter:image:alt" content="TP-Link and D-Link router connected for 192.168.0.1 admin login and setup">
+  <meta name="twitter:image:alt" content="Wired local connection diagram: router LAN port to Ethernet cable to computer, using a compatible Ethernet adapter if needed.">
 
   <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
   <script>
@@ -505,8 +505,8 @@
         </aside>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
-          <img src="/images/ip/192-168-0-1-router-admin-login-setup.webp" alt="TP-Link and D-Link router connected via Ethernet to laptop for 192.168.0.1 admin login and setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Home Wi-Fi router connected via Ethernet to a laptop for direct 192.168.0.1 local gateway management.</figcaption>
+          <img src="/images/ip/192-168-0-1-router-admin-login-setup.webp" alt="Wired local connection diagram: router LAN port to Ethernet cable to computer, using a compatible Ethernet adapter if needed." width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">For a wired connection, use a LAN port documented for local access. Check the router address in your model’s guide.</figcaption>
         </figure>
 
         <section id="confirm-gateway-ip" style="margin-bottom: 2.5rem;">
@@ -653,10 +653,6 @@
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
             Most owners log into <code>192.168.0.1</code>, rename their Wi-Fi, hit Save, and close the tab. That's backwards. Leaving the factory admin password active behind a new Wi-Fi password means anyone on your LAN (or outside your house if remote management is switched on) can change your DNS or open ports whenever they want.
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-0-1-router-admin-dashboard-wifi-settings.webp" alt="Router admin web interface at 192.168.0.1 showing Wireless SSID, WPA3 security, and firmware upgrade tabs" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">192.168.0.1 wireless security and DHCP management panel inside the router dashboard.</figcaption>
-          </figure>
           <ul style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li><strong>Set a dedicated admin password first.</strong> Make it 14+ characters and completely different from your Wi-Fi key (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
             <li><strong>Pick WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong> if older smart plugs refuse to connect).</li>
@@ -689,10 +685,6 @@
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
             A factory reset wipes your custom Wi-Fi names, port forwards, static DHCP leases, and forgotten admin password. If your ISP line relies on <strong>PPPoE</strong> credentials or a VLAN ID, write those down before touching anything, or your internet won't come back up afterward.
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-0-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on TP-Link or D-Link router rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
-          </figure>
           <p style="line-height: 1.7; color: var(--text-secondary);">Try password recovery first. If you must reset, check the provider’s requirements and use the reset instructions for your exact model. Reconfigure it as directed by the manufacturer.</p>
         </section>
 

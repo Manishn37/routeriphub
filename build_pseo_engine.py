@@ -12766,11 +12766,6 @@ def generate_custom_10_10_10_1_page():
         <section id="port-forwarding" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Port Forwarding</h2>
 
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/10-10-10-1-router-admin-dashboard-lan-settings.webp" alt="Router administration web GUI displaying LAN subnet configuration and port forwarding rule matrix at 10.10.10.1" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Router administration web interface showing LAN IP configuration and port forwarding table.</figcaption>
-          </figure>
-
           <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Give the target device a fixed IP or a DHCP reservation in the client table.</li>
             <li>Go to <strong>Advanced &gt; Port Forwarding</strong>, <strong>Virtual Server</strong>, or <strong>NAT</strong>.</li>
@@ -13103,8 +13098,8 @@ def generate_custom_10_0_0_1_page():
         </aside>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
-          <img src="/images/ip/10-0-0-1-router-admin-login-setup.webp" alt="Xfinity xFi gateway connected via Ethernet to laptop for 10.0.0.1 Admin Tool login and Bridge Mode setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Xfinity / Comcast cable gateway connected via Ethernet for direct 10.0.0.1 Admin Tool management.</figcaption>
+          <img src="/images/ip/10-0-0-1-router-admin-login-setup.webp" alt="Two ways to connect locally to an Xfinity gateway: its home Wi-Fi or an Ethernet LAN connection with an adapter if needed." width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Join your gateway’s home Wi-Fi or connect by Ethernet. Check Xfinity’s instructions for Admin Tool access on your model.</figcaption>
         </figure>
 
         <section id="check-gateway-ip" style="margin-bottom: 2.5rem;">
@@ -13397,7 +13392,7 @@ def generate_custom_10_0_0_1_page():
     </div>
   </main>
 """
-    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/10-0-0-1-router-admin-login-setup.webp", og_image_alt="Xfinity xFi gateway connected for 10.0.0.1 Admin Tool login and Bridge Mode", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/10-0-0-1-router-admin-login-setup.webp", og_image_alt="Two ways to connect locally to an Xfinity gateway: its home Wi-Fi or an Ethernet LAN connection with an adapter if needed.", og_type="article") + content + get_footer()
 
 
 def get_mywifiext_setup_wizard_modal_html():
@@ -13976,10 +13971,6 @@ def generate_custom_192_168_1_1_page():
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
             Most owners log into <code>192.168.1.1</code>, rename their Wi-Fi, and close the tab. That's backwards. Leaving the factory admin password active means anyone on your Wi-Fi (or outside your house if remote management is switched on) can rewrite your DNS and firewall rules at will.
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-1-router-admin-dashboard-wifi-settings.webp" alt="Router web admin dashboard at 192.168.1.1 showing Wireless SSID, WPA3 security, and DHCP settings" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">192.168.1.1 wireless security and DHCP management panel inside the router dashboard.</figcaption>
-          </figure>
           <ul style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li><strong>Change the admin login password first.</strong> Give it 14+ characters and keep it completely separate from your Wi-Fi passphrase (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
             <li><strong>Pick WPA3-Personal</strong> (or <strong>WPA2/WPA3 Mixed</strong> if older smart plugs refuse to connect).</li>
@@ -14015,10 +14006,6 @@ def generate_custom_192_168_1_1_page():
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
             Before a factory reset, save the settings you need and check with your provider if the router uses ISP-specific settings.
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on wireless router rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
-          </figure>
           <p style="line-height: 1.7; color: var(--text-secondary);">A reset can erase your internet and Wi-Fi settings. If recovery is unavailable, follow the manufacturer’s reset and setup instructions for your exact model.</p>
         </section>
 
@@ -14259,8 +14246,8 @@ def generate_custom_192_168_0_1_page():
         </aside>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
-          <img src="/images/ip/192-168-0-1-router-admin-login-setup.webp" alt="TP-Link and D-Link router connected via Ethernet to laptop for 192.168.0.1 admin login and setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Home Wi-Fi router connected via Ethernet to a laptop for direct 192.168.0.1 local gateway management.</figcaption>
+          <img src="/images/ip/192-168-0-1-router-admin-login-setup.webp" alt="Wired local connection diagram: router LAN port to Ethernet cable to computer, using a compatible Ethernet adapter if needed." width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">For a wired connection, use a LAN port documented for local access. Check the router address in your model’s guide.</figcaption>
         </figure>
 
         <section id="confirm-gateway-ip" style="margin-bottom: 2.5rem;">
@@ -14407,10 +14394,6 @@ def generate_custom_192_168_0_1_page():
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
             Most owners log into <code>192.168.0.1</code>, rename their Wi-Fi, hit Save, and close the tab. That's backwards. Leaving the factory admin password active behind a new Wi-Fi password means anyone on your LAN (or outside your house if remote management is switched on) can change your DNS or open ports whenever they want.
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-0-1-router-admin-dashboard-wifi-settings.webp" alt="Router admin web interface at 192.168.0.1 showing Wireless SSID, WPA3 security, and firmware upgrade tabs" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">192.168.0.1 wireless security and DHCP management panel inside the router dashboard.</figcaption>
-          </figure>
           <ul style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li><strong>Set a dedicated admin password first.</strong> Make it 14+ characters and completely different from your Wi-Fi key (generate one with our <a href="/tools/router-password-generator/">WPA3 Password Generator</a>).</li>
             <li><strong>Pick WPA3-Personal</strong> (or <strong>WPA2-PSK AES</strong> if older smart plugs refuse to connect).</li>
@@ -14443,10 +14426,6 @@ def generate_custom_192_168_0_1_page():
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
             A factory reset wipes your custom Wi-Fi names, port forwards, static DHCP leases, and forgotten admin password. If your ISP line relies on <strong>PPPoE</strong> credentials or a VLAN ID, write those down before touching anything, or your internet won't come back up afterward.
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-0-1-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on TP-Link or D-Link router rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
-          </figure>
           <p style="line-height: 1.7; color: var(--text-secondary);">Try password recovery first. If you must reset, check the provider’s requirements and use the reset instructions for your exact model. Reconfigure it as directed by the manufacturer.</p>
         </section>
 
@@ -14549,7 +14528,7 @@ def generate_custom_192_168_0_1_page():
     </div>
   </main>
 """
-    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-0-1-router-admin-login-setup.webp", og_image_alt="TP-Link and D-Link router connected for 192.168.0.1 admin login and setup", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-0-1-router-admin-login-setup.webp", og_image_alt="Wired local connection diagram: router LAN port to Ethernet cable to computer, using a compatible Ethernet adapter if needed.", og_type="article") + content + get_footer()
 
 
 def generate_custom_192_168_1_254_page():
@@ -14834,10 +14813,6 @@ def generate_custom_192_168_1_254_page():
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
             Plugging your own ASUS, Eero, or TP-Link router behind an AT&amp;T gateway without turning on <strong>IP Passthrough</strong> creates <strong>Double NAT</strong>, breaking VPN tunnels, console open-NAT lobbies, and port forwards (verify anytime with our <a href="/tools/cgnat-double-nat-checker/">CGNAT &amp; Double NAT Checker</a>). Because AT&amp;T boxes lack a simple modem-only toggle, set it up like this on a <strong>BGW320</strong> or <strong>BGW210</strong>:
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-254-router-admin-dashboard-ip-passthrough.webp" alt="192.168.1.254 AT&amp;T Gateway IP Passthrough DHCPS-fixed settings screen" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Configuring Allocation Mode to Passthrough and Passthrough Mode to DHCPS-fixed in the 192.168.1.254 Firewall tab.</figcaption>
-          </figure>
           <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Connect your personal router’s WAN port to a supported Ethernet LAN port on the AT&amp;T gateway. On a BGW320, use the documented 5 Gbps LAN port if your router and plan can take advantage of it.</li>
             <li>Log into <code>http://192.168.1.254</code> and open <strong>Firewall &gt; IP Passthrough</strong>.</li>
@@ -14866,10 +14841,6 @@ def generate_custom_192_168_1_254_page():
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
             A factory reset can erase Wi-Fi settings, port forwards, IP Passthrough and a changed access code. Check your provider’s recovery options and record the settings you need before considering it.
           </p>
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/ip/192-168-1-254-factory-reset-button-pinhole.webp" alt="Macro photo of paperclip pressing recessed reset pinhole on ISP gateway rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Illustration of a recessed Reset button. Location and reset steps vary by device.</figcaption>
-          </figure>
           <p style="line-height: 1.7; color: var(--text-secondary);">Use the official reset steps for your exact equipment: <a href="https://www.att.com/support/article/internet/KM1010361/">AT&amp;T gateway reset</a> or <a href="https://www.bt.com/help/broadband/manage-service/how-do-i-reset-my-bt-hub-to-its-factory-settings">BT Hub reset</a>. Sharing an IP address does not mean the reset steps are the same.</p>
         </section>
 
@@ -15504,8 +15475,8 @@ def generate_custom_192_168_100_1_page():
         </aside>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
-          <img src="/images/ip/192-168-100-1-cable-modem-ont-setup.webp" alt="DOCSIS cable modem and fiber ONT connected via Ethernet to laptop for 192.168.100.1 diagnostics" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Cable modem connected via Ethernet to a laptop for direct 192.168.100.1 DOCSIS signal and event log diagnostics.</figcaption>
+          <img src="/images/ip/192-168-100-1-cable-modem-ont-setup.webp" alt="Cable modem diagnostic overview highlighting downstream, upstream and event logs." width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">On supported cable modems, check the documented local status page for signal readings and event logs. Available fields vary by model.</figcaption>
         </figure>
 
         <section id="modem-or-router" style="margin-bottom: 2.5rem;">
@@ -15807,7 +15778,7 @@ def generate_custom_192_168_100_1_page():
     </div>
   </main>
 """
-    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-100-1-cable-modem-ont-setup.webp", og_image_alt="DOCSIS cable modem and fiber ONT connected for 192.168.100.1 diagnostics", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-100-1-cable-modem-ont-setup.webp", og_image_alt="Cable modem diagnostic overview highlighting downstream, upstream and event logs.", og_type="article") + content + get_footer()
 
 
 def generate_custom_192_168_50_1_page():
@@ -15947,8 +15918,8 @@ def generate_custom_192_168_50_1_page():
         </section>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
-          <img src="/images/ip/192-168-50-1-asus-router-admin-setup.webp" alt="ASUS wireless router on wooden desk connected via Ethernet to laptop for 192.168.50.1 admin login and ASUSWRT setup" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">ASUS wireless router connected to a laptop via Ethernet cable for direct 192.168.50.1 ASUSWRT dashboard administration.</figcaption>
+          <img src="/images/ip/192-168-50-1-asus-router-admin-setup.webp" alt="ASUS router management: check the current gateway in router mode, or the main router’s device list in access-point mode." width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The management address varies by model and network configuration. Check the current gateway, the parent router’s device list, or ASUS Device Discovery as appropriate.</figcaption>
         </figure>
 
         <div class="lead-text" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 2rem;">
@@ -16165,11 +16136,6 @@ def generate_custom_192_168_50_1_page():
         <!-- Useful ASUSWRT Features -->
         <section id="asusrwt-features" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Useful ASUSWRT Features</h2>
-
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-50-1-asuswrt-admin-dashboard-wireless.webp" alt="ASUSWRT web dashboard interface displaying network map, AiProtection status, and wireless settings at 192.168.50.1" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">ASUSWRT administration dashboard showing Network Map, AiProtection, and system status.</figcaption>
-          </figure>
 
           <div style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -16392,7 +16358,7 @@ def generate_custom_192_168_50_1_page():
     </div>
   </main>
 """
-    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-50-1-asus-router-admin-setup.webp", og_image_alt="ASUS RT-AX58U Wi-Fi 6 router setup for 192.168.50.1 ASUSWRT admin login", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="ip", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/ip/192-168-50-1-asus-router-admin-setup.webp", og_image_alt="ASUS router management: check the current gateway in router mode, or the main router’s device list in access-point mode.", og_type="article") + content + get_footer()
 
 
 
@@ -16653,11 +16619,6 @@ def generate_custom_192_168_212_1_page():
             If you run two routers in a chain, such as an ISP gateway plus your own, the address you reach depends on which router your device is plugged into. Connect directly to the one you want to configure.
           </p>
 
-          <!-- Admin GUI Dashboard Graphic -->
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-212-1-zyxel-admin-dashboard-settings.webp" alt="Zyxel router administration web GUI interface showing network map, LAN IP 192.168.212.1, and Wi-Fi security settings" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Router web management GUI displaying LAN subnet settings and DHCP address pool at 192.168.212.1.</figcaption>
-          </figure>
         </section>
 
         <!-- First-time setup checklist -->
@@ -17100,11 +17061,6 @@ def generate_custom_192_168_128_1_page():
             If the page loads but your password fails, check whether you changed the Web UI password, whether you are entering the Wi-Fi key by mistake, and whether the carrier offers recovery.
           </p>
 
-          <!-- Hotspot Web GUI Graphic -->
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/ip/192-168-128-1-hotspot-admin-dashboard-settings.webp" alt="ZTE mobile hotspot web management dashboard showing cellular signal strength, connected devices, and 192.168.128.1 gateway settings" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Mobile hotspot web management GUI displaying cellular signal status and local network configuration.</figcaption>
-          </figure>
         </section>
 
         <!-- First-time setup checklist -->
