@@ -105,9 +105,9 @@ Xfinity gateway passwords vary by model and setup. On supported models, use the 
 | **Xfinity XB8** | `admin` | App-set Admin Tool password; legacy setups vary |
 | **Xfinity XB10** | `admin` | App-set Admin Tool password; legacy setups vary |
 
-[Image: Close-up macro photograph of Xfinity gateway underside specification label showing default admin username, password, and Wi-Fi network credentials]
+[Image: Xfinity Admin Tool sign-in guide: use the password set in the app on a supported model, or check your model documentation for an eligible label password.]
 
-Underside technical specification label on an Xfinity gateway showing default admin username (admin) and network credentials.
+On supported gateways, use the Admin Tool password you set in the Xfinity app. If access was enabled before February 2026, the labeled Admin Tool password may still work. Not every older model supports the app toggle.
 
 The Admin Tool password is separate from your Wi-Fi and Xfinity account passwords. Older gateways may not support the app toggle; check your model’s instructions.
 

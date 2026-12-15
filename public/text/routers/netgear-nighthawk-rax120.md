@@ -146,10 +146,6 @@ There are two methods. The first is software: log in at `192.168.1.1`, open Adva
 
 **Important:** Write down your ISP login details first. You will need to repeat setup afterward.
 
-[Image: Paperclip pressing the recessed factory reset button on the rear panel of a Netgear Nighthawk router]
-
-Locate the recessed Reset pinhole on the rear panel of the RAX120 and hold with a paperclip for 7 to 10 seconds until the Power LED blinks amber.
-
 ## Frequently Asked Questions (FAQ)
 
 What is the default login for the RAX120?

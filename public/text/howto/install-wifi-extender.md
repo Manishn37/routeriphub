@@ -71,10 +71,6 @@ Unplug the configured extender, move it roughly **halfway** between your router 
 | **Solid Red / Blinking Red** | Weak link; too far from your main router | Move it one or two rooms closer to the router until it turns blue/green. |
 | **Off** | No link (or unit is running in wired **[AP Mode](https://routeriphub.com/howto/two-routers-access-point-mode/)**) | Check router proximity in Repeater mode; normal if wired in AP Mode. |
 
-[Image: Diagram and wall outlet photo showing halfway placement between router and dead zone with solid blue Signal LED]
-
-Place the extender roughly halfway between your router and dead zone where the Signal LED glows solid blue or green.
-
 Keep the extender away from microwaves, baby monitors, thick concrete pillars, and large mirrors, all of which chew up 5 GHz signal fast. If your unit has two external flip-up antennas (like the TP-Link RE715X), point both **straight up** vertically instead of tilting them sideways.
 
 ## Step 4: Repeater Mode vs. Access Point (AP) Mode

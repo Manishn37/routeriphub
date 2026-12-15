@@ -60,10 +60,6 @@ Enter this directly into your browser’s address bar:
 
 Do not enter the address into a search engine. You need the local gateway interface, not a web search result.
 
-[Image: T-Mobile 5G gateway underside label highlighting admin password separate from Wi-Fi credentials]
-
-Locating the admin password on the underside label (KVD21/Arcadyan) and rear panel (G4SE) vs. Wi-Fi network key.
-
 ### 3. Enter the admin credentials
 
 Use the **admin username** and **admin password** printed on the gateway label.
@@ -89,10 +85,6 @@ To change the wireless network details:
 5. Save the changes.
 
 Changing the Wi-Fi password disconnects devices using the old password. Reconnect them using the updated details.
-
-[Image: T-Mobile T-Life mobile app and web GUI interface for Wi-Fi settings and admin password reset]
-
-Changing Wi-Fi network name and password via web GUI at 192.168.12.1 or resetting admin password in the T-Life app.
 
 ## Admin Password vs. Wi-Fi Password
 

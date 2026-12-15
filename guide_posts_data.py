@@ -1056,11 +1056,6 @@ TENDA_WIFI_PASSWORD_BODY = """
         The <strong>Forgot password?</strong> option is intended for users who previously set a router login password but cannot remember it.
       </p>
 
-      <figure class="guide-figure">
-        <img src="/images/howto/tenda-wifi-app-management-password-recovery.webp" width="1200" height="675" loading="lazy" alt="Side-by-side comparison of Tenda password recovery via the Tenda WiFi mobile app More Functions Management Password menu and the tendawifi.com or 192.168.0.1 router login page Forgot password link">
-        <figcaption>Password recovery options before resetting: Tenda WiFi app (More Functions &rarr; Management Password) and the browser login screen&rsquo;s Forgot password? prompt.</figcaption>
-      </figure>
-
       <h2>Option 3: Change the Wi-Fi Password While Connected</h2>
       <p style="color: var(--text-secondary); line-height: 1.7;">
         If your phone or computer is still connected to the Tenda Wi-Fi network, try signing in and changing the password directly.
@@ -1117,11 +1112,6 @@ TENDA_WIFI_PASSWORD_BODY = """
       <p style="color: var(--text-secondary); line-height: 1.7;">
         Some Tenda models use a WPS/RESET button held for more than 10 seconds. Follow the instructions printed on your router or in its manual (also see our general <a href="/howto/30-second-hard-factory-reset/">router factory reset guide</a>).
       </p>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/tenda-router-factory-reset-button-pinhole.webp" width="1200" height="675" loading="lazy" alt="Close-up diagram of the rear panel of a Tenda router showing a straightened paperclip pressing the recessed RST or RESET pinhole button for 8 to 10 seconds">
-        <figcaption>Locate the recessed RST / RESET (or WPS/RESET) pinhole on the rear panel while powered on, then hold for 8&ndash;10 seconds until status LEDs flash rapidly.</figcaption>
-      </figure>
 
       <h3>Reset through the web interface</h3>
       <p style="color: var(--text-secondary); line-height: 1.7;">
@@ -1331,11 +1321,6 @@ INSTALL_WIFI_EXTENDER_BODY = """
           </tbody>
         </table>
       </div>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/wifi-extender-halfway-placement-signal-led.webp" width="1264" height="848" loading="lazy" alt="Diagram and wall outlet photo showing halfway placement between router and dead zone with solid blue Signal LED">
-        <figcaption>Place the extender roughly halfway between your router and dead zone where the Signal LED glows solid blue or green.</figcaption>
-      </figure>
 
       <p style="color: var(--text-secondary); line-height: 1.75;">
         Keep the extender away from microwaves, baby monitors, thick concrete pillars, and large mirrors, all of which chew up 5 GHz signal fast. If your unit has two external flip-up antennas (like the TP-Link RE715X), point both <strong>straight up</strong> vertically instead of tilting them sideways.

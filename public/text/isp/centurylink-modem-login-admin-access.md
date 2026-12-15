@@ -9,9 +9,9 @@ If you searched `192.168.0.1` expecting your CenturyLink or Quantum Fiber gatewa
 
 Open `http://192.168.0.1` from a device connected to your home network. Sign in with the admin credentials shown on the side, back, or bottom of your modem.
 
-[Image: CenturyLink and Quantum Fiber gateway login guide showing 192.168.0.1 admin access credentials]
+[Image: CenturyLink modem sign-in: join your modem’s network, verify the address in your model’s guide and check its label for the admin credentials.]
 
-Step-by-step connection and 192.168.0.1 admin portal login process for CenturyLink and Quantum Fiber gateways.
+CenturyLink documents 192.168.0.1 for C4000 modem settings. Confirm the address for your own modem and use its labeled admin username and password unless you changed them. The Wi-Fi key joins the network.
 
 ## Quick Answer
 

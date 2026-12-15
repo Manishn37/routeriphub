@@ -3179,12 +3179,6 @@ def generate_custom_netgear_nighthawk_rax50_page(m):
           <p style="line-height: 1.8; color: var(--text-secondary); margin-bottom: 1rem;">
             Write down your ISP login details first, since you will need to enter them again.
           </p>
-
-          <!-- Factory Reset Pinhole Image -->
-          <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/routers/netgear-nighthawk-rax50-factory-reset-pinhole.webp" alt="Close-up macro photo of a hand using a paperclip to press the recessed factory reset pinhole button on a Netgear Nighthawk RAX50 router rear panel" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Pressing the recessed Reset pinhole on the Netgear Nighthawk AX6 with a paperclip for 7 to 10 seconds.</figcaption>
-          </figure>
         </section>
 
         <!-- FAQ Section -->
@@ -3666,12 +3660,6 @@ def generate_custom_netgear_nighthawk_rax120_page(m):
           <div style="background: var(--bg-surface-2); border-left: 4px solid #ef4444; padding: 1rem 1.25rem; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; margin: 1.25rem 0;">
             <strong>Important:</strong> Write down your ISP login details first. You will need to repeat setup afterward.
           </div>
-
-          <!-- Reset Pinhole Image -->
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/routers/netgear-nighthawk-rax120-factory-reset-pinhole.webp" alt="Paperclip pressing the recessed factory reset button on the rear panel of a Netgear Nighthawk router" width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Locate the recessed Reset pinhole on the rear panel of the RAX120 and hold with a paperclip for 7 to 10 seconds until the Power LED blinks amber.</figcaption>
-          </figure>
         </section>
 
         <!-- FAQ Section -->
@@ -4133,12 +4121,6 @@ def generate_custom_netgear_nighthawk_xr1000_page(m):
           <p style="margin-bottom: 1rem; line-height: 1.7; color: var(--text-main);">
             After the reset, the login returns to <code style="background: var(--bg-surface-2); padding: 2px 6px; border-radius: 4px; font-weight: 600;">admin</code> and <code style="background: var(--bg-surface-2); padding: 2px 6px; border-radius: 4px; font-weight: 600;">password</code>, and the LAN IP returns to <code style="background: var(--bg-surface-2); padding: 2px 6px; border-radius: 4px; color: var(--primary); font-weight: 600;">192.168.1.1</code>. Write down your ISP details first.
           </p>
-
-          <!-- Reset Pinhole Image -->
-          <figure style="margin: 1.5rem 0;">
-            <img src="/images/routers/netgear-nighthawk-xr1000-factory-reset-pinhole.webp" alt="Paperclip pressing the recessed factory reset button on the rear panel of a Netgear Nighthawk gaming router" width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Press and hold the recessed Reset pinhole on the back panel of the XR1000 with a paperclip until the Power LED blinks amber.</figcaption>
-          </figure>
         </section>
 
         <!-- FAQ Section -->
@@ -5455,8 +5437,8 @@ def generate_custom_xfinity_xfi_page(isp):
       </div>
 
       <figure style="margin: 1.75rem 0; text-align: center;">
-        <img src="/images/howto/xfinity-gateway-admin-credentials-label.webp" alt="Close-up macro photograph of Xfinity gateway underside specification label showing default admin username, password, and Wi-Fi network credentials" width="1376" height="768" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
-        <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Underside technical specification label on an Xfinity gateway showing default admin username (admin) and network credentials.</figcaption>
+        <img src="/images/howto/xfinity-gateway-admin-credentials-label.webp" alt="Xfinity Admin Tool sign-in guide: use the password set in the app on a supported model, or check your model documentation for an eligible label password." width="1200" height="675" loading="lazy" style="max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+        <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">On supported gateways, use the Admin Tool password you set in the Xfinity app. If access was enabled before February 2026, the labeled Admin Tool password may still work. Not every older model supports the app toggle.</figcaption>
       </figure>
 
       <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1rem;">
@@ -6796,12 +6778,6 @@ def generate_custom_verizon_cr1000a_page(isp):
         <strong>Warning:</strong> Only forward ports when necessary. Each open port can increase exposure to unwanted internet traffic. Use a strong device password and keep the device updated.
       </div>
 
-      <!-- Figure 3: Port Forwarding & Firewall Settings -->
-      <figure class="guide-figure">
-        <img src="/images/isp/verizon-fios-port-forwarding-firewall-settings.webp" alt="Verizon Fios web GUI showing port forwarding rules and firewall security configuration at 192.168.1.1" width="1376" height="768" loading="lazy" decoding="async">
-        <figcaption>Configuring custom port forwarding rules and advanced firewall security policies in the Verizon Fios admin interface.</figcaption>
-      </figure>
-
       <!-- Firewall and Security Settings -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">Firewall and Security Settings</h2>
       <p style="line-height: 1.6; margin-bottom: 0.75rem;">
@@ -7780,12 +7756,6 @@ def generate_custom_sky_broadband_page(isp):
       <p>
         This warning can appear because the hub uses a self-signed certificate for its local HTTPS page. Only proceed if you entered the address yourself and are connected to your own home network.
       </p>
-
-      <!-- Figure 2: HTTPS Warning -->
-      <figure class="guide-figure">
-        <img src="/images/isp/sky-hub-https-certificate-warning-bypass.webp" alt="Browser HTTPS certificate warning screen when opening 192.168.0.1 showing how to click Advanced and proceed" width="1376" height="768" loading="lazy" decoding="async">
-        <figcaption>Bypassing the self-signed local SSL certificate prompt in Chrome/Edge when accessing https://192.168.0.1.</figcaption>
-      </figure>
 
       <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">4. Enter the administrator credentials</h3>
       <p>Use:</p>
@@ -8842,12 +8812,6 @@ def generate_custom_bt_smart_hub_page(isp):
         If your phone is connected to Wi-Fi but the Hub rejects your login, that does not necessarily mean the Wi-Fi password is wrong. Check that you are entering the admin password in the login form.
       </p>
 
-      <!-- Figure 3: Settings Card -->
-      <figure class="guide-figure">
-        <img src="/images/isp/bt-smart-hub-slide-out-settings-card-admin-password.webp" alt="BT Smart Hub rear slide-out settings card showing admin password distinctly separate from Wi-Fi password" width="1376" height="768" loading="lazy" decoding="async">
-        <figcaption>Locating the admin password on the removable slide-out plastic settings card on the rear of the BT Smart Hub.</figcaption>
-      </figure>
-
       <!-- If 192.168.1.254 Will Not Open -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">If 192.168.1.254 Will Not Open</h2>
 
@@ -9197,8 +9161,8 @@ def generate_custom_centurylink_c4000_page(isp):
 
       <!-- Figure 1: Hero Diagram -->
       <figure class="guide-figure">
-        <img src="/images/isp/centurylink-c4000-192-168-0-1-gateway-login-guide.webp" alt="CenturyLink and Quantum Fiber gateway login guide showing 192.168.0.1 admin access credentials" width="1376" height="768" loading="lazy" decoding="async">
-        <figcaption>Step-by-step connection and 192.168.0.1 admin portal login process for CenturyLink and Quantum Fiber gateways.</figcaption>
+        <img src="/images/isp/centurylink-c4000-192-168-0-1-gateway-login-guide.webp" alt="CenturyLink modem sign-in: join your modem’s network, verify the address in your model’s guide and check its label for the admin credentials." width="1200" height="675" loading="lazy" decoding="async">
+        <figcaption>CenturyLink documents 192.168.0.1 for C4000 modem settings. Confirm the address for your own modem and use its labeled admin username and password unless you changed them. The Wi-Fi key joins the network.</figcaption>
       </figure>
 
       <!-- Quick Answer -->
@@ -9542,7 +9506,7 @@ def generate_custom_centurylink_c4000_page(isp):
 """
 
     content = wrap_isp_content(content, isp, ISP_GATEWAYS)
-    return get_header(title, desc, canonical, active_nav="isp", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/isp/centurylink-c4000-192-168-0-1-gateway-login-guide.webp", og_image_alt="CenturyLink and Quantum Fiber gateway login guide showing 192.168.0.1 admin access credentials", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="isp", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/isp/centurylink-c4000-192-168-0-1-gateway-login-guide.webp", og_image_alt="CenturyLink modem sign-in: join your modem’s network, verify the address in your model’s guide and check its label for the admin credentials.", og_type="article") + content + get_footer()
 
 
 def generate_custom_tmobile_kvd21_page(isp):
@@ -9807,12 +9771,6 @@ def generate_custom_tmobile_kvd21_page(isp):
         Do not enter the address into a search engine. You need the local gateway interface, not a web search result.
       </p>
 
-      <!-- Figure 2: Hardware Label Diagram -->
-      <figure class="guide-figure">
-        <img src="/images/isp/t-mobile-gateway-underside-label-admin-password.webp" alt="T-Mobile 5G gateway underside label highlighting admin password separate from Wi-Fi credentials" width="1376" height="768" loading="lazy" decoding="async">
-        <figcaption>Locating the admin password on the underside label (KVD21/Arcadyan) and rear panel (G4SE) vs. Wi-Fi network key.</figcaption>
-      </figure>
-
       <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">3. Enter the admin credentials</h3>
       <p>Use the <strong>admin username</strong> and <strong>admin password</strong> printed on the gateway label.</p>
       <ul style="padding-left: 1.5rem; line-height: 1.7; margin-bottom: 1rem;">
@@ -9840,12 +9798,6 @@ def generate_custom_tmobile_kvd21_page(isp):
       <p style="line-height: 1.6; margin-bottom: 1.5rem;">
         Changing the Wi-Fi password disconnects devices using the old password. Reconnect them using the updated details.
       </p>
-
-      <!-- Figure 3: Wi-Fi Setup & T-Life App Diagram -->
-      <figure class="guide-figure">
-        <img src="/images/isp/t-mobile-t-life-app-admin-password-reset.webp" alt="T-Mobile T-Life mobile app and web GUI interface for Wi-Fi settings and admin password reset" width="1376" height="768" loading="lazy" decoding="async">
-        <figcaption>Changing Wi-Fi network name and password via web GUI at 192.168.12.1 or resetting admin password in the T-Life app.</figcaption>
-      </figure>
 
       <!-- Admin Password vs. Wi-Fi Password -->
       <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">Admin Password vs. Wi-Fi Password</h2>

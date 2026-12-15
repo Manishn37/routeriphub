@@ -151,10 +151,6 @@ Port forwarding lets specific devices receive incoming connections from the inte
 
 **Warning:** Only forward ports when necessary. Each open port can increase exposure to unwanted internet traffic. Use a strong device password and keep the device updated.
 
-[Image: Verizon Fios web GUI showing port forwarding rules and firewall security configuration at 192.168.1.1]
-
-Configuring custom port forwarding rules and advanced firewall security policies in the Verizon Fios admin interface.
-
 ## Firewall and Security Settings
 
 The Verizon Fios gateway includes firewall protection by default. Do not disable it unless you have a specific technical reason and understand the risk.

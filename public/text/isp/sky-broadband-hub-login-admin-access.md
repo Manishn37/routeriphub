@@ -63,10 +63,6 @@ If your browser shows a message such as **“Your connection is not private,”*
 
 This warning can appear because the hub uses a self-signed certificate for its local HTTPS page. Only proceed if you entered the address yourself and are connected to your own home network.
 
-[Image: Browser HTTPS certificate warning screen when opening 192.168.0.1 showing how to click Advanced and proceed]
-
-Bypassing the self-signed local SSL certificate prompt in Chrome/Edge when accessing https://192.168.0.1.
-
 ### 4. Enter the administrator credentials
 
 Use:

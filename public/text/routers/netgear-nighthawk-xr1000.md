@@ -148,10 +148,6 @@ Press and hold the Reset button on the back with a paper clip until the Power LE
 
 After the reset, the login returns to `admin` and `password`, and the LAN IP returns to `192.168.1.1`. Write down your ISP details first.
 
-[Image: Paperclip pressing the recessed factory reset button on the rear panel of a Netgear Nighthawk gaming router]
-
-Press and hold the recessed Reset pinhole on the back panel of the XR1000 with a paperclip until the Power LED blinks amber.
-
 ## Frequently Asked Questions (FAQ)
 
 What is the default login for the XR1000?

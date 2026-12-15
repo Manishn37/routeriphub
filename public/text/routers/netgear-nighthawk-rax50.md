@@ -131,10 +131,6 @@ A factory reset erases every custom setting, including your Wi-Fi name, password
 
 Write down your ISP login details first, since you will need to enter them again.
 
-[Image: Close-up macro photo of a hand using a paperclip to press the recessed factory reset pinhole button on a Netgear Nighthawk RAX50 router rear panel]
-
-Pressing the recessed Reset pinhole on the Netgear Nighthawk AX6 with a paperclip for 7 to 10 seconds.
-
 ## Frequently Asked Questions (FAQ)
 
 What is the default login for the Nighthawk AX6?

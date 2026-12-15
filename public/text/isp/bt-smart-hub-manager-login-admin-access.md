@@ -97,10 +97,6 @@ Both may appear on the same Hub settings card, so read the field names carefully
 
 If your phone is connected to Wi-Fi but the Hub rejects your login, that does not necessarily mean the Wi-Fi password is wrong. Check that you are entering the admin password in the login form.
 
-[Image: BT Smart Hub rear slide-out settings card showing admin password distinctly separate from Wi-Fi password]
-
-Locating the admin password on the removable slide-out plastic settings card on the rear of the BT Smart Hub.
-
 ## If 192.168.1.254 Will Not Open
 
 ### 1. Confirm the connection

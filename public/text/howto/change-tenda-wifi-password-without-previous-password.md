@@ -64,10 +64,6 @@ If you are not signed in to the app, or the router is no longer bound to your ac
 
 The **Forgot password?** option is intended for users who previously set a router login password but cannot remember it.
 
-[Image: Side-by-side comparison of Tenda password recovery via the Tenda WiFi mobile app More Functions Management Password menu and the tendawifi.com or 192.168.0.1 router login page Forgot password link]
-
-Password recovery options before resetting: Tenda WiFi app (More Functions → Management Password) and the browser login screen’s Forgot password? prompt.
-
 ## Option 3: Change the Wi-Fi Password While Connected
 
 If your phone or computer is still connected to the Tenda Wi-Fi network, try signing in and changing the password directly.
@@ -114,10 +110,6 @@ Before resetting, check whether you have:
 9. Create a new Wi-Fi name and password.
 
 Some Tenda models use a WPS/RESET button held for more than 10 seconds. Follow the instructions printed on your router or in its manual (also see our general [router factory reset guide](https://routeriphub.com/howto/30-second-hard-factory-reset/)).
-
-[Image: Close-up diagram of the rear panel of a Tenda router showing a straightened paperclip pressing the recessed RST or RESET pinhole button for 8 to 10 seconds]
-
-Locate the recessed RST / RESET (or WPS/RESET) pinhole on the rear panel while powered on, then hold for 8–10 seconds until status LEDs flash rapidly.
 
 ### Reset through the web interface
 
