@@ -51,7 +51,7 @@ Normal HTML pages remain available. Interactive tools are HTML-only.
 - [How Do I Access My Router Settings Page?](https://routeriphub.com/text/howto/access-my-router-settings-page.md) ([HTML](https://routeriphub.com/howto/access-my-router-settings-page/))
 - [ATTWiFiManager Login: Open Your AT&T Hotspot Settings](https://routeriphub.com/text/howto/attwifimanager-login.md) ([HTML](https://routeriphub.com/howto/attwifimanager-login/))
 - [How to Change Router DNS for Faster Browsing & Privacy](https://routeriphub.com/text/howto/change-router-dns.md) ([HTML](https://routeriphub.com/howto/change-router-dns/))
-- [How to Change Password of Tenda WiFi Without Entering the Previous Password](https://routeriphub.com/text/howto/change-tenda-wifi-password-without-previous-password.md) ([HTML](https://routeriphub.com/howto/change-tenda-wifi-password-without-previous-password/))
+- [Change a Tenda Wi-Fi Password Without the Old One](https://routeriphub.com/text/howto/change-tenda-wifi-password-without-previous-password.md) ([HTML](https://routeriphub.com/howto/change-tenda-wifi-password-without-previous-password/))
 - [How to Change Your Wi-Fi Name (SSID) & Password](https://routeriphub.com/text/howto/change-wifi-password.md) ([HTML](https://routeriphub.com/howto/change-wifi-password/))
 - [Fiber ONT Setup & ISP Gateway Bridge / IP Passthrough Guide](https://routeriphub.com/text/howto/fiber-ont-bridge-mode-setup.md) ([HTML](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/))
 - [How to Set Up a Secure Guest Wi-Fi Network](https://routeriphub.com/text/howto/guest-wifi-network-setup.md) ([HTML](https://routeriphub.com/howto/guest-wifi-network-setup/))

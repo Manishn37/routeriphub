@@ -2716,7 +2716,7 @@
     "category": "Setup Guide",
     "badge": "Tenda Recovery",
     "url": "/howto/change-tenda-wifi-password-without-previous-password/",
-    "snippet": "Recover Tenda router access via the Tenda WiFi app or 192.168.0.1 web login, or perform a safe 8–10 second factory reset and set a strong new Wi-Fi password.",
+    "snippet": "Find a saved Wi-Fi password, change it with router admin access, or check your exact Tenda model’s recovery options before resetting.",
     "keywords": "how to change password of tenda wifi without entering the previous password change tenda wifi password without previous password tenda wi-fi password 192.168.0.1 factory reset"
   },
   {
