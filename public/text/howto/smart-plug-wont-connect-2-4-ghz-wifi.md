@@ -29,6 +29,8 @@ Check your model for the button location and setup-light pattern. Photo-style ex
 
 Once it pairs, test it in the outlet you actually plan to use. If it works near the router but shows offline in that room, check coverage before pairing again.
 
+Thinking of using guest Wi-Fi? Check how your [guest network](https://routeriphub.com/howto/guest-wifi-network-setup/) separates devices before pairing.
+
 ## FAQs
 
 ### Does my phone have to stay on 2.4 GHz?
@@ -37,7 +39,7 @@ Usually not. Some apps require it during setup. Afterward, your phone can normal
 
 ### Can I put the plug on guest Wi-Fi?
 
-It depends on the plug and how your &lt;a href="/howto/guest-wifi-network-setup/"&gt;guest network&lt;/a&gt; separates devices. Cloud control may work while local discovery or a local smart-home hub can’t reach it.
+It depends on the plug and how your guest network separates devices. Cloud control may work while local discovery or a local smart-home hub can’t reach it.
 
 ### Do I need to reset the router after changing my Wi-Fi password?
 
