@@ -5,7 +5,7 @@ Canonical HTML: https://routeriphub.com/howto/wifi-connected-no-internet-windows
 Wi-Fi & Mesh 7 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-[Image: A man at a wooden desk rests his head in his hand while looking at a laptop with a connection error. A Wi-Fi router sits behind it.]
+[Image: Person working on a laptop beside a Wi-Fi router at a wooden desk.]
 
 **Quick answer:** If Windows 11 says Wi-Fi is connected but nothing loads, try the same site on a phone connected to the same Wi-Fi with mobile data off. If the phone works, test the PC’s default gateway, then a public IP address, then DNS. If both devices fail, check the router and your internet provider first.
 

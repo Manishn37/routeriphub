@@ -1388,7 +1388,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
         )
         hero_html = (
             f'<figure><img src="{escape(p["image"])}" '
-            'alt="A man at a wooden desk rests his head in his hand while looking at a laptop with a connection error. A Wi-Fi router sits behind it." '
+            f'alt="{escape("Person working on a laptop beside a Wi-Fi router at a wooden desk." if p.get("slug") == "wifi-connected-no-internet-windows" else "A man at a wooden desk rests his head in his hand while looking at a laptop with a connection error. A Wi-Fi router sits behind it.")}" '
             'width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>'
             if reference_only and p.get("image") else ""
         )
