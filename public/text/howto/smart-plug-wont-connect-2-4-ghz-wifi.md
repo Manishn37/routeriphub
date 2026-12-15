@@ -49,7 +49,15 @@ No. Update the plug’s saved network through its app, or follow its model-speci
 
 If the app can’t see the plug, check setup mode. If the plug appears but won’t join, verify the 2.4 GHz network and its password before changing router settings.
 
-Site owner: [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) · Based on manufacturer documentation.
+VB
+
+Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+
+Senior Technical Support & Network Engineer
+
+Sources TP-Link Tapo and eero support
+
+Updated Dec 15, 2026
 
 ### Default Gateway Directories & Subnets
 
