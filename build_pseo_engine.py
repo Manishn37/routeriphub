@@ -17675,10 +17675,6 @@ def generate_ip_pages():
             "primary_brand": ip_item["brands"].split(",")[0],
             "primary_cause": "subnet conflict, VPN connection, or browser search redirect",
             "target_audience": ip_item["brands"],
-            "verdict": f"If {ip} is not loading, verify your device is connected to the router Wi-Fi without VPN and enter http://{ip} over plain HTTP.",
-            "default_user": ip_item["default_creds"].split("/")[0].strip(),
-            "default_pass": ip_item["default_creds"].split("/")[1].strip() if "/" in ip_item["default_creds"] else "admin",
-            "web_alias": f"http://{ip}",
             "device_types": "Home Wi-Fi Routers, Gateways",
             "common_devices": "Laptops, smartphones, smart TVs, tablets",
             "typos": [f"{ip}.", f"http//{ip}"]
@@ -17704,9 +17700,9 @@ def generate_ip_pages():
             if len(title) > 60:
                 title = f"{ip} Router Login & Default Password"
             h1 = f"{ip} — Router Admin Login, Default Credentials & Setup Guide"
-            desc = f"Log in to your router at {ip}. Verified factory default username, admin password, gateway setup, and login fix diagnostics for {meta['primary_brand']}."
+            desc = f"Log in to your router at {ip}. Find the documented management address, admin sign-in and recovery options for {meta['primary_brand']}."
             if len(desc) > 158:
-                desc = f"Fix {ip} router login timeouts. Verified default admin credentials, subnet diagnostics, and hardware reset steps for home gateways."
+                desc = f"Fix {ip} router login timeouts. Check the documented local address, admin sign-in and recovery steps."
 
         # Schemas
         tech_schema = {
@@ -17721,75 +17717,59 @@ def generate_ip_pages():
             "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}
         }
 
+        safety_steps = (
+            ("Connect to the device’s local network",
+             "Use the Wi-Fi or LAN connection for a router you own or are authorized to manage. If a guest network or cellular fallback prevents local access, use the device’s documented connection method. For a managed network or VPN, check with the administrator."),
+            ("Confirm which device and address you need",
+             "Check the exact model and hardware revision, then confirm the local management address in its official setup guide. Compare it with your connected device’s gateway when you are trying to manage the primary router. For a secondary device, use the main router’s connected-device list and confirm the device identity."),
+            ("Use the documented address or official app",
+             "Use the manufacturer’s documented app or type the complete local URL, including its documented scheme, directly into the browser’s address bar. Stop if the address changes unexpectedly or the browser shows an unexpected security warning. Do not bypass that warning, switch to HTTP to avoid it, or enter credentials; verify the device and use the manufacturer’s support instructions."),
+            ("Use the correct admin sign-in or recovery method",
+             "Only sign in after verifying the intended management page or official app. Use the admin password you set, a setup account the manufacturer documents, or an admin password explicitly identified on your model’s label. It is not necessarily the Wi-Fi password. If sign-in fails, use the official recovery process; do not guess default credentials."),
+            ("Reserve factory reset for the last resort",
+             "If official recovery fails, check the manufacturer’s instructions for your exact model and hardware revision before a factory reset. A reset is not a restart: it can erase Wi-Fi, internet and custom settings, and ISP equipment may need reprovisioning. Check with your ISP for provider-managed hardware and make a plan to restore service before resetting.")
+        )
         howto_schema = {
             "@type": "HowTo",
             "name": f"How to Resolve {ip} Router Access & Login",
-            "description": f"Step-by-step technical diagnostic sequence to resolve {ip} browser connection failures.",
+            "description": f"Check the device, management address and documented recovery options when {ip} does not open.",
             "step": [
-                {
-                    "@type": "HowToStep",
-                    "position": 1,
-                    "name": "Disconnect VPNs & Cellular Data",
-                    "text": "Disconnect active corporate or commercial VPNs (NordVPN, ExpressVPN) and turn off mobile cellular data to prevent local subnet isolation."
-                },
-                {
-                    "@type": "HowToStep",
-                    "position": 2,
-                    "name": "Verify Physical or Wi-Fi Connection",
-                    "text": "Ensure your phone or computer is actively joined to the router's local Wi-Fi SSID or connected via Ethernet."
-                },
-                {
-                    "@type": "HowToStep",
-                    "position": 3,
-                    "name": "Navigate to Gateway Address",
-                    "text": f"Open your web browser and type http://{ip} explicitly in the URL address bar, not the search engine omnibox."
-                },
-                {
-                    "@type": "HowToStep",
-                    "position": 4,
-                    "name": "Authenticate with Factory Credentials",
-                    "text": f"Submit username '{meta['default_user']}' and password '{meta['default_pass']}' or check the physical router sticker."
-                }
+                {"@type": "HowToStep", "position": index, "name": name, "text": text}
+                for index, (name, text) in enumerate(safety_steps, 1)
             ]
         }
-
+        faq_items = (
+            (f"Why does {ip} send me to a Google search page?",
+             "Your browser may interpret an incomplete address or a typo as a search. Confirm the correct device and type the complete local URL with the scheme its maker documents into the address bar, not a search field."),
+            (f"Can I access {ip} from outside my home network?",
+             f"{ip} is a private IPv4 address and is not reachable directly on the public internet. Use the local network, the manufacturer’s authorized remote-management option, or a private connection already set up for that network. Do not expose your router’s admin page to the internet."),
+            ("What is the difference between admin credentials and the Wi-Fi password?",
+             "A Wi-Fi password joins the network. Admin credentials manage the device. Use the credentials you set or the setup account or admin password documented for your exact model, and use the manufacturer’s recovery process if needed."),
+            (f"How do I fix {ip} connection timed out errors?",
+             "Check that you are on the intended device’s local network, then confirm its management address and supported browser scheme or app in the model documentation. If the IP in the guide differs from your primary gateway, verify which device you are trying to manage instead of trying credentials on an unknown page."),
+            ("What if my browser shows a certificate or privacy warning?",
+             "Do not bypass an unexpected warning or enter credentials. Check the exact local address and scheme for your model on the intended network. If the warning remains unexpected, close the page and use the official app or manufacturer support.")
+        )
         faq_schema = {
             "@type": "FAQPage",
             "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Is 192.168.1.250 a router IP or an extender IP?" if ip == "192.168.1.250" else f"Why does {ip} send me to a Google search page?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "It is almost always a range extender IP, specifically used by NETGEAR. Most home routers use 192.168.1.1, 192.168.0.1, or 10.0.0.1." if ip == "192.168.1.250" else f"Modern web browser omniboxes combine search and address bars. If you type numbers without the protocol scheme, or include a typo like a trailing comma or space, the browser treats the input as a search keyword. Always type http://{ip} explicitly."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Can I access 192.168.1.250 from anywhere on my network?" if ip == "192.168.1.250" else f"Can I access {ip} from outside my home network?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Usually only before the extender is paired with your router, or when your computer is connected directly to the extender's Wi-Fi network or Ethernet port. Once paired, the extender takes a new IP from your main router." if ip == "192.168.1.250" else f"No. {ip} is an RFC 1918 private IPv4 address. Private addresses are non-routable over the public Internet. You must be physically connected to the router's local Wi-Fi or Ethernet network to load the management portal unless you have established a secure VPN tunnel into your home LAN."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What is the default login for 192.168.1.250?" if ip == "192.168.1.250" else "What is the difference between admin credentials and the Wi-Fi password?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The default username is admin and the default password is password. On newer models, setup requires you to create a personalized password during first-time configuration." if ip == "192.168.1.250" else "Your Wi-Fi password (WPA2/WPA3 Pre-Shared Key) connects phones and laptops to the wireless signal. The router admin username and password (often admin / admin or a printed serial PIN) authenticate access to the internal web console to alter firewall, DNS, and network settings."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Why does mywifiext.net say I am not connected to your extender's network?" if ip == "192.168.1.250" else f"How do I fix {ip} connection timed out errors?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "mywifiext.net is a local redirect address handled by the extender's internal DNS. If your computer or phone is connected to your main router, cellular data, or a guest network instead of the extender, the request goes to the public internet where the domain cannot reach your local device." if ip == "192.168.1.250" else f"Disconnect any active commercial or corporate VPNs, turn off mobile cellular data on your smartphone, and ensure your device is connected to the router via Wi-Fi or LAN cable. Verify your default gateway in terminal using ipconfig or netstat -nr, and enter http://{ip} over plain HTTP."
-                    }
-                }
+                {"@type": "Question", "name": question, "acceptedAnswer": {"@type": "Answer", "text": answer}}
+                for question, answer in faq_items
             ]
         }
+        steps_html = "".join(
+            f'<li style="margin-bottom: 0.75rem;"><strong>{escape(name)}:</strong> {escape(text)}</li>'
+            for name, text in safety_steps
+        )
+        faq_html = "".join(
+            f'<div class="faq-card" style="background: var(--bg-secondary); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); margin-bottom: 1rem;">'
+            f'<h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem;">{escape(question)}</h3>'
+            f'<p style="color: var(--text-secondary); margin: 0; font-size: 0.95rem; line-height: 1.6;">{escape(answer)}</p></div>'
+            for question, answer in faq_items
+        )
+        byline_html = get_byline_html().replace("Written &amp; Tested by", "Written by").replace(
+            "&#10003; Hardware Verified", "Reference guide"
+        )
 
         breadcrumbs = [
             ("Home", "/"),
@@ -17805,8 +17785,6 @@ def generate_ip_pages():
             model_rows += f"""
             <tr>
               <td><a href="/routers/{escape(m['slug'])}/"><strong>{escape(m['brand'])} {escape(m['model_name'])}</strong></a></td>
-              <td><code>{escape(m['default_username'])}</code></td>
-              <td><code>{escape(m['default_password'])}</code></td>
               <td><span style="font-size: 0.825rem; color: var(--text-muted);">{escape(m['wifi_standard'])}</span></td>
               <td><a href="/routers/{escape(m['slug'])}/" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.3rem 0.65rem;">Setup Sheet &rarr;</a></td>
             </tr>
@@ -17818,8 +17796,6 @@ def generate_ip_pages():
                 model_rows += f"""
             <tr>
               <td><strong>{escape(item['model'])}</strong></td>
-              <td><code>{escape(item['user'])}</code></td>
-              <td><code>{escape(item['pass'])}</code></td>
               <td><span style="font-size: 0.825rem; color: var(--text-muted);">{escape(item['wifi'])}</span></td>
               <td>{reference_html}</td>
             </tr>
@@ -17855,24 +17831,21 @@ def generate_ip_pages():
         else:
             intro_html = f"""
         <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
-          <strong>{escape(ip)} not working?</strong> If your browser displays <em>"This site can’t be reached"</em>, <em>"Connection timed out"</em>, or redirects you to a Google search results page instead of your router admin console, here is why {escape(meta['primary_cause'])} happens and how to fix it in under 60 seconds.
+          <strong>{escape(ip)} not working?</strong> If your browser displays <em>"This site can’t be reached"</em>, <em>"Connection timed out"</em>, or redirects you to a Google search results page instead of your router admin console, check the device and management method before you try to sign in.
         </p>
             """
             quick_answer_html = f"""
         <div class="verdict-box">
           <div class="verdict-tag">Diagnostic Verdict &amp; Resolution</div>
           <p style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem; line-height: 1.6;">
-            Verdict: {escape(meta['verdict'])}
+            {escape(ip)} may be a local management address, but the address alone does not identify the router.
           </p>
           <p style="color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.6;">
-            Default credentials for {escape(meta['target_audience'])} routers on this gateway are typically username: <code>{escape(meta['default_user'])}</code> and password: <code>{escape(meta['default_pass'])}</code>. You must connect over plain, unencrypted HTTP without an active VPN tunnel.
+            Confirm your model’s management address and scheme or official app before signing in. Never bypass an unexpected security warning or enter credentials on an unverified page. Start with the documented sign-in or password recovery method.
           </p>
           <div class="action-btn-group">
-            <a href="http://{escape(ip)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              Open http://{escape(ip)} in Browser &rarr;
-            </a>
             <button class="btn btn-secondary copy-btn" data-copy="{escape(ip)}">Copy Gateway IP ({escape(ip)})</button>
-            <a href="/tools/detect-gateway/" class="btn btn-secondary">Auto-Detect Active Gateway</a>
+            <a href="/find-router-ip/" class="btn btn-secondary">How to Check Your Gateway</a>
           </div>
         </div>
             """
@@ -17933,23 +17906,23 @@ def generate_ip_pages():
           <tbody>
             <tr>
               <td><strong>Changing Wi-Fi Name or Password</strong></td>
-              <td>Primary Router Web Admin Console</td>
-              <td>Connect to your router Wi-Fi, open <code>{'http://192.168.1.1' if is_correction else f'http://{ip}'}</code>, and navigate to Wireless Settings.</td>
+              <td>Documented Web Interface or App</td>
+              <td>Identify your router and use the Wi-Fi settings method the maker or ISP documents for that model.</td>
             </tr>
             <tr>
               <td><strong>Browser opens Google / Bing search instead of login</strong></td>
               <td>Direct URL Address Navigation</td>
-              <td>Type <code>http://{escape(ip)}</code> with the <code>http://</code> scheme directly in the top browser address bar, not the search engine input.</td>
+              <td>Type the complete local URL with the scheme documented for your model directly into the browser’s address bar, not the search field.</td>
             </tr>
             <tr>
               <td><strong>"This site can’t be reached" (ERR_CONNECTION_TIMED_OUT)</strong></td>
               <td>Local Subnet Alignment &amp; Direct Connection</td>
-              <td>Turn off corporate or commercial VPNs (NordVPN, ExpressVPN), disconnect mobile cellular data, and verify your gateway with <code>ipconfig</code>.</td>
+              <td>Check the local network and compare its gateway with the intended device address. If your network or VPN is managed, check with the administrator before changing settings.</td>
             </tr>
             <tr>
               <td><strong>"Your connection is not private" (SSL/TLS Error)</strong></td>
-              <td>Unencrypted HTTP Port 80 Daemon</td>
-              <td>Remove <code>https://</code> from your URL. Consumer routers do not maintain public SSL certificates and reject HTTPS requests.</td>
+              <td>Device Identity or Certificate Needs Verification</td>
+              <td>{escape(faq_items[4][1])}</td>
             </tr>
             <tr>
               <td><strong>Device says "Connected, no Internet"</strong></td>
@@ -17958,8 +17931,8 @@ def generate_ip_pages():
             </tr>
             <tr>
               <td><strong>Can't remember custom admin password</strong></td>
-              <td>Physical Hardware Factory Reset</td>
-              <td>Locate the physical <strong>Reset</strong> pinhole on the rear panel, press and hold for 15 seconds with a paperclip, and log in with default credentials.</td>
+              <td>Official Password Recovery</td>
+              <td>Use the recovery steps for your model before considering a factory reset. For ISP equipment, check with your ISP before erasing settings.</td>
             </tr>
           </tbody>
         </table>
@@ -17967,7 +17940,7 @@ def generate_ip_pages():
         """
 
         # Typo correction chips
-        typo_chips = "".join([f'<div class="typo-chip"><span class="typo-wrong">{escape(tp)}</span> &rarr; <span class="typo-correct">http://{escape(ip)}</span></div>' for tp in meta['typos']])
+        typo_chips = "".join([f'<div class="typo-chip"><span class="typo-wrong">{escape(tp)}</span> &rarr; <span class="typo-correct">{escape(ip)} (verify the supported scheme)</span></div>' for tp in meta['typos']])
 
         # Secondary Scenario HTML
         if is_correction:
@@ -17987,7 +17960,7 @@ def generate_ip_pages():
           If your network includes a secondary Wi-Fi router configured in <strong>Access Point (AP) mode</strong>, a Wi-Fi range extender, or a mesh node satellite (such as Netgear Orbi or TP-Link Deco), the device's internal DHCP server is disabled to prevent Double NAT routing loops.
         </p>
         <p style="margin: 0;">
-          In AP mode, the secondary unit ceases to act as a gateway and receives a dynamic client IP address from your primary modem or router. To access its setup page, log into your main gateway router (e.g. 192.168.1.1), check the <strong>Attached Devices / DHCP Client List</strong>, find the satellite's dynamically leased IP, and open that specific address in your browser.
+          In AP mode, the secondary unit ceases to act as a gateway and receives a dynamic client IP address from your primary modem or router. To access its setup page, log into your main gateway router (e.g. 192.168.1.1), check the <strong>Attached Devices / DHCP Client List</strong>, confirm the secondary device’s identity and assigned address, then follow the management method in its documentation.
         </p>
             """
 
@@ -18017,7 +17990,7 @@ def generate_ip_pages():
           <span class="symptom-header">Symptom A</span>
           <div class="symptom-title">Browser Redirects to Search Engine</div>
           <div class="symptom-cause">
-            <strong>Root Cause:</strong> Omnibox search trigger. Typing raw numbers without <code>http://</code> prompts modern browsers to send queries to Google or Bing.
+            <strong>Root Cause:</strong> Omnibox search trigger. An incomplete URL can be treated as a search. Use the verified address and documented scheme.
           </div>
         </div>
         <div class="symptom-card">
@@ -18031,7 +18004,7 @@ def generate_ip_pages():
           <span class="symptom-header">Symptom C</span>
           <div class="symptom-title">SSL / Connection Not Private Error</div>
           <div class="symptom-cause">
-            <strong>Root Cause:</strong> Browser forcing HTTPS port 443 on an embedded router web server that only listens on unencrypted HTTP port 80.
+            <strong>Root Cause:</strong> The browser cannot verify the certificate or the destination. Do not enter credentials or try to work around the warning.
           </div>
         </div>
         <div class="symptom-card">
@@ -18056,7 +18029,7 @@ def generate_ip_pages():
         Why This Happens: The Non-Obvious Technical Causes
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 1rem;">
-        When an IP address fails to load in your browser, the problem is rarely hardware failure. In 98% of cases, the issue stems from one of four networking protocols:
+        Check for a wrong address, a connection issue, or a mismatch between the browser address and the method your router supports.
       </p>
       <div style="background: var(--bg-secondary); border-radius: var(--radius-md); border: 1px solid var(--border-color); padding: 1.25rem; margin-bottom: 2rem;">
         <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-primary);">1. Subnet Mismatch &amp; RFC 1918 Routing Rules</h3>
@@ -18074,9 +18047,9 @@ def generate_ip_pages():
           Modern smartphones running iOS (Wi-Fi Assist) and Android (Intelligent Wi-Fi) automatically detect when a Wi-Fi connection lacks active Internet access (typical during initial router setup). The OS silently switches outbound HTTP requests to cellular 5G/LTE, making private gateway IPs completely unreachable.
         </p>
 
-        <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-primary);">4. HTTP Port 80 vs. HTTPS Port 443 Rejection</h3>
+        <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; color: var(--text-primary);">4. Wrong URL Scheme or Certificate Warning</h3>
         <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
-          Modern web browsers enforce HTTPS-First modes. Because embedded routers lack public CA-signed SSL certificates, they only run lightweight HTTP daemons on port 80. When a browser auto-upgrades the request to <code>https://{escape(ip)}:443</code>, the router drops the connection, producing a timeout or certificate rejection error.
+          The supported URL scheme varies by model. A certificate warning is a separate issue from a timeout; it does not prove that a page belongs to your router. Stop, verify the official management address and scheme for your exact model, and use the official app or support route if you are unsure.
         </p>
       </div>
 
@@ -18085,15 +18058,13 @@ def generate_ip_pages():
         Hardware Reference Table: Routers Configured on {escape(ip)}
       </h2>
       <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-        Official hardware models using <code>{escape(ip)}</code> as their primary default gateway address:
+        Models associated with <code>{escape(ip)}</code>. Confirm your exact model and hardware revision, then check its manufacturer support guide for the available management and recovery methods.
       </p>
       <div style="overflow-x: auto; margin-bottom: 2rem;">
         <table class="table">
           <thead>
             <tr>
               <th>Model Name</th>
-              <th>Default Username</th>
-              <th>Default Password</th>
               <th>Wi-Fi Standard</th>
               <th>Action</th>
             </tr>
@@ -18104,57 +18075,12 @@ def generate_ip_pages():
         </table>
       </div>
 
-      <!-- Live Reachability Console Card -->
-      <div class="card" style="margin: 2rem 0; border: 1px solid var(--border-color); background: var(--bg-card); border-radius: var(--radius-lg); padding: 1.5rem;">
-        <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem;">
-          Gateway Reachability Probe
-        </h3>
-        <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1rem;">
-          Test whether your current browser can communicate with {escape(ip)} across your local network:
-        </p>
-        <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
-          <button id="probe-btn" class="btn btn-primary" style="padding: 0.55rem 1rem; font-size: 0.875rem;">
-            Test Connection to {escape(ip)}
-          </button>
-          <div id="probe-status" style="font-size: 0.875rem; font-weight: 600;"></div>
-        </div>
-      </div>
-
       <!-- Numbered How-To Guide (Safest to Destructive) -->
       <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
         Step-by-Step Troubleshooting: Safest to Destructive Actions
       </h2>
       <ol style="margin-left: 1.5rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.75;">
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Disconnect All VPNs and Cellular Data (Safest):</strong> Temporarily disable any active VPN software on your PC or phone. If using an iPhone or Android, disable Mobile Data so the device is forced to route strictly over Wi-Fi.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Confirm Physical or Wi-Fi Link:</strong> Check your Wi-Fi settings to ensure you are connected to the router's network name (SSID), or plug an Ethernet patch cable into one of the numbered LAN ports (1&ndash;4) on the back of the router.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Type the Exact HTTP URL:</strong> Open a fresh browser window in Incognito/Private mode and type <code>http://{escape(ip)}</code> explicitly in the top address bar. Do not click search suggestions.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Authenticate with Underside Label Credentials:</strong> Locate the physical barcode sticker on the router's base. Enter the printed administrator credentials (e.g. <code>{escape(meta['default_user'])}</code> / <code>{escape(meta['default_pass'])}</code>). Remember that the router admin password is distinct from your wireless Wi-Fi password.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Verify Your Computer's Real Gateway via Command Line:</strong>
-          <ul style="margin-top: 0.25rem;">
-            <li><strong>Windows:</strong> Open Command Prompt and type <code>ipconfig | findstr "Default Gateway"</code>.</li>
-            <li><strong>macOS:</strong> Open Terminal and type <code>route -n get default | grep gateway</code>.</li>
-            <li><strong>Android/iOS:</strong> Open Wi-Fi settings, tap the network details icon, and verify the <strong>Router</strong> IP field.</li>
-          </ul>
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>Power Cycle Router &amp; Modem (Clean Reboot):</strong> Unplug the power adapter from both the modem and router. Wait 30 seconds for capacitors to discharge, plug the modem back in, wait 2 minutes for WAN sync, then power on the router.
-        </li>
-        <li style="margin-bottom: 0.75rem;">
-          <strong>The 30-Second Factory Reset:</strong>
-          <div class="warning-box">
-            <strong>Warning:</strong> A factory reset wipes all customized network names (SSID), Wi-Fi passwords, port forwarding rules, and static IP reservations. Only execute this if you cannot recover your login password.
-          </div>
-          With the router powered on, insert an unfolded paperclip into the <strong>Reset</strong> pinhole on the rear panel. Hold firmly for 15&ndash;30 seconds until the front LED indicators flash amber or power cycle. Wait 3 minutes for factory reboot.
-        </li>
+        {steps_html}
       </ol>
 
       <!-- Secondary Scenario -->
@@ -18181,30 +18107,7 @@ def generate_ip_pages():
         Frequently Asked Questions: {escape(ip)} Access &amp; Routing
       </h2>
       <div class="faq-list" style="margin-top: 1rem;">
-        <div class="faq-card" style="background: var(--bg-secondary); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); margin-bottom: 1rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem;">Why does {escape(ip)} send me to a Google search page?</h3>
-          <p style="color: var(--text-secondary); margin: 0; font-size: 0.95rem; line-height: 1.6;">
-            Modern web browser omniboxes combine search and address bars. If you type numbers without the protocol scheme, or include a typo like a trailing comma or space, the browser treats the input as a search keyword. Always type <code>http://{escape(ip)}</code> explicitly.
-          </p>
-        </div>
-        <div class="faq-card" style="background: var(--bg-secondary); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); margin-bottom: 1rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem;">Can I access {escape(ip)} from outside my home network?</h3>
-          <p style="color: var(--text-secondary); margin: 0; font-size: 0.95rem; line-height: 1.6;">
-            No. {escape(ip)} is an RFC 1918 private IPv4 address. Private addresses are non-routable over the public Internet. You must be physically connected to the router's local Wi-Fi or Ethernet network to load the management portal unless you have established a secure WireGuard or OpenVPN tunnel into your home LAN.
-          </p>
-        </div>
-        <div class="faq-card" style="background: var(--bg-secondary); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); margin-bottom: 1rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem;">What is the difference between admin credentials and the Wi-Fi password?</h3>
-          <p style="color: var(--text-secondary); margin: 0; font-size: 0.95rem; line-height: 1.6;">
-            Your Wi-Fi password (WPA2/WPA3 Pre-Shared Key) connects phones and laptops to the wireless signal. The router admin username and password (often <code>admin / admin</code> or a printed serial PIN) authenticate access to the internal web console to alter firewall, DNS, and network settings.
-          </p>
-        </div>
-        <div class="faq-card" style="background: var(--bg-secondary); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); margin-bottom: 1rem;">
-          <h3 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem;">How do I fix {escape(ip)} connection timed out errors?</h3>
-          <p style="color: var(--text-secondary); margin: 0; font-size: 0.95rem; line-height: 1.6;">
-            Disconnect any active commercial or corporate VPNs, turn off mobile cellular data on your smartphone, and ensure your device is connected to the router via Wi-Fi or LAN cable. Verify your default gateway in terminal using <code>ipconfig</code> or <code>netstat -nr</code>, and enter <code>http://{escape(ip)}</code> over plain HTTP.
-          </p>
-        </div>
+        {faq_html}
       </div>
 
       <!-- The Bottom Line Callout -->
@@ -18213,11 +18116,11 @@ def generate_ip_pages():
           The Bottom Line: Fastest Diagnostic Resolution
         </h3>
         <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.65; margin: 0;">
-          {'If you searched 192.168.1.2 to configure your Wi-Fi, stop trying to load .1.2: your router is at <strong><a href="/ip/192-168-1-1/" style="color: var(--text-accent); text-decoration: underline;">http://192.168.1.1</a></strong>. If you are investigating a device occupying 192.168.1.2, run <code>arp -a</code> in terminal to inspect its MAC address.' if is_correction else f'If <strong>{escape(ip)}</strong> will not open, 95% of failures stem from one of two causes: either an active VPN / cellular connection is bypassing your LAN, or your router is actually running on a different subnet (such as 192.168.0.1 or 10.0.0.1). Disconnect your VPN, run our <a href="/tools/detect-gateway/" style="color: var(--text-accent); font-weight: 700; text-decoration: underline;">Local Gateway Auto-Detector</a>, and open the confirmed IP over plain HTTP.'}
+          Confirm the device and read its official setup guide before opening a management address or entering credentials. If you are looking for the primary router, <a href="/find-router-ip/" style="color: var(--text-accent); font-weight: 700; text-decoration: underline;">check your connected device’s gateway</a> first.
         </p>
       </div>
 
-      {get_byline_html()}
+      {byline_html}
 
 {build_ip_internal_links_html(ip)}
     </div>
