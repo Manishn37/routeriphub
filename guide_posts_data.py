@@ -1196,6 +1196,87 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'tp-link-powerline-adapters-not-pairing',
+ 'reference_only': True,
+ 'url': '/howto/tp-link-powerline-adapters-not-pairing/',
+ 'anchor_id': 'tp-link-powerline-adapters-not-pairing',
+ 'featured': False,
+ 'badge': 'Powerline Troubleshooting',
+ 'category': 'Troubleshooting',
+ 'category_key': 'troubleshooting',
+ 'meta_title': 'TP-Link Powerline Adapters Not Pairing? Try This Test',
+ 'meta_desc': 'Test your TP-Link Powerline adapters in the same room. Find out whether pairing, the '
+              'destination outlet, or an Ethernet connection is causing the problem.',
+ 'headline': 'TP-Link Powerline Adapters Not Pairing? Try This Test',
+ 'short_title': 'TP-Link Powerline Not Pairing',
+ 'excerpt': 'Test two TP-Link Powerline adapters in the same room, then use the Powerline light to '
+            'narrow down an outlet or Ethernet problem.',
+ 'date_published': '2026-12-15',
+ 'date_modified': '2026-12-15',
+ 'publish_timestamp': '2026-12-15T18:25:35+00:00',
+ 'read_time': '4 min read',
+ 'tags': ['TP-Link', 'Powerline', 'Ethernet'],
+ 'image': '/images/howto/tp-link-powerline-adapters-not-pairing.webp',
+ 'image_alt': 'Two Powerline adapters plugged directly into wall outlets on opposite sides of a desk '
+              'with a router.',
+ 'image_caption': 'Start with both adapters plugged directly into outlets in the same room. Photo-style '
+                  'example generated with Google Flow.',
+ 'body_html': '<p>Plug both adapters directly into wall outlets in the same room. If the Powerline '
+              'light comes on there but goes out when you move the second adapter, the pair is working. '
+              'The next thing to test is the destination outlet, not the Pair button.</p>\n'
+              '<p>The Powerline light, often marked with a house symbol, tells you whether the adapters '
+              'see each other over the electrical wiring. The Ethernet light tells you whether a cable '
+              'is connected to an active network port. Check the symbols on your model so you don’t '
+              'troubleshoot the wrong link.</p>\n'
+              '<h2>Test the pair in one room</h2>\n'
+              '<p>Mixing adapters? Check the standard on each label first. The <a '
+              'href="https://www.tp-link.com/uk/home-networking/powerline/pg2400p-kit/" rel="nofollow '
+              'noopener" target="_blank">TP-Link PG2400P</a> uses G.hn and cannot pair with HomePlug '
+              'AV/AV2 adapters, even if both devices are TP-Link.</p>\n'
+              '<ol>\n'
+              '<li>Plug both units directly into working wall outlets. Leave power strips, extension '
+              'cords, and surge protectors out of the test; they can weaken or block the signal between '
+              'adapters.</li>\n'
+              '<li>Connect the router-side adapter to a LAN port on your router with Ethernet. Wait for '
+              'the adapters to start, then check their Powerline lights. Kits may already be '
+              'paired.</li>\n'
+              '<li>If the Powerline lights stay off, follow the Pair procedure in the quick-start guide '
+              'for your model and hardware revision. On many kits, you briefly press Pair on one unit '
+              'and then press Pair on the other within two minutes. Don’t guess at a long press: on '
+              'some models it resets the adapter. TP-Link’s <a '
+              'href="https://www.tp-link.com/us/support/faq/4332/" rel="nofollow noopener" '
+              'target="_blank">Powerline setup and pairing guide</a> explains the general '
+              'process.</li>\n'
+              '</ol>\n'
+              '<figure class="guide-figure"><img src="/images/howto/powerline-adapter-indicators.webp" alt="Close-up of a Powerline adapter’s status indicators and the Ethernet cable plugged into its bottom port." width="720" height="540" loading="lazy" decoding="async"><figcaption>Identify the Powerline and Ethernet indicators in your model’s manual before interpreting a light. Photo-style example generated with Google Flow.</figcaption></figure>\n'
+              '<h2>Move one adapter, then check the same light</h2>\n'
+              '<p>Leave the router-side adapter where it is and move only the second unit. If the '
+              'Powerline light goes out, try another direct wall outlet in the destination room, then '
+              'one in a nearby room. Different circuits, electrical filters, or interference can make a '
+              'route unusable even when the rooms are physically close. If the light returns when you '
+              'bring the unit back, you’ve narrowed the fault to the outlet path. There’s no need to '
+              'change the wiring or keep re-pairing.</p>\n'
+              '<p>If no useful outlet holds the link, a <a href="/howto/install-wifi-extender/">Wi-Fi '
+              'extender</a> may work if it can pick up a strong signal short of the dead spot. If '
+              'Ethernet can reach the room, a wired access point is another option.</p>\n'
+              '<h2>Powerline light is on, but you still can’t get online</h2>\n'
+              '<p>Check the Ethernet cable at each end. Test a laptop on the same router LAN port with '
+              'a known-good cable. If that works, plug the laptop into the remote adapter and turn off '
+              'the laptop’s Wi-Fi briefly so the result really comes from Ethernet. If the wired test '
+              'works but the adapter’s Wi-Fi doesn’t, the problem is with the remote unit’s wireless '
+              'settings or the device joining it, not Powerline pairing.</p>',
+ 'faqs': [['Do I need to pair the adapters every time I move one?',
+           'Usually no. A paired unit can reconnect when plugged into another suitable outlet. Test the '
+           'original outlets again before re-pairing.'],
+          ['What does a red Powerline light mean?',
+           'On models with a red Powerline signal indicator, it generally means a weak link, not a '
+           'failed pairing. Check your model’s LED chart and try another outlet.'],
+          ['Can I mix HomePlug and G.hn adapters?',
+           'Don’t assume they can pair. HomePlug AV/AV2 and G.hn are different standards. Verify the '
+           'exact models’ compatibility before buying or adding a unit.']],
+ 'bottom_line': 'Test both adapters in the same room first. If they link there but not in the '
+                'destination room, check that outlet path before re-pairing. If the Powerline light '
+                'stays on but a device cannot get online, check each Ethernet link.'},
     {'slug': 'smart-plug-wont-connect-2-4-ghz-wifi',
  'reference_only': True,
  'owner_credit': True,

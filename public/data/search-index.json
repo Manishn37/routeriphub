@@ -2862,5 +2862,13 @@
     "url": "/howto/smart-plug-wont-connect-2-4-ghz-wifi/",
     "snippet": "Check setup mode if the app can’t find your smart plug, or verify the 2.4 GHz network and password if the plug is found but won’t join.",
     "keywords": "smart plug won’t connect to 2.4 ghz wi-fi? try these checks smart plug wont connect 2 4 ghz wifi smart plug 2.4 ghz wi-fi troubleshooting"
+  },
+  {
+    "title": "TP-Link Powerline Adapters Not Pairing? Try This Test",
+    "category": "Setup Guide",
+    "badge": "Powerline Troubleshooting",
+    "url": "/howto/tp-link-powerline-adapters-not-pairing/",
+    "snippet": "Test two TP-Link Powerline adapters in the same room, then use the Powerline light to narrow down an outlet or Ethernet problem.",
+    "keywords": "tp-link powerline adapters not pairing? try this test tp link powerline adapters not pairing tp-link powerline ethernet"
   }
 ]

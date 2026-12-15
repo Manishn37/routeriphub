@@ -122,3 +122,4 @@ Normal HTML pages remain available. Interactive tools are HTML-only.
 - [Terms of Use](https://routeriphub.com/text/terms.md) ([HTML](https://routeriphub.com/terms/))
 - [Free Real-Life Networking Tools](https://routeriphub.com/text/tools.md) ([HTML](https://routeriphub.com/tools/))
 - [Smart Plug Won’t Connect to 2.4 GHz Wi-Fi? Try These Checks](https://routeriphub.com/text/howto/smart-plug-wont-connect-2-4-ghz-wifi.md) ([HTML](https://routeriphub.com/howto/smart-plug-wont-connect-2-4-ghz-wifi/))
+- [TP-Link Powerline Adapters Not Pairing? Try This Test](https://routeriphub.com/text/howto/tp-link-powerline-adapters-not-pairing.md) ([HTML](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/))
