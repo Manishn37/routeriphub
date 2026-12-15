@@ -13,9 +13,9 @@ Most Verizon Fios gateways use **admin** as the default username. The default pa
 
 **Fastest action:** Connect to your Fios network, open a browser, type `192.168.1.1`, and sign in using the credentials on your gateway label.
 
-[Image: Verizon Fios gateway login guide showing 192.168.1.1 admin portal access and router label credentials]
+[Image: Verizon Fios gateway settings guide title card.]
 
-Step-by-step connection, 192.168.1.1 admin access, and router label verification for Verizon Fios gateways.
+Start with the Verizon guide for your exact gateway model.
 
 ## Quick Reference
 

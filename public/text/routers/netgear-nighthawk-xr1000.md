@@ -9,9 +9,9 @@ Netgear Nighthawk Pro Gaming XR1000 setup takes about 15 minutes. Connect the mo
 
 **Author:** Vikas Behl • **Model:** Netgear Nighthawk Pro Gaming XR1000 (v1 & v2) • **OS:** DumaOS 3.0 Gaming OS • **Updated:** December 2026
 
-[Image: Netgear Nighthawk Pro Gaming XR1000 Wi-Fi 6 gaming router hardware setup on desk]
+[Image: NETGEAR Nighthawk Pro Gaming XR1000 setup guide. Wi-Fi 6, AX5400.]
 
-The Netgear Nighthawk Pro Gaming XR1000 featuring 4 external antennas, red gaming heat-mesh accents, and DumaOS 3.0 latency controls.
+NETGEAR Nighthawk Pro Gaming XR1000 setup overview. NETGEAR rates this Wi-Fi 6 model at AX5400.
 
 ## At a Glance: XR1000 Default Specifications
 

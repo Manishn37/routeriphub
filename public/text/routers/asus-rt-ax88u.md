@@ -32,9 +32,9 @@ The eight LAN ports are the main draw. They suit a home with a NAS, several desk
 
 Do not confuse it with the RT-AX88U Pro. The Pro adds dual 2.5G ports and a 2.0GHz processor, but it cuts the LAN count to five.
 
-[Image: ASUS RT-AX88U rear panel port diagram highlighting 8 Gigabit LAN ports, blue WAN port, dual USB 3.1, and power switch]
+[Image: ASUS RT-AX88U rear diagram from left: USB, WAN, eight LAN ports, WPS, reset, DC input and power.]
 
-Rear panel layout: Dedicated blue Gigabit WAN port, 8 Gigabit LAN ports (grouped 1-4 and 5-8 via dual internal switch controllers), USB 3.1 Gen 1 port, Reset pinhole, and Power rocker switch.
+Rear panel of the original ASUS RT-AX88U, not the Pro. The single WAN port sits to the left of the eight LAN ports. Simplified illustration, not to scale.
 
 **Lifecycle Notice & End of Life (EOL) Advisory:**
 

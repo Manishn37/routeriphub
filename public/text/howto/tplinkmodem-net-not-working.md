@@ -5,7 +5,9 @@ Canonical HTML: https://routeriphub.com/howto/tplinkmodem-net-not-working/
 Login & Access 5 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-[Image: Laptop showing a tplinkmodem.net connection error beside a TP-Link router.]
+[Image: Troubleshooting diagram for tplinkmodem.net: confirm the TP-Link modem router model and use its documented local address.]
+
+The local address depends on your exact modem router and hardware version. Check its manual while connected to the modem router.
 
 If `tplinkmodem.net` won’t open, connect directly to your TP-Link modem router and try the management address listed on its label or in its manual. [192.168.1.1](https://routeriphub.com/ip/192-168-1-1/) is a common default for TP-Link modem routers, but it isn’t the right address for every setup. If the IP opens the right dashboard and the hostname doesn’t, use the IP. You don’t need to reset the modem just to restore the shortcut.
 

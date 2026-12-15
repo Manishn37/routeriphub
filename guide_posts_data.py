@@ -1260,8 +1260,8 @@ INSTALL_WIFI_EXTENDER_BODY = """
       </ol>
 
       <figure class="guide-figure">
-        <img src="/images/howto/wifi-extender-setup-wizard-ssid-selection.webp" width="1264" height="848" loading="lazy" alt="Wi-Fi extender setup app selecting home 2.4 GHz and 5 GHz Wi-Fi networks and configuring SSID">
-        <figcaption>Selecting your host 2.4 GHz and 5 GHz networks and configuring the extended SSID inside the setup wizard.</figcaption>
+        <img src="/images/howto/wifi-extender-setup-wizard-ssid-selection.webp" width="1200" height="675" loading="lazy" alt="Diagram showing the extender connecting to the main router’s existing Wi-Fi during setup.">
+        <figcaption>During app or browser setup, select the main router’s Wi-Fi when prompted. Supported bands and extended network names depend on the extender and setup mode.</figcaption>
       </figure>
 
       <h3>Method C: Universal Browser Setup</h3>
@@ -1883,8 +1883,8 @@ GUIDE_POSTS = [
  'read_time': '5 min read',
  'tags': ['FRITZ!Repeater', 'Wi-Fi Extender', 'Troubleshooting'],
  'image': '/images/extenders/fritz-repeater-not-working.webp',
- 'image_alt': 'FRITZ!Repeater beside a laptop showing a connection error while opening the settings page.',
- 'image_caption': '',
+ 'image_alt': 'Two ways to open FRITZ!Repeater settings: select it in FRITZ!Box Mesh Overview, or find its current IP if using another router.',
+ 'image_caption': 'For an already connected repeater, select it in the FRITZ!Box Mesh Overview. With another router, find the repeater in that router’s connected-device list and use its current IP.',
  'body_html': '<p>If <code>fritz.repeater</code> won’t open after setup, start with the address the repeater '
               'uses now. On a FRITZ!Box mesh, open the repeater from <strong>Home Network → Mesh</strong>. On '
               'another router, find the repeater in the connected-device list and open the IP shown there. If '
@@ -1990,8 +1990,8 @@ GUIDE_POSTS = [
  'read_time': '5 min read',
  'tags': ['TP-Link', 'Modem Login', 'Troubleshooting'],
  'image': '/images/howto/tplinkmodem-net-not-working.webp',
- 'image_alt': 'Laptop showing a tplinkmodem.net connection error beside a TP-Link router.',
- 'image_caption': '',
+ 'image_alt': 'Troubleshooting diagram for tplinkmodem.net: confirm the TP-Link modem router model and use its documented local address.',
+ 'image_caption': 'The local address depends on your exact modem router and hardware version. Check its manual while connected to the modem router.',
  'body_html': '<p>If <code>tplinkmodem.net</code> won’t open, connect directly to your TP-Link modem router '
               'and try the management address listed on its label or in its manual. <a '
               'href="https://routeriphub.com/ip/192-168-1-1/">192.168.1.1</a> is a common default for '
@@ -4312,6 +4312,7 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
         "read_time": "8 min read",
         "tags": ["Wi-Fi", "Android", "iPhone", "DNS", "Troubleshooting"],
         "image": "/images/howto/wifi-connected-no-internet-troubleshooting.webp",
+        "image_alt": "A hand holds a smartphone with a blank screen beside a home Wi-Fi router.",
         "faqs": [
             (
                 "Why does my phone say Connected without internet or No internet connection?",
@@ -4362,8 +4363,8 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
       </div>
 
       <figure class="guide-figure">
-        <img src="/images/howto/wifi-connected-no-internet-troubleshooting.webp" width="1200" height="675" fetchpriority="high" alt="Diagnostic infographic outlining step-by-step troubleshooting when Android or iPhone connects to Wi-Fi with no internet">
-        <figcaption>Troubleshooting Overview: Essential step-by-step resolution path for smartphones showing Wi-Fi connected without internet access.</figcaption>
+        <img src="/images/howto/wifi-connected-no-internet-troubleshooting.webp" width="1200" height="675" fetchpriority="high" alt="A hand holds a smartphone with a blank screen beside a home Wi-Fi router.">
+        <figcaption>Test another device on the same Wi-Fi before changing router settings.</figcaption>
       </figure>
 
       <h2>Quick Diagnostic Table</h2>

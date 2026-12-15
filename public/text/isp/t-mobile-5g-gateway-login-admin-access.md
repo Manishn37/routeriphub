@@ -9,9 +9,9 @@ If you searched `192.168.12.1` expecting your T-Mobile Home Internet gateway’s
 
 Open `http://192.168.12.1` from a device connected to your T-Mobile Home Internet network. Sign in with the admin credentials shown on the underside or back of your gateway.
 
-[Image: T-Mobile Home Internet 5G gateway login guide showing 192.168.12.1 web admin portal access]
+[Image: T-Mobile Arcadyan KVD21 gateway settings guide title card.]
 
-Step-by-step connection and 192.168.12.1 web GUI login process for T-Mobile 5G Home Internet gateways.
+Confirm the model on your gateway before following the KVD21 guide.
 
 ## Quick Answer
 

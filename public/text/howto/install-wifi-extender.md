@@ -41,9 +41,9 @@ You have three ways to link a new extender to your router. WPS takes thirty seco
 3. Open **TP-Link Tether** or the **Nighthawk** app, tap **+** to add a Range Extender, select your home 2.4 GHz and 5 GHz Wi-Fi networks, and type your main Wi-Fi password.
 4. Choose your extended network name (see Step 2 below), save, and wait 60 seconds for the unit to reboot onto your LAN.
 
-[Image: Wi-Fi extender setup app selecting home 2.4 GHz and 5 GHz Wi-Fi networks and configuring SSID]
+[Image: Diagram showing the extender connecting to the main router’s existing Wi-Fi during setup.]
 
-Selecting your host 2.4 GHz and 5 GHz networks and configuring the extended SSID inside the setup wizard.
+During app or browser setup, select the main router’s Wi-Fi when prompted. Supported bands and extended network names depend on the extender and setup mode.
 
 ### Method C: Universal Browser Setup
 

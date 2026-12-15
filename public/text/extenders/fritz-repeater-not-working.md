@@ -5,7 +5,9 @@ Canonical HTML: https://routeriphub.com/extenders/fritz-repeater-not-working/
 Login & Access 5 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-[Image: FRITZ!Repeater beside a laptop showing a connection error while opening the settings page.]
+[Image: Two ways to open FRITZ!Repeater settings: select it in FRITZ!Box Mesh Overview, or find its current IP if using another router.]
+
+For an already connected repeater, select it in the FRITZ!Box Mesh Overview. With another router, find the repeater in that router’s connected-device list and use its current IP.
 
 If `fritz.repeater` won’t open after setup, start with the address the repeater uses now. On a FRITZ!Box mesh, open the repeater from **Home Network → Mesh**. On another router, find the repeater in the connected-device list and open the IP shown there. If devices connected through the repeater still have internet, the shortcut can be the only thing that’s broken. You shouldn’t have to reset the repeater to get its settings back.
 

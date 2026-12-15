@@ -3061,8 +3061,8 @@ def generate_custom_netgear_nighthawk_rax50_page(m):
 
           <!-- Rear Ports Diagram Image -->
           <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/routers/netgear-nighthawk-rax50-rear-ports.webp" alt="Netgear Nighthawk AX6 RAX50 rear panel connection ports showing yellow WAN and Gigabit LAN ports" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Rear panel cabling: Connect modem to the yellow Internet WAN port, power adapter into 12V DC jack.</figcaption>
+            <img src="/images/routers/netgear-nighthawk-rax50-rear-ports.webp" alt="NETGEAR RAX50 and RAX50v2 rear diagram with reset next to USB, four LAN ports, Internet, DC input and power." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">On the NETGEAR RAX50 and RAX50v2, reset is at the USB end of the rear panel. The Internet port sits between the four LAN ports and the DC input. Simplified illustration, not to scale.</figcaption>
           </figure>
 
           <!-- Label Diagram Image -->
@@ -3450,8 +3450,8 @@ def generate_custom_netgear_nighthawk_rax120_page(m):
 
         <!-- Hero Image -->
         <figure style="margin: 0 0 2.5rem 0;">
-          <img src="/images/routers/netgear-nighthawk-rax120-setup.webp" alt="Netgear Nighthawk AX12 RAX120 12-stream Wi-Fi 6 router hardware setup on an office desk" width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The Netgear Nighthawk AX12 (RAX120) featuring 8-stream MU-MIMO, internal wing antennas, and 5G Multi-Gigabit networking.</figcaption>
+          <img src="/images/routers/netgear-nighthawk-rax120-setup.webp" alt="NETGEAR Nighthawk AX12 RAX120 setup guide. Wi-Fi 6, AX6000, 12 streams." width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">NETGEAR Nighthawk AX12 RAX120 setup overview. NETGEAR rates this Wi-Fi 6 model at AX6000 with 12 streams.</figcaption>
         </figure>
 
         <!-- Quick Reference Table Card -->
@@ -3512,8 +3512,8 @@ def generate_custom_netgear_nighthawk_rax120_page(m):
 
           <!-- Rear Ports Image -->
           <figure style="margin: 1.5rem 0;">
-            <img src="/images/routers/netgear-nighthawk-rax120-rear-ports.webp" alt="Netgear Nighthawk AX12 RAX120 rear panel connection ports showing 5G Multi-Gig Ethernet port, Gigabit WAN, and 4 LAN ports" width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Rear panel port diagram of the Netgear RAX120 highlighting the dedicated 5G Multi-Gig port, Yellow WAN port, and LAN 1 aggregation option.</figcaption>
+            <img src="/images/routers/netgear-nighthawk-rax120-rear-ports.webp" alt="NETGEAR RAX120 rear diagram showing the LED switch, four LAN ports, Internet, Multi-Gig, reset, two USB ports and power." width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The NETGEAR RAX120 reset control sits between the Multi-Gig Ethernet port and the two USB ports. Power is to the left of the DC input. Simplified illustration, not to scale.</figcaption>
           </figure>
         </section>
 
@@ -3746,7 +3746,7 @@ def generate_custom_netgear_nighthawk_rax120_page(m):
 """
 
     content = wrap_router_content(content, m, ROUTER_MODELS)
-    return get_header(title, desc, canonical, active_nav="routers", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/routers/netgear-nighthawk-rax120-setup.webp", og_image_alt="Netgear Nighthawk AX12 RAX120 12-stream Wi-Fi 6 router hardware setup on an office desk") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="routers", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/routers/netgear-nighthawk-rax120-setup.webp", og_image_alt="NETGEAR Nighthawk AX12 RAX120 setup guide. Wi-Fi 6, AX6000, 12 streams.") + content + get_footer()
 
 
 def generate_custom_netgear_nighthawk_xr1000_page(m):
@@ -3906,8 +3906,8 @@ def generate_custom_netgear_nighthawk_xr1000_page(m):
 
         <!-- Hero Image -->
         <figure style="margin: 0 0 2.5rem 0;">
-          <img src="/images/routers/netgear-nighthawk-xr1000-setup.webp" alt="Netgear Nighthawk Pro Gaming XR1000 Wi-Fi 6 gaming router hardware setup on desk" width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
-          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">The Netgear Nighthawk Pro Gaming XR1000 featuring 4 external antennas, red gaming heat-mesh accents, and DumaOS 3.0 latency controls.</figcaption>
+          <img src="/images/routers/netgear-nighthawk-xr1000-setup.webp" alt="NETGEAR Nighthawk Pro Gaming XR1000 setup guide. Wi-Fi 6, AX5400." width="1200" height="675" loading="lazy" style="width: 100%; max-width: 900px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+          <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">NETGEAR Nighthawk Pro Gaming XR1000 setup overview. NETGEAR rates this Wi-Fi 6 model at AX5400.</figcaption>
         </figure>
 
         <!-- Quick Reference Table Card -->
@@ -4207,7 +4207,7 @@ def generate_custom_netgear_nighthawk_xr1000_page(m):
 """
 
     content = wrap_router_content(content, m, ROUTER_MODELS)
-    return get_header(title, desc, canonical, active_nav="routers", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/routers/netgear-nighthawk-xr1000-setup.webp", og_image_alt="Netgear Nighthawk Pro Gaming XR1000 Wi-Fi 6 gaming router hardware setup on desk") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="routers", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/routers/netgear-nighthawk-xr1000-setup.webp", og_image_alt="NETGEAR Nighthawk Pro Gaming XR1000 setup guide. Wi-Fi 6, AX5400.") + content + get_footer()
 
 
 
@@ -4441,8 +4441,8 @@ def generate_custom_asus_rt_ax88u_page(m):
 
           <!-- Rear Ports Diagram Image -->
           <figure style="margin: 1.5rem 0 2rem 0;">
-            <img src="/images/routers/asus-rt-ax88u-rear-ports-layout.webp" alt="ASUS RT-AX88U rear panel port diagram highlighting 8 Gigabit LAN ports, blue WAN port, dual USB 3.1, and power switch" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
-            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Rear panel layout: Dedicated blue Gigabit WAN port, 8 Gigabit LAN ports (grouped 1-4 and 5-8 via dual internal switch controllers), USB 3.1 Gen 1 port, Reset pinhole, and Power rocker switch.</figcaption>
+            <img src="/images/routers/asus-rt-ax88u-rear-ports-layout.webp" alt="ASUS RT-AX88U rear diagram from left: USB, WAN, eight LAN ports, WPS, reset, DC input and power." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Rear panel of the original ASUS RT-AX88U, not the Pro. The single WAN port sits to the left of the eight LAN ports. Simplified illustration, not to scale.</figcaption>
           </figure>
 
           <div style="background: rgba(239, 68, 68, 0.08); border-left: 4px solid #ef4444; padding: 1.25rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0;">
@@ -6475,8 +6475,8 @@ def generate_custom_verizon_cr1000a_page(isp):
 
       <!-- Figure 1: Hero Diagram -->
       <figure class="guide-figure">
-        <img src="/images/isp/verizon-fios-gateway-192-168-1-1-login-guide.webp" alt="Verizon Fios gateway login guide showing 192.168.1.1 admin portal access and router label credentials" width="1376" height="768" loading="lazy" decoding="async">
-        <figcaption>Step-by-step connection, 192.168.1.1 admin access, and router label verification for Verizon Fios gateways.</figcaption>
+        <img src="/images/isp/verizon-fios-gateway-192-168-1-1-login-guide.webp" alt="Verizon Fios gateway settings guide title card." width="1200" height="675" loading="lazy" decoding="async">
+        <figcaption>Start with the Verizon guide for your exact gateway model.</figcaption>
       </figure>
 
       <!-- Quick Reference -->
@@ -6948,7 +6948,7 @@ def generate_custom_verizon_cr1000a_page(isp):
 """
 
     content = wrap_isp_content(content, isp, ISP_GATEWAYS)
-    return get_header(title, desc, canonical, active_nav="isp", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/isp/verizon-fios-gateway-192-168-1-1-login-guide.webp", og_image_alt="Verizon Fios gateway login guide showing 192.168.1.1 admin portal access and router label credentials", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="isp", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/isp/verizon-fios-gateway-192-168-1-1-login-guide.webp", og_image_alt="Verizon Fios gateway settings guide title card.", og_type="article") + content + get_footer()
 
 
 def generate_custom_telstra_smart_modem_page(isp):
@@ -9643,8 +9643,8 @@ def generate_custom_tmobile_kvd21_page(isp):
 
       <!-- Figure 1: Hero Diagram -->
       <figure class="guide-figure">
-        <img src="/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp" alt="T-Mobile Home Internet 5G gateway login guide showing 192.168.12.1 web admin portal access" width="1376" height="768" loading="lazy" decoding="async">
-        <figcaption>Step-by-step connection and 192.168.12.1 web GUI login process for T-Mobile 5G Home Internet gateways.</figcaption>
+        <img src="/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp" alt="T-Mobile Arcadyan KVD21 gateway settings guide title card." width="1200" height="675" loading="lazy" decoding="async">
+        <figcaption>Confirm the model on your gateway before following the KVD21 guide.</figcaption>
       </figure>
 
       <!-- Quick Answer -->
@@ -10000,7 +10000,7 @@ def generate_custom_tmobile_kvd21_page(isp):
 """
 
     content = wrap_isp_content(content, isp, ISP_GATEWAYS)
-    return get_header(title, desc, canonical, active_nav="isp", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp", og_image_alt="T-Mobile Home Internet 5G gateway login guide showing 192.168.12.1 web admin portal access", og_type="article") + content + get_footer()
+    return get_header(title, desc, canonical, active_nav="isp", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp", og_image_alt="T-Mobile Arcadyan KVD21 gateway settings guide title card.", og_type="article") + content + get_footer()
 
 
 def generate_custom_spectrum_sac2v1k_page(isp):

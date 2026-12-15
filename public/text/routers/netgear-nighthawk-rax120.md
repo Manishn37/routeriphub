@@ -9,9 +9,9 @@ Netgear Nighthawk RAX120 setup takes about 15 minutes. Connect the modem to the 
 
 **Author:** Vikas Behl • **Model:** Netgear Nighthawk AX12 (RAX120 / RAX120v2) • **Standard:** Wi-Fi 6 (AX6000 12-Stream) • **Updated:** December 2026
 
-[Image: Netgear Nighthawk AX12 RAX120 12-stream Wi-Fi 6 router hardware setup on an office desk]
+[Image: NETGEAR Nighthawk AX12 RAX120 setup guide. Wi-Fi 6, AX6000, 12 streams.]
 
-The Netgear Nighthawk AX12 (RAX120) featuring 8-stream MU-MIMO, internal wing antennas, and 5G Multi-Gigabit networking.
+NETGEAR Nighthawk AX12 RAX120 setup overview. NETGEAR rates this Wi-Fi 6 model at AX6000 with 12 streams.
 
 ## At a Glance: Netgear RAX120 Default Specifications
 
@@ -47,9 +47,9 @@ The port layout is the main reason to buy it:
 
 The Multi-Gig port reaches 5Gbps. Dual Gigabit port aggregation can give a wired internet connection of up to 2Gbps. A single Gigabit WAN port tops out at 1Gbps, so the extra ports matter only if your plan is faster.
 
-[Image: Netgear Nighthawk AX12 RAX120 rear panel connection ports showing 5G Multi-Gig Ethernet port, Gigabit WAN, and 4 LAN ports]
+[Image: NETGEAR RAX120 rear diagram showing the LED switch, four LAN ports, Internet, Multi-Gig, reset, two USB ports and power.]
 
-Rear panel port diagram of the Netgear RAX120 highlighting the dedicated 5G Multi-Gig port, Yellow WAN port, and LAN 1 aggregation option.
+The NETGEAR RAX120 reset control sits between the Multi-Gig Ethernet port and the two USB ports. Power is to the left of the DC input. Simplified illustration, not to scale.
 
 ## What you need before you start
 

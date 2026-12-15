@@ -18,9 +18,9 @@ Quick Answer: How to Fix Wi-Fi Connected but No Internet
 
 **Fastest fix:** Restart your phone and router first. If that does not work, forget the Wi-Fi network and reconnect using the correct password.
 
-[Image: Diagnostic infographic outlining step-by-step troubleshooting when Android or iPhone connects to Wi-Fi with no internet]
+[Image: A hand holds a smartphone with a blank screen beside a home Wi-Fi router.]
 
-Troubleshooting Overview: Essential step-by-step resolution path for smartphones showing Wi-Fi connected without internet access.
+Test another device on the same Wi-Fi before changing router settings.
 
 ## Quick Diagnostic Table
 

@@ -52,9 +52,9 @@ Follow these steps in order. Do not skip the modem restart, because it makes the
 
 If you replace an older router, copy its Wi-Fi name and password into the new setup. Your phones, TVs and smart speakers will then reconnect without any changes.
 
-[Image: Netgear Nighthawk AX6 RAX50 rear panel connection ports showing yellow WAN and Gigabit LAN ports]
+[Image: NETGEAR RAX50 and RAX50v2 rear diagram with reset next to USB, four LAN ports, Internet, DC input and power.]
 
-Rear panel cabling: Connect modem to the yellow Internet WAN port, power adapter into 12V DC jack.
+On the NETGEAR RAX50 and RAX50v2, reset is at the USB end of the rear panel. The Internet port sits between the four LAN ports and the DC input. Simplified illustration, not to scale.
 
 [Image: Netgear Nighthawk AX6 RAX50 underside specification label showing routerlogin.net, default Wi-Fi SSID, and serial number]
 
