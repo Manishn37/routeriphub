@@ -2732,7 +2732,7 @@
     "category": "Setup Guide",
     "badge": "Recovery",
     "url": "/howto/30-second-hard-factory-reset/",
-    "snippet": "Recover locked admin passwords cleanly using model-safe pinhole Reset timing without damaging firmware or wiping needed ISP PPPoE logins unexpectedly.",
+    "snippet": "Try recovery first. If a factory reset is necessary, follow your exact model’s instructions and check what you’ll need to reconnect.",
     "keywords": "how to perform a clean router hard factory reset 30 second hard factory reset factory reset lost password pinhole reset"
   },
   {

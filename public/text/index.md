@@ -47,7 +47,7 @@ Normal HTML pages remain available. Interactive tools are HTML-only.
 - [tplinkrepeater.net — TP-Link Extender Setup & 192.168.0.254 Login](https://routeriphub.com/text/extenders/tplinkrepeater-net.md) ([HTML](https://routeriphub.com/extenders/tplinkrepeater-net/))
 - [How to Find Your Router IP Address on Any Device](https://routeriphub.com/text/find-router-ip.md) ([HTML](https://routeriphub.com/find-router-ip/))
 - [Router & Network Setup Guides](https://routeriphub.com/text/howto.md) ([HTML](https://routeriphub.com/howto/))
-- [How to Perform a Clean Router Hard Factory Reset](https://routeriphub.com/text/howto/30-second-hard-factory-reset.md) ([HTML](https://routeriphub.com/howto/30-second-hard-factory-reset/))
+- [How to Factory Reset Your Router Safely](https://routeriphub.com/text/howto/30-second-hard-factory-reset.md) ([HTML](https://routeriphub.com/howto/30-second-hard-factory-reset/))
 - [How Do I Access My Router Settings Page?](https://routeriphub.com/text/howto/access-my-router-settings-page.md) ([HTML](https://routeriphub.com/howto/access-my-router-settings-page/))
 - [ATTWiFiManager Login: Open Your AT&T Hotspot Settings](https://routeriphub.com/text/howto/attwifimanager-login.md) ([HTML](https://routeriphub.com/howto/attwifimanager-login/))
 - [How to Change Router DNS for Faster Browsing & Privacy](https://routeriphub.com/text/howto/change-router-dns.md) ([HTML](https://routeriphub.com/howto/change-router-dns/))

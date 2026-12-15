@@ -1,41 +1,44 @@
-# How to Perform a Clean Router Hard Factory Reset
+# How to Factory Reset Your Router Safely
 
 Canonical HTML: https://routeriphub.com/howto/30-second-hard-factory-reset/
 
 Resets & Recovery 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-If you forgot a custom administrator password or misconfigured bridge/firewall rules caused a total lockout, a factory reset returns the hardware to its out-of-the-box configuration so sticker defaults work again.
+A restart keeps your settings. A factory reset erases custom settings and can leave you offline until you set the router up again. If you’re only trying to reconnect a phone or recover a password, check the options below before pressing Reset.
 
 ## Checklist Before Pressing Reset
 
-A hard factory reset erases everything stored in NVRAM: custom Wi-Fi SSIDs, guest networks, static DHCP reservations, port forwarding rules, VPN keys, and ISP PPPoE or VLAN 201 authentication details. Before resetting, confirm you are simply locked out due to credentials—not a wrong gateway IP ([check your gateway IP first](https://routeriphub.com/find-router-ip/)).
+- **The internet stopped working:** Try a normal restart first. If your provider reports an outage, resetting your router won't fix it.
+- **You forgot the Wi-Fi password:** Check a device that already saved your own network. If you can sign in to the router, change the Wi-Fi password in settings instead.
+- **You can’t sign in:** [Check the router’s current address](https://routeriphub.com/find-router-ip/) and make sure you’re using its administrator password, not the Wi-Fi password. Look up the recovery options for your model.
+- **Your provider supplied the gateway:** Ask the provider what you’ll need to reconnect before resetting. A reset can erase settings such as Wi-Fi names, bridge mode and internet connection details. If you can sign in, save the settings you’ll need to restore.
 
 ## Step-by-Step Reset Procedure
 
-- **Locate the Reset Button:** Look for a small recessed pinhole labeled *Reset* on the rear port panel or bottom chassis sticker.
-- **Keep Power Connected:** Ensure the router is plugged into wall power and fully booted (usually 90 seconds after power-on).
-- **Depress with Paperclip:** Insert an unfolded paperclip or SIM ejector pin straight into the hole until you feel the internal micro-switch click.
-- **Hold for Model-Specific Timing:** Hold the button down continuously for **10 to 15 seconds** (older DD-WRT hardware may require the classic 30-30-30 cycle) until all front status LEDs flash simultaneously or blink amber.
-- **Release and Wait:** Release the pin without unplugging power. Wait 2 to 3 full minutes for DHCP and Wi-Fi radios to initialize before connecting.
+1. Find the model number and hardware revision on the label. Open the manufacturer’s instructions for that exact version.
+2. Check which button or menu the manual specifies, whether the router should be powered on, and what its completion indicator looks like. Some devices share a WPS and Reset button. Don’t use timings or light colors from another router.
+3. If recovery didn’t work and you have what you need to reconnect, follow that procedure. Let the router finish as described by the manual before trying to sign in.
+
+[TP-Link’s reset guide](https://www.tp-link.com/us/blog/2944/) explains why button behavior varies. [ASUS’s model list](https://www.asus.com/support/faq/1039074/) distinguishes a standard factory reset from alternate methods it documents for specific models.
 
 ## What Happens After Reboot?
 
-After rebooting, the original factory SSID and passphrase printed on the router’s chassis sticker become active again, and you can sign in to its [default management address](https://routeriphub.com/howto/access-my-router-settings-page/) using the printed preset username and password. Look up exact button timing on your unit inside our [252-model hardware directory](https://routeriphub.com/routers/).
+Follow the first-time setup for your model. Some routers use details on the label; others ask you to create an administrator password or finish setup in an app. Restore any provider settings you need, set your Wi-Fi name and password, then check that one device gets online before reconnecting the rest.
 
 ## FAQs
 
 ### How long should I hold the router reset button?
 
-Most modern Netgear, TP-Link, ASUS, and ISP gateways reset after holding the recessed button for 10 to 15 seconds while powered on until LEDs flash rapidly.
+There is no standard hold time. Check the official instructions for your model and hardware revision. The button and completion indicator can also vary.
 
 ### Will a factory reset disconnect my internet service?
 
-If your ISP uses automatic DHCP (most cable providers), internet usually resumes after reboot. If your provider requires PPPoE credentials or VLAN tagging (DSL and some fiber services), you must re-enter them after the reset.
+It can take your network offline and erase settings you need to reconnect. Ask your provider before resetting a supplied gateway, and have any required setup details ready.
 
 ## The Bottom Line
 
-Only factory reset after verifying the gateway IP and ruling out a Wi-Fi vs. admin password mix-up; keep power connected, hold Reset 10–15 seconds until LEDs blink, and wait 2–3 minutes before signing in with chassis sticker credentials.
+Try the recovery option for your exact model first. If you still need a factory reset, use that model’s instructions and make sure you can reconnect afterward.
 
 VB
 
@@ -45,7 +48,7 @@ Senior Technical Support & Network Engineer
 
 Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
 
-Updated Nov 11, 2026
+Updated Dec 15, 2026
 
 ### Default Gateway Directories & Subnets
 
