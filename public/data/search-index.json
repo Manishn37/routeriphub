@@ -2684,7 +2684,7 @@
     "category": "Setup Guide",
     "badge": "Wi-Fi Extenders",
     "url": "/howto/install-wifi-extender/",
-    "snippet": "Pair your Wi-Fi extender near your main router via WPS, Tether/Nighthawk app, or browser, then move it halfway toward your dead zone until the Signal LED turns solid blue or green.",
+    "snippet": "Pair your extender near the router, follow your model’s WPS order or setup wizard, then move it to an outlet where it still gets a good router signal.",
     "keywords": "how to install a wifi extender: a step-by-step guide install wifi extender wi-fi extender wps setup ap mode dead zones"
   },
   {

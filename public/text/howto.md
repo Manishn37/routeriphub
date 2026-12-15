@@ -75,7 +75,7 @@ Wi-Fi Extenders Wi-Fi & Mesh • Dec 9, 2026 • 6 min read • By [Vikas Behl](
 
 ## [How to Install a WiFi Extender: A Step-by-Step Guide](https://routeriphub.com/howto/install-wifi-extender/)
 
-Pair your Wi-Fi extender near your main router via WPS, Tether/Nighthawk app, or browser, then move it halfway toward your dead zone until the Signal LED turns solid blue or green.
+Pair your extender near the router, follow your model’s WPS order or setup wizard, then move it to an outlet where it still gets a good router signal.
 
 Wi-Fi ExtenderWPS SetupAP ModeDead Zones
 

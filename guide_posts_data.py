@@ -969,7 +969,7 @@ TENDA_WIFI_PASSWORD_BODY = """
 
 INSTALL_WIFI_EXTENDER_BODY = """
       <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
-        <strong>Quick Summary:</strong> Installing a Wi-Fi extender takes five to ten minutes. Plug it into an outlet inside the same room as your main router first, link it via the <strong>WPS button</strong>, vendor app, or browser (<a href="/extenders/tplinkrepeater-net/"><code>tplinkrepeater.net</code></a> or <a href="/extenders/mywifiext-net/"><code>mywifiext.net</code></a>), and then move it roughly halfway toward your dead zone. Wait until the <strong>Signal LED turns solid blue or green</strong> before leaving it in place.
+        <strong>Quick Summary:</strong> Pair your extender in the same room as the router. If you use WPS, check which button your model says to press first. After pairing, move the extender toward the weak room. Check the router-link light against your model’s LED chart, then test the connection from that room.
       </p>
 
       <figure class="guide-figure">
@@ -987,7 +987,7 @@ INSTALL_WIFI_EXTENDER_BODY = """
 
       <h2>Step 1: Pick Your Setup Method (WPS, App, or Browser)</h2>
       <p style="color: var(--text-secondary); line-height: 1.75;">
-        You have three ways to link a new extender to your router. WPS takes thirty seconds when both boxes cooperate; the app or browser gives you full control over network names, channel bands, and firmware updates.
+        Use the setup method your extender supports. If your router has WPS turned off, use the model’s app or browser wizard instead.
       </p>
 
       <div class="table-responsive">
@@ -996,59 +996,48 @@ INSTALL_WIFI_EXTENDER_BODY = """
             <tr>
               <th>Setup Method</th>
               <th>Best When</th>
-              <th>Typical Setup Time</th>
+              <th>Check first</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>WPS Button</strong></td>
-              <td>Your router has a physical <strong>WPS</strong> button and you want the fastest link</td>
-              <td>~1 minute</td>
+              <td>Both devices support push-button WPS</td>
+              <td>Which device goes first in your manual</td>
             </tr>
             <tr>
               <td><strong>Vendor Mobile App</strong></td>
               <td>You bought a TP-Link (<strong>Tether</strong>), Netgear (<strong>Nighthawk</strong>), or ASUS extender</td>
-              <td>~5 minutes</td>
+              <td>Which app supports your exact model</td>
             </tr>
             <tr>
               <td><strong>Web Browser</strong></td>
               <td>WPS fails, or you&rsquo;re wiring the unit as an <strong>Access Point (AP)</strong></td>
-              <td>~5&ndash;8 minutes</td>
+              <td>Your model’s local setup address</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <h3>Method A: One-Touch WPS Setup (Fastest)</h3>
-      <ol>
-        <li>Plug the extender into an outlet near your main router and wait until the <strong>Power LED</strong> stops blinking and stays solid.</li>
-        <li>Press the <strong>WPS</strong> button on your main router once (don&rsquo;t hold it for 10 seconds, which resets some routers).</li>
-        <li>Walk back within two minutes and press the <strong>WPS</strong> (or <strong>RE</strong>) button on your extender for <strong>1 second</strong>.</li>
-        <li>Watch the <strong>Signal</strong> or <strong>Link LED</strong> blink while credentials copy over, then wait until it turns <strong>solid blue or green</strong>.</li>
-      </ol>
+      <h3>Method A: Pair With WPS</h3>
+      <p>Plug the extender in near the router and wait for the model’s ready light. Follow the exact manual for button order, press length and pairing window, especially if WPS and Reset share a button.</p>
+      <ul>
+        <li><a href="https://www.tp-link.com/us/user-guides/re200_v5%26re220_v3/chapter-2-set-up-internet-connection" target="_blank" rel="nofollow noopener">TP-Link RE200 V5 / RE220 V3</a>: Press WPS on the router first, then the extender within the manual’s window.</li>
+        <li><a href="https://www.downloads.netgear.com/files/GDC/EXS25/EXS25_QSG_EN.pdf#page=2" target="_blank" rel="nofollow noopener">NETGEAR EXS25</a>: Press WPS on the extender first, then WPS or Sync on the router within two minutes.</li>
+      </ul>
+      <p>Check the documented pairing indicator before moving the extender. If WPS fails, use the app or browser setup supported by your model instead.</p>
 
-      <h3>Method B: Mobile App Setup (TP-Link Tether / Netgear Nighthawk)</h3>
-      <ol>
-        <li>Leave the extender plugged in near your router with a solid <strong>Power LED</strong>.</li>
-        <li>Turn off <strong>Mobile / Cellular Data</strong> on your phone temporarily, join the extender&rsquo;s factory Wi-Fi network printed on the rear sticker (such as <code>TP-Link_Extender</code> or <code>NETGEAR_EXT</code>), and ignore any &ldquo;No Internet&rdquo; warning.</li>
-        <li>Open <strong>TP-Link Tether</strong> or the <strong>Nighthawk</strong> app, tap <strong>+</strong> to add a Range Extender, select your home 2.4 GHz and 5 GHz Wi-Fi networks, and type your main Wi-Fi password.</li>
-        <li>Choose your extended network name (see Step 2 below), save, and wait 60 seconds for the unit to reboot onto your LAN.</li>
-      </ol>
+      <h3>Method B: Use the Extender’s App</h3>
+      <ol><li>Open the app documented for your model, such as TP-Link Tether or NETGEAR Nighthawk on compatible models.</li><li>Join the extender’s setup Wi-Fi only if the app asks. Make sure you're connected to the device you own.</li><li>Select your home Wi-Fi, enter its current password and follow the prompts until setup finishes. Join the extended network and confirm that a site loads before moving the extender.</li></ol>
 
       <figure class="guide-figure">
         <img src="/images/howto/wifi-extender-setup-wizard-ssid-selection.webp" width="1200" height="675" loading="lazy" alt="Diagram showing the extender connecting to the main router’s existing Wi-Fi during setup.">
         <figcaption>During app or browser setup, select the main router’s Wi-Fi when prompted. Supported bands and extended network names depend on the extender and setup mode.</figcaption>
       </figure>
 
-      <h3>Method C: Universal Browser Setup</h3>
-      <ol>
-        <li>Join the extender&rsquo;s default Wi-Fi network from a laptop or phone, or plug an Ethernet cable straight into its bottom LAN port.</li>
-        <li>Open Chrome, Safari, Edge, or Firefox, click the top <strong>address bar</strong>, and enter the vendor setup URL printed on the sticker (<a href="/extenders/tplinkrepeater-net/"><code>http://tplinkrepeater.net</code></a> or <code>192.168.0.254</code> for TP-Link, <a href="/extenders/mywifiext-net/"><code>http://www.mywifiext.net</code></a> or <code>mywifiext.local</code> for Netgear, and <code>http://repeater.asus.com</code> if listed in your model’s manual or <code>extender.linksys.com</code> for ASUS/Linksys).</li>
-        <li>Create an admin password when prompted, scan for your host router&rsquo;s Wi-Fi networks, enter your Wi-Fi password, and click <strong>Finish</strong>.</li>
-      </ol>
-      <p style="color: var(--text-secondary); line-height: 1.75;">
-        <strong>Can&rsquo;t load <code>mywifiext.net</code> or <code>tplinkrepeater.net</code>?</strong> Those aren&rsquo;t public websites; they only resolve while your device sits directly on the extender&rsquo;s own unconfigured Wi-Fi network with cellular data turned off. Once setup finishes, your main router hands the extender a new DHCP IP address (which can change after pairing), so future logins require checking your main router&rsquo;s <strong>Connected Devices</strong> list instead of typing the setup domain.
-      </p>
+      <h3>Method C: Use the Model’s Browser Setup</h3>
+      <ol><li>Join the extender’s documented setup Wi-Fi, or use Ethernet if the manual supports setup over its port.</li><li>Type the documented setup address in the browser address bar. See the <a href="/extenders/tplinkrepeater-net/">TP-Link setup address guide</a> or the <a href="/extenders/mywifiext-net/">NETGEAR setup address guide</a> if your model lists one of those names.</li><li>Use the setup wizard to select your home Wi-Fi and join it. The extender’s management password, if requested, is separate from the password for joining your home Wi-Fi.</li></ol>
+      <p>After pairing, the setup hostname may still work on the correct network. If it doesn’t, look for the extender’s current IP address in your router’s connected-device list. If you see an unexpected sign-in page or security warning, verify the address before entering a password.</p>
 
       <h2>Step 2: Match Your Wi-Fi Name or Add <code>_EXT</code>?</h2>
       <p style="color: var(--text-secondary); line-height: 1.75;">
@@ -1061,46 +1050,9 @@ INSTALL_WIFI_EXTENDER_BODY = """
 
       <h2>Step 3: Place the Extender Using the Halfway Rule</h2>
       <p style="color: var(--text-secondary); line-height: 1.75;">
-        Unplug the configured extender, move it roughly <strong>halfway</strong> between your router and the weak room, and plug it into an open mid-wall outlet instead of hiding it behind a couch at floor level. Wait two minutes. Then read the front <strong>Signal LED</strong>:
+        Start with an outlet about halfway toward the weak room. If the extender’s signal from the router is already poor there, move it closer to the router. Check the <strong>Signal</strong> or <strong>Router Link</strong> light in your model’s LED chart; the Power and WPS lights answer different questions. For example, solid amber on the EXS25’s Router Link light means a good link. It doesn’t mean every extender with an amber light needs moving.
       </p>
-
-      <div class="table-responsive">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Signal LED Color</th>
-              <th>What It Means</th>
-              <th>What to Do Next</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Solid Blue / Green</strong></td>
-              <td>Strong backhaul link to your main router</td>
-              <td>Leave it here; ideal spot.</td>
-            </tr>
-            <tr>
-              <td><strong>Solid Amber / Orange</strong></td>
-              <td>Model-dependent. On some NETGEAR models, amber means a good router link.</td>
-              <td>Check your model’s LED chart before moving the extender.</td>
-            </tr>
-            <tr>
-              <td><strong>Solid Red / Blinking Red</strong></td>
-              <td>Weak link; too far from your main router</td>
-              <td>Move it one or two rooms closer to the router until it turns blue/green.</td>
-            </tr>
-            <tr>
-              <td><strong>Off</strong></td>
-              <td>No link (or unit is running in wired <strong>AP Mode</strong>)</td>
-              <td>Check router proximity in Repeater mode; normal if wired in AP Mode.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <p style="color: var(--text-secondary); line-height: 1.75;">
-        Keep the extender away from microwaves, baby monitors, thick concrete pillars, and large mirrors, all of which chew up 5 GHz signal fast. If your unit has two external flip-up antennas (like the TP-Link RE715X), point both <strong>straight up</strong> vertically instead of tilting them sideways.
-      </p>
+      <p>Join the extended network and test from the problem room. If the connection still drops, try a closer outlet or a wired <a href="/howto/two-routers-access-point-mode/">access point</a> if your hardware supports it.</p>
 
       <h2>Step 4: Repeater Mode vs. Access Point (AP) Mode</h2>
       <p style="color: var(--text-secondary); line-height: 1.75;">
@@ -1118,15 +1070,14 @@ INSTALL_WIFI_EXTENDER_BODY = """
       </figure>
 
       <p style="color: var(--text-secondary); line-height: 1.75;">
-        Check the port speed for your hardware revision. The <a href="https://www.tp-link.com/us/home-networking/range-extender/re200/v5/">TP-Link RE200 V5</a> supports AP mode with a 10/100 Mbps Ethernet port. The <a href="https://www.tp-link.com/us/home-networking/range-extender/re715x/v1/">RE715X V1</a> has a Gigabit port. Neither port rating guarantees the speed you’ll see over Wi-Fi.
+        Before choosing wired access point mode, check the port speed for your hardware revision. A 100 Mbps Ethernet port can cap throughput even when the Wi-Fi signal looks strong.
       </p>
 
       <h2>Quick Fixes When Setup Fails (and How to Keep It Fast)</h2>
       <ul>
-        <li><strong>WPS button keeps blinking and times out:</strong> Check whether your main router has <strong>WPS</strong> turned off inside its security settings (<a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>), or switch to <strong>Method B/C</strong> using the app or browser.</li>
-        <li><strong>Extender connects, yet devices say &ldquo;No Internet&rdquo;:</strong> You likely mistyped your main router&rsquo;s Wi-Fi password during the wizard, or your main router has <strong>MAC Filtering</strong> enabled. Reset the extender (hold the recessed <strong>Reset</strong> pinhole for 1 to 5 seconds on compact TP-Link units, or 10 seconds on Netgear units) and re-run setup carefully.</li>
-        <li><strong>Speeds still crawl in the far room:</strong> Your extender is sitting too far from the router (red Signal LED), your devices locked onto the slower 2.4 GHz band instead of 5 GHz, or your main router sits on a congested Wi-Fi channel. Open your router admin panel to pick a cleaner 5 GHz channel (such as 36, 40, 44, or 48) and check for extender firmware updates under <strong>System Tools &gt; Firmware Upgrade</strong>.</li>
-      </ul>
+        <li><strong>WPS times out:</strong> Recheck the order in your manual and confirm both devices support push-button WPS. If WPS is unavailable or disabled, use the supported app or browser method.</li>
+        <li><strong>The extender connects but there’s no internet:</strong> Test a device on the main router first. If that works, recheck that the extender selected the right network and is in range. Re-run its setup wizard before considering a factory reset. If a reset is needed, use the exact model’s instructions.</li>
+        <li><strong>Speeds are poor in the far room:</strong> Move the extender toward the router and test again. Try the extended network from the same device before comparing the results.</li></ul>
 """
 
 LPB_PISO_WIFI_BODY = """
@@ -2299,7 +2250,7 @@ GUIDE_POSTS = [
         "meta_desc": "Install a WiFi extender in minutes via app, browser (tplinkrepeater.net or mywifiext.net), or WPS. Fix placement dead zones, AP mode, and connection drops.",
         "headline": "How to Install a WiFi Extender: A Step-by-Step Guide",
         "short_title": "Install a WiFi Extender",
-        "excerpt": "Pair your Wi-Fi extender near your main router via WPS, Tether/Nighthawk app, or browser, then move it halfway toward your dead zone until the Signal LED turns solid blue or green.",
+        "excerpt": "Pair your extender near the router, follow your model’s WPS order or setup wizard, then move it to an outlet where it still gets a good router signal.",
         "date_published": "2026-12-09",
         "date_modified": "2026-12-13",
         "read_time": "6 min read",
@@ -2317,11 +2268,11 @@ GUIDE_POSTS = [
             ),
             (
                 "Do I set up a Wi-Fi extender near the router or in the dead zone?",
-                "Set it up in the same room as your main router first so the initial pairing doesn't drop mid-wizard. Once the link succeeds, unplug it and move it to the halfway point until the Signal LED glows solid blue or green.",
+                "Pair in the same room as the router. After pairing, move the extender toward the weak room, but keep it within good range of the router. Confirm the router-link indicator using your model’s LED chart and test from the room you want to cover.",
             ),
             (
                 "Why won't tplinkrepeater.net or mywifiext.net load?",
-                "Your device isn't connected directly to the extender's default setup Wi-Fi, or smartphone cellular data is intercepting the local address. Turn off mobile data and VPNs, join the extender's factory SSID, and reload the URL.",
+                "During setup, join the extender’s documented setup network and enter its local address. After pairing, some models still accept the hostname. If it fails, find the extender’s current IP in your router’s connected-device list.",
             ),
             (
                 "Should a Wi-Fi extender have the same name as my router?",
