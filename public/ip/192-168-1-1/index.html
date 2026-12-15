@@ -520,6 +520,14 @@
             <li><strong>iPhone / iPad:</strong> Tap the <strong>(i)</strong> next to your Wi-Fi network under <strong>Settings &gt; Wi-Fi</strong> and check <strong>Router</strong>.</li>
             <li><strong>Android:</strong> Open your active network's gear icon in Wi-Fi settings, expand <strong>Advanced</strong>, and read <strong>Gateway</strong>.</li>
           </ul>
+          <h3 id="iphone-router-row" style="font-size: 1.15rem; margin: 1.25rem 0 0.5rem;">On iPhone: Check the Router row</h3>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Your Wi-Fi works, but <code>192.168.1.1</code> won’t open. Before restarting anything, go to <strong>Settings → Wi-Fi</strong>, tap the <strong>ⓘ</strong> next to your network, and look for <strong>Router</strong>. If it says <code>192.168.0.1</code> or another address, open that address instead. If it still says <code>192.168.1.1</code>, try the main Wi-Fi rather than the guest network. If the correct sign-in page opens but rejects your password, use the router’s admin password, not your Wi-Fi password.
+          </p>
+          <figure style="max-width: 320px; margin: 0.75rem auto 1.25rem;">
+            <img src="/images/ip/192-168-1-1-iphone-router-row.webp" alt="Example iPhone Wi-Fi settings with the information icon and Router address highlighted" width="640" height="853" loading="lazy" decoding="async" style="display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 0.5rem;">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Example iPhone Wi-Fi screens. Your router’s address may differ.</figcaption>
+          </figure>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
             Confirm that number actually reads <code>192.168.1.1</code> before opening a browser. If you see <code>192.168.0.1</code>, <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a>, or <a href="/ip/192-168-1-254/"><code>192.168.1.254</code></a>, open that IP instead (or use our <a href="/tools/detect-gateway/">Local Gateway Auto-Detector</a>).
           </p>
