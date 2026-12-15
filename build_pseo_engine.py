@@ -9512,7 +9512,7 @@ def generate_custom_centurylink_c4000_page(isp):
 def generate_custom_tmobile_kvd21_page(isp):
     canonical = "https://routeriphub.com/isp/t-mobile-5g-gateway-login-admin-access/"
     title = "T-Mobile Gateway Login — 192.168.12.1 KVD21 & G4SE"
-    desc = "Access your T-Mobile Home Internet gateway at 192.168.12.1. Find the admin password for KVD21, Arcadyan, and G4SE, change Wi-Fi settings, and fix login issues."
+    desc = "Open 192.168.12.1 to check your T-Mobile gateway, use T-Life to manage KVD21 Wi-Fi, and see when the Nokia 5G21 supports Wi-Fi changes from a browser."
 
     breadcrumbs = [
         ("Home", "/"),
@@ -9522,459 +9522,70 @@ def generate_custom_tmobile_kvd21_page(isp):
 
     tech_schema = {
         "@type": "TechArticle",
-        "headline": "T-Mobile Home Internet Gateway Login — 192.168.12.1 KVD21, Arcadyan, G4SE",
+        "headline": "T-Mobile Gateway Login: 192.168.12.1 and T-Life",
         "description": desc,
         "image": "https://routeriphub.com/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp",
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
         "dateModified": f"{TODAY}T02:00:00+00:00",
         "author": AUTHOR_VIKAS,
-        "reviewedBy": REVIEWER_LAB,
         "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}
     }
 
-    howto_schema = {
-        "@type": "HowTo",
-        "name": "How to Log In to Your T-Mobile Gateway",
-        "description": "Step-by-step instructions to connect to your T-Mobile Home Internet gateway, open 192.168.12.1, and sign in with the admin credentials from the gateway label.",
-        "step": [
-            {
-                "@type": "HowToStep",
-                "position": 1,
-                "name": "Connect to the gateway’s network",
-                "text": "Connect your phone, tablet, or computer to the T-Mobile Home Internet gateway’s Wi-Fi network. For a more reliable connection, use an Ethernet cable between your computer and one of the gateway’s LAN ports. Do not use mobile data."
-            },
-            {
-                "@type": "HowToStep",
-                "position": 2,
-                "name": "Open the management address",
-                "text": "Enter http://192.168.12.1 directly into your browser’s address bar. Do not enter the address into a search engine."
-            },
-            {
-                "@type": "HowToStep",
-                "position": 3,
-                "name": "Enter the admin credentials",
-                "text": "Use the admin username and admin password printed on the gateway label (underside for KVD21/Arcadyan, back for G4SE). Do not use the Wi-Fi password unless configured identically."
-            },
-            {
-                "@type": "HowToStep",
-                "position": 4,
-                "name": "Open the settings you need",
-                "text": "Once signed in, select the section related to your task. Common options include Wi-Fi settings, connected devices, system settings, and firmware updates."
-            }
-        ]
-    }
-
-    faq_schema = {
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "What is the T-Mobile Home Internet gateway login address?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The standard gateway management address is http://192.168.12.1."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What is the default T-Mobile admin username and password?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Use the admin username and admin password printed on the gateway label. They are not universal admin / password credentials."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is the T-Mobile admin password the same as the Wi-Fi password?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "No. The admin credentials open the gateway’s management interface; the Wi-Fi password connects devices to the wireless network."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I change my Wi-Fi password from the gateway page?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. Sign in, open Wi-Fi Networks or Wireless, update the Wi-Fi name and password, then save."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Where is the admin password on the KVD21?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "It is printed on the underside label of the KVD21 gateway."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Where is the admin password on the G4SE?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "It is printed on the back label of the G4SE gateway."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I recover the admin password without a physical reset?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. Use the T-Mobile Internet or T-Life app’s password-reset function if the gateway is linked to your account."
-                }
-            }
-        ]
-    }
+    faq_schema = {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': 'What is the T-Mobile Home Internet gateway login address?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'On the Arcadyan KVD21, open http://192.168.12.1 from the gateway’s Wi-Fi or Ethernet network.'}}, {'@type': 'Question', 'name': 'Can I change my Wi-Fi password from the gateway page?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'Use T-Life on the Arcadyan KVD21. T-Mobile documents browser Wi-Fi editing for the Nokia 5G21 on a computer.'}}, {'@type': 'Question', 'name': 'Where is the KVD21 Wi-Fi password printed?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'The default Wi-Fi password is on the rear gateway label. If you changed the Wi-Fi password, use your current one.'}}, {'@type': 'Question', 'name': 'Can I recover the admin password without a factory reset?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'It depends on the gateway. Check your exact model’s support instructions. If you only need to change KVD21 Wi-Fi settings, try T-Life first.'}}]}
 
     content = f"""
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
     <div class="content-container">
       <div class="silo-badge silo-badge-isp">ISP Gateway Hub</div>
       <h1 style="font-size: 2.15rem; font-weight: 800; margin-bottom: 0.75rem; letter-spacing: -0.02em;">
-        T-Mobile Home Internet Gateway Login — 192.168.12.1 KVD21, Arcadyan, G4SE
+        T-Mobile Gateway Login: 192.168.12.1 and T-Life
       </h1>
-      <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.6;">
-        If you searched <code>192.168.12.1</code> expecting your T-Mobile Home Internet gateway’s settings page, you have the right address. The important detail is the password: T-Mobile gateways use an <strong>admin password</strong> printed on the gateway label—not a universal <code>admin</code> and <code>password</code> combination.
-      </p>
-      <p style="font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 1.75rem; line-height: 1.6;">
-        Open <code>http://192.168.12.1</code> from a device connected to your T-Mobile Home Internet network. Sign in with the admin credentials shown on the underside or back of your gateway.
-      </p>
-
-      <!-- Figure 1: Hero Diagram -->
-      <figure class="guide-figure">
+<p style="font-size: 1.1rem; color: var(--text-secondary); line-height: 1.6;">On the Arcadyan KVD21, open <code>http://192.168.12.1</code> to check signal, connection status and firmware. To change the Wi-Fi name or password, use <strong>T-Life</strong>. If the browser only shows a status page, you haven't missed a login button.</p>
+<figure class="guide-figure">
         <img src="/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp" alt="T-Mobile Arcadyan KVD21 gateway settings guide title card." width="1200" height="675" loading="lazy" decoding="async">
         <figcaption>Confirm the model on your gateway before following the KVD21 guide.</figcaption>
       </figure>
+<h2 id="quick-answer" style="font-size: 1.45rem; margin-top: 2.25rem;">Quick Answer</h2>
+<div class="table-responsive"><table class="data-table"><thead><tr><th>You want to</th><th>Where to go</th></tr></thead><tbody><tr><td>Check signal or firmware on Arcadyan KVD21</td><td>Open <code>http://192.168.12.1</code> on the gateway's network.</td></tr><tr><td>Change the KVD21 Wi-Fi name or password</td><td>Use <strong>T-Life</strong>. A status-only browser page is expected.</td></tr><tr><td>Change Wi-Fi on Nokia 5G21 from a computer</td><td>Its web interface supports <strong>Network &rarr; Wi-Fi Networks</strong>.</td></tr></tbody></table></div>
 
-      <!-- Quick Answer -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2rem; margin-bottom: 1rem;">Quick Answer</h2>
-      <div class="table-responsive" style="margin-bottom: 1.5rem;">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Setting</th>
-              <th>What to use</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Gateway management address</strong></td>
-              <td><code>http://192.168.12.1</code></td>
-            </tr>
-            <tr>
-              <td><strong>Login credential</strong></td>
-              <td>Admin username and admin password</td>
-            </tr>
-            <tr>
-              <td><strong>Default credentials location</strong></td>
-              <td>Underside or back label of the gateway</td>
-            </tr>
-            <tr>
-              <td><strong>KVD21 password location</strong></td>
-              <td>Gateway label on the underside</td>
-            </tr>
-            <tr>
-              <td><strong>Arcadyan password location</strong></td>
-              <td>Gateway label on the underside</td>
-            </tr>
-            <tr>
-              <td><strong>G4SE password location</strong></td>
-              <td>Gateway label on the back</td>
-            </tr>
-            <tr>
-              <td><strong>Wi-Fi password</strong></td>
-              <td>Separate from the admin password</td>
-            </tr>
-            <tr>
-              <td><strong>Previously changed password</strong></td>
-              <td>Use your custom admin password</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p style="line-height: 1.6; margin-bottom: 2rem;">
-        The admin password is different from the Wi-Fi password. The gateway label shows both sets of credentials.
-      </p>
+<h2 id="t-mobile-gateway-login-details" style="font-size: 1.45rem; margin-top: 2.25rem;">Check Your Gateway Model</h2>
+<p><strong>KVD21</strong> is the model number of the Arcadyan gateway, not a second model. Check the label before using any login instructions. The KVD21's label is on the back, where T-Mobile documents the default Wi-Fi name and password. The <strong>G4SE</strong> is a different gateway; use T-Life for Wi-Fi management rather than assuming the KVD21 or Nokia browser menus apply.</p>
 
-      <!-- T-Mobile Gateway Login Details -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">T-Mobile Gateway Login Details</h2>
-      <div class="table-responsive" style="margin-bottom: 1.5rem;">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Setting</th>
-              <th>What to use</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Gateway management address</strong></td>
-              <td><code>http://192.168.12.1</code></td>
-            </tr>
-            <tr>
-              <td><strong>Login credential</strong></td>
-              <td>Admin username and admin password</td>
-            </tr>
-            <tr>
-              <td><strong>Default credentials location</strong></td>
-              <td>Underside or back label of the gateway</td>
-            </tr>
-            <tr>
-              <td><strong>KVD21 password location</strong></td>
-              <td>Gateway label on the underside</td>
-            </tr>
-            <tr>
-              <td><strong>Arcadyan password location</strong></td>
-              <td>Gateway label on the underside</td>
-            </tr>
-            <tr>
-              <td><strong>G4SE password location</strong></td>
-              <td>Gateway label on the back</td>
-            </tr>
-            <tr>
-              <td><strong>Wi-Fi password</strong></td>
-              <td>Separate from the admin password</td>
-            </tr>
-            <tr>
-              <td><strong>Custom admin credentials</strong></td>
-              <td>Use the username and password you created</td>
-            </tr>
-            <tr>
-              <td><strong>Generic <code>admin</code> / <code>password</code> login</strong></td>
-              <td>Do not assume this applies</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p style="line-height: 1.6; margin-bottom: 2rem;">
-        The admin username and password are printed on the gateway label. If you changed them previously, use your custom credentials instead.
-      </p>
+<h2 id="how-to-log-in-to-your-t-mobile-gateway" style="font-size: 1.45rem; margin-top: 2.25rem;">Open the Local Gateway Page</h2>
+<ol><li>Connect to your own T-Mobile gateway over Wi-Fi or Ethernet.</li><li>Type <code>http://192.168.12.1</code> in the browser address bar.</li><li>On the Arcadyan KVD21, look for connection status, signal and firmware. If you only see status and a T-Life QR code, there is no Wi-Fi menu to unlock.</li></ol><p>See <a href="https://www.t-mobile.com/support/home-internet/arcadyan-gateway" target="_blank" rel="nofollow noopener">T-Mobile's current KVD21 instructions</a>.</p>
 
-      <!-- How to Log In to Your T-Mobile Gateway -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">How to Log In to Your T-Mobile Gateway</h2>
+<h2 id="change-your-t-mobile-wi-fi-name-and-password" style="font-size: 1.45rem; margin-top: 2.25rem;">Change Your T-Mobile Wi-Fi Name and Password</h2>
+<p>In T-Life, sign in with the T-Mobile ID tied to your Home Internet service. Open <strong>Home Internet</strong>, go to <strong>My Wi-Fi</strong>, select the network you want to edit and save its new name or password. Reconnect your devices with the new details. On a computer, the <a href="https://www.t-mobile.com/support/home-internet/nokia-gateway.html" target="_blank" rel="nofollow noopener">Nokia 5G21</a> also supports browser changes under <strong>Network &rarr; Wi-Fi Networks</strong>.</p>
 
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">1. Connect to the gateway’s network</h3>
-      <p>
-        Connect your phone, tablet, or computer to the T-Mobile Home Internet gateway’s Wi-Fi network. For a more reliable connection, use an Ethernet cable between your computer and one of the gateway’s LAN ports.
-      </p>
-      <p>
-        Do not use mobile data. The gateway settings page is a local interface and must be accessed from the home network.
-      </p>
+<h2 id="admin-password-vs-wi-fi-password" style="font-size: 1.45rem; margin-top: 2.25rem;">Admin Password vs. Wi-Fi Password</h2>
+<p>The Wi-Fi password joins the network. The admin password is only for a management screen that asks for it. Your T-Mobile ID signs you in to T-Life. If a supported local management screen asks for a password, use the one set for that screen or the applicable admin field on your own gateway label. Don't guess a universal password.</p>
 
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">2. Open the management address</h3>
-      <p>Enter this directly into your browser’s address bar:</p>
-      <div style="margin: 0.75rem 0 1rem;">
-        <code style="padding: 0.35rem 0.65rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 4px; font-size: 1rem;">http://192.168.12.1</code>
-      </div>
-      <p>
-        Do not enter the address into a search engine. You need the local gateway interface, not a web search result.
-      </p>
+<h2 id="if-192-168-12-1-will-not-open" style="font-size: 1.45rem; margin-top: 2.25rem;">If 192.168.12.1 Will Not Open</h2>
+<p>Check that you're connected to the T-Mobile gateway itself. A separate router or guest network can put your device on a different network. Try an Ethernet connection directly to the gateway and retype the documented address. If your VPN blocks local access, disconnect it briefly and reconnect it afterward. If a login page or security warning looks unexpected, verify the address and model before entering credentials.</p>
 
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">3. Enter the admin credentials</h3>
-      <p>Use the <strong>admin username</strong> and <strong>admin password</strong> printed on the gateway label.</p>
-      <ul style="padding-left: 1.5rem; line-height: 1.7; margin-bottom: 1rem;">
-        <li>If you have not changed them, use the credentials on the label.</li>
-        <li>If you changed them previously, use your custom admin username and password.</li>
-        <li>Do not use the Wi-Fi password unless it is the same password you deliberately set for the admin login.</li>
-      </ul>
-      <p>The admin credentials are separate from the wireless network name and Wi-Fi password.</p>
+<h2 id="if-the-admin-password-is-rejected" style="font-size: 1.45rem; margin-top: 2.25rem;">If the Admin Password Is Rejected</h2>
+<p>Check what is asking: a Wi-Fi connection, T-Life account sign-in, or a browser admin screen. If your only goal is to change the KVD21's Wi-Fi, switch to T-Life instead of trying more browser passwords. For a gateway that does support browser administration, use any custom admin password you set.</p>
 
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">4. Open the settings you need</h3>
-      <p>
-        Once signed in, select the section related to your task. Common options include Wi-Fi settings, connected devices, system settings, and firmware updates.
-      </p>
+<h2 id="reset-the-admin-password-without-physical-reset" style="font-size: 1.45rem; margin-top: 2.25rem;">If You Forgot the Admin Password</h2>
+<p>Don't assume the old LTE gateway's reset menu works on a 5G model. Follow the instructions for the exact gateway on its label or contact T-Mobile before resetting. If only the T-Mobile ID is locked, recover the account first; resetting the gateway won't recover your T-Mobile ID.</p>
 
-      <!-- Change Your T-Mobile Wi-Fi Name and Password -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">Change Your T-Mobile Wi-Fi Name and Password</h2>
-      <p>To change the wireless network details:</p>
-      <ol style="padding-left: 1.5rem; line-height: 1.8; margin-bottom: 1.25rem;">
-        <li>Sign in to the gateway at <code>http://192.168.12.1</code>.</li>
-        <li>Select <strong>Wi-Fi Networks</strong> or <strong>Wireless</strong>.</li>
-        <li>Open the network you want to change.</li>
-        <li>Enter your preferred Wi-Fi name (SSID) and password.</li>
-        <li>Save the changes.</li>
-      </ol>
-      <p style="line-height: 1.6; margin-bottom: 1.5rem;">
-        Changing the Wi-Fi password disconnects devices using the old password. Reconnect them using the updated details.
-      </p>
+<h2 id="when-to-factory-reset-the-gateway" style="font-size: 1.45rem; margin-top: 2.25rem;">When to Factory Reset the Gateway</h2>
+<p>A restart preserves your settings. A factory reset can remove custom Wi-Fi settings and disconnect every device. Only use the reset procedure documented for your own gateway after the checks above and when you're ready to set it up again.</p>
 
-      <!-- Admin Password vs. Wi-Fi Password -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">Admin Password vs. Wi-Fi Password</h2>
-      <p>
-        The <strong>admin username and admin password</strong> open the gateway’s management interface. The <strong>Wi-Fi password</strong> connects phones, computers, TVs, and other devices to the wireless network.
-      </p>
-      <p>
-        Both may appear on the same gateway label, so read the field names carefully. The admin credentials are used to access secure settings such as Wi-Fi configuration, firmware updates, and system settings.
-      </p>
-      <p>
-        If your phone is connected to Wi-Fi but the gateway rejects your login, that does not necessarily mean the Wi-Fi password is wrong. Check that you are entering the admin username and password in the login form.
-      </p>
-
-      <!-- If 192.168.12.1 Will Not Open -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">If 192.168.12.1 Will Not Open</h2>
-
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">1. Confirm the connection</h3>
-      <p>
-        Make sure your device is connected to the correct T-Mobile gateway. If you have a mesh system, extender, powerline adapter, or separate router, you may be connected to a different device.
-      </p>
-      <p>
-        Use a direct Ethernet connection to the gateway when possible. This removes Wi-Fi signal issues from the troubleshooting process.
-      </p>
-
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">2. Check the address carefully</h3>
-      <p>Use:</p>
-      <div style="margin: 0.5rem 0 0.75rem;">
-        <code>http://192.168.12.1</code>
-      </div>
-      <p>Avoid incorrect entries such as:</p>
-      <ul style="padding-left: 1.5rem; line-height: 1.7; margin-bottom: 1rem;">
-        <li><code>192.168.l2.1</code></li>
-        <li><code>192.168.12.l</code></li>
-        <li><code>192.168.12.1.com</code></li>
-        <li><code>192.168.12.1 router login</code></li>
-        <li><code>192.168.12.01</code></li>
-      </ul>
-      <p>
-        Enter the address directly into the browser’s address bar rather than a search engine.
-      </p>
-
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">3. Try another browser or device</h3>
-      <p>
-        Try Chrome, Firefox, Edge, or Safari. If one browser fails, test the page from another phone, tablet, or computer connected to the same T-Mobile network.
-      </p>
-
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">4. Disable VPN or proxy temporarily</h3>
-      <p>
-        A VPN, proxy, or privacy-focused browser setting can interfere with access to a local gateway address. Disconnect the VPN and disable proxy settings, then try again.
-      </p>
-
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">5. Restart the gateway</h3>
-      <p>
-        Turn the gateway off, wait about 30 seconds, then turn it back on. Wait for the lights to stabilize, reconnect your device, and try <code>192.168.12.1</code> again.
-      </p>
-      <p>
-        A restart preserves your settings. Do not confuse it with a factory reset.
-      </p>
-
-      <!-- If the Admin Password Is Rejected -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">If the Admin Password Is Rejected</h2>
-
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">Check the correct password field</h3>
-      <p>
-        Look for the <strong>admin username</strong> and <strong>admin password</strong>, not the Wi-Fi password. T-Mobile separates these two credentials.
-      </p>
-
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">Check the gateway label</h3>
-      <p>
-        The default admin credentials are printed on the underside or back label of the gateway. For the KVD21 and Arcadyan models, the label is on the underside. For the G4SE, it is on the back.
-      </p>
-
-      <h3 style="font-size: 1.15rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.5rem;">Consider whether the password was changed</h3>
-      <p>
-        If you previously changed the admin password, use that custom password. The original label password will no longer work.
-      </p>
-      <p>
-        If you cannot remember the changed admin password, use the T-Life app’s password-reset function or the gateway’s Reset port to restore defaults.
-      </p>
-
-      <!-- Reset the Admin Password Without Physical Reset -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">Reset the Admin Password Without Physical Reset</h2>
-      <p>
-        If you configured a custom admin password and forgot it, use the T-Mobile Internet or T-Life app to reset it to default.
-      </p>
-      <ol style="padding-left: 1.5rem; line-height: 1.8; margin-bottom: 1.25rem;">
-        <li>Open the <strong>T-Mobile Internet</strong> or <strong>T-Life</strong> app.</li>
-        <li>Select the <strong>More</strong> tab.</li>
-        <li>Tap <strong>Change your LTE Wi-Fi Gateway administrator password</strong>.</li>
-        <li>Tap <strong>Forgot your LTE Wi-Fi Gateway administrator password?</strong></li>
-        <li>Follow the prompts to reset the gateway using the Reset port on the back of the device.</li>
-      </ol>
-      <p style="line-height: 1.6; margin-bottom: 1.5rem;">
-        This method avoids a full factory reset through the web interface, but still requires physical access to the Reset port.
-      </p>
-
-      <!-- When to Factory Reset the Gateway -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">When to Factory Reset the Gateway</h2>
-      <p>Do not factory reset the gateway as the first fix.</p>
-      <p>Before resetting:</p>
-      <ul style="padding-left: 1.5rem; line-height: 1.7; margin-bottom: 1rem;">
-        <li>Confirm you are connected to the T-Mobile gateway.</li>
-        <li>Try <code>http://192.168.12.1</code>.</li>
-        <li>Disable VPN and proxy settings.</li>
-        <li>Try another browser or device.</li>
-        <li>Restart the gateway.</li>
-        <li>Check the correct admin username and password.</li>
-      </ul>
-      <p>
-        A factory reset can remove custom gateway settings, including Wi-Fi names, passwords, and admin credentials. Record anything you need before resetting, and follow the reset instructions for your exact gateway model.
-      </p>
-
-      <!-- Common Mistakes -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">Common Mistakes</h2>
-      <ul style="padding-left: 1.5rem; line-height: 1.8; margin-bottom: 2rem;">
-        <li>Using mobile data instead of connecting to the T-Mobile home network.</li>
-        <li>Assuming the Wi-Fi password is the admin password.</li>
-        <li>Using a generic <code>admin</code> / <code>password</code> combination instead of the gateway label credentials.</li>
-        <li>Trying <code>192.168.1.1</code> when the T-Mobile gateway uses <code>192.168.12.1</code>.</li>
-        <li>Leaving a VPN or proxy enabled.</li>
-        <li>Factory resetting before trying the simpler access fixes.</li>
-      </ul>
-
-      <!-- FAQs -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">FAQs</h2>
-      <div class="faq-list" style="margin-bottom: 2.5rem;">
-        <details class="faq-item" style="margin-bottom: 0.75rem; padding: 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
-          <summary style="font-weight: 600; cursor: pointer; color: var(--text-primary);">What is the T-Mobile Home Internet gateway login address?</summary>
-          <div style="margin-top: 0.75rem; color: var(--text-secondary); line-height: 1.6;">
-            The standard gateway management address is <code>http://192.168.12.1</code>.
-          </div>
-        </details>
-        <details class="faq-item" style="margin-bottom: 0.75rem; padding: 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
-          <summary style="font-weight: 600; cursor: pointer; color: var(--text-primary);">What is the default T-Mobile admin username and password?</summary>
-          <div style="margin-top: 0.75rem; color: var(--text-secondary); line-height: 1.6;">
-            Use the admin username and admin password printed on the gateway label. They are not universal <code>admin</code> / <code>password</code> credentials.
-          </div>
-        </details>
-        <details class="faq-item" style="margin-bottom: 0.75rem; padding: 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
-          <summary style="font-weight: 600; cursor: pointer; color: var(--text-primary);">Is the T-Mobile admin password the same as the Wi-Fi password?</summary>
-          <div style="margin-top: 0.75rem; color: var(--text-secondary); line-height: 1.6;">
-            No. The admin credentials open the gateway’s management interface; the Wi-Fi password connects devices to the wireless network.
-          </div>
-        </details>
-        <details class="faq-item" style="margin-bottom: 0.75rem; padding: 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
-          <summary style="font-weight: 600; cursor: pointer; color: var(--text-primary);">Can I change my Wi-Fi password from the gateway page?</summary>
-          <div style="margin-top: 0.75rem; color: var(--text-secondary); line-height: 1.6;">
-            Yes. Sign in, open <strong>Wi-Fi Networks</strong> or <strong>Wireless</strong>, update the Wi-Fi name and password, then save.
-          </div>
-        </details>
-        <details class="faq-item" style="margin-bottom: 0.75rem; padding: 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
-          <summary style="font-weight: 600; cursor: pointer; color: var(--text-primary);">Where is the admin password on the KVD21?</summary>
-          <div style="margin-top: 0.75rem; color: var(--text-secondary); line-height: 1.6;">
-            It is printed on the underside label of the KVD21 gateway.
-          </div>
-        </details>
-        <details class="faq-item" style="margin-bottom: 0.75rem; padding: 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
-          <summary style="font-weight: 600; cursor: pointer; color: var(--text-primary);">Where is the admin password on the G4SE?</summary>
-          <div style="margin-top: 0.75rem; color: var(--text-secondary); line-height: 1.6;">
-            It is printed on the back label of the G4SE gateway.
-          </div>
-        </details>
-        <details class="faq-item" style="margin-bottom: 0.75rem; padding: 1rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md);">
-          <summary style="font-weight: 600; cursor: pointer; color: var(--text-primary);">Can I recover the admin password without a physical reset?</summary>
-          <div style="margin-top: 0.75rem; color: var(--text-secondary); line-height: 1.6;">
-            Yes. Use the T-Mobile Internet or T-Life app’s password-reset function if the gateway is linked to your account.
-          </div>
-        </details>
-      </div>
-
-      <!-- The Bottom Line -->
-      <h2 style="font-size: 1.45rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem;">The Bottom Line</h2>
-      <div class="bottom-line-callout" style="background: var(--bg-card); border-left: 4px solid var(--primary); padding: 1.25rem; border-radius: var(--radius-md); margin-bottom: 2rem;">
-        <p style="font-size: 1.05rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
-          Open <code>http://192.168.12.1</code> from your T-Mobile Home Internet network and sign in with the admin username and admin password printed on the gateway label. Do not confuse these with the Wi-Fi password. If the page will not open, check the connection and disable VPN or proxy settings before restarting the gateway.
-        </p>
-      </div>
+<h2 id="common-mistakes" style="font-size: 1.45rem; margin-top: 2.25rem;">Common Mistakes</h2>
+<ul><li>Looking for a Wi-Fi editor on the KVD21 browser status page.</li><li>Entering the Wi-Fi key when T-Life asks for your T-Mobile ID.</li><li>Using reset instructions for a different model.</li></ul>
+<h2 id="faqs">FAQs</h2>
+<h3>What is the T-Mobile Home Internet gateway login address?</h3>
+<p>On the Arcadyan KVD21, open http://192.168.12.1 from the gateway’s Wi-Fi or Ethernet network.</p>
+<h3>Can I change my Wi-Fi password from the gateway page?</h3>
+<p>Use T-Life on the Arcadyan KVD21. T-Mobile documents browser Wi-Fi editing for the Nokia 5G21 on a computer.</p>
+<h3>Where is the KVD21 Wi-Fi password printed?</h3>
+<p>The default Wi-Fi password is on the rear gateway label. If you changed the Wi-Fi password, use your current one.</p>
+<h3>Can I recover the admin password without a factory reset?</h3>
+<p>It depends on the gateway. Check your exact model’s support instructions. If you only need to change KVD21 Wi-Fi settings, try T-Life first.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>On the KVD21, use the browser for status and T-Life for Wi-Fi changes. Check the model label before following a login or reset guide.</p>
 
       <!-- Diagnostic Probe Tool -->
       <div class="card" style="margin: 2rem 0; padding: 1.25rem; border: 1px solid var(--border-color); background: var(--bg-card); border-radius: var(--radius-md);">
@@ -9999,8 +9610,12 @@ def generate_custom_tmobile_kvd21_page(isp):
   </main>
 """
 
-    content = wrap_isp_content(content, isp, ISP_GATEWAYS)
-    return get_header(title, desc, canonical, active_nav="isp", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, howto_schema, faq_schema], og_image="https://routeriphub.com/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp", og_image_alt="T-Mobile Arcadyan KVD21 gateway settings guide title card.", og_type="article") + content + get_footer()
+    model_specs = {**isp, "default_username": "If required by the model", "default_password": "Check the model and gateway label"}
+    content = wrap_isp_content(content, model_specs, ISP_GATEWAYS)
+    content = content.replace("Written &amp; Tested by", "Author").replace("&#10003; Hardware Verified", "").replace("Reviewed by", "Publisher").replace("RouterIPHub Technical Lab</a>", "RouterIPHub</a>")
+    import re
+    content = re.sub(r"Verified and maintained by .*? under controlled lab conditions\.", "This revision was checked against T-Mobile's model documentation.", content, count=1)
+    return get_header(title, desc, canonical, active_nav="isp", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, faq_schema], og_image="https://routeriphub.com/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp", og_image_alt="T-Mobile Arcadyan KVD21 gateway settings guide title card.", og_type="article") + content + get_footer()
 
 
 def generate_custom_spectrum_sac2v1k_page(isp):
