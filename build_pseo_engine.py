@@ -18687,11 +18687,11 @@ def generate_extender_pages():
         ),
         "tplinkrepeater-net": (
             "/images/extenders/tplinkrepeater-net-192-168-0-254-setup-login.webp",
-            "Three-step TP-Link extender setup diagram: join TP-Link_Extender Wi-Fi, open tplinkrepeater.net or 192.168.0.254, and log in",
-            "Quick 3-step TP-Link RE series login flow via http://tplinkrepeater.net or fallback IP 192.168.0.254.",
+            "Before pairing: join the extender’s Wi-Fi, open tplinkrepeater.net, and follow the password prompt.",
+            "Use 192.168.0.254 only if your exact model’s manual lists it as the setup address.",
             "/images/extenders/tplinkrepeater-net-before-after-pairing-ip.webp",
-            "Network diagram showing tplinkrepeater.net and 192.168.0.254 active before pairing and replaced by main router DHCP after setup",
-            "Why tplinkrepeater.net and 192.168.0.254 stop opening once the TP-Link extender joins your main router's DHCP subnet.",
+            "After pairing: find the extender’s current IP in your router’s connected-device list and open that IP in your browser.",
+            "After pairing, the setup address may no longer be the extender’s current IP. Check your router’s device list first.",
         ),
         "extender-linksys-com": (
             "/images/extenders/extender-linksys-com-192-168-1-1-setup-login.webp",

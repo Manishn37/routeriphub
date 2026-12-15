@@ -23,9 +23,9 @@ For newer TP-Link extenders, there is usually **no default password**. The first
 
 [Open http://tplinkrepeater.net →](http://tplinkrepeater.net)   [Open http://192.168.0.254](http://192.168.0.254)   [All Wi-Fi Extenders](https://routeriphub.com/extenders/)
 
-[Image: Three-step TP-Link extender setup diagram: join TP-Link_Extender Wi-Fi, open tplinkrepeater.net or 192.168.0.254, and log in]
+[Image: Before pairing: join the extender’s Wi-Fi, open tplinkrepeater.net, and follow the password prompt.]
 
-Quick 3-step TP-Link RE series login flow via http://tplinkrepeater.net or fallback IP 192.168.0.254.
+Use 192.168.0.254 only if your exact model’s manual lists it as the setup address.
 
 ## Which TP-Link Extenders Use tplinkrepeater.net?
 
@@ -66,9 +66,9 @@ The most common reason `tplinkrepeater.net` stops working is that the extender i
 
 That means the extender may no longer respond at `192.168.0.254`. To find it again, log into your main router and open the **Attached Devices**, **Connected Devices**, or **DHCP Client List** section. Match the extender’s device name or MAC address to its label. If your router lists the verified extender at `192.168.0.73`, use that address in the browser. That example is not a default IP.
 
-[Image: Network diagram showing tplinkrepeater.net and 192.168.0.254 active before pairing and replaced by main router DHCP after setup]
+[Image: After pairing: find the extender’s current IP in your router’s connected-device list and open that IP in your browser.]
 
-Why tplinkrepeater.net and 192.168.0.254 stop opening once the TP-Link extender joins your main router's DHCP subnet.
+After pairing, the setup address may no longer be the extender’s current IP. Check your router’s device list first.
 
 ## Step-by-Step: Set Up a TP-Link Extender
 
