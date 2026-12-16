@@ -9,57 +9,54 @@ Wi-Fi & Mesh 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 Check which unit is red before changing anything. Generated example; LED position varies by model.
 
-Check which Deco is red before unplugging anything. A red light on the main unit points you toward the internet connection or the cable feeding it. If the main Deco still gets online and only an upstairs or bedroom unit is red, troubleshoot that satellite’s connection to the mesh instead.
+**Quick answer:** Check which Deco is red, then see whether a device can get online beside the main unit. If the main Deco is red and nothing loads, check the modem and Ethernet cable first. If the main unit works, test the red satellite’s connection. A light that cycles through startup needs a different check.
 
-| What you see | First check |
+| What you see | What to check first |
 | --- | --- |
-| Main Deco is red and multiple devices cannot get online | Check the modem or fiber box and the Ethernet cable feeding the main unit. |
-| Only a satellite is pulsing red and the main Deco works | Check the satellite’s link to the mesh. Confirm the LED meaning for your model. |
-| A steady red light on one unit | Check which unit it is and whether internet still works near the main Deco. Steady red can mean a general fault. |
+| Main Deco is red and two devices can’t get online | ISP status and the cable feeding the main Deco |
+| Main Deco works and only one satellite is red | The link between that satellite and the mesh |
+| Lights return to normal, then the same unit starts up again | The power adapter and whether the unit is rebooting |
+| Deco lights look normal, but only one device drops | The affected device’s connection |
 
-## First, find the main Deco
+## Read the light on the right Deco
 
-The main unit is the one connected by Ethernet to your modem, fiber box, or ISP gateway. You can also identify it in the Deco app. Check which unit is red and whether the light is steady or pulsing. Then try opening a website on two devices near the main unit. If you’re testing on a phone, turn off mobile data briefly so it can’t hide a Wi-Fi failure.
+Find the main unit in the Deco app. It’s usually the one wired to your modem, fiber box or ISP gateway. Test two devices beside it. If one of them is a phone, briefly turn off mobile data while it’s still on your home Wi-Fi so the phone can’t switch to cellular and make an internet outage look like a working Deco connection. Turn it back on afterward.
 
-The exact light patterns depend on the model. On many Decos, a pulsing red light on a satellite means it has lost contact with the mesh. If your app and LED seem to disagree, check TP-Link’s [Deco LED guide](https://www.tp-link.com/us/support/faq/1464/) against the model on the label.
+Read the LED chart for the model printed on the unit. A steady red light on a Deco M5 signals a general issue. A pulsing red light on an M4 means it has lost its link to the main Deco. Check your exact unit in [TP-Link’s Deco LED guide](https://www.tp-link.com/us/support/faq/1464/). On an M3W, read the **Signal** light separately from the **Power** light.
 
-## Main Deco is red and nothing gets online
+## Main Deco is red and the house is offline
 
-1. **Check the upstream box.** Look for an internet or optical fault light on your modem or fiber box and check for an ISP outage. A red optical alarm is a reason to contact your provider, not to reset the mesh.
-2. **Check the Ethernet cable.** Reseat both ends of the cable between the main Deco and the upstream box. If nothing changes, try a known-good cable in the same ports. Don’t move the fiber cable or change bridge settings.
-3. **Compare with the ISP gateway if it still acts as a router.** If its own Wi-Fi or another LAN port also has no internet, tell your ISP both tests failed. If the gateway works and Deco doesn’t, note what the Deco app reports and contact TP-Link with the Deco model and firmware version.
+1. Check your ISP’s outage status and look for a fault light on the modem or fiber box. If the box shows an optical fault, contact the provider. Leave the fiber cable alone.
+2. Reseat the Ethernet cable where it meets the modem or gateway and the main Deco. Try a known-good cable in the same ports if needed. Reload a website near the main unit after each change.
+3. Repeat the test upstream if you can. If your ISP gateway **still routes its own network**, connect to its own Wi-Fi and open the same site you tried on Deco; if the gateway works and Deco doesn’t, tell support exactly which connection failed and which Ethernet cable you tried. Skip this comparison on a plain modem or bridged gateway.
 
 [Image: A hand seats a blue Ethernet cable in a mesh router port.]
 
 Check the Ethernet cable at both the main Deco and the modem or gateway. Generated example; hardware varies by model.
 
-## Only a satellite is red
+## Only one satellite is red
 
-For a **wireless satellite**, bring it into the room with a working Deco and wait for it to reconnect. If it comes back online, try an outlet between that working unit and the problem room. A satellite can broadcast Wi-Fi in a room yet still have a weak connection back to the rest of the mesh. See our [mesh node placement guide](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/) for layout ideas.
+Move a wireless satellite into the same room as a working Deco. Wait for it to reappear online in the app and see if a device can open a website nearby. If it works there, try a position closer to the working node than the original room. See the [mesh placement guide](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/) for what to change next.
+
+For a wired satellite, try a known-good Ethernet cable. If a switch or wall run sits between the nodes, a short direct test following your Deco mode’s wiring layout can help isolate that path. If swapping two satellites makes the issue follow the same unit, save its model and hardware version for support.
 
 [Image: Two mesh Wi-Fi units sit on separate tables in the same living room.]
 
 Temporarily test the wireless satellite in the same room as a working Deco. Generated example; hardware varies by model.
 
-For a **wired satellite**, reseat its Ethernet cable and try a known-good one. If a wall jack or switch is between the units, temporarily test with a short cable and no intermediary, following the wiring layout for your Deco’s operating mode. If you own two satellites, swap their locations: a problem that stays in the room points to placement or cabling; a problem that follows the same unit is worth reporting to TP-Link. See its [Deco troubleshooting guide](https://www.tp-link.com/us/support/faq/2428/).
+## Red appears during a repeated startup cycle
+
+Watch for a full cycle before changing settings. [TP-Link’s troubleshooting guide](https://www.tp-link.com/us/support/faq/2428/) gives off → yellow → red → white or green as one reboot pattern, with the final color depending on model. If that cycle repeats, check that the original power adapter is firmly seated and record what you see. Don’t interrupt a firmware update.
 
 ## FAQs
 
-### Does red always mean my ISP is down?
+### Does a red Deco mean my ISP is down?
 
-No. A disconnected satellite may affect only its part of the home. The main Deco and a second device are better checks for a whole-home outage.
+Not by itself. If the main unit is working and one satellite is red, focus on that satellite’s connection. If two devices near the main unit both fail, check the upstream box and ISP status before assuming the Deco hardware is faulty.
 
-### Should I factory-reset the red Deco?
+### Should I factory-reset a red Deco?
 
-Not as a first step. Resetting can erase settings or require adding a satellite back to the mesh; it won’t repair an outage or a damaged cable.
-
-### What if the light turns red only briefly?
-
-If it returns to normal and internet works, note when it happens. If it keeps cycling through startup and interrupts service, report the LED sequence and the affected unit to TP-Link.
-
-## The Bottom Line
-
-If several devices lose internet near the main Deco, check the upstream connection and Ethernet cable. If only one satellite is red, test its link to the mesh first. Leave a factory reset for later.
+Leave the reset button alone while you run the checks above. A reset can erase settings or make you add the satellite again. It won’t repair an outage. Note the LED pattern, the affected unit and the check that made a difference before you call support.
 
 VB
 
@@ -89,11 +86,11 @@ Browse factory default credentials, setup guides, and model databases by brand:
 
 ### Table of Contents
 
-- [First, find the main Deco](https://routeriphub.com/howto/tp-link-deco-red-light/#first-find-the-main-deco)
-- [Main Deco is red and nothing gets&hellip;](https://routeriphub.com/howto/tp-link-deco-red-light/#main-deco-is-red-and-nothing-gets-online)
-- [Only a satellite is red](https://routeriphub.com/howto/tp-link-deco-red-light/#only-a-satellite-is-red)
+- [Read the light on the right Deco](https://routeriphub.com/howto/tp-link-deco-red-light/#read-the-light-on-the-right-deco)
+- [Main Deco is red and the house is&hellip;](https://routeriphub.com/howto/tp-link-deco-red-light/#main-deco-is-red-and-the-house-is-offline)
+- [Only one satellite is red](https://routeriphub.com/howto/tp-link-deco-red-light/#only-one-satellite-is-red)
+- [Red appears during a repeated star&hellip;](https://routeriphub.com/howto/tp-link-deco-red-light/#red-appears-during-a-repeated-startup-cycle)
 - [Frequently Asked Questions](https://routeriphub.com/howto/tp-link-deco-red-light/#faqs)
-- [The Bottom Line](https://routeriphub.com/howto/tp-link-deco-red-light/#bottom-line)
 
 ### Top Gateway Logins
 
@@ -112,6 +109,6 @@ Browse factory default credentials, setup guides, and model databases by brand:
 
 ### Related Guides
 
+- [Beryl AX Hotel Wi-Fi Login →](https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/)
 - [Smart Plug 2.4 GHz Wi-Fi →](https://routeriphub.com/howto/smart-plug-wont-connect-2-4-ghz-wifi/)
 - [Windows Wi-Fi: No Internet →](https://routeriphub.com/howto/wifi-connected-no-internet-windows/)
-- [Install a WiFi Extender →](https://routeriphub.com/howto/install-wifi-extender/)

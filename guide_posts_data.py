@@ -1294,7 +1294,8 @@ GUIDE_POSTS = [
  'category': 'Wi-Fi & Mesh',
  'category_key': 'wifi',
  'meta_title': 'TP-Link Deco Red Light: What to Check on Each Unit',
- 'meta_desc': 'Is your main Deco red, or just one satellite? Use the Deco app, cable checks, and a same-room test to narrow down the problem before resetting your mesh.',
+ 'meta_desc': 'Deco light flashing or solid red? Check whether the main unit, a satellite, or a reboot is '
+              'at fault, then test the right connection before you reset.',
  'headline': 'TP-Link Deco Red Light: What to Check on Each Unit',
  'short_title': 'TP-Link Deco Red Light',
  'excerpt': 'Find out whether a red Deco points to the internet feed or a satellite link, and what to '
@@ -1308,77 +1309,76 @@ GUIDE_POSTS = [
  'image_alt': 'A white mesh Wi-Fi unit with a red status light and a second unit farther down a hallway.',
  'image_caption': 'Check which unit is red before changing anything. Generated example; LED position '
                   'varies by model.',
- 'body_html': '<p>Check which Deco is red before unplugging anything. A red light on the main unit points '
-              'you toward the internet connection or the cable feeding it. If the main Deco still gets '
-              'online and only an upstairs or bedroom unit is red, troubleshoot that satellite’s '
-              'connection to the mesh instead.</p>\n'
-              '<div class="table-responsive"><table><caption>Which Deco should you check '
-              'first?</caption><thead><tr><th scope="col">What you see</th><th scope="col">First '
-              'check</th></tr></thead><tbody><tr><td>Main Deco is red and multiple devices cannot get '
-              'online</td><td>Check the modem or fiber box and the Ethernet cable feeding the main '
-              'unit.</td></tr><tr><td>Only a satellite is pulsing red and the main Deco '
-              'works</td><td>Check the satellite’s link to the mesh. Confirm the LED meaning for your '
-              'model.</td></tr><tr><td>A steady red light on one unit</td><td>Check which unit it is and '
-              'whether internet still works near the main Deco. Steady red can mean a general '
-              'fault.</td></tr></tbody></table></div>\n'
-              '<h2>First, find the main Deco</h2>\n'
-              '<p>The main unit is the one connected by Ethernet to your modem, fiber box, or ISP gateway. '
-              'You can also identify it in the Deco app. Check which unit is red and whether the light is '
-              'steady or pulsing. Then try opening a website on two devices near the main unit. If you’re '
-              'testing on a phone, turn off mobile data briefly so it can’t hide a Wi-Fi failure.</p>\n'
-              '<p>The exact light patterns depend on the model. On many Decos, a pulsing red light on a '
-              'satellite means it has lost contact with the mesh. If your app and LED seem to disagree, '
-              'check TP-Link’s <a href="https://www.tp-link.com/us/support/faq/1464/" rel="nofollow '
-              'noopener" target="_blank">Deco LED guide</a> against the model on the label.</p>\n'
-              '<h2>Main Deco is red and nothing gets online</h2>\n'
-              '<ol>\n'
-              '<li><strong>Check the upstream box.</strong> Look for an internet or optical fault light on '
-              'your modem or fiber box and check for an ISP outage. A red optical alarm is a reason to '
-              'contact your provider, not to reset the mesh.</li>\n'
-              '<li><strong>Check the Ethernet cable.</strong> Reseat both ends of the cable between the '
-              'main Deco and the upstream box. If nothing changes, try a known-good cable in the same '
-              'ports. Don’t move the fiber cable or change bridge settings.</li>\n'
-              '<li><strong>Compare with the ISP gateway if it still acts as a router.</strong> If its own '
-              'Wi-Fi or another LAN port also has no internet, tell your ISP both tests failed. If the '
-              'gateway works and Deco doesn’t, note what the Deco app reports and contact TP-Link with the '
-              'Deco model and firmware version.</li>\n'
-              '</ol>\n'
+ 'body_html': '<p><strong>Quick answer:</strong> Check which Deco is red, then see whether a device can '
+              'get online beside the main unit. If the main Deco is red and nothing loads, check the modem '
+              'and Ethernet cable first. If the main unit works, test the red satellite’s connection. A '
+              'light that cycles through startup needs a different check.</p>\n'
+              '<div class="table-responsive"><table><caption>Which Deco should you '
+              'check?</caption><thead><tr><th scope="col">What you see</th><th scope="col">What to check '
+              'first</th></tr></thead><tbody><tr><td>Main Deco is red and two devices can’t get '
+              'online</td><td>ISP status and the cable feeding the main Deco</td></tr><tr><td>Main Deco '
+              'works and only one satellite is red</td><td>The link between that satellite and the '
+              'mesh</td></tr><tr><td>Lights return to normal, then the same unit starts up '
+              'again</td><td>The power adapter and whether the unit is rebooting</td></tr><tr><td>Deco '
+              'lights look normal, but only one device drops</td><td>The affected device’s '
+              'connection</td></tr></tbody></table></div>\n'
+              '<h2>Read the light on the right Deco</h2>\n'
+              '<p>Find the main unit in the Deco app. It’s usually the one wired to your modem, fiber box '
+              'or ISP gateway. Test two devices beside it. If one of them is a phone, briefly turn off '
+              'mobile data while it’s still on your home Wi-Fi so the phone can’t switch to cellular and '
+              'make an internet outage look like a working Deco connection. Turn it back on '
+              'afterward.</p>\n'
+              '<p>Read the LED chart for the model printed on the unit. A steady red light on a Deco M5 '
+              'signals a general issue. A pulsing red light on an M4 means it has lost its link to the '
+              'main Deco. Check your exact unit in <a href="https://www.tp-link.com/us/support/faq/1464/" '
+              'rel="nofollow noopener" target="_blank">TP-Link’s Deco LED guide</a>. On an M3W, read the '
+              '<strong>Signal</strong> light separately from the <strong>Power</strong> light.</p>\n'
+              '<h2>Main Deco is red and the house is offline</h2>\n'
+              '<ol><li>Check your ISP’s outage status and look for a fault light on the modem or fiber '
+              'box. If the box shows an optical fault, contact the provider. Leave the fiber cable '
+              'alone.</li><li>Reseat the Ethernet cable where it meets the modem or gateway and the main '
+              'Deco. Try a known-good cable in the same ports if needed. Reload a website near the main '
+              'unit after each change.</li><li>Repeat the test upstream if you can. If your ISP gateway '
+              '<strong>still routes its own network</strong>, connect to its own Wi-Fi and open the same '
+              'site you tried on Deco; if the gateway works and Deco doesn’t, tell support exactly which '
+              'connection failed and which Ethernet cable you tried. Skip this comparison on a plain modem '
+              'or bridged gateway.</li></ol>\n'
               '<figure class="guide-figure"><img src="/images/howto/deco-ethernet-cable-check.webp" alt="A '
               'hand seats a blue Ethernet cable in a mesh router port." width="900" height="450" '
               'loading="lazy" decoding="async"><figcaption>Check the Ethernet cable at both the main Deco '
               'and the modem or gateway. Generated example; hardware varies by '
               'model.</figcaption></figure>\n'
-              '<h2>Only a satellite is red</h2>\n'
-              '<p>For a <strong>wireless satellite</strong>, bring it into the room with a working Deco '
-              'and wait for it to reconnect. If it comes back online, try an outlet between that working '
-              'unit and the problem room. A satellite can broadcast Wi-Fi in a room yet still have a weak '
-              'connection back to the rest of the mesh. See our <a '
-              'href="/howto/mesh-wifi-backhaul-optimization/">mesh node placement guide</a> for layout '
-              'ideas.</p>\n'
+              '<h2>Only one satellite is red</h2>\n'
+              '<p>Move a wireless satellite into the same room as a working Deco. Wait for it to reappear '
+              'online in the app and see if a device can open a website nearby. If it works there, try a '
+              'position closer to the working node than the original room. See the <a '
+              'href="/howto/mesh-wifi-backhaul-optimization/">mesh placement guide</a> for what to change '
+              'next.</p>\n'
+              '<p>For a wired satellite, try a known-good Ethernet cable. If a switch or wall run sits '
+              'between the nodes, a short direct test following your Deco mode’s wiring layout can help '
+              'isolate that path. If swapping two satellites makes the issue follow the same unit, save '
+              'its model and hardware version for support.</p>\n'
               '<figure class="guide-figure"><img src="/images/howto/deco-satellite-same-room-test.webp" '
               'alt="Two mesh Wi-Fi units sit on separate tables in the same living room." width="900" '
               'height="600" loading="lazy" decoding="async"><figcaption>Temporarily test the wireless '
               'satellite in the same room as a working Deco. Generated example; hardware varies by '
               'model.</figcaption></figure>\n'
-              '<p>For a <strong>wired satellite</strong>, reseat its Ethernet cable and try a known-good '
-              'one. If a wall jack or switch is between the units, temporarily test with a short cable and '
-              'no intermediary, following the wiring layout for your Deco’s operating mode. If you own two '
-              'satellites, swap their locations: a problem that stays in the room points to placement or '
-              'cabling; a problem that follows the same unit is worth reporting to TP-Link. See its <a '
+              '<h2>Red appears during a repeated startup cycle</h2>\n'
+              '<p>Watch for a full cycle before changing settings. <a '
               'href="https://www.tp-link.com/us/support/faq/2428/" rel="nofollow noopener" '
-              'target="_blank">Deco troubleshooting guide</a>.</p>',
- 'faqs': [['Does red always mean my ISP is down?',
-           'No. A disconnected satellite may affect only its part of the home. The main Deco and a second '
-           'device are better checks for a whole-home outage.'],
-          ['Should I factory-reset the red Deco?',
-           'Not as a first step. Resetting can erase settings or require adding a satellite back to the '
-           'mesh; it won’t repair an outage or a damaged cable.'],
-          ['What if the light turns red only briefly?',
-           'If it returns to normal and internet works, note when it happens. If it keeps cycling through '
-           'startup and interrupts service, report the LED sequence and the affected unit to TP-Link.']],
- 'bottom_line': 'If several devices lose internet near the main Deco, check the upstream connection and '
-                'Ethernet cable. If only one satellite is red, test its link to the mesh first. Leave a '
-                'factory reset for later.'},
+              'target="_blank">TP-Link’s troubleshooting guide</a> gives off → yellow → red → white or '
+              'green as one reboot pattern, with the final color depending on model. If that cycle '
+              'repeats, check that the original power adapter is firmly seated and record what you see. '
+              'Don’t interrupt a firmware update.</p>',
+ 'faqs': [['Does a red Deco mean my ISP is down?',
+           'Not by itself. If the main unit is working and one satellite is red, focus on that satellite’s '
+           'connection. If two devices near the main unit both fail, check the upstream box and ISP status '
+           'before assuming the Deco hardware is faulty.'],
+          ['Should I factory-reset a red Deco?',
+           'Leave the reset button alone while you run the checks above. A reset can erase settings or '
+           'make you add the satellite again. It won’t repair an outage. Note the LED pattern, the '
+           'affected unit and the check that made a difference before you call support.']],
+ 'bottom_line': ''},
     {'slug': 'tp-link-powerline-adapters-not-pairing',
  'reference_only': True,
  'url': '/howto/tp-link-powerline-adapters-not-pairing/',
@@ -1388,78 +1388,89 @@ GUIDE_POSTS = [
  'category': 'Troubleshooting',
  'category_key': 'troubleshooting',
  'meta_title': 'TP-Link Powerline Adapters Not Pairing? Try This Test',
- 'meta_desc': 'Test your TP-Link Powerline adapters in the same room. Find out whether pairing, the '
-              'destination outlet, or an Ethernet connection is causing the problem.',
+ 'meta_desc': 'Test your TP-Link Powerline adapters in the same room. See whether the fault is pairing, a '
+              'sleeping adapter, the destination outlet, or an Ethernet cable.',
  'headline': 'TP-Link Powerline Adapters Not Pairing? Try This Test',
  'short_title': 'TP-Link Powerline Not Pairing',
- 'excerpt': 'Test two TP-Link Powerline adapters in the same room, then use the Powerline light to '
-            'narrow down an outlet or Ethernet problem.',
+ 'excerpt': 'Test two TP-Link Powerline adapters in the same room, then use the Powerline light to narrow '
+            'down an outlet or Ethernet problem.',
  'date_published': '2026-12-15',
- 'date_modified': '2026-12-15',
+ 'date_modified': '2026-12-16',
  'publish_timestamp': '2026-12-15T18:25:35+00:00',
  'read_time': '4 min read',
  'tags': ['TP-Link', 'Powerline', 'Ethernet'],
  'image': '/images/howto/tp-link-powerline-adapters-not-pairing.webp',
- 'image_alt': 'Two Powerline adapters plugged directly into wall outlets on opposite sides of a desk '
-              'with a router.',
+ 'image_alt': 'Two Powerline adapters plugged directly into wall outlets on opposite sides of a desk with '
+              'a router.',
  'image_caption': 'Start with both adapters plugged directly into outlets in the same room. Photo-style '
                   'example generated with Google Flow.',
- 'body_html': '<p>Plug both adapters directly into wall outlets in the same room. If the Powerline '
-              'light comes on there but goes out when you move the second adapter, the pair is working. '
-              'The next thing to test is the destination outlet, not the Pair button.</p>\n'
-              '<p>The Powerline light, often marked with a house symbol, tells you whether the adapters '
-              'see each other over the electrical wiring. The Ethernet light tells you whether a cable '
-              'is connected to an active network port. Check the symbols on your model so you don’t '
-              'troubleshoot the wrong link.</p>\n'
-              '<h2>Test the pair in one room</h2>\n'
-              '<p>Mixing adapters? Check the standard on each label first. The <a '
+ 'body_html': '<p><strong>Quick answer:</strong> Plug both adapters straight into working wall outlets in '
+              'the same room and check the Powerline light with an Ethernet device awake. If it comes on '
+              'there but goes out when you move the second adapter, test the destination outlet. If it’s '
+              'dark in both places, check standby and compatibility before re-pairing.</p>\n'
+              '<div class="table-responsive"><table><caption>What the Powerline indicators tell '
+              'you</caption><thead><tr><th scope="col">What you see</th><th scope="col">What to check '
+              'next</th></tr></thead><tbody><tr><td>Powerline light is off and the attached device is '
+              'asleep</td><td>Wake the device, confirm Ethernet is active, and check the light '
+              'again.</td></tr><tr><td>Powerline lights stay off on both adapters in the same '
+              'room</td><td>Confirm both adapters use compatible standards and follow their pairing '
+              'instructions.</td></tr><tr><td>Powerline lights work in the first room but go out in the '
+              'next</td><td>Bring the remote unit back to confirm the original link, then try a different '
+              'destination outlet.</td></tr><tr><td>Powerline light is on, but Ethernet light is '
+              'off</td><td>Check the cable and the attached device or router '
+              'port.</td></tr></tbody></table></div>\n'
+              '<h2>Before pairing: check the labels and wake the test device</h2>\n'
+              '<p>Start with the model numbers. TP-Link’s <a '
               'href="https://www.tp-link.com/uk/home-networking/powerline/pg2400p-kit/" rel="nofollow '
-              'noopener" target="_blank">TP-Link PG2400P</a> uses G.hn and cannot pair with HomePlug '
-              'AV/AV2 adapters, even if both devices are TP-Link.</p>\n'
-              '<ol>\n'
-              '<li>Plug both units directly into working wall outlets. Leave power strips, extension '
-              'cords, and surge protectors out of the test; they can weaken or block the signal between '
-              'adapters.</li>\n'
-              '<li>Connect the router-side adapter to a LAN port on your router with Ethernet. Wait for '
-              'the adapters to start, then check their Powerline lights. Kits may already be '
-              'paired.</li>\n'
-              '<li>If the Powerline lights stay off, follow the Pair procedure in the quick-start guide '
-              'for your model and hardware revision. On many kits, you briefly press Pair on one unit '
-              'and then press Pair on the other within two minutes. Don’t guess at a long press: on '
-              'some models it resets the adapter. TP-Link’s <a '
-              'href="https://www.tp-link.com/us/support/faq/4332/" rel="nofollow noopener" '
-              'target="_blank">Powerline setup and pairing guide</a> explains the general '
-              'process.</li>\n'
-              '</ol>\n'
-              '<figure class="guide-figure"><img src="/images/howto/powerline-adapter-indicators.webp" alt="Close-up of a Powerline adapter’s status indicators and the Ethernet cable plugged into its bottom port." width="720" height="540" loading="lazy" decoding="async"><figcaption>Identify the Powerline and Ethernet indicators in your model’s manual before interpreting a light. Photo-style example generated with Google Flow.</figcaption></figure>\n'
-              '<h2>Move one adapter, then check the same light</h2>\n'
-              '<p>Leave the router-side adapter where it is and move only the second unit. If the '
-              'Powerline light goes out, try another direct wall outlet in the destination room, then '
-              'one in a nearby room. Different circuits, electrical filters, or interference can make a '
-              'route unusable even when the rooms are physically close. If the light returns when you '
-              'bring the unit back, you’ve narrowed the fault to the outlet path. There’s no need to '
-              'change the wiring or keep re-pairing.</p>\n'
-              '<p>If no useful outlet holds the link, a <a href="/howto/install-wifi-extender/">Wi-Fi '
-              'extender</a> may work if it can pick up a strong signal short of the dead spot. If '
-              'Ethernet can reach the room, a wired access point is another option.</p>\n'
-              '<h2>Powerline light is on, but you still can’t get online</h2>\n'
-              '<p>Check the Ethernet cable at each end. Test a laptop on the same router LAN port with '
-              'a known-good cable. If that works, plug the laptop into the remote adapter and turn off '
-              'the laptop’s Wi-Fi briefly so the result really comes from Ethernet. If the wired test '
-              'works but the adapter’s Wi-Fi doesn’t, the problem is with the remote unit’s wireless '
-              'settings or the device joining it, not Powerline pairing.</p>',
- 'faqs': [['Do I need to pair the adapters every time I move one?',
-           'Usually no. A paired unit can reconnect when plugged into another suitable outlet. Test the '
-           'original outlets again before re-pairing.'],
-          ['What does a red Powerline light mean?',
-           'On models with a red Powerline signal indicator, it generally means a weak link, not a '
-           'failed pairing. Check your model’s LED chart and try another outlet.'],
-          ['Can I mix HomePlug and G.hn adapters?',
-           'Don’t assume they can pair. HomePlug AV/AV2 and G.hn are different standards. Verify the '
-           'exact models’ compatibility before buying or adding a unit.']],
- 'bottom_line': 'Test both adapters in the same room first. If they link there but not in the '
-                'destination room, check that outlet path before re-pairing. If the Powerline light '
-                'stays on but a device cannot get online, check each Ethernet link.'},
+              'noopener" target="_blank">PG2400P documentation</a> confirms it uses G.hn, which won’t pair '
+              'with HomePlug AV or AV2 adapters. A matching TP-Link logo doesn’t establish '
+              'compatibility.</p>\n'
+              '<p>Keep the laptop or other Ethernet device awake as you check the lights. The <a '
+              'href="https://static.tp-link.com/resources/document/TL-PA8010P_KIT_V1_QIG.pdf" '
+              'rel="nofollow noopener" target="_blank">TL-PA8010P V1 quick-start guide</a> says its '
+              'Powerline light can go dark in power-saving mode and the Power light blinks about once '
+              'every 15 seconds. That pattern is for this revision. Check your own manual before deciding '
+              'a dark light means the pair is gone.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/powerline-adapter-indicators.webp" '
+              'alt="Close-up of a Powerline adapter’s status indicators and the Ethernet cable plugged '
+              'into its bottom port." width="720" height="540" loading="lazy" '
+              'decoding="async"><figcaption>Identify the Powerline and Ethernet indicators in your model’s '
+              'manual before interpreting a light. Photo-style example generated with Google '
+              'Flow.</figcaption></figure>\n'
+              '<h2>Run the same-room test</h2>\n'
+              '<ol><li>Put each adapter directly into a working wall outlet in the same room. Leave power '
+              'strips, extension cords and surge protectors out of the test.</li><li>Connect the first '
+              'adapter to a LAN port on the router. Connect an awake laptop or other Ethernet device to '
+              'the second adapter and check that both Ethernet connections are up.</li><li>Wait for the '
+              'Powerline indicators. If they’re already on, skip pairing. If they stay dark on compatible, '
+              'awake adapters, use the Pair button sequence for those exact hardware versions. Avoid an '
+              'improvised long press, which can remove an adapter from its network or reset it on some '
+              'versions.</li></ol>\n'
+              '<h2>Move only the second adapter</h2>\n'
+              '<p>Keep the router-side adapter and cable where they are. Move the second adapter to the '
+              'destination outlet and check the same light with your test device awake. If it goes dark, '
+              'bring it back to the original outlet.</p>\n'
+              '<p>Does the light come back? The pair still works. If the same pair and the same awake '
+              'laptop lose the link only when you change outlets, try another direct wall outlet in the '
+              'destination area, because the test points to the electrical path without identifying a '
+              'particular breaker or wiring defect. If no useful outlet works, consider a <a '
+              'href="/howto/install-wifi-extender/">Wi-Fi extender</a> where it can still pick up a strong '
+              'router signal.</p>\n'
+              '<h2>The lights are on, but the laptop is offline</h2>\n'
+              '<p>Test the same laptop with a known-good cable directly on a router LAN port. If it can '
+              'open a website there, move the laptop and cable back to the remote adapter. Turn off laptop '
+              'Wi-Fi for the test and try the same site so you know the result came over Ethernet.</p>\n'
+              '<p>If wired access works but Wi-Fi from a Powerline extender doesn’t, check its wireless '
+              'network name and settings. The electrical link has already passed the wired test.</p>',
+ 'faqs': [['What does a red Powerline light mean?',
+           'On models such as the TL-PA8010P V1, red means the Powerline connection is poor. The units can '
+           'still see each other. Use the LED chart for your hardware version, then repeat the same-room '
+           'check or try another direct outlet before pairing again.'],
+          ['Do I need to pair the adapters every time I move one?',
+           'Usually no. If they link in the first room and stop at the destination, try the original '
+           'outlets again with the connected device awake. A working link in the original room tells you '
+           'to focus on the outlet path before touching Pair.']],
+ 'bottom_line': ''},
     {'slug': 'smart-plug-wont-connect-2-4-ghz-wifi',
  'reference_only': True,
  'owner_credit': True,
@@ -1470,31 +1481,88 @@ GUIDE_POSTS = [
  'category': 'Wi-Fi & Mesh',
  'category_key': 'wifi',
  'meta_title': 'Smart Plug Won’t Connect to 2.4 GHz Wi-Fi? Try These Checks',
- 'meta_desc': 'Can’t pair a smart plug? Check setup mode, confirm your 2.4 GHz Wi-Fi and password, and '
-              'finish setup on a mesh network without resetting the router.',
+ 'meta_desc': 'Is your smart plug missing from the app, failing to join, or going offline after setup? '
+              'Check the right step first without resetting your Wi-Fi router.',
  'headline': 'Smart Plug Won’t Connect to 2.4 GHz Wi-Fi? Try These Checks',
  'short_title': 'Smart Plug 2.4 GHz Wi-Fi',
  'excerpt': 'Check setup mode if the app can’t find your smart plug, or verify the 2.4 GHz network and '
             'password if the plug is found but won’t join.',
  'date_published': '2026-12-15',
- 'date_modified': '2026-12-15',
+ 'date_modified': '2026-12-16',
  'publish_timestamp': '2026-12-15T18:00:17+00:00',
  'read_time': '3 min read',
  'tags': ['Smart Plug', '2.4 GHz', 'Wi-Fi Troubleshooting'],
  'image': '/images/howto/smart-plug-wont-connect-2-4-ghz-wifi.webp',
  'image_alt': 'A person holds a phone beside a smart plug in a wall outlet and a home Wi-Fi router.',
  'image_caption': 'Start setup near the router. Photo-style example generated with Google Flow.',
- 'body_html': '<p>If the setup app sees your smart plug but can’t connect it, start with the Wi-Fi band and password. If the app can’t find the plug at all, check setup mode first. Those are different problems, and neither calls for a router reset.</p>\n<h2>The app can’t find the plug</h2>\n<p>Plug it into an outlet near the router and set up one new plug at a time. Check the model number on the plug, then select that model in the manufacturer’s app. Look up its setup light and follow the app’s instructions. Some models use Bluetooth to get started; others ask your phone to join a temporary Wi-Fi network broadcast by the plug. A temporary network showing “No Internet” isn’t necessarily a problem. If your phone keeps leaving it, turn off mobile data briefly and switch it back on after setup.</p>\n<p>TP-Link’s <a href="https://www.tp-link.com/us/support/faq/2875/" rel="nofollow noopener" target="_blank">Tapo setup troubleshooting</a> covers setup and discovery issues. On iPhone or iPad, check <strong>Settings → Privacy &amp; Security → Local Network</strong> for the trusted manufacturer app if it can’t find the plug. Use the guide for your exact model before holding down a button: a long press can erase existing settings.</p>\n<figure class="guide-figure"><img src="/images/howto/smart-plug-setup-button-closeup.webp" alt="Close-up of a side setup button on an example smart plug seated in a wall outlet" width="720" height="540" loading="lazy" decoding="async"><figcaption>Check your model for the button location and setup-light pattern. Photo-style example generated with Google Flow.</figcaption></figure>\n<h2>The app sees the plug but can’t join your Wi-Fi</h2>\n<ul>\n<li><strong>If your router has separate Wi-Fi names:</strong> Select the 2.4 GHz network in the plug app. If your plug’s setup instructions ask you to join that network on your phone, do that before retrying. Enter the password for that exact network, not the router’s admin password.</li>\n<li><strong>If all the bands use one name:</strong> Try normal setup first. A shared name doesn’t mean that 2.4 GHz is off. If the app can’t finish, see whether your router has a temporary 2.4 GHz setup option. On eero, open <strong>Settings → Troubleshooting → My device won’t connect → My device is 2.4 GHz only</strong>. Start the temporary pause, then retry setup before the timer ends. <a href="https://eero.zendesk.com/hc/en-us/articles/360049983772-How-do-I-temporarily-hide-the-5-and-6-GHz-bands" rel="nofollow noopener" target="_blank">eero’s instructions</a> say the higher bands return automatically after up to ten minutes; other devices may briefly reconnect.</li>\n<li><strong>If the plug keeps rejecting the right password:</strong> Test that password by joining the same Wi-Fi on another device. Then check the plug’s security requirements if your network is WPA3-only. If your router and plug support it, use a password-protected IoT network with the compatible security setting. Don’t turn off Wi-Fi security or weaken your main network just for the plug.</li>\n</ul>\n<p>Once it pairs, test it in the outlet you actually plan to use. If it works near the router but shows offline in that room, check coverage before pairing again.</p>\n<p>Thinking of using guest Wi-Fi? Check how your <a href="/howto/guest-wifi-network-setup/">guest network</a> separates devices before pairing.</p>',
+ 'body_html': '<p><strong>Quick answer:</strong> Use the last step that worked to find the problem. If the '
+              'app can’t see the plug, check its setup mode and your phone’s permissions. If the app finds '
+              'it but it won’t join, confirm the 2.4 GHz network and password. If it works near the '
+              'router, test coverage in the final room.</p>\n'
+              '<div class="table-responsive"><table><caption>What to check at each setup '
+              'stage</caption><thead><tr><th scope="col">Where setup stops</th><th scope="col">First '
+              'check</th><th scope="col">What tells you it worked</th></tr></thead><tbody><tr><td>The app '
+              'never finds the plug</td><td>Select the exact model and follow its Wi-Fi or Bluetooth setup '
+              'prompt.</td><td>The app identifies the plug and asks which home network to '
+              'use.</td></tr><tr><td>The app finds the plug, but setup fails after you select '
+              'Wi-Fi</td><td>Confirm the 2.4 GHz network name and credentials.</td><td>The app finishes '
+              'setup and can switch the plug on and off.</td></tr><tr><td>It pairs beside the router, then '
+              'goes offline in its final outlet</td><td>Move it back to the working outlet and check again '
+              'without re-pairing.</td><td>If it comes back online there, investigate the final outlet or '
+              'Wi-Fi coverage.</td></tr></tbody></table></div>\n'
+              '<h2>The app can’t find the plug</h2>\n'
+              '<p>Start with one plug near the router. Select its exact model in the manufacturer’s app '
+              'and follow the setup prompt. If the app asks you to join a temporary network broadcast by '
+              'the plug, join only the network you can verify came from your plug and return to the app. '
+              'That temporary network can show <strong>No Internet</strong> while setup is working.</p>\n'
+              '<p>If the app asks for Bluetooth, keep the phone close and check the app’s Bluetooth '
+              'permission. For a trusted app on iPhone or iPad, also check <strong>Settings → Privacy '
+              '&amp; Security → Local Network</strong> if local discovery fails. <a '
+              'href="https://www.tp-link.com/us/support/faq/2875/" rel="nofollow noopener" '
+              'target="_blank">TP-Link’s Tapo setup help</a> distinguishes the Wi-Fi and Bluetooth paths. '
+              'Check your model’s light pattern before holding a button down.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/smart-plug-setup-button-closeup.webp" '
+              'alt="Close-up of a side setup button on an example smart plug seated in a wall outlet" '
+              'width="720" height="540" loading="lazy" decoding="async"><figcaption>Check your model for '
+              'the button location and setup-light pattern. Photo-style example generated with Google '
+              'Flow.</figcaption></figure>\n'
+              '<h2>The app finds the plug, but it won’t join 2.4 GHz</h2>\n'
+              '<p>Check the Wi-Fi name and password you selected in the app. A phone that is already '
+              'online may be using another band, so that alone doesn’t tell you whether the plug can join. '
+              'If you have separate names for each band, choose the 2.4 GHz one. If one name covers all '
+              'bands, try the ordinary setup first.</p>\n'
+              '<p>On eero, if the plug still won’t join, use <strong>Settings → Troubleshooting → My '
+              'device won’t connect → My device is 2.4 GHz only</strong> in the eero app. Finish pairing '
+              'while the higher bands are paused. <a '
+              'href="https://eero.zendesk.com/hc/en-us/articles/360049983772-How-do-I-temporarily-hide-the-5-and-6-GHz-bands" '
+              'rel="nofollow noopener" target="_blank">eero’s support guide</a> says they return '
+              'automatically after ten minutes, or sooner if you cancel.</p>\n'
+              '<p>Still getting a join error? Check the password independently. Try connecting another '
+              'device that doesn’t already have that Wi-Fi password saved, and if it joins the exact '
+              'network you picked but the plug doesn’t, check the plug’s supported security settings and '
+              'whether the router reports a client limit. Guest networks can have limits. Such a limit can '
+              'reject new devices while the ones already connected still work. Use a password-protected '
+              'compatible IoT network if your equipment supports it; don’t disable Wi-Fi security.</p>\n'
+              '<h2>The plug joined, then went offline</h2>\n'
+              '<p>Move it back to the same outlet near the router and wait for it to reconnect. Tap the '
+              'power control in the app and check whether the plug actually responds. If it works there '
+              'but goes offline again when you move it back, first confirm the final outlet has power, '
+              'then check whether Wi-Fi reaches that outlet with the door closed and the plug behind any '
+              'furniture where you plan to use it. Keep the saved setup.</p>\n'
+              '<p>If the vendor app still controls it but your local hub can’t see it, the plug may '
+              'already be online. Check whether it is on a <a '
+              'href="/howto/guest-wifi-network-setup/">guest network</a> that blocks communication to the '
+              'hub. Leave those protections in place and choose a network that supports the control method '
+              'you need.</p>',
  'faqs': [['Does my phone have to stay on 2.4 GHz?',
-           'Usually not. Some apps require it during setup. Afterward, your phone can normally use a '
-           'different band on the same network.'],
-          ['Can I put the plug on guest Wi-Fi?',
-           'It depends on the plug and how your guest network separates devices. Cloud control may work while local discovery or a local smart-home hub can’t reach it.'],
-          ['Do I need to reset the router after changing my Wi-Fi password?',
-           'No. Update the plug’s saved network through its app, or follow its model-specific Wi-Fi '
-           'setup procedure again.']],
- 'bottom_line': 'If the app can’t see the plug, check setup mode. If the plug appears but won’t join, '
-                'verify the 2.4 GHz network and its password before changing router settings.'},
+           'Usually no. Follow the app’s instructions during pairing. Afterward, the plug stays on its '
+           'supported band while your phone can normally use another band on the same home network. A '
+           'phone on a separate guest network may not be able to control a plug locally.'],
+          ['Do I need to reset my router after changing the Wi-Fi password?',
+           'No. The plug still has its old Wi-Fi details saved. Update the network in the approved app if '
+           'the model offers that option, or put the plug into its documented setup mode again. Keep the '
+           'router and other devices working while you reconnect the plug.']],
+ 'bottom_line': ''},
     {'slug': 'jio-airfiber-connected-no-internet',
  'reference_only': True,
  'body_only': True,
