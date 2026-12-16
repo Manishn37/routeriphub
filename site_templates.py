@@ -1269,7 +1269,8 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             toc_links_html.append(f'<li><a href="#{escape(t["id"])}">{escape(short_t)}</a></li>')
         if not p.get('body_only'):
             toc_links_html.append('<li><a href="#faqs">Frequently Asked Questions</a></li>')
-            toc_links_html.append('<li><a href="#bottom-line">The Bottom Line</a></li>')
+            if p.get('bottom_line'):
+                toc_links_html.append('<li><a href="#bottom-line">The Bottom Line</a></li>')
 
         related_guides = [g for g in GUIDE_POSTS if g["slug"] != p["slug"] and g.get("category_key") == p.get("category_key")]
         if len(related_guides) < 3:
@@ -1386,7 +1387,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             if verified_hardware_credit or not reference_only
             else '<div class="byline-meta-card">RouterIPHub · Based on official support documentation</div>'
         )
-        owner_credit_sources = {'gl-inet-beryl-ax-192-168-8-1-hotel-wifi': 'GL.iNet Admin Panel and Repeater documentation', 'tp-link-deco-red-light': 'TP-Link Deco LED and troubleshooting documentation', 'tp-link-powerline-adapters-not-pairing': 'TP-Link Powerline support and PG2400P documentation', 'jio-airfiber-connected-no-internet': 'Jio AirFiber support', 'update-netgear-nighthawk-firmware': 'NETGEAR support and security advisory', 'openwrt-24-10-end-of-life-upgrade': 'OpenWrt Firmware Selector and release notes', 'check-router-security-updates': 'ASUS lifecycle guidance and OpenWrt announcements'}.get(p["slug"])
+        owner_credit_sources = {'gl-inet-beryl-ax-192-168-8-1-hotel-wifi': 'GL.iNet hotspot and subnet conflict documentation', 'tp-link-deco-red-light': 'TP-Link Deco LED and troubleshooting documentation', 'tp-link-powerline-adapters-not-pairing': 'TP-Link Powerline support and PG2400P documentation', 'jio-airfiber-connected-no-internet': 'Jio AirFiber support', 'update-netgear-nighthawk-firmware': 'NETGEAR support and security advisory', 'openwrt-24-10-end-of-life-upgrade': 'OpenWrt Firmware Selector and release notes', 'check-router-security-updates': 'ASUS lifecycle guidance and OpenWrt announcements'}.get(p["slug"])
         if p.get("owner_credit") or owner_credit_sources:
             byline_html = '<div class="byline-meta-card">\n          <div class="byline-author-group">\n            <div class="byline-avatar">VB</div>\n            <div class="byline-text">\n              <div class="byline-line-1">\n                <span class="byline-role">Site Owner</span>\n                <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>\n                <span class="byline-badge">12+ Yrs Exp</span>\n              </div>\n              <div class="byline-line-2">Senior Technical Support &amp; Network Engineer</div>\n            </div>\n          </div>\n          <div class="byline-divider"></div>\n          <div class="byline-review-group">\n            <span class="byline-role">Sources</span>\n            <span class="byline-name">{credit_sources}</span>\n          </div>\n          <div class="byline-divider"></div>\n          <div class="byline-date-group">\n            <span class="byline-role">Updated</span>\n            <time datetime="{credit_date}" class="byline-date">{credit_display}</time>\n          </div>\n        </div>'.format(credit_sources=escape(owner_credit_sources or "TP-Link Tapo and eero support"), credit_date=escape(p["date_modified"]), credit_display=escape(pub_disp))
         hero_html = (
@@ -1409,7 +1410,9 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
           {"".join(faq_cards)}
         </div>
 
-        <h2 id="bottom-line">The Bottom Line</h2>
+"""
+        if article_end_blocks and p.get("bottom_line"):
+            article_end_blocks += f"""        <h2 id="bottom-line">The Bottom Line</h2>
         <div class="bottom-line-callout">
           <p style="font-size: 1.025rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
             {p['bottom_line']}
