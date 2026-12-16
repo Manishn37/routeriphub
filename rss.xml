@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:35:52 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>TP-Link Deco Red Light: What to Check on Each Unit</title>
+      <link>https://routeriphub.com/howto/tp-link-deco-red-light/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/tp-link-deco-red-light/</guid>
+      <description>Find out whether a red Deco points to the internet feed or a satellite link, and what to check before you reset anything.</description>
+      <pubDate>Wed, 16 Dec 2026 13:35:52 GMT</pubDate>
+    </item>
     <item>
       <title>Jio AirFiber Connected but No Internet? What to Check</title>
       <link>https://routeriphub.com/howto/jio-airfiber-connected-no-internet/</link>

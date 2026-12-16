@@ -287,6 +287,7 @@ Website: https://routeriphub.com
 - [PLDT Default Router Login (Home WiFi & Fiber)](https://routeriphub.com/routers/pldt/): Gateway 192.168.1.1 (https://192.168.1.1). Credentials: admin / 1234. Reset: Check your exact model recovery procedure before resetting. Hold the rear recessed reset button for 10-15 seconds until the status LEDs blink. Release and wait 3-5 minutes for the gateway to restore factory defaults.
 
 ## 3. Network Setup & Troubleshooting Guides
+- [TP-Link Deco Red Light: What to Check on Each Unit](https://routeriphub.com/howto/tp-link-deco-red-light/): Find out whether a red Deco points to the internet feed or a satellite link, and what to check before you reset anything.
 - [TP-Link Powerline Adapters Not Pairing? Try This Test](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/): Test two TP-Link Powerline adapters in the same room, then use the Powerline light to narrow down an outlet or Ethernet problem.
 - [Smart Plug Won’t Connect to 2.4 GHz Wi-Fi? Try These Checks](https://routeriphub.com/howto/smart-plug-wont-connect-2-4-ghz-wifi/): Check setup mode if the app can’t find your smart plug, or verify the 2.4 GHz network and password if the plug is found but won’t join.
 - [Jio AirFiber Connected but No Internet? What to Check](https://routeriphub.com/howto/jio-airfiber-connected-no-internet/): Test two devices near the AirFiber router, isolate a Wi-Fi problem, and use MyJio to check the connection and raise a service request.

@@ -1196,6 +1196,100 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'tp-link-deco-red-light',
+ 'reference_only': True,
+ 'url': '/howto/tp-link-deco-red-light/',
+ 'anchor_id': 'tp-link-deco-red-light',
+ 'featured': False,
+ 'badge': 'Deco Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'TP-Link Deco Red Light: What to Check on Each Unit',
+ 'meta_desc': 'Is your main Deco red, or just one satellite? Use the Deco app, cable checks, and a same-room test to narrow down the problem before resetting your mesh.',
+ 'headline': 'TP-Link Deco Red Light: What to Check on Each Unit',
+ 'short_title': 'TP-Link Deco Red Light',
+ 'excerpt': 'Find out whether a red Deco points to the internet feed or a satellite link, and what to '
+            'check before you reset anything.',
+ 'date_published': '2026-12-16',
+ 'date_modified': '2026-12-16',
+ 'publish_timestamp': '2026-12-16T13:34:56.513Z',
+ 'read_time': '4 min read',
+ 'tags': ['TP-Link Deco', 'Mesh Wi-Fi', 'Troubleshooting'],
+ 'image': '/images/howto/tp-link-deco-red-light.webp',
+ 'image_alt': 'A white mesh Wi-Fi unit with a red status light and a second unit farther down a hallway.',
+ 'image_caption': 'Check which unit is red before changing anything. Generated example; LED position '
+                  'varies by model.',
+ 'body_html': '<p>Check which Deco is red before unplugging anything. A red light on the main unit points '
+              'you toward the internet connection or the cable feeding it. If the main Deco still gets '
+              'online and only an upstairs or bedroom unit is red, troubleshoot that satellite’s '
+              'connection to the mesh instead.</p>\n'
+              '<div class="table-responsive"><table><caption>Which Deco should you check '
+              'first?</caption><thead><tr><th scope="col">What you see</th><th scope="col">First '
+              'check</th></tr></thead><tbody><tr><td>Main Deco is red and multiple devices cannot get '
+              'online</td><td>Check the modem or fiber box and the Ethernet cable feeding the main '
+              'unit.</td></tr><tr><td>Only a satellite is pulsing red and the main Deco '
+              'works</td><td>Check the satellite’s link to the mesh. Confirm the LED meaning for your '
+              'model.</td></tr><tr><td>A steady red light on one unit</td><td>Check which unit it is and '
+              'whether internet still works near the main Deco. Steady red can mean a general '
+              'fault.</td></tr></tbody></table></div>\n'
+              '<h2>First, find the main Deco</h2>\n'
+              '<p>The main unit is the one connected by Ethernet to your modem, fiber box, or ISP gateway. '
+              'You can also identify it in the Deco app. Check which unit is red and whether the light is '
+              'steady or pulsing. Then try opening a website on two devices near the main unit. If you’re '
+              'testing on a phone, turn off mobile data briefly so it can’t hide a Wi-Fi failure.</p>\n'
+              '<p>The exact light patterns depend on the model. On many Decos, a pulsing red light on a '
+              'satellite means it has lost contact with the mesh. If your app and LED seem to disagree, '
+              'check TP-Link’s <a href="https://www.tp-link.com/us/support/faq/1464/" rel="nofollow '
+              'noopener" target="_blank">Deco LED guide</a> against the model on the label.</p>\n'
+              '<h2>Main Deco is red and nothing gets online</h2>\n'
+              '<ol>\n'
+              '<li><strong>Check the upstream box.</strong> Look for an internet or optical fault light on '
+              'your modem or fiber box and check for an ISP outage. A red optical alarm is a reason to '
+              'contact your provider, not to reset the mesh.</li>\n'
+              '<li><strong>Check the Ethernet cable.</strong> Reseat both ends of the cable between the '
+              'main Deco and the upstream box. If nothing changes, try a known-good cable in the same '
+              'ports. Don’t move the fiber cable or change bridge settings.</li>\n'
+              '<li><strong>Compare with the ISP gateway if it still acts as a router.</strong> If its own '
+              'Wi-Fi or another LAN port also has no internet, tell your ISP both tests failed. If the '
+              'gateway works and Deco doesn’t, note what the Deco app reports and contact TP-Link with the '
+              'Deco model and firmware version.</li>\n'
+              '</ol>\n'
+              '<figure class="guide-figure"><img src="/images/howto/deco-ethernet-cable-check.webp" alt="A '
+              'hand seats a blue Ethernet cable in a mesh router port." width="900" height="450" '
+              'loading="lazy" decoding="async"><figcaption>Check the Ethernet cable at both the main Deco '
+              'and the modem or gateway. Generated example; hardware varies by '
+              'model.</figcaption></figure>\n'
+              '<h2>Only a satellite is red</h2>\n'
+              '<p>For a <strong>wireless satellite</strong>, bring it into the room with a working Deco '
+              'and wait for it to reconnect. If it comes back online, try an outlet between that working '
+              'unit and the problem room. A satellite can broadcast Wi-Fi in a room yet still have a weak '
+              'connection back to the rest of the mesh. See our <a '
+              'href="/howto/mesh-wifi-backhaul-optimization/">mesh node placement guide</a> for layout '
+              'ideas.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/deco-satellite-same-room-test.webp" '
+              'alt="Two mesh Wi-Fi units sit on separate tables in the same living room." width="900" '
+              'height="600" loading="lazy" decoding="async"><figcaption>Temporarily test the wireless '
+              'satellite in the same room as a working Deco. Generated example; hardware varies by '
+              'model.</figcaption></figure>\n'
+              '<p>For a <strong>wired satellite</strong>, reseat its Ethernet cable and try a known-good '
+              'one. If a wall jack or switch is between the units, temporarily test with a short cable and '
+              'no intermediary, following the wiring layout for your Deco’s operating mode. If you own two '
+              'satellites, swap their locations: a problem that stays in the room points to placement or '
+              'cabling; a problem that follows the same unit is worth reporting to TP-Link. See its <a '
+              'href="https://www.tp-link.com/us/support/faq/2428/" rel="nofollow noopener" '
+              'target="_blank">Deco troubleshooting guide</a>.</p>',
+ 'faqs': [['Does red always mean my ISP is down?',
+           'No. A disconnected satellite may affect only its part of the home. The main Deco and a second '
+           'device are better checks for a whole-home outage.'],
+          ['Should I factory-reset the red Deco?',
+           'Not as a first step. Resetting can erase settings or require adding a satellite back to the '
+           'mesh; it won’t repair an outage or a damaged cable.'],
+          ['What if the light turns red only briefly?',
+           'If it returns to normal and internet works, note when it happens. If it keeps cycling through '
+           'startup and interrupts service, report the LED sequence and the affected unit to TP-Link.']],
+ 'bottom_line': 'If several devices lose internet near the main Deco, check the upstream connection and '
+                'Ethernet cable. If only one satellite is red, test its link to the mesh first. Leave a '
+                'factory reset for later.'},
     {'slug': 'tp-link-powerline-adapters-not-pairing',
  'reference_only': True,
  'url': '/howto/tp-link-powerline-adapters-not-pairing/',
