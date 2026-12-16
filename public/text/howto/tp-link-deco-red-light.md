@@ -9,26 +9,26 @@ Wi-Fi & Mesh 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 Check which unit is red before changing anything. Generated example; LED position varies by model.
 
-**Quick answer:** Check which Deco is red, then see whether a device can get online beside the main unit. If the main Deco is red and nothing loads, check the modem and Ethernet cable first. If the main unit works, test the red satellite’s connection. A light that cycles through startup needs a different check.
+**Quick answer:** Check which Deco is red and try getting online beside the main unit. If two devices fail there, check the modem or gateway and its Ethernet connection to Deco. If the main unit works but one satellite is red, check that link. A unit that keeps restarting needs a power check first.
 
 | What you see | What to check first |
 | --- | --- |
-| Main Deco is red and two devices can’t get online | ISP status and the cable feeding the main Deco |
-| Main Deco works and only one satellite is red | The link between that satellite and the mesh |
-| Lights return to normal, then the same unit starts up again | The power adapter and whether the unit is rebooting |
-| Deco lights look normal, but only one device drops | The affected device’s connection |
+| Main Deco is red and two devices can't get online | Check the ISP's status and the Ethernet cable feeding the main Deco. |
+| Main Deco works and only one satellite is red | Check how that satellite connects to the mesh: wirelessly or over Ethernet. |
+| Lights return to normal, then the same unit starts up again | Check the original power adapter and record the startup pattern. |
+| Deco lights look normal, but only one device drops | Try a second device in the same spot before changing the mesh. |
 
 ## Read the light on the right Deco
 
-Find the main unit in the Deco app. It’s usually the one wired to your modem, fiber box or ISP gateway. Test two devices beside it. If one of them is a phone, briefly turn off mobile data while it’s still on your home Wi-Fi so the phone can’t switch to cellular and make an internet outage look like a working Deco connection. Turn it back on afterward.
+Find the main unit in the Deco app. In a typical setup it's the one wired to the modem, fiber box or ISP gateway. Test two devices near it. If one is a phone, briefly switch off mobile data so it can't hide a Wi-Fi outage by switching to cellular. Turn mobile data back on when you're done.
 
-Read the LED chart for the model printed on the unit. A steady red light on a Deco M5 signals a general issue. A pulsing red light on an M4 means it has lost its link to the main Deco. Check your exact unit in [TP-Link’s Deco LED guide](https://www.tp-link.com/us/support/faq/1464/). On an M3W, read the **Signal** light separately from the **Power** light.
+Read the label on the unit before interpreting its light. On a Deco M5, steady red indicates a problem but doesn't tell you its cause. On an M4, pulsing red means the unit has lost its connection to the main Deco. The M3W has separate Power and Signal indicators, so make a note of which is lit. Use [TP-Link's Deco LED guide](https://www.tp-link.com/us/support/faq/1464/) for your model.
 
 ## Main Deco is red and the house is offline
 
-1. Check your ISP’s outage status and look for a fault light on the modem or fiber box. If the box shows an optical fault, contact the provider. Leave the fiber cable alone.
-2. Reseat the Ethernet cable where it meets the modem or gateway and the main Deco. Try a known-good cable in the same ports if needed. Reload a website near the main unit after each change.
-3. Repeat the test upstream if you can. If your ISP gateway **still routes its own network**, connect to its own Wi-Fi and open the same site you tried on Deco; if the gateway works and Deco doesn’t, tell support exactly which connection failed and which Ethernet cable you tried. Skip this comparison on a plain modem or bridged gateway.
+1. Check the provider's outage page and look for any fault light on the modem or fiber box. If the fiber box shows an optical fault, tell the provider what the light says. Leave the fiber cable connected.
+2. Reseat the Ethernet cable between the upstream box and the main Deco. If nothing changes, try a known-good cable in the same ports. After each change, reload the same site on the device connected to Deco so you can tell what helped.
+3. If your ISP gateway still runs its own Wi-Fi, connect a device to that network and try the same site with mobile data off. If it works on the gateway but fails on Deco, you've narrowed the fault to the Deco side or the cable between them. If both fail, tell the ISP what you checked. Skip the gateway Wi-Fi comparison for a plain modem or a gateway in bridge mode.
 
 [Image: A hand seats a blue Ethernet cable in a mesh router port.]
 
@@ -36,9 +36,13 @@ Check the Ethernet cable at both the main Deco and the modem or gateway. Generat
 
 ## Only one satellite is red
 
-Move a wireless satellite into the same room as a working Deco. Wait for it to reappear online in the app and see if a device can open a website nearby. If it works there, try a position closer to the working node than the original room. See the [mesh placement guide](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/) for what to change next.
+For a wireless satellite, move it into the same room as a working Deco. Wait for the app to show it online again. If the app shows which Deco your test device is connected to, make sure it is using the satellite before trying a website. A successful test while still connected to the main unit doesn't prove the satellite is back.
 
-For a wired satellite, try a known-good Ethernet cable. If a switch or wall run sits between the nodes, a short direct test following your Deco mode’s wiring layout can help isolate that path. If swapping two satellites makes the issue follow the same unit, save its model and hardware version for support.
+If the satellite recovers in the same room, try a spot between that working node and the original room. Check that it stays online before putting everything back. The [mesh placement and backhaul guide](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/) explains how to choose a better spot.
+
+For a wired satellite, try a known-good cable before blaming the unit. In Deco **Router mode**, wire a satellite on the LAN side of the main Deco, either directly or through a switch connected to that LAN. Don't connect it to the gateway ahead of the main Deco. In **Access Point mode**, a satellite can connect to the upstream router or another Deco. Check the app for the system's operating mode and follow that layout if you temporarily bypass a wall jack or switch.
+
+If two compatible satellites can trade places without changing the wiring layout, see whether the fault follows the same unit or stays in the room. Write down the model and hardware version if the same unit drops in both spots.
 
 [Image: Two mesh Wi-Fi units sit on separate tables in the same living room.]
 
@@ -46,7 +50,9 @@ Temporarily test the wireless satellite in the same room as a working Deco. Gene
 
 ## Red appears during a repeated startup cycle
 
-Watch for a full cycle before changing settings. [TP-Link’s troubleshooting guide](https://www.tp-link.com/us/support/faq/2428/) gives off → yellow → red → white or green as one reboot pattern, with the final color depending on model. If that cycle repeats, check that the original power adapter is firmly seated and record what you see. Don’t interrupt a firmware update.
+Watch a full cycle before changing anything. [TP-Link's troubleshooting guide](https://www.tp-link.com/us/support/faq/2428/) shows one restart pattern that goes from off to yellow to red, then white or green, depending on the model. A single startup after power is restored is different from the same sequence repeating while the unit should be running.
+
+Check that the original power adapter is firmly connected. If the light cycles again, note the sequence and whether the unit dropped offline in the app at the same time. If the app shows a firmware update in progress, leave the unit powered until the update finishes.
 
 ## FAQs
 
