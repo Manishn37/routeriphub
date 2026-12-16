@@ -9,52 +9,65 @@ Troubleshooting 4 min read • [All Setup Guides](https://routeriphub.com/howto/
 
 Start with both adapters plugged directly into outlets in the same room. Photo-style example generated with Google Flow.
 
-**Quick answer:** Plug both adapters straight into working wall outlets in the same room and check the Powerline light with an Ethernet device awake. If it comes on there but goes out when you move the second adapter, test the destination outlet. If it’s dark in both places, check standby and compatibility before re-pairing.
+**Quick answer:** Plug both adapters directly into wall outlets in the same room. Keep an Ethernet device awake and watch the Powerline light. If the light comes on there but goes out when you move one adapter, bring it back. If the light returns, try another outlet before pressing Pair again.
 
-| What you see | What to check next |
-| --- | --- |
-| Powerline light is off and the attached device is asleep | Wake the device, confirm Ethernet is active, and check the light again. |
-| Powerline lights stay off on both adapters in the same room | Confirm both adapters use compatible standards and follow their pairing instructions. |
-| Powerline lights work in the first room but go out in the next | Bring the remote unit back to confirm the original link, then try a different destination outlet. |
-| Powerline light is on, but Ethernet light is off | Check the cable and the attached device or router port. |
+## Run the same-room test before you reset anything
 
-## Before pairing: check the labels and wake the test device
+1. Plug both adapters directly into working wall outlets. Leave power strips, extension cords, and surge protectors out of the test.
+2. Connect one adapter to a **LAN** port on the router. Connect the other to a laptop or another Ethernet device you can keep awake. Confirm Ethernet is linked before you read the status lights.
+3. Find the **Powerline** light in your adapter’s manual. The Power light only tells you that the adapter has power; the Ethernet light tells you whether that port has a wired connection. Neither confirms that the two adapters can see each other.
 
-Start with the model numbers. TP-Link’s [PG2400P documentation](https://www.tp-link.com/uk/home-networking/powerline/pg2400p-kit/) confirms it uses G.hn, which won’t pair with HomePlug AV or AV2 adapters. A matching TP-Link logo doesn’t establish compatibility.
+| Same-room result | What to do next |
+|---|---|
+| Powerline light comes on | The adapters can see each other. Move only the second adapter. |
+| Powerline light stays dark | Check for standby and incompatible models before pressing Pair. |
+| Powerline light is on, but a wired port shows no link | Reseat the cable at that end. Try a known-good cable or another LAN port. |
 
-Keep the laptop or other Ethernet device awake as you check the lights. The [TL-PA8010P V1 quick-start guide](https://static.tp-link.com/resources/document/TL-PA8010P_KIT_V1_QIG.pdf) says its Powerline light can go dark in power-saving mode and the Power light blinks about once every 15 seconds. That pattern is for this revision. Check your own manual before deciding a dark light means the pair is gone.
+## It worked in the first room. Why did it stop when you moved it?
+
+Keep the router-side adapter where it is. Move the second adapter to the outlet you actually want to use, with the same test device awake. If the Powerline light goes out, bring that adapter back to the original outlet without pressing Pair.
+
+| What happens on the return trip | What it tells you |
+|---|---|
+| The light comes back | The pair can still connect. Try another direct wall outlet near the destination. This test doesn’t tell you which breaker or part of the wiring is involved. |
+| The light stays off | You haven’t reproduced the original connection. Recheck the original outlet, cable, and test device before blaming the destination. |
+
+If no useful outlet holds the link, look at wired Ethernet or a [Wi-Fi extender](https://routeriphub.com/howto/install-wifi-extender/) placed where it can still receive a strong signal from your router.
+
+## No Powerline light, even in the same room?
+
+Wake the device attached to the second adapter and confirm its Ethernet connection is active. On the **TL-PA8010P V1**, the Powerline light can go out in standby, while the Power light flashes roughly once every 15 seconds. That pattern is specific to this hardware revision. [TP-Link TL-PA8010P V1 setup guide](https://static.tp-link.com/resources/document/TL-PA8010P_KIT_V1_QIG.pdf)
 
 [Image: Close-up of a Powerline adapter’s status indicators and the Ethernet cable plugged into its bottom port.]
 
 Identify the Powerline and Ethernet indicators in your model’s manual before interpreting a light. Photo-style example generated with Google Flow.
 
-## Run the same-room test
+If you’re mixing adapters, read both model labels before retrying:
 
-1. Put each adapter directly into a working wall outlet in the same room. Leave power strips, extension cords and surge protectors out of the test.
-2. Connect the first adapter to a LAN port on the router. Connect an awake laptop or other Ethernet device to the second adapter and check that both Ethernet connections are up.
-3. Wait for the Powerline indicators. If they’re already on, skip pairing. If they stay dark on compatible, awake adapters, use the Pair button sequence for those exact hardware versions. Avoid an improvised long press, which can remove an adapter from its network or reset it on some versions.
+| The two adapters | What to check |
+|---|---|
+| TP-Link PG2400P (G.hn) and a HomePlug AV or AV2 unit | They won’t pair. They use different powerline standards. |
+| Two adapters documented as compatible | Use the Pair sequence for the exact models and hardware versions. Don’t guess how long to hold the button; a longer press can remove or reset the adapter on some models. |
 
-## Move only the second adapter
+[TP-Link PG2400P compatibility specs](https://www.tp-link.com/uk/home-networking/powerline/pg2400p-kit/)
 
-Keep the router-side adapter and cable where they are. Move the second adapter to the destination outlet and check the same light with your test device awake. If it goes dark, bring it back to the original outlet.
+## The Powerline light is on, but there’s no internet
 
-Does the light come back? The pair still works. If the same pair and the same awake laptop lose the link only when you change outlets, try another direct wall outlet in the destination area, because the test points to the electrical path without identifying a particular breaker or wiring defect. If no useful outlet works, consider a [Wi-Fi extender](https://routeriphub.com/howto/install-wifi-extender/) where it can still pick up a strong router signal.
+Turn off Wi-Fi on your test laptop so it can’t hide a failed Ethernet connection. Check that the router-side adapter’s Ethernet link is up. Then use a known-good cable to connect the laptop directly to a router LAN port and open a website.
 
-## The lights are on, but the laptop is offline
+If the website won’t open directly, troubleshoot the router or its internet connection first. If it opens directly but fails through Powerline, repeat the same-room test and check the Ethernet link at both ends. If the laptop can [reach your router’s settings page](https://routeriphub.com/howto/access-my-router-settings-page/) through the adapters but websites won’t open, the local connection is passing traffic. That alone doesn’t confirm internet access.
 
-Test the same laptop with a known-good cable directly on a router LAN port. If it can open a website there, move the laptop and cable back to the remote adapter. Turn off laptop Wi-Fi for the test and try the same site so you know the result came over Ethernet.
-
-If wired access works but Wi-Fi from a Powerline extender doesn’t, check its wireless network name and settings. The electrical link has already passed the wired test.
+If wired internet works through the remote adapter but its Wi-Fi doesn’t, check that extender’s network name and wireless settings. The wired test has already shown that the adapters can carry traffic.
 
 ## FAQs
 
-### What does a red Powerline light mean?
+### Does a red Powerline light mean pairing failed?
 
-On models such as the TL-PA8010P V1, red means the Powerline connection is poor. The units can still see each other. Use the LED chart for your hardware version, then repeat the same-room check or try another direct outlet before pairing again.
+On the TL-PA8010P V1, red means the adapters can see each other, but the connection is poor. Try another direct wall outlet and see whether the signal improves before re-pairing. If you have a different hardware version, use its LED chart rather than assuming red means the same thing.
 
-### Do I need to pair the adapters every time I move one?
+### Do I need to pair them again every time I move one?
 
-Usually no. If they link in the first room and stop at the destination, try the original outlets again with the connected device awake. A working link in the original room tells you to focus on the outlet path before touching Pair.
+Usually, no. If the adapter reconnects when you return it to the original outlet, the pair still works. Try another wall outlet near the destination before pressing Pair. Re-pairing won’t fix a link that fails only when you move the adapter.
 
 VB
 
@@ -84,10 +97,10 @@ Browse factory default credentials, setup guides, and model databases by brand:
 
 ### Table of Contents
 
-- [Before pairing: check the labels a&hellip;](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/#before-pairing-check-the-labels-and-wake-the-test-device)
-- [Run the same-room test](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/#run-the-same-room-test)
-- [Move only the second adapter](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/#move-only-the-second-adapter)
-- [The lights are on, but the laptop&hellip;](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/#the-lights-are-on-but-the-laptop-is-offline)
+- [Run the same-room test before you reset anything](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/#run-the-same-room-test)
+- [It worked in the first room. Why did it stop when you moved it?](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/#move-only-the-second-adapter)
+- [No Powerline light, even in the same room?](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/#before-pairing-check-the-labels-and-wake-the-test-device)
+- [The Powerline light is on, but there’s no internet](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/#the-lights-are-on-but-the-laptop-is-offline)
 - [Frequently Asked Questions](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/#faqs)
 
 ### Top Gateway Logins
