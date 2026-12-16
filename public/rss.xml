@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:35:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:49:29 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>GL.iNet Beryl AX: 192.168.8.1 Won’t Open on Hotel Wi‑Fi</title>
+      <link>https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/</guid>
+      <description>Open the Beryl AX admin page on your own network first, then troubleshoot the hotel’s sign-in separately.</description>
+      <pubDate>Wed, 16 Dec 2026 13:49:29 GMT</pubDate>
+    </item>
     <item>
       <title>TP-Link Deco Red Light: What to Check on Each Unit</title>
       <link>https://routeriphub.com/howto/tp-link-deco-red-light/</link>

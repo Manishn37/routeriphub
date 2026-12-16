@@ -1196,6 +1196,104 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'gl-inet-beryl-ax-192-168-8-1-hotel-wifi',
+ 'reference_only': True,
+ 'url': '/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/',
+ 'anchor_id': 'gl-inet-beryl-ax-192-168-8-1-hotel-wifi',
+ 'featured': False,
+ 'badge': 'Travel Router Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'GL.iNet Beryl AX: 192.168.8.1 Won’t Open on Hotel Wi‑Fi',
+ 'headline': 'GL.iNet Beryl AX: 192.168.8.1 Won’t Open on Hotel Wi‑Fi',
+ 'meta_desc': 'Can’t open 192.168.8.1 at a hotel? Reconnect to your GL.iNet Beryl AX, find its current '
+              'local address, and tell its admin page from the hotel’s Wi-Fi sign-in.',
+ 'short_title': 'Beryl AX Hotel Wi-Fi Login',
+ 'excerpt': 'Open the Beryl AX admin page on your own network first, then troubleshoot the hotel’s sign-in '
+            'separately.',
+ 'date_published': '2026-12-16',
+ 'date_modified': '2026-12-16',
+ 'publish_timestamp': '2026-12-16T13:48:44.586Z',
+ 'read_time': '4 min read',
+ 'tags': ['GL.iNet', 'Beryl AX', '192.168.8.1', 'Hotel Wi-Fi'],
+ 'image': '/images/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi.webp',
+ 'image_alt': 'A compact blue travel router on a hotel desk.',
+ 'image_caption': "The Beryl’s local admin page and the hotel's Wi-Fi sign-in are two different pages. "
+                  'Generated photo example.',
+ 'body_html': '<p><strong>Join your Beryl AX’s Wi-Fi, not the hotel’s Wi-Fi, before opening <a '
+              'href="/ip/192-168-8-1/">192.168.8.1</a>.</strong> That address is for your own travel '
+              'router’s settings. The hotel sign-in is a separate page that lets the router get online. '
+              'You can open the Beryl’s settings even before the hotel gives it internet access.</p>\n'
+              '\n'
+              '<div class="table-responsive"><table><caption>Which connection should you '
+              'check?</caption><thead><tr><th scope="col">What you see</th><th scope="col">What to do '
+              'first</th></tr></thead><tbody><tr><td>Your phone shows the hotel network '
+              'name</td><td>Switch to the Beryl AX’s own Wi-Fi.</td></tr><tr><td>You are on the Beryl, but '
+              '192.168.8.1 times out</td><td>Check the Router or Default Gateway address on that '
+              'connection.</td></tr><tr><td>The Beryl admin page opens, but websites do not</td><td>Check '
+              'the Repeater connection and the hotel’s sign-in.</td></tr></tbody></table></div>\n'
+              '\n'
+              '<h2>1. Reconnect to the Beryl AX before opening the admin page</h2>\n'
+              '<ol><li>Confirm the model on your own router is <strong>GL-MT3000 (Beryl AX)</strong>. On '
+              'your phone or laptop, open Wi-Fi settings and join the Beryl network. Use the name and '
+              'password you set, or the router’s label if they are unchanged.</li><li>If your device says '
+              'the Beryl network has no internet, stay connected while you open its local settings. If '
+              'your phone keeps switching away, turn off mobile data briefly for this check, then turn it '
+              'back on.</li><li>Type <code>192.168.8.1</code> in the browser’s address bar, not its search '
+              'box. Use the administrator password you created for the router, not your hotel sign-in or '
+              'your Wi-Fi password. First-time setup asks you to create the admin password.</li></ol>\n'
+              '<p>If you can’t stay on the Beryl’s Wi-Fi, connect your laptop to the port marked '
+              '<strong>LAN</strong>, not WAN. Temporarily turn off Wi-Fi on the laptop so the check uses '
+              'the cable. The <a '
+              'href="https://docs.gl-inet.com/router/en/4/faq/cannot_access_web_admin_panel/" '
+              'rel="nofollow noopener" target="_blank">GL.iNet admin access guide</a> shows what to verify '
+              'on a local connection.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/beryl-ax-lan-cable-check.webp" alt="An '
+              'Ethernet cable connects a compact blue travel router to a laptop." width="900" height="600" '
+              'loading="lazy" decoding="async"><figcaption>For a direct check, use the port labeled LAN on '
+              'your own router. Generated photo example.</figcaption></figure>\n'
+              '\n'
+              '<h2>2. If 192.168.8.1 still won’t open, find the current address</h2>\n'
+              '<p>On an iPhone, open <strong>Settings → Wi-Fi</strong> and tap the info button next to the '
+              'Beryl network. Look for <strong>Router</strong>. On Windows, look for <strong>IPv4 Default '
+              'Gateway</strong> on the active Beryl Wi-Fi or Ethernet connection. Our <a '
+              'href="/find-router-ip/">guide to finding your router IP</a> shows where to check on other '
+              'devices.</p>\n'
+              '<p>If the address is different and you’ve confirmed you’re connected to your own Beryl in '
+              'its usual router mode, it may have been changed. Use that verified local address. If the '
+              'gateway belongs to another router, or the browser shows an unexpected login or security '
+              'warning, don’t enter your password. Confirm the network and the address first. If you '
+              'changed the Beryl’s operating mode, use the address documented for that setup instead of '
+              'assuming the gateway is the Beryl.</p>\n'
+              '\n'
+              '<h2>3. If the admin page opens but the hotel internet doesn’t</h2>\n'
+              '<ol><li>In the Beryl’s admin panel, go to <strong>Internet → Repeater</strong>. Select the '
+              'hotel’s official network using the name provided at check-in, if the hotel permits travel '
+              'routers.</li><li>Once the Beryl joins, use a device still connected to the Beryl to open '
+              'the hotel’s sign-in page. It may ask you to accept terms or enter a code from the hotel. '
+              'Only use those details on the hotel’s verified portal; never put your Beryl admin password '
+              'there.</li><li>Open an ordinary website after sign-in to see whether internet access is '
+              'working. If the portal never appears or the hotel rejects the connection, check with the '
+              'front desk about supported devices and sign-in. Don’t reset the Beryl or try to bypass the '
+              'hotel’s device limits.</li></ol>\n'
+              '<p>See GL.iNet’s <a '
+              'href="https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/" '
+              'rel="nofollow noopener" target="_blank">Repeater guide</a> for the menu on your firmware. '
+              'Its public-hotspot login mode can temporarily suspend some router services and change DNS '
+              'behavior. Avoid sensitive activity until you verify your usual protections are active '
+              'again.</p>',
+ 'faqs': [['Does 192.168.8.1 need internet access?',
+           'No. The Beryl’s admin page is local. Your device needs a connection to your router, but the '
+           'router doesn’t need a working hotel internet connection for its local settings to open.'],
+          ['Which password do I use at 192.168.8.1?',
+           'Use the Beryl AX administrator password you set. The password used to join your Beryl’s Wi-Fi '
+           'and the hotel’s sign-in details are separate.'],
+          ['Should I reset the Beryl if the hotel sign-in never appears?',
+           'Not as a first step. If the admin page opens, check the Repeater status and ask the hotel how '
+           'to authorize your connection. A factory reset erases settings but won’t fix an account or '
+           'access restriction.']],
+ 'bottom_line': 'Get into the Beryl AX locally first. Once its admin page opens, check the hotel '
+                'connection separately. Resetting is not the first fix for either problem.'},
     {'slug': 'tp-link-deco-red-light',
  'reference_only': True,
  'url': '/howto/tp-link-deco-red-light/',

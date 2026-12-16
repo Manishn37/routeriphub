@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/tp-link-deco-red-light/",
       "has": [
         {
@@ -2473,6 +2485,28 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/tp-link-deco-red-light/",
       "headers": [

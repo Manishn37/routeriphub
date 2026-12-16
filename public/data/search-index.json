@@ -2864,6 +2864,14 @@
     "keywords": "smart plug won’t connect to 2.4 ghz wi-fi? try these checks smart plug wont connect 2 4 ghz wifi smart plug 2.4 ghz wi-fi troubleshooting"
   },
   {
+    "title": "GL.iNet Beryl AX: 192.168.8.1 Won’t Open on Hotel Wi‑Fi",
+    "category": "Setup Guide",
+    "badge": "Travel Router Troubleshooting",
+    "url": "/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/",
+    "snippet": "Open the Beryl AX admin page on your own network first, then troubleshoot the hotel’s sign-in separately.",
+    "keywords": "gl.inet beryl ax: 192.168.8.1 won’t open on hotel wi‑fi gl inet beryl ax 192 168 8 1 hotel wifi gl.inet beryl ax 192.168.8.1 hotel wi-fi"
+  },
+  {
     "title": "TP-Link Deco Red Light: What to Check on Each Unit",
     "category": "Setup Guide",
     "badge": "Deco Troubleshooting",
