@@ -9,19 +9,20 @@ Wi-Fi & Mesh 3 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 Start setup near the router. Photo-style example generated with Google Flow.
 
-**Quick answer:** Use the last step that worked to find the problem. If the app can’t see the plug, check its setup mode and your phone’s permissions. If the app finds it but it won’t join, confirm the 2.4 GHz network and password. If it works near the router, test coverage in the final room.
+**Quick answer:** Check where setup stopped before changing the router. If the app can’t find the plug, check setup mode and phone permissions. If it finds the plug but pairing fails, verify the 2.4 GHz network and password. If the plug only works near the router, test the final outlet and Wi-Fi coverage.
 
 | Where setup stops | First check | What tells you it worked |
 | --- | --- | --- |
 | The app never finds the plug | Select the exact model and follow its Wi-Fi or Bluetooth setup prompt. | The app identifies the plug and asks which home network to use. |
-| The app finds the plug, but setup fails after you select Wi-Fi | Confirm the 2.4 GHz network name and credentials. | The app finishes setup and can switch the plug on and off. |
-| It pairs beside the router, then goes offline in its final outlet | Move it back to the working outlet and check again without re-pairing. | If it comes back online there, investigate the final outlet or Wi-Fi coverage. |
+| The app finds the plug, but setup fails after you select Wi-Fi | Confirm the 2.4 GHz network name and credentials. | The app finishes setup and the plug responds to an on/off command. |
+| It pairs beside the router, then goes offline in its final outlet | Move it back to the working outlet without re-pairing. | If it reconnects there, check outlet power and Wi-Fi coverage in the final room. |
+| The vendor app works, but a local hub can’t see the plug | Check the networks the plug and hub are connected to. | The hub discovers or controls the plug on a network that allows local communication. |
 
 ## The app can’t find the plug
 
-Start with one plug near the router. Select its exact model in the manufacturer’s app and follow the setup prompt. If the app asks you to join a temporary network broadcast by the plug, join only the network you can verify came from your plug and return to the app. That temporary network can show **No Internet** while setup is working.
+Start with one plug near the router and select its exact model in the manufacturer’s app. If the app asks you to join a temporary Wi-Fi network broadcast by the plug, verify the name against the app or manual, join it, then go straight back to the app. **No Internet** is normal on that temporary network. If your phone switches away from it before the app finds the plug, rejoin it and try the discovery step again.
 
-If the app asks for Bluetooth, keep the phone close and check the app’s Bluetooth permission. For a trusted app on iPhone or iPad, also check **Settings → Privacy & Security → Local Network** if local discovery fails. [TP-Link’s Tapo setup help](https://www.tp-link.com/us/support/faq/2875/) distinguishes the Wi-Fi and Bluetooth paths. Check your model’s light pattern before holding a button down.
+For Bluetooth setup, keep the phone close and check Bluetooth permission for the app. For a trusted app on iPhone or iPad, check **Settings → Privacy & Security → Local Network** if local discovery fails. [TP-Link’s Tapo setup help](https://www.tp-link.com/us/support/faq/2875/) distinguishes these setup paths. Look up your exact model’s setup light before holding the button down: a long press that resets one plug isn’t a general pairing instruction.
 
 [Image: Close-up of a side setup button on an example smart plug seated in a wall outlet]
 
@@ -29,17 +30,17 @@ Check your model for the button location and setup-light pattern. Photo-style ex
 
 ## The app finds the plug, but it won’t join 2.4 GHz
 
-Check the Wi-Fi name and password you selected in the app. A phone that is already online may be using another band, so that alone doesn’t tell you whether the plug can join. If you have separate names for each band, choose the 2.4 GHz one. If one name covers all bands, try the ordinary setup first.
+Check the Wi-Fi name and password inside the app. A phone that’s already online may be using 5 or 6 GHz, so its connection doesn’t prove the plug can join. If the bands have separate names, pick the 2.4 GHz name. If they share one name, try normal setup before changing the router.
 
-On eero, if the plug still won’t join, use **Settings → Troubleshooting → My device won’t connect → My device is 2.4 GHz only** in the eero app. Finish pairing while the higher bands are paused. [eero’s support guide](https://eero.zendesk.com/hc/en-us/articles/360049983772-How-do-I-temporarily-hide-the-5-and-6-GHz-bands) says they return automatically after ten minutes, or sooner if you cancel.
+On eero, open **Settings → Troubleshooting → My device won’t connect → My device is 2.4 GHz only** and finish pairing while the higher bands are paused. [eero’s support guide](https://eero.zendesk.com/hc/en-us/articles/360049983772-How-do-I-temporarily-hide-the-5-and-6-GHz-bands) says they return after ten minutes, or sooner if you cancel. Once they’re back, send an on/off command from the app and confirm the plug still responds. You shouldn’t need to leave the higher bands paused.
 
-Still getting a join error? Check the password independently. Try connecting another device that doesn’t already have that Wi-Fi password saved, and if it joins the exact network you picked but the plug doesn’t, check the plug’s supported security settings and whether the router reports a client limit. Guest networks can have limits. Such a limit can reject new devices while the ones already connected still work. Use a password-protected compatible IoT network if your equipment supports it; don’t disable Wi-Fi security.
+If the same error comes back, try the exact Wi-Fi name and password on another device that hasn’t saved those credentials. A successful connection checks the credentials, but it doesn’t prove that the plug supports the router’s security mode. Compare the plug’s documented security requirements with the router settings, and check whether the selected network has hit a device limit. Some guest networks reject new devices while those already connected keep working. If you need a separate compatible IoT network, keep it password-protected. Don’t remove Wi-Fi security to get through setup.
 
 ## The plug joined, then went offline
 
-Move it back to the same outlet near the router and wait for it to reconnect. Tap the power control in the app and check whether the plug actually responds. If it works there but goes offline again when you move it back, first confirm the final outlet has power, then check whether Wi-Fi reaches that outlet with the door closed and the plug behind any furniture where you plan to use it. Keep the saved setup.
+Move the plug back to the outlet where setup worked and give it time to reconnect. Tap the power control in the app and check for a physical response or relay click if your model makes one. If it works there, check that the final outlet has power before blaming Wi-Fi. Test in the actual location with the door closed and any furniture back in place. Keep the saved setup for both tests so you’re only changing the location.
 
-If the vendor app still controls it but your local hub can’t see it, the plug may already be online. Check whether it is on a [guest network](https://routeriphub.com/howto/guest-wifi-network-setup/) that blocks communication to the hub. Leave those protections in place and choose a network that supports the control method you need.
+If the vendor app still controls the plug but a local hub can’t find it, don’t pair it again yet. An app that controls the plug through the vendor’s cloud can work even when a hub on your home network can’t reach it. If they’re on different networks, check whether the [guest network](https://routeriphub.com/howto/guest-wifi-network-setup/) blocks access to your home network. If both are on the same guest network, check whether it blocks devices on that network from talking to each other. Those are separate settings on some routers. Keep the protections in place and choose a network that supports the kind of control your hub needs.
 
 ## FAQs
 
