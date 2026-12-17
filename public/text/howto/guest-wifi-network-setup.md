@@ -5,6 +5,10 @@ Canonical HTML: https://routeriphub.com/howto/guest-wifi-network-setup/
 Security & DNS 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
+[Image: A hand holds a smartphone beside a home Wi-Fi router on a wooden table.]
+
+A phone is all you need to check that your guest Wi-Fi can get online.
+
 **Quick answer:** Create a guest Wi-Fi network with its own password and turn off guest access to your main network. A setting that stops guests from seeing one another is a separate control. Test from a guest-connected device: the internet should work, but a known private device should stay unreachable.
 
 ## Configuring Client-Isolated Guest Wi-Fi

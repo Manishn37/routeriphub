@@ -2960,7 +2960,11 @@ GUIDE_POSTS = [
                'need after moving one device, instead of moving everything at once.')],
      'bottom_line': 'Keep a separate guest password and verify guests get internet without reaching the '
                     'private devices you checked. Don’t rely on the guest Wi-Fi name or a client isolation '
-                    'toggle to tell you what the network blocks.'},
+                    'toggle to tell you what the network blocks.',
+     'show_hero': True,
+     'image': '/images/howto/guest-wifi-network-setup.webp',
+     'image_alt': 'A hand holds a smartphone beside a home Wi-Fi router on a wooden table.',
+     'image_caption': 'A phone is all you need to check that your guest Wi-Fi can get online.'},
     {
         "slug": "wifi-7-6ghz-setup-guide",
         "url": "/howto/wifi-7-6ghz-setup-guide/",

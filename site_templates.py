@@ -1396,7 +1396,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             'width="1200" height="675" decoding="async" style="width: 100%; height: auto; border-radius: 12px;"></figure>'
             if reference_only and p.get("image") else ""
         )
-        if p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working", "fritz-repeater-not-working", "check-router-security-updates", "openwrt-24-10-end-of-life-upgrade", "update-netgear-nighthawk-firmware", "jio-airfiber-connected-no-internet", "smart-plug-wont-connect-2-4-ghz-wifi", "tp-link-powerline-adapters-not-pairing", "tp-link-deco-red-light", "gl-inet-beryl-ax-192-168-8-1-hotel-wifi"):
+        if p.get("show_hero") or p.get("slug") in ("attwifimanager-login", "jiofi-local-html-login", "tplinkmodem-net-not-working", "fritz-repeater-not-working", "check-router-security-updates", "openwrt-24-10-end-of-life-upgrade", "update-netgear-nighthawk-firmware", "jio-airfiber-connected-no-internet", "smart-plug-wont-connect-2-4-ghz-wifi", "tp-link-powerline-adapters-not-pairing", "tp-link-deco-red-light", "gl-inet-beryl-ax-192-168-8-1-hotel-wifi"):
             hero_html = (
                 f'<figure><img src="{escape(p["image"])}" alt="{escape(p["image_alt"])}" '
                 'width="1200" height="675" fetchpriority="high" decoding="async" '
