@@ -2892,52 +2892,75 @@ GUIDE_POSTS = [
         ],
         "bottom_line": "Set Primary and Secondary DNS under your router's WAN or DHCP Server settings to <code>1.1.1.1</code>/<code>1.0.0.1</code> for speed or <code>9.9.9.9</code> for malware filtering, then flush client caches.",
     },
-    {
-        "slug": "guest-wifi-network-setup",
-        "url": "/howto/guest-wifi-network-setup/",
-        "anchor_id": "guest-network",
-        "featured": False,
-        "badge": "Security",
-        "category": "Security & DNS",
-        "category_key": "security",
-        "meta_title": "How to Set Up a Secure Guest Wi-Fi Network (2026)",
-        "meta_desc": "Create an isolated Guest Wi-Fi SSID with AP Client Isolation enabled to protect your NAS, computers, and smart-home devices from untrusted traffic.",
-        "headline": "How to Set Up a Secure Guest Wi-Fi Network",
-        "short_title": "Guest Wi-Fi Setup",
-        "excerpt": "Segment visitors and untrusted IoT gadgets onto an isolated Guest SSID with local-network access blocked so personal laptops and NAS drives stay unreachable.",
-        "date_published": "2026-02-15",
-        "date_modified": "2026-11-11",
-        "read_time": "4 min read",
-        "tags": ["Guest Network", "AP Isolation", "IoT Security"],
-        "body_html": """
-      <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
-        A Guest Network broadcasts an isolated wireless SSID that gives visitors outbound internet connectivity while <strong>blocking access to your local subnet</strong>&mdash;shielding shared drives, NAS backups, printers, and router management consoles.
-      </p>
-      <h2>Configuring Client-Isolated Guest Wi-Fi</h2>
-      <ol>
-        <li>Open your router&rsquo;s admin interface and select <strong>Guest Network</strong> in the main sidebar or Wireless menu.</li>
-        <li>Enable the <strong>2.4 GHz</strong> guest toggle (best compatibility for smart gadgets) and optionally <strong>5 GHz</strong> for visiting phones and laptops.</li>
-        <li>Give it an obvious SSID name such as <em>Home_Guest</em> so guests do not ask for your primary password.</li>
-        <li>Set a distinct passphrase with <strong>WPA2/WPA3-Personal</strong> and print a scannable sign using our <a href="/tools/wifi-qr-code/">Wi-Fi QR Code Generator</a>.</li>
-        <li><strong>Verify Local Isolation Is Locked:</strong> Ensure <em>Allow Guests to Access My Local Network</em> / <em>Access Intranet</em> stays <strong>Disabled (OFF)</strong>, or enable <em>AP Isolation</em>.</li>
-      </ol>
-      <h2>Bonus: Isolating Smart Home IoT Devices</h2>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Budget Wi-Fi bulbs, smart plugs, robot vacuums, and generic IP cameras rarely receive long-term security patches. Placing those gadgets on a 2.4 GHz Guest SSID (or a dedicated IoT VLAN) keeps them online while preventing lateral network scanning against your primary work computers.
-      </p>
-""",
-        "faqs": [
-            (
-                "Can guest Wi-Fi users open my router admin page (192.168.1.1)?",
-                "When local network / intranet access is disabled on your Guest SSID, routers block wireless guests from reaching both LAN clients and the router's admin dashboard.",
-            ),
-            (
-                "Should smart home devices go on the guest network?",
-                "Yes, smart plugs and cameras that only need cloud access benefit from guest isolation, whereas Chromecast, AirPlay, and local Home Assistant integrations usually need same-subnet discovery.",
-            ),
-        ],
-        "bottom_line": "Enable a dedicated Guest SSID with WPA2/WPA3 encryption and leave local intranet access disabled so visitors and budget smart-home gadgets cannot probe your personal devices or router dashboard.",
-    },
+    {'slug': 'guest-wifi-network-setup',
+     'url': '/howto/guest-wifi-network-setup/',
+     'anchor_id': 'guest-network',
+     'featured': False,
+     'badge': 'Security',
+     'category': 'Security & DNS',
+     'category_key': 'security',
+     'meta_title': 'How to Set Up a Secure Guest Wi-Fi Network',
+     'meta_desc': 'Set up guest Wi-Fi with a separate password, block access to your main network, and '
+                  'check that visitors can get online without reaching your private devices.',
+     'headline': 'How to Set Up a Secure Guest Wi-Fi Network',
+     'short_title': 'Guest Wi-Fi Setup',
+     'excerpt': 'Set up a separate guest network and verify what visitors can reach from it.',
+     'date_published': '2026-02-15',
+     'date_modified': '2026-12-17',
+     'read_time': '4 min read',
+     'tags': ['Guest Network', 'AP Isolation', 'IoT Security'],
+     'body_html': '<p><strong>Quick answer:</strong> Create a guest Wi-Fi network with its own password and '
+                  'turn off guest access to your main network. A setting that stops guests from seeing one '
+                  'another is a separate control. Test from a guest-connected device: the internet should '
+                  'work, but a known private device should stay unreachable.</p>\n'
+                  '<h2>Configuring Client-Isolated Guest Wi-Fi</h2>\n'
+                  '<ol>\n'
+                  '<li>From your main network, open your router’s app or <a href="/find-router-ip/">admin '
+                  'page</a> and find <strong>Guest Network</strong>. If you use a separate access point or '
+                  'a mesh in AP mode, check which device manages guest access.</li>\n'
+                  '<li>Choose which bands to offer. Turn on 2.4 GHz if a device needs it; newer phones and '
+                  'laptops don’t need a separate guest network for each band unless your setup calls for '
+                  'it.</li>\n'
+                  '<li>Give guests a recognizable Wi-Fi name, such as <code>Home_Guest</code>, so they know '
+                  'which one to join.</li>\n'
+                  '<li>Set a different password from your main Wi-Fi and use WPA2-Personal or '
+                  'WPA3-Personal, as supported. If you print a <a href="/tools/wifi-qr-code/">Wi-Fi QR '
+                  'code</a>, generate it for the guest network only. Anyone who can scan the code can use '
+                  'the guest password.</li>\n'
+                  '<li>Turn off guest access to your main or local network. On the <a '
+                  'href="https://static.tp-link.com/upload/manual/2025/202501/20250109/1910013878_Archer%20AX73_UG_REV2.0.1.pdf#page=48" '
+                  'rel="nofollow noopener" target="_blank">Archer AX73 V2</a>, TP-Link documents '
+                  '<strong>Allow guests to access your local network</strong> and <strong>Allow guests to '
+                  'see each other</strong> as separate controls. AP or client isolation alone is not proof '
+                  'that guests can’t reach a wired device. On <a '
+                  'href="https://www.asus.com/us/support/faq/1057745/" rel="nofollow noopener" '
+                  'target="_blank">supported ASUS setups in AP mode</a>, the upstream router enforces that '
+                  'separation.</li>\n'
+                  '</ol>\n'
+                  '<p>On your own network, join the guest Wi-Fi with a phone and turn off mobile data '
+                  'briefly so you know the test uses Wi-Fi. Load a public website, then try opening a known '
+                  'private device’s page that works on your main Wi-Fi, such as a printer’s status page. If '
+                  'the private page still loads, don’t share the guest password yet. If it doesn’t, you’ve '
+                  'verified that one check, not every device or service.</p>\n'
+                  '<h2>Bonus: Isolating Smart Home IoT Devices</h2>\n'
+                  '<p>Use a guest or dedicated smart-home network only if you’ve checked what it separates '
+                  'and how your devices are controlled. Some devices work through the manufacturer’s app '
+                  'over the internet. A local hub or casting device may need to communicate directly with '
+                  'the device. If the app works but the hub can’t find the device, <a '
+                  'href="/howto/smart-plug-wont-connect-2-4-ghz-wifi/">check which networks they’re on</a> '
+                  'before changing isolation settings.</p>',
+     'faqs': [('Can guest Wi-Fi users open my router admin page (192.168.1.1)?',
+               'It depends on the router and its settings. On your own network, check your router’s known '
+               'admin address from guest Wi-Fi. If the sign-in appears, don’t enter credentials there. '
+               'Switch back to your main Wi-Fi and check whether your model has a separate setting for '
+               'management access.'),
+              ('Should smart home devices go on the guest network?',
+               'Sometimes. A plug that only needs internet access may work there. A device that relies on '
+               'local discovery can stop showing up in a hub or phone app. Test the control you actually '
+               'need after moving one device, instead of moving everything at once.')],
+     'bottom_line': 'Keep a separate guest password and verify guests get internet without reaching the '
+                    'private devices you checked. Don’t rely on the guest Wi-Fi name or a client isolation '
+                    'toggle to tell you what the network blocks.'},
     {
         "slug": "wifi-7-6ghz-setup-guide",
         "url": "/howto/wifi-7-6ghz-setup-guide/",
