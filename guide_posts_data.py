@@ -2628,52 +2628,58 @@ GUIDE_POSTS = [
         "badge": "IPv6 Networking",
         "category": "Resets & ISP Bridge",
         "category_key": "recovery",
-        "meta_title": "IPv6 Default Gateway Discovery & fe80::1 Guide (2026)",
-        "meta_desc": "Understand IPv6 link-local gateway addresses like fe80::1, Neighbor Discovery Router Advertisements, and terminal commands to inspect your IPv6 default route.",
-        "headline": "IPv6 Default Gateway Discovery & Link-Local (fe80::1) Guide",
+        "meta_title": 'IPv6 Default Gateway: Find Your Link-Local Next Hop',
+        "meta_desc": 'Find your IPv6 default gateway on Windows, macOS or Linux. Learn why the next hop often starts with fe80: and why it may not open your router’s login page.',
+        "headline": 'IPv6 Default Gateway: Find Your Link-Local Next Hop',
         "short_title": "IPv6 Gateway Discovery",
         "excerpt": "Learn why IPv6 routers show link-local fe80:: addresses instead of 192.168.1.1, and find your active IPv6 default route on Windows, macOS, and Linux.",
         "date_published": "2026-03-01",
-        "date_modified": "2026-11-11",
+        "date_modified": '2026-12-18',
         "read_time": "4 min read",
         "tags": ["IPv6", "fe80::1", "Link-Local", "Terminal"],
         "body_html": """
-      <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
-        While IPv4 home routers isolate LAN devices behind private subnets like <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>, IPv6 assigns globally routable 128-bit prefixes to client devices and discovers routers dynamically using <strong>Link-Local</strong> addresses and <strong>ICMPv6 Neighbor Discovery</strong>.
-      </p>
-      <div class="card" style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; margin: 1.5rem 0;">
-        <h2 style="font-size: 1.15rem; margin-top: 0; color: var(--text-primary);">IPv6 Gateway Architecture Highlights</h2>
-        <ul style="font-size: 0.925rem; color: var(--text-secondary); line-height: 1.65; margin: 0; padding-left: 1.25rem;">
-          <li><strong>Link-Local Prefix (<code>fe80::/10</code>):</strong> Your default IPv6 router gateway is almost always a Link-Local address starting with <code>fe80::</code> (frequently <code>fe80::1</code> or auto-generated from the router&rsquo;s EUI-64 MAC address). Link-local packets never route off your local wire.</li>
-          <li><strong>Router Advertisements (RA):</strong> Unlike IPv4 which relies strictly on DHCP, IPv6 routers broadcast periodic ICMPv6 Type 134 Router Advertisements announcing gateway reachability and MTU.</li>
-          <li><strong>Accessing Web Admin Consoles:</strong> Even on dual-stack IPv6 networks, most consumer router web panels remain simplest to reach over their IPv4 gateway address or local hostname (<a href="/howto/access-my-router-settings-page/">how to access router settings</a>), or bracketed in a browser like <code>http://[fe80::1]</code> when interface zoning permits.</li>
-        </ul>
-      </div>
-      <h2>Find Your IPv6 Default Gateway in Terminal</h2>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Use these built-in commands (or see our full <a href="/find-router-ip/">IP Discovery Guide</a>) to inspect your active IPv6 default route:
-      </p>
-      <div style="margin-bottom: 1rem;">
-        <div style="font-size: 0.85rem; font-weight: 600; margin-bottom: 0.25rem;">Windows PowerShell:</div>
-        <pre class="code-preview-box"><code>Get-NetRoute -AddressFamily IPv6 | Where-Object DestinationPrefix -eq "::/0"</code></pre>
-      </div>
-      <div style="margin-bottom: 1rem;">
-        <div style="font-size: 0.85rem; font-weight: 600; margin-bottom: 0.25rem;">macOS / Linux Terminal:</div>
-        <pre class="code-preview-box"><code>netstat -rn -f inet6 | grep default    # macOS
-ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
-      </div>
+<p style="font-size:1.075rem;color:var(--text-secondary);line-height:1.75;">To find your IPv6 default gateway, look for the default route on the Wi-Fi or Ethernet adapter you’re using. Its next hop will often start with <code>fe80:</code>. That’s normal. The next hop tells you where IPv6 traffic goes, but it doesn’t tell you which address to open for router settings.</p>
+<h2 id="ipv6-gateway-architecture-highlights">IPv6 Gateway Architecture Highlights</h2>
+<p><strong>The gateway and your device can both have link-local addresses.</strong> An address from <code>fe80::/10</code> is usable on the local link. When you see a link-local address in your adapter’s address list, that one belongs to your device. To find the router, look at the <strong>next hop</strong> in the route table. It can be <code>fe80::1</code> or another address.</p>
+<p><strong>How the route gets there.</strong> On many networks, the router sends IPv6 Router Advertisements from its link-local address. A nonzero router lifetime tells the device it can consider the sender as a default router. These messages use IPv6 multicast or, in some cases, a unicast reply; they aren’t broadcasts. IPv4 can learn its own gateway through DHCP or use manual settings. The two defaults can coexist: your IPv4 gateway could be <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> while IPv6 uses a separate next hop. See <a href="https://www.rfc-editor.org/rfc/rfc4861.html#section-6.3.4" target="_blank" rel="nofollow noopener">IPv6 Neighbor Discovery, section 6.3.4</a>.</p>
+<p><strong>Opening router settings is a separate task.</strong> Use the model’s documented app, hostname or management IP. A link-local address belongs to a particular interface, which is why you might see a suffix such as <code>%en0</code>. Don’t assume a route-table value is a working browser URL. The <a href="https://www.rfc-editor.org/rfc/rfc9844.html#section-5" target="_blank" rel="nofollow noopener">IPv6 zone identifier standard</a> doesn’t define how to fetch one in a browser.</p>
+<h2 id="find-your-ipv6-default-gateway-in-terminal">Find Your IPv6 Default Gateway in Terminal</h2>
+<p>Run the command for your computer while it’s connected to the network you want to check. These commands display routes; they don’t change any settings.</p>
+<p><strong>Windows PowerShell</strong></p>
+<pre class="code-preview-box"><code>Get-NetRoute -AddressFamily IPv6 -DestinationPrefix &#39;::/0&#39; |
+    Format-Table InterfaceAlias, InterfaceIndex, NextHop</code></pre>
+<p>Find the row for the Wi-Fi or Ethernet adapter you’re actually using. Then read its <strong>NextHop</strong>. If you see a VPN adapter as well as Wi-Fi, those are different routes; don’t use the first row as proof that it belongs to the home router.</p>
+<p><strong>macOS Terminal</strong></p>
+<pre class="code-preview-box"><code>netstat -rn -f inet6 | grep &#39;^default&#39;</code></pre>
+<p>Find the <code>default</code> row associated with the active network interface and read its <strong>Gateway</strong> column. An address like <code>fe80::1%en0</code> combines a next-hop address and a local interface identifier. The interface name is an example, not a fixed value for every Mac.</p>
+<p><strong>Linux Terminal</strong></p>
+<pre class="code-preview-box"><code>ip -6 route show default</code></pre>
+<p>Read the address after <code>via</code> and the interface after <code>dev</code>, if shown. If you see multiple routes, match the interface to the Wi-Fi or cable you’re troubleshooting instead of assuming any one entry belongs to your router.</p>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<thead>
+<tr class="header">
+<th>What you see</th>
+<th>How to read it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A <code>fe80:</code> next hop on the right adapter</td>
+<td>Normal for IPv6. It doesn’t prove that the internet works or that the router accepts web logins there.</td>
+</tr>
+<tr class="even">
+<td>Default routes on multiple adapters</td>
+<td>Check which adapter you’re troubleshooting. A VPN or another network connection may have a separate default.</td>
+</tr>
+<tr class="odd">
+<td>No IPv6 default on that adapter</td>
+<td>You haven’t found a default IPv6 path on that link. IPv4 may still be working; don’t disable IPv6 based on this result alone.</td>
+</tr>
+</tbody>
+</table></div>
 """,
-        "faqs": [
-            (
-                "Why is my IPv6 default gateway fe80::1 instead of 192.168.1.1?",
-                "IPv6 uses Link-Local addresses from the fe80::/10 range for next-hop routing on the local link rather than global unicast or RFC 1918 addresses.",
-            ),
-            (
-                "Can I open my router login page using an IPv6 link-local address?",
-                "Most consumer browsers restrict raw zone-indexed link-local URLs for security, so opening your router's IPv4 management IP (like 192.168.1.1) or local domain remains more reliable.",
-            ),
-        ],
-        "bottom_line": "IPv6 default gateways appear as Link-Local <code>fe80::</code> addresses (visible via <code>Get-NetRoute</code> or <code>ip -6 route</code>), while day-to-day router administration continues cleanly over your IPv4 gateway IP.",
+        "faqs": [('Why is my IPv6 default gateway fe80::1 instead of 192.168.1.1?', 'Those are addresses from different protocols. Your router can have a link-local IPv6 next hop such as fe80::1 and a private IPv4 management address such as 192.168.1.1 at the same time. Neither address is mandatory for your model.'), ('Can I open my router login page using an IPv6 link-local address?', 'Don’t assume the next hop is a login address. Use the app, hostname or management address your router maker or provider documents. If you see an unexpected sign-in page or certificate warning, verify that you’ve reached the right device before entering your credentials.')],
+        "bottom_line": 'Use the route table to see how your device reaches other IPv6 networks. If you’re trying to change a Wi-Fi setting or open a dashboard, follow the <a href="https://routeriphub.com/howto/access-my-router-settings-page/">router settings guide</a> and check the <a href="https://routeriphub.com/find-router-ip/">address your device actually reports</a> rather than guessing from an example.',
     },
 
     {
