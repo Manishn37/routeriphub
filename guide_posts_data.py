@@ -296,118 +296,7 @@ TENDA_WIFI_PASSWORD_BODY = """
 <p>If another device still has a working saved Wi-Fi password, try that first. If you can already open router settings, change the Wi-Fi password there; there is no need to reset the whole router.</p>
 """
 
-INSTALL_WIFI_EXTENDER_BODY = """
-      <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
-        <strong>Quick Summary:</strong> Pair your extender in the same room as the router. If you use WPS, check which button your model says to press first. After pairing, move the extender toward the weak room. Check the router-link light against your model’s LED chart, then test the connection from that room.
-      </p>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/wifi-extender-initial-setup-near-router.webp" width="1264" height="848" fetchpriority="high" alt="Dual-band Wi-Fi extender plugged into a wall outlet near a main wireless router for initial setup">
-        <figcaption>Always pair your Wi-Fi extender in the same room as your main router first before moving it toward the dead zone.</figcaption>
-      </figure>
-
-      <h2>Don&rsquo;t Plug It Into the Dead Zone First</h2>
-      <p style="color: var(--text-secondary); line-height: 1.75;">
-        Skip the dead zone. Most people unbox a Wi-Fi extender, walk straight into the bedroom with one bar of Wi-Fi, plug it into the wall behind a dresser, and wonder why speeds still stink. An extender can only rebroadcast the signal strength it receives at its own outlet. Put it in a dead zone, and it happily repeats dead internet at full signal bars.
-      </p>
-      <p style="color: var(--text-secondary); line-height: 1.75;">
-        Do initial pairing inside the same room as your main router first. Once the handshake succeeds and you confirm devices can browse through it, unplug it and move it to its permanent hallway or midway outlet.
-      </p>
-
-      <h2>Step 1: Pick Your Setup Method (WPS, App, or Browser)</h2>
-      <p style="color: var(--text-secondary); line-height: 1.75;">
-        Use the setup method your extender supports. If your router has WPS turned off, use the model’s app or browser wizard instead.
-      </p>
-
-      <div class="table-responsive">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Setup Method</th>
-              <th>Best When</th>
-              <th>Check first</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>WPS Button</strong></td>
-              <td>Both devices support push-button WPS</td>
-              <td>Which device goes first in your manual</td>
-            </tr>
-            <tr>
-              <td><strong>Vendor Mobile App</strong></td>
-              <td>You bought a TP-Link (<strong>Tether</strong>), Netgear (<strong>Nighthawk</strong>), or ASUS extender</td>
-              <td>Which app supports your exact model</td>
-            </tr>
-            <tr>
-              <td><strong>Web Browser</strong></td>
-              <td>WPS fails, or you&rsquo;re wiring the unit as an <strong>Access Point (AP)</strong></td>
-              <td>Your model’s local setup address</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3>Method A: Pair With WPS</h3>
-      <p>Plug the extender in near the router and wait for the model’s ready light. Follow the exact manual for button order, press length and pairing window, especially if WPS and Reset share a button.</p>
-      <ul>
-        <li><a href="https://www.tp-link.com/us/user-guides/re200_v5%26re220_v3/chapter-2-set-up-internet-connection" target="_blank" rel="nofollow noopener">TP-Link RE200 V5 / RE220 V3</a>: Press WPS on the router first, then the extender within the manual’s window.</li>
-        <li><a href="https://www.downloads.netgear.com/files/GDC/EXS25/EXS25_QSG_EN.pdf#page=2" target="_blank" rel="nofollow noopener">NETGEAR EXS25</a>: Press WPS on the extender first, then WPS or Sync on the router within two minutes.</li>
-      </ul>
-      <p>Check the documented pairing indicator before moving the extender. If WPS fails, use the app or browser setup supported by your model instead.</p>
-
-      <h3>Method B: Use the Extender’s App</h3>
-      <ol><li>Open the app documented for your model, such as TP-Link Tether or NETGEAR Nighthawk on compatible models.</li><li>Join the extender’s setup Wi-Fi only if the app asks. Make sure you're connected to the device you own.</li><li>Select your home Wi-Fi, enter its current password and follow the prompts until setup finishes. Join the extended network and confirm that a site loads before moving the extender.</li></ol>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/wifi-extender-setup-wizard-ssid-selection.webp" width="1200" height="675" loading="lazy" alt="Diagram showing the extender connecting to the main router’s existing Wi-Fi during setup.">
-        <figcaption>During app or browser setup, select the main router’s Wi-Fi when prompted. Supported bands and extended network names depend on the extender and setup mode.</figcaption>
-      </figure>
-
-      <h3>Method C: Use the Model’s Browser Setup</h3>
-      <ol><li>Join the extender’s documented setup Wi-Fi, or use Ethernet if the manual supports setup over its port.</li><li>Type the documented setup address in the browser address bar. See the <a href="/extenders/tplinkrepeater-net/">TP-Link setup address guide</a> or the <a href="/extenders/mywifiext-net/">NETGEAR setup address guide</a> if your model lists one of those names.</li><li>Use the setup wizard to select your home Wi-Fi and join it. The extender’s management password, if requested, is separate from the password for joining your home Wi-Fi.</li></ol>
-      <p>After pairing, the setup hostname may still work on the correct network. If it doesn’t, look for the extender’s current IP address in your router’s connected-device list. If you see an unexpected sign-in page or security warning, verify the address before entering a password.</p>
-
-      <h2>Step 2: Match Your Wi-Fi Name or Add <code>_EXT</code>?</h2>
-      <p style="color: var(--text-secondary); line-height: 1.75;">
-        During setup, the wizard asks whether to mirror your router&rsquo;s exact SSID or append <code>_EXT</code> (like <code>HomeWiFi_EXT</code>). Which one works better depends on your router hardware:
-      </p>
-      <ul>
-        <li><strong>Same SSID (Best for OneMesh / EasyMesh routers):</strong> If you paired a TP-Link RE715X or RE3200BE with a matching TP-Link mesh router, keep the exact same name and password so your phone hands off seamlessly as you walk upstairs.</li>
-        <li><strong>Separate <code>_EXT</code> SSID (Best for older non-mesh routers):</strong> Standard routers lack coordinated roaming, which makes phones stubbornly cling to one weak bar from downstairs even when you&rsquo;re standing right next to the extender. Adding <code>_EXT</code> lets you switch manually when speeds drop.</li>
-      </ul>
-
-      <h2>Step 3: Place the Extender Using the Halfway Rule</h2>
-      <p style="color: var(--text-secondary); line-height: 1.75;">
-        Start with an outlet about halfway toward the weak room. If the extender’s signal from the router is already poor there, move it closer to the router. Check the <strong>Signal</strong> or <strong>Router Link</strong> light in your model’s LED chart; the Power and WPS lights answer different questions. For example, solid amber on the EXS25’s Router Link light means a good link. It doesn’t mean every extender with an amber light needs moving.
-      </p>
-      <p>Join the extended network and test from the problem room. If the connection still drops, try a closer outlet or a wired <a href="/howto/two-routers-access-point-mode/">access point</a> if your hardware supports it.</p>
-
-      <h2>Step 4: Repeater Mode vs. Access Point (AP) Mode</h2>
-      <p style="color: var(--text-secondary); line-height: 1.75;">
-        Standard wireless repeating cuts real-world throughput on single-radio extenders because the radio has to listen to your router and talk to your laptop on the same band. If your model supports Access Point mode and you have Ethernet back to the router, you can use a wired uplink. A cable from your laptop or console to the extender alone does not wire the extender back to the router.
-      </p>
-      <ol>
-        <li>Log into the extender&rsquo;s web portal (or Tether/Nighthawk app) and switch <strong>Operation Mode</strong> from <strong>Range Extender</strong> to <strong>Access Point</strong>.</li>
-        <li>Run an Ethernet cable from your main router or network switch to the extender’s Ethernet port.</li>
-        <li>Confirm your Wi-Fi SSID and <strong>WPA3/WPA2-PSK</strong> password, then save.</li>
-      </ol>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/wifi-extender-ethernet-access-point-mode.webp" width="1264" height="848" loading="lazy" alt="Ethernet cable plugged into a Wi-Fi extender for Access Point mode">
-        <figcaption>An Ethernet cable connects the extender back to the router in Access Point mode.</figcaption>
-      </figure>
-
-      <p style="color: var(--text-secondary); line-height: 1.75;">
-        Before choosing wired access point mode, check the port speed for your hardware revision. A 100 Mbps Ethernet port can cap throughput even when the Wi-Fi signal looks strong.
-      </p>
-
-      <h2>Quick Fixes When Setup Fails (and How to Keep It Fast)</h2>
-      <ul>
-        <li><strong>WPS times out:</strong> Recheck the order in your manual and confirm both devices support push-button WPS. If WPS is unavailable or disabled, use the supported app or browser method.</li>
-        <li><strong>The extender connects but there’s no internet:</strong> Test a device on the main router first. If that works, recheck that the extender selected the right network and is in range. Re-run its setup wizard before considering a factory reset. If a reset is needed, use the exact model’s instructions.</li>
-        <li><strong>Speeds are poor in the far room:</strong> Move the extender toward the router and test again. Try the extended network from the same device before comparing the results.</li></ul>
-"""
+INSTALL_WIFI_EXTENDER_BODY = '<p><strong>Quick Summary:</strong> Set up the extender near your router and confirm that a device can browse through it. Then move it toward the weak room and check the router-link indicator at the new outlet. If the extender supports Access Point mode and you can run Ethernet back to the router, you can skip the wireless relay.</p>\n<figure class="guide-figure">\n        <img src="/images/howto/wifi-extender-initial-setup-near-router.webp" width="1264" height="848" fetchpriority="high" alt="Dual-band Wi-Fi extender plugged into a wall outlet near a main wireless router for initial setup">\n        <figcaption>Start setup near the router. After pairing, move the extender to an outlet where it still gets a usable signal.</figcaption>\n      </figure>\n\n<h2 id="dont-plug-it-into-the-dead-zone-first">Don’t Plug It Into the Dead Zone First</h2>\n<p>A phone can show full Wi-Fi bars next to an extender even when the extender’s link back to the router is weak. Those bars describe the phone’s connection to the extender. They don’t tell you whether the extender can reach the router reliably.</p>\n<p>Set it up near the router first. Before moving it, join the extended network on one device and open a page that isn’t already cached. If that fails in the same room, fix the pairing or internet connection first. Moving the extender adds another variable.</p>\n<h2 id="step-1-pick-your-setup-method-wps-app-or-browser">Step 1: Pick Your Setup Method (WPS, App, or Browser)</h2>\n<p>Use the setup method your extender supports. If your router has WPS turned off, use the model’s app or browser wizard instead.</p>\n<div class="table-responsive"><table class="data-table">\n<thead>\n<tr class="header">\n<th>Setup Method</th>\n<th>Best When</th>\n<th>Check first</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td><strong>WPS Button</strong></td>\n<td>Both devices support push-button WPS</td>\n<td>Which device goes first in your manual</td>\n</tr>\n<tr class="even">\n<td><strong>Vendor Mobile App</strong></td>\n<td>You bought a TP-Link (<strong>Tether</strong>), Netgear (<strong>Nighthawk</strong>), or ASUS extender</td>\n<td>Which app supports your exact model</td>\n</tr>\n<tr class="odd">\n<td><strong>Web Browser</strong></td>\n<td>WPS is unavailable, or your model documents web setup</td>\n<td>The correct setup Wi-Fi, local address and model revision</td>\n</tr>\n</tbody>\n</table></div>\n<h3 id="method-a-pair-with-wps">Method A: Pair With WPS</h3>\n<p>Plug the extender in near the router and wait for the model’s ready light. Follow the exact manual for button order, press length and pairing window, especially if WPS and Reset share a button.</p>\n<ul>\n<li><strong>TP-Link RE200 V5 / RE220 V3</strong>: Press WPS on the router first, then the extender within the manual’s window.</li>\n<li><a href="https://www.downloads.netgear.com/files/GDC/EXS25/EXS25_QSG_EN.pdf#page=2" rel="nofollow noopener" target="_blank">NETGEAR EXS25</a>: Press WPS on the extender first, then WPS or Sync on the router within two minutes.</li>\n</ul>\n<p>Check the documented pairing indicator before moving the extender. If WPS fails, use the app or browser setup supported by your model instead.</p>\n<h3 id="method-b-use-the-extenders-app">Method B: Use the Extender’s App</h3>\n<ol type="1">\n<li>Open the app documented for your model, such as TP-Link Tether or NETGEAR Nighthawk on compatible models.</li>\n<li>Join the extender’s setup Wi-Fi only if the app asks. Make sure you\'re connected to the device you own.</li>\n<li>Select your home Wi-Fi, enter its current password and follow the prompts until setup finishes. Join the extended network and confirm that a site loads before moving the extender.</li>\n</ol>\n<figure class="guide-figure">\n        <img src="/images/howto/wifi-extender-setup-wizard-ssid-selection.webp" width="1200" height="675" loading="lazy" alt="Diagram showing the extender connecting to the main router’s existing Wi-Fi during setup.">\n        <figcaption>During app or browser setup, select the main router’s Wi-Fi when prompted. Supported bands and extended network names depend on the extender and setup mode.</figcaption>\n      </figure>\n\n<h3 id="method-c-use-the-models-browser-setup">Method C: Use the Model’s Browser Setup</h3>\n<ol type="1">\n<li>Join the extender’s documented setup Wi-Fi, or use Ethernet if the manual supports setup over its port.</li>\n<li>Type the documented setup address in the browser address bar. See the <a href="/extenders/tplinkrepeater-net/">TP-Link setup address guide</a> or the <a href="/extenders/mywifiext-net/">NETGEAR setup address guide</a> if your model lists one of those names.</li>\n<li>Use the setup wizard to select your home Wi-Fi and join it. The extender’s management password, if requested, is separate from the password for joining your home Wi-Fi.</li>\n</ol>\n<p>After pairing, the setup hostname may still work on the correct network. If it doesn’t, look for the extender’s current IP address in your router’s connected-device list. If you see an unexpected sign-in page or security warning, verify the address before entering a password.</p>\n<h2 id="step-2-match-your-wi-fi-name-or-add-ext">Step 2: Match Your Wi-Fi Name or Add <code>_EXT</code>?</h2>\n<p>A separate name such as <code>HomeWiFi_EXT</code> makes the first test easier: you can see which network your phone joined without reading a device list. If the speed drops after you leave the room, switch back to the main network and compare from the same spot.</p>\n<p>Keeping one network name is more convenient after setup. Check whether your exact router, extender and firmware support the same mesh system if you want coordinated roaming. Matching the name and password alone doesn’t make two devices a mesh, and a phone may stay connected to the access point it was already using.</p>\n<p>If you keep the names identical, check the extender’s connected-device list, if available, to see whether your test phone actually joined it. Otherwise a successful test may still be measuring the main router.</p>\n<h2 id="step-3-place-the-extender-using-the-halfway-rule">Step 3: Place the Extender Using the Halfway Rule</h2>\n<p>Start with an outlet about halfway toward the weak room. If the extender’s signal from the router is already poor there, move it closer to the router. Check the <strong>Signal</strong> or <strong>Router Link</strong> light in your model’s LED chart; the Power and WPS lights answer different questions. For example, solid amber on the EXS25’s Router Link light means a good link. It doesn’t mean every extender with an amber light needs moving.</p>\n<p>Give the extender time to reconnect after moving it. Check the router-link light first. Then join the extended network and test from the problem room using the same device and the same task, such as a video call or a page that refreshes. Compare with and without the extender if it’s unclear whether the room improved.</p>\n<div class="table-responsive"><table class="data-table">\n<thead>\n<tr class="header">\n<th>What you see</th>\n<th>What to try</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td>Extender has power, but its router-link light shows a weak connection</td>\n<td>Move it one outlet closer to the router and recheck the light before testing the room.</td>\n</tr>\n<tr class="even">\n<td>Router link looks good, but the phone loses Wi-Fi in the room</td>\n<td>Try another outlet with fewer walls between the extender and the room. Check the router link again after moving it.</td>\n</tr>\n<tr class="odd">\n<td>Both links seem good, but the same problem happens on the main Wi-Fi</td>\n<td>Fix the router or internet outage before changing the extender setup.</td>\n</tr>\n</tbody>\n</table></div>\n<p>A wired <a href="/howto/two-routers-access-point-mode/">access point</a> is an option if no outlet gives you a good link to both places.</p>\n<h2 id="step-4-repeater-mode-vs-access-point-ap-mode">Step 4: Repeater Mode vs. Access Point (AP) Mode</h2>\n<p>In repeater mode the extender reaches the router over Wi-Fi. In Access Point mode on compatible models, an Ethernet cable carries that connection. A cable from your console to the extender can give the console a wired connection to the extender while the extender still uses a wireless connection back to the router.</p>\n<div class="table-responsive"><table class="data-table">\n<thead>\n<tr class="header">\n<th>The cable runs between…</th>\n<th>What to check</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td>Router LAN port (or its switch) and the extender</td>\n<td>Use the extender’s documented AP mode when it supports a wired uplink. Check the manual for when to connect the cable and how to switch modes.</td>\n</tr>\n<tr class="even">\n<td>Extender and a laptop or console</td>\n<td>In repeater mode, this is a wired client connection on models that support it. The link back to the router is still wireless.</td>\n</tr>\n<tr class="odd">\n<td>Router and extender, but the model has no AP mode</td>\n<td>Don’t assume an Ethernet socket makes it a wired access point. Check the manual before adding the cable.</td>\n</tr>\n</tbody>\n</table></div>\n<p>After switching to AP mode, join the Wi-Fi from a separate device and confirm it gets online. Use a security mode supported by the extender and your devices; don’t switch to an open network to complete setup.</p>\n<figure class="guide-figure">\n        <img src="/images/howto/wifi-extender-ethernet-access-point-mode.webp" width="1264" height="848" loading="lazy" alt="Ethernet cable plugged into a Wi-Fi extender for Access Point mode">\n        <figcaption>Use an Ethernet connection back to your router only if your extender supports Access Point mode.</figcaption>\n      </figure>\n\n<p>Before choosing wired AP mode, check the port speed for your hardware revision. The <a href="https://www.tp-link.com/us/home-networking/range-extender/re315/" rel="nofollow noopener" target="_blank">U.S. TP-Link RE315 specifications</a> list a 10/100 Mbps Ethernet port. In AP mode, traffic crossing that wired link cannot exceed its link rate, and usable throughput is lower. A bigger number on the Wi-Fi box doesn’t change that port.</p>\n<h2 id="quick-fixes-when-setup-fails-and-how-to-keep-it-fast">Quick Fixes When Setup Fails (and How to Keep It Fast)</h2>\n<ul>\n<li><strong>WPS times out:</strong> Recheck the order in your manual and confirm both devices support push-button WPS. If WPS is unavailable or disabled, use the supported app or browser method.</li>\n<li><strong>The extender connects but there’s no internet:</strong> Test a device on the main router first. If that works, recheck that the extender selected the right network and is in range. Re-run its setup wizard before considering a factory reset. If a reset is needed, use the exact model’s instructions.</li>\n<li><strong>Speeds are poor in the far room:</strong> Move the extender toward the router and test again. Compare from the same spot on the same device. If the improvement still isn’t clear, use a separate extender name temporarily so you know which connection you’re measuring.</li>\n</ul>'
 
 LPB_PISO_WIFI_BODY = """
       <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
@@ -1772,34 +1661,33 @@ GUIDE_POSTS = [
         "short_title": "Install a WiFi Extender",
         "excerpt": "Pair your extender near the router, follow your model’s WPS order or setup wizard, then move it to an outlet where it still gets a good router signal.",
         "date_published": "2026-12-09",
-        "date_modified": "2026-12-13",
+        "date_modified": '2026-12-18',
         "read_time": "6 min read",
         "tags": ["Wi-Fi Extender", "WPS Setup", "AP Mode", "Dead Zones"],
         "image": "/images/howto/wifi-extender-initial-setup-near-router.webp",
         "body_html": INSTALL_WIFI_EXTENDER_BODY,
-        "faqs": [
-            (
-                "What is a Wi-Fi extender and how does it work?",
-                "A Wi-Fi extender receives the existing wireless signal from your main router and rebroadcasts it to rooms with weak coverage. Placing it roughly halfway between your router and the dead zone extends usable Wi-Fi range without pulling new Ethernet cables through walls.",
-            ),
-            (
-                "Can a Wi-Fi extender increase my internet speed?",
-                "No. An extender never pushes speeds higher than your ISP plan, and wireless repeater mode typically cuts available bandwidth because one radio splits airtime between your router and your devices. If your extender supports Access Point mode, a wired link back to the router avoids the wireless relay hop. Actual speed still depends on the Ethernet port, Wi-Fi link and service plan.",
-            ),
-            (
-                "Do I set up a Wi-Fi extender near the router or in the dead zone?",
-                "Pair in the same room as the router. After pairing, move the extender toward the weak room, but keep it within good range of the router. Confirm the router-link indicator using your model’s LED chart and test from the room you want to cover.",
-            ),
-            (
-                "Why won't tplinkrepeater.net or mywifiext.net load?",
-                "During setup, join the extender’s documented setup network and enter its local address. After pairing, some models still accept the hostname. If it fails, find the extender’s current IP in your router’s connected-device list.",
-            ),
-            (
-                "Should a Wi-Fi extender have the same name as my router?",
-                "Keep the same SSID if both your router and extender support OneMesh or EasyMesh for automatic roaming. On older non-mesh hardware, adding _EXT lets you force stubborn phones onto the stronger extender signal manually.",
-            ),
-        ],
-        "bottom_line": "Start near your router, then choose an outlet that still gets a good signal. Check the LED meaning in your model’s manual. If you have Ethernet back to the router and your extender supports Access Point mode, wired mode avoids the wireless relay hop.",
+        "faqs": [('What is a Wi-Fi extender and how does it work?',
+                  'A Wi-Fi extender receives the existing wireless signal from your main router and rebroadcasts '
+                  'it to rooms with weak coverage. Placing it roughly halfway between your router and the dead '
+                  'zone extends usable Wi-Fi range without pulling new Ethernet cables through walls.'),
+                 ('Can a Wi-Fi extender increase my internet speed?',
+                  'An extender can improve the speed you actually get in a weak room, but it can’t raise the '
+                  'speed of the connection feeding it. A wireless relay can cost airtime, particularly when both '
+                  'hops share a channel. A wired access point skips the relay; its Ethernet port and Wi-Fi link '
+                  'still matter.'),
+                 ('Do I set up a Wi-Fi extender near the router or in the dead zone?',
+                  'Pair in the same room as the router. After pairing, move the extender toward the weak room, '
+                  'but keep it within good range of the router. Confirm the router-link indicator using your '
+                  'model’s LED chart and test from the room you want to cover.'),
+                 ("Why won't tplinkrepeater.net or mywifiext.net load?",
+                  'During setup, join the extender’s documented setup network and enter its local address. After '
+                  'pairing, some models still accept the hostname. If it fails, find the extender’s current IP '
+                  'in your router’s connected-device list.'),
+                 ('Should a Wi-Fi extender have the same name as my router?',
+                  'Use a separate name during setup if you want to tell the two connections apart. A shared name '
+                  'is convenient later, but doesn’t guarantee roaming. For coordinated roaming, confirm that '
+                  'both devices support the same mesh system on their current firmware.')],
+        "bottom_line": 'Start near your router, then choose an outlet that still gets a good signal. Check the LED meaning in your model’s manual. If you have Ethernet back to the router and your extender supports Access Point mode, wired mode avoids the wireless relay hop.',
     },
     {
         "slug": "access-my-router-settings-page",
