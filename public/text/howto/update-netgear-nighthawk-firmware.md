@@ -7,7 +7,7 @@ Security & DNS 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 [Image: A Wi-Fi router and blue Ethernet cable beside the title How to Update NETGEAR Nighthawk Router Firmware.]
 
-The Nighthawk app says there’s no update, but a NETGEAR support page shows one. Before downloading anything, turn the router over. **The model on the label decides which firmware you can use.** The name on the box, like “Nighthawk AX5400,” isn’t specific enough.
+Check for firmware in the Nighthawk app or the router’s web interface first. If neither offers an update, compare the installed version with NETGEAR’s download for the **exact model on the router label**. Upload manually only when the release notes match that model, then sign back in and verify the installed version.
 
 Take the RAX50 and RAX50v2. They’re both sold as Nighthawk AX6 AX5400 routers, but NETGEAR lists different firmware for them. If the label says **RAX50v2**, the download must list **RAX50v2**. A file for the original RAX50 doesn’t become compatible because it has a recent date or a similar name.
 
@@ -19,13 +19,15 @@ Example model label. Check the label on your own router before downloading firmw
 
 On a supported model, join your Nighthawk’s Wi‑Fi, open the app, tap the picture of your router, and choose **Check for Updates** in Router Settings. If it offers an update, use that route. The app selects the file, so there’s nothing for you to match or upload.
 
+If the app has no update button or can’t find the router, confirm your phone is on the router’s main Wi-Fi. On a supported home router, the local web interface gives you a second way to check. A missing button is not proof that your firmware is current.
+
 You can also check from a wired computer. Plug an Ethernet cable into a LAN port on the router, not the port labeled **WAN** or **Internet**, and plug the other end into your laptop’s Ethernet jack. If your laptop only has USB‑C, use a USB‑C-to-Ethernet adapter on the laptop end.
 
-[Image: Two steps: plug one end of an Ethernet cable into a router LAN port, leaving WAN empty; plug the other end into the laptop’s Ethernet jack.]
+[Image: Illustration showing an Ethernet cable linking a laptop to a router LAN port, distinct from WAN.]
 
 Use a LAN port on the router. Leave the WAN or Internet connection as it is.
 
-From the wired computer, sign in at `routerlogin.net`, then look under **Advanced → Administration → Router Update**. Some models use **Settings → Administration** or call the screen **Firmware Update**. Select **Check**. If the login page won’t open, use the [RouterIPHub guide to finding your router’s current address](https://routeriphub.com/find-router-ip/) before assuming there’s a firmware problem.
+From the wired computer, sign in at `routerlogin.net`, confirm you see the sign-in for your own NETGEAR router, then look under **Advanced → Administration → Router Update**. Some models use **Settings → Administration** or call the screen **Firmware Update**. Select **Check**. If the login page won’t open, use the [RouterIPHub guide to finding your router’s current address](https://routeriphub.com/find-router-ip/) before assuming there’s a firmware problem. The router admin password is separate from the password used to join Wi-Fi or sign in to MyNETGEAR. If a page looks unfamiliar or shows an unexpected security warning, verify the address and connection before entering a password.
 
 ## When “no update” and the download page disagree
 
@@ -37,17 +39,21 @@ Here’s how to read the result:
 | --- | --- |
 | NETGEAR lists a newer release for your exact model, but the router doesn’t offer it. | Follow that release’s manual update instructions. |
 | The file you found is for a similar model, a different revision, or an unclear match. | Stop. Don’t upload it as a test. |
+| The installed version matches the newest release for the exact model. | No manual upload is needed just because another model has a different version number. |
+| The update screen shows a different version after the router restarts. | Confirm the model and read the update message and release notes before any retry. |
 | The installed version is current, but the model is marked End of Support. | You’re on the last available version, not necessarily a supported one. See [how to check whether your router still gets security updates](https://routeriphub.com/howto/check-router-security-updates/). |
 
 The [December 2026 NETGEAR advisory](https://kb.netgear.com/000071028/December-2026-NETGEAR-Security-Advisory) is a good example of why those distinctions matter. For one issue, it lists **V1.0.18.146** for the RAX50 and **V1.1.7.40** for the RAX50v2. Those are the versions NETGEAR lists as fixing that issue. They’re not a claim about the newest release available today, and they aren’t interchangeable.
 
+A Nighthawk **cable modem router** has a different boundary. NETGEAR documents separate router and cable firmware for models such as the CAX30, CAX30S, and CAX80. You can update the router portion using model-specific instructions, but the ISP controls cable firmware. If only the cable version seems old, check with the ISP; don’t try to load it through the router upload screen.
+
 ## If you need to upload the file yourself
 
-Keep your computer wired to a LAN port and pick a time when a short outage won’t disrupt anyone. Download from the exact model’s support page and unzip the archive if needed. In the router’s update screen, use **Browse** or **Choose File** to select the firmware image identified in the release notes, commonly an `.img` or `.chk` file. Follow [NETGEAR’s manual update instructions](https://kb.netgear.com/app/answers/detail/a_id/23960/~/how-do-i-manually-upgrade-firmware-to-my-netgear-router%3F) and any model-specific directions.
+Keep your computer wired to a LAN port and pick a time when a short outage won’t disrupt anyone. Download from the exact model’s support page and unzip the archive if needed. In the router’s update screen, use **Browse** or **Choose File** to select the firmware image identified in the release notes, commonly an `.img` or `.chk` file. Follow [NETGEAR’s manual update instructions](https://kb.netgear.com/23960) and any model-specific directions.
 
-If the router rejects the file, go back to the label and the release notes. Don’t try a neighboring model’s file. Once the upload starts, leave the power and Ethernet connected and let the router finish restarting.
+If the router rejects the file, go back to the label and the release notes. Don’t try a neighboring model’s file. Once the upload starts, leave the power and Ethernet connected and let the router finish restarting. Your Wi-Fi can disappear briefly during the restart. If the upload page stops responding while the update may still be running, don’t unplug the router or submit the file again.
 
-**Check the version, not just the Wi‑Fi icon.** Sign back in and read the installed firmware version. It should match the release you meant to install. Then open a website from a device on your usual Wi‑Fi. If the old version still shows, check the release notes and any message in the router’s update screen before attempting another upload.
+**Check the version, not just the Wi‑Fi icon.** Sign back in and read the installed firmware version. It should match the release you meant to install. Then open a website from a device on your usual Wi‑Fi. If the old version still shows, check the release notes and any message in the router’s update screen before attempting another upload. If the version is right but a guest network or another setting you rely on is missing, check the release notes for settings that need reconfiguration. Don’t factory-reset just to clear a temporary disconnect.
 
 VB
 
@@ -57,7 +63,7 @@ Senior Technical Support & Network Engineer
 
 Sources NETGEAR support and security advisory
 
-Updated Dec 14, 2026
+Updated Dec 18, 2026
 
 ### Default Gateway Directories & Subnets
 
