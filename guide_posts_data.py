@@ -1960,47 +1960,68 @@ GUIDE_POSTS = [
         "badge": "Wi-Fi Security",
         "category": "Wi-Fi & Mesh",
         "category_key": "wifi",
-        "meta_title": "How to Change Your Wi-Fi Name & Password (2026)",
-        "meta_desc": "Step-by-step guide to changing your wireless SSID and WPA2/WPA3 Wi-Fi password from your router dashboard without locking yourself out.",
-        "headline": "How to Change Your Wi-Fi Name (SSID) & Password",
+        "meta_title": 'How to Change Your Wi-Fi Name (SSID) & Password',
+        "meta_desc": 'Change your Wi-Fi name or password in your router app or settings page. Reconnect your devices, keep the admin password separate, and use guest Wi-Fi.',
+        "headline": 'How to Change Your Wi-Fi Name (SSID) & Password',
         "short_title": "Change Wi-Fi Password",
-        "excerpt": "Update your wireless SSID and switch encryption cleanly to WPA2-PSK (AES) or WPA3-Personal from your router web interface.",
+        "excerpt": 'Change your main or guest Wi-Fi credentials without changing your router’s admin password, then reconnect one device at a time.',
         "date_published": "2026-02-15",
-        "date_modified": "2026-11-11",
+        "date_modified": '2026-12-18',
         "read_time": "4 min read",
         "tags": ["SSID", "WPA3-Personal", "Wi-Fi Password"],
         "body_html": """
-      <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
-        Updating your wireless network credentials prevents unauthorized access, kicks stale devices off your LAN, and strengthens encryption to modern WPA2/WPA3 standards. Before editing wireless keys, make sure you know your router&rsquo;s <a href="/howto/access-my-router-settings-page/">management address and admin login</a>.
-      </p>
-      <h2>Step-by-Step SSID &amp; Passphrase Update</h2>
-      <ol>
-        <li><strong>Access your router dashboard:</strong> Connect to your Wi-Fi or wired LAN port, open a browser, and visit your gateway (such as <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>).</li>
-        <li><strong>Log in:</strong> Enter your administrator username and password from our <a href="/">Master Directory</a> or your router&rsquo;s physical label.</li>
-        <li><strong>Locate Wireless Settings:</strong> Open menus labeled <strong>Wireless</strong>, <strong>Wi-Fi</strong>, or <strong>WLAN Settings</strong>.</li>
-        <li><strong>Update SSID:</strong> Enter your desired wireless network name in the <strong>Network Name (SSID)</strong> field.</li>
-        <li><strong>Select Encryption:</strong> Choose <strong>WPA2-PSK (AES)</strong> or <strong>WPA3-Personal</strong>. Avoid legacy WEP or WPA-TKIP modes, which throttle Wi-Fi 6/7 speeds and expose security flaws.</li>
-        <li><strong>Enter New Password:</strong> Choose a passphrase of at least 12&ndash;16 random characters using our local <a href="/tools/router-password-generator/">Router Password Generator</a>.</li>
-        <li><strong>Save and Reconnect:</strong> Click <strong>Save</strong> or <strong>Apply</strong>. Wireless devices will drop off briefly; reconnect each device with the new passphrase, or print a scan card with the <a href="/tools/wifi-qr-code/">Wi-Fi QR Code Generator</a>.</li>
-      </ol>
-      <h2>Before &amp; After Changing Credentials</h2>
-      <ul>
-        <li><strong>Smart Home &amp; IoT Devices:</strong> Cameras, smart plugs, and wireless printers store old Wi-Fi credentials and will require re-pairing unless you retain the previous SSID name and password pattern.</li>
-        <li><strong>Dual-Band vs. Smart Connect:</strong> If your router broadcasts separate 2.4 GHz and 5 GHz SSIDs, update passwords on both radio tabs or enable Smart Connect band steering.</li>
-        <li><strong>Admin Password vs. Wi-Fi Password:</strong> Changing your wireless key does <em>not</em> update the router&rsquo;s admin dashboard password&mdash;keep those two secrets distinct under <strong>Administration &rsaquo; System</strong>.</li>
-      </ul>
+<p style="font-size:1.075rem;color:var(--text-secondary);line-height:1.75;">Open your router or internet provider’s app, or sign in to the router’s local settings page. Under <strong>Wi-Fi</strong> or <strong>Wireless</strong>, choose the network you want to change, enter the new password, and save. Devices using that network will need the new password. Changing Wi-Fi credentials does not change your router’s admin login.</p>
+<h2 id="step-by-step-ssid-and-passphrase-update">Step-by-Step SSID &amp; Passphrase Update</h2>
+<ol type="1">
+<li><strong>Choose the right network.</strong> Decide whether you’re updating the main Wi-Fi, the guest network or a separately named band. If you’re only changing the password, leave <strong>Network Name (SSID)</strong> alone. Renaming it causes devices to look for a new network as well as requiring them to authenticate.</li>
+<li><strong>Open the router settings.</strong> For equipment managed through an app, start there. For a browser-managed router, connect to the main network or plug into one of the router’s LAN ports and open the address it actually uses. <a href="/howto/access-my-router-settings-page/">Find your router’s management address</a> rather than assuming it’s <a href="/ip/192-168-1-1/">192.168.1.1</a>. Confirm the expected router screen before entering credentials.</li>
+<li><strong>Sign in as the administrator.</strong> Use the admin password you set or the individual setup instructions supplied with your equipment. The label may list multiple passwords; look for the one specifically for management. If you don’t have it, use the manufacturer or provider’s recovery instructions instead of guessing or resetting the router first.</li>
+<li><strong>Find the wireless password field.</strong> Go to the settings for the network name you chose in step one. Depending on your equipment, the setting may be called <strong>Wi-Fi Password</strong>, <strong>Passphrase</strong> or <strong>Network Key</strong>. Don’t change the Internet/WAN login or the password under <strong>Administration</strong>.</li>
+<li><strong>Keep the security mode unless you have a reason to change it.</strong> If it already uses supported WPA2-AES or WPA3 settings, changing only the passphrase is easier to verify. If you are upgrading, use WPA3-Personal where all devices support it, the WPA2/WPA3 transition mode when appropriate, or WPA2-Personal with AES for compatible older devices. Avoid WEP, TKIP and open security on a private home network. <a href="https://support.apple.com/en-us/102766#security" target="_blank" rel="nofollow noopener">Apple’s router guidance</a> explains the compatibility trade-offs. A device that struggles after a security-mode change may need a compatible mode rather than a different password.</li>
+<li><strong>Enter a long, unique passphrase and save.</strong> Use a password manager or choose a passphrase you don’t reuse. Store it securely before you apply the setting. If the router’s minimum rules reject it, check the message for permitted length and characters. Applying changes over Wi-Fi may disconnect the device you’re using; a wired LAN connection helps maintain access, although the router might still restart.</li>
+<li><strong>Test one device first.</strong> Rejoin the intended network on your phone or laptop with the new password. Check that it really is on Wi-Fi rather than falling back to mobile data, then open a site. If it keeps trying the old credentials, use <strong>Forget This Network</strong> or the equivalent, select the network again and enter the new passphrase. Once that works, reconnect everything else.</li>
+</ol>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Router setup</th>
+<th>Where to look</th>
+<th>What to check before saving</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Browser-managed router</td>
+<td><strong>Wi-Fi</strong> or <strong>Wireless</strong> in the local settings. On the Archer AXE75 example in <a href="https://www.tp-link.com/us/support/faq/1217/" target="_blank" rel="nofollow noopener">TP-Link’s guide</a>, choose the wireless settings for the corresponding band.</td>
+<td>The SSID shown is the one your devices actually use.</td>
+</tr>
+<tr class="even">
+<td>App-managed router or mesh</td>
+<td>Open the manufacturer or provider app and select the home network. Google Nest Wifi and Google Wifi use the Wi-Fi network settings in Google Home.</td>
+<td>You’ve selected the right home/network and are editing Wi-Fi, not your app account password.</td>
+</tr>
+<tr class="odd">
+<td>Separately named bands or guest network</td>
+<td>Open the relevant network’s own settings. Some routers group bands under one shared name.</td>
+<td>Updating one SSID may not change the others. Leave unrelated settings as they are unless you mean to change those networks too.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="before-and-after-changing-credentials">Before &amp; After Changing Credentials</h2>
+<ul>
+<li><strong>Plan for devices that won’t prompt.</strong> A phone usually offers to reconnect. A printer, camera, smart plug or extender may need its app or setup screen to learn the new credentials. Start by checking how to update Wi-Fi on the device, rather than factory-resetting it. Check the device’s status again after you connect it; being able to join from a phone doesn’t mean the other device has already rejoined.</li>
+<li><strong>Keep guests separate if you can.</strong> Use a <a href="/howto/guest-wifi-network-setup/">guest network</a> for visitors instead of sharing the main passphrase. If you use a <a href="/tools/wifi-qr-code/">Wi-Fi QR code</a>, regenerate it after changing that network’s password and retire the old printout. Treat the new code like the password: anyone with a copy can read or use the credentials.</li>
+<li><strong>Deal with one change at a time.</strong> If you also switch security modes or merge separate bands, it’s harder to tell why an older device stopped joining. Finish and verify the password change first, then decide whether another change is needed.</li>
+<li><strong>If only one device won’t reconnect, leave the rest alone.</strong> Make sure it is selecting the right SSID, forget the saved network on that device where appropriate, and retry the new password. If every device fails, use the manufacturer app or a wired LAN connection to recheck which network you edited before trying broader changes.</li>
+</ul>
 """,
-        "faqs": [
-            (
-                "Will changing my Wi-Fi password disconnect all devices?",
-                "Yes. As soon as the router applies the updated passphrase, currently connected wireless phones, laptops, and smart TVs must forget or re-enter the new Wi-Fi password.",
-            ),
-            (
-                "Does changing the Wi-Fi password change the router login password?",
-                "No. The wireless passphrase protects Wi-Fi connections, while the administrator password protects the router settings page.",
-            ),
-        ],
-        "bottom_line": "Sign in via your local gateway IP (or wired Ethernet if you want zero interruption while applying changes), select WPA2-AES or WPA3-Personal, save a 12+ character passphrase, and generate a QR code for guests.",
+        "faqs": [('Will changing my Wi-Fi password disconnect all devices?', "Devices using the Wi-Fi network you changed need to reconnect with the new passphrase. Devices using a different unchanged network don't need new credentials. Wired devices aren't authenticated with the Wi-Fi password, although they can briefly lose service if the router restarts while applying the change."), ('Does changing the Wi-Fi password change the router login password?', 'No. The Wi-Fi password lets devices join a network. The router login controls who can change the settings. Use separate passwords and check which one a prompt asks for before entering it.')],
+        "bottom_line": 'Change the passphrase under the intended network’s Wi-Fi settings, save it securely and reconnect one device before updating the rest. Leave other settings alone unless you need to change them. If your goal is to give visitors access, change or create a guest network rather than handing out the main password.',
     },
     {
         "slug": "30-second-hard-factory-reset",
