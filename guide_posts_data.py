@@ -4321,554 +4321,380 @@ ip -6 route show default               # Linux (Ubuntu/Debian)</code></pre>
       </div>
 """
     },
-    {
-        "slug": "spectrum-router-blinking-red-light",
-        "url": "/howto/spectrum-router-blinking-red-light/",
-        "anchor_id": "spectrum-router-blinking-red-light",
-        "featured": False,
-        "badge": "Spectrum Diagnostics",
-        "category": "Resets & ISP Bridge",
-        "category_key": "recovery",
-        "meta_title": "What Does a Blinking Red Light Mean on a Spectrum Router?",
-        "meta_desc": "Learn what a blinking red light on your Spectrum router or modem means, common signal or cable causes, and fast troubleshooting steps to restore internet.",
-        "headline": "What Does a Blinking Red Light Mean on a Spectrum Router or Modem?",
-        "short_title": "Spectrum Router Blinking Red Light",
-        "excerpt": "Understand what a blinking red light on a Spectrum router or modem means, how to fix loose cables, power cycle properly, and resolve connection errors.",
-        "date_published": "2026-03-29",
-        "date_modified": "2026-03-29",
-        "read_time": "7 min read",
-        "tags": ["Spectrum", "Router", "Modem", "Red Light", "Troubleshooting"],
-        "image": "/images/howto/spectrum-router-blinking-red-light.webp",
-        "faqs": [
-            (
-                "Why is my Spectrum router or modem blinking red?",
-                "A blinking red light indicates that your Spectrum device is attempting to establish a connection but cannot sync with the Spectrum headend network. Common causes include a loose or disconnected coaxial cable, a regional ISP service outage, an unprovisioned hardware MAC address, or a temporary gateway firmware crash that requires a power cycle."
-            ),
-            (
-                "How long should I wait for a Spectrum router to connect after a restart?",
-                "You should wait at least 5 to 10 minutes after plugging your Spectrum modem and router back in. The modem must lock onto downstream and upstream DOCSIS channels, perform ranging, and acquire an IP via DHCP before the router can turn solid blue. If the red light blinks continuously for over 15 to 20 minutes, an outage or physical line fault is likely present."
-            ),
-            (
-                "What is the difference between a blinking red light and a solid red light on Spectrum equipment?",
-                "A blinking red light means the device is actively attempting to establish network handshake and signal acquisition. A solid red light signifies a critical failure, such as complete absence of broadband signal, an invalid account status, an incompatible hardware provisioning error, or a severe internal hardware fault."
-            ),
-            (
-                "Should I press the red Reset button when the light is blinking red?",
-                "No. Do not press the pinhole Reset button as an initial troubleshooting step. Pressing Reset clears your custom Wi-Fi network name (SSID), Wi-Fi password, port forwarding rules, and can require time-consuming reactivation through the My Spectrum app. Always perform a 60-second power cycle (unplugging the power adapter) first."
-            ),
-            (
-                "Can a loose coaxial cable cause the blinking red light?",
-                "Yes. A loose, corroded, or poorly shielded coaxial cable is one of the leading causes of blinking red lights on Spectrum modems. Even half a turn of looseness on the coaxial F-connector can introduce signal leakage (ingress/egress) and disrupt upstream DOCSIS bonding."
-            ),
-            (
-                "How can I tell if the issue is a Spectrum area outage or my hardware?",
-                "Open the My Spectrum app on your smartphone using cellular data, or log into your account at Spectrum.net. Spectrum displays real-time banner alerts if your neighborhood is affected by an outage or maintenance event. You can also check if neighbors are experiencing connectivity loss."
-            )
-        ],
-        "bottom_line": "A blinking red light on a Spectrum router or modem usually means the device is trying to connect but has not established a stable internet connection. Check the cables, restart the device, and wait 5&ndash;10 minutes.<br><br><strong>Fastest fix:</strong> Unplug the Spectrum modem or router for 60 seconds, plug it back in, wait for the lights to stabilize, and check the My Spectrum app for an outage if the red light remains.",
-        "body_html": """
-      <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.75rem;">
-        A blinking red light on a Spectrum router or modem usually means the device is trying to connect but cannot establish a stable internet connection. It can indicate a service outage, loose cable, signal issue, or a device that needs to restart.
-      </p>
-
-      <div class="answer-box">
-        <div class="answer-box-label">Quick Answer: What a Blinking Red Light Means on Spectrum Devices</div>
-        <div class="answer-box-main">
-          <p style="margin: 0 0 0.5rem 0;">A blinking red light usually indicates that:</p>
-          <ul style="margin: 0 0 0.75rem 1.25rem; line-height: 1.75; font-size: 0.95rem;">
-            <li><strong>Connection Handshake in Progress:</strong> The modem or router is actively attempting to sync with Spectrum&rsquo;s central network.</li>
-            <li><strong>Unstable or Missing Broadband Signal:</strong> Downstream or upstream radio frequencies on the coaxial line are out of acceptable decibel margins.</li>
-            <li><strong>Loose or Damaged Cabling:</strong> The coaxial cable, Ethernet patch cord, or power adapter is partially dislodged or damaged.</li>
-            <li><strong>Service Outage:</strong> Spectrum is conducting localized line maintenance or experiencing a node failure in your area.</li>
-            <li><strong>Volatile Memory Lockup:</strong> The router or modem has encountered a firmware stall requiring a power cycle.</li>
-            <li><strong>Hardware Failure:</strong> In rare cases, internal surge or component degradation requires equipment replacement.</li>
-          </ul>
-          <p style="margin: 0.75rem 0 0; font-size: 0.92rem; color: var(--text-secondary);">
-            <strong>Fastest fix:</strong> Check all cable connections, restart the modem or router for 60 seconds, and wait 5&ndash;10 minutes. If the red light continues blinking, check for a Spectrum outage or contact Spectrum support.
-          </p>
-        </div>
-      </div>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/spectrum-router-blinking-red-light.webp" width="1200" height="675" fetchpriority="high" alt="Technical diagram of a Spectrum router and modem showing a blinking red status indicator with connection diagnostics">
-        <figcaption>Hardware Diagnostics: A blinking red indicator on Spectrum Wi-Fi 6 routers (SAX1V1K / SAC2V1K) or DOCSIS modems signals an incomplete broadband handshake.</figcaption>
-      </figure>
-
-      <h2>Quick Diagnostic Table</h2>
-      <p>
-        Spectrum hardware uses color-coded front panel LEDs to communicate diagnostic telemetry. Identify your device&rsquo;s current LED behavior to determine the correct immediate remedy:
-      </p>
-
-      <div class="table-wrap">
-        <table class="content-table">
-          <thead>
-            <tr>
-              <th scope="col">Light Behavior</th>
-              <th scope="col">Likely Meaning</th>
-              <th scope="col">What to Do</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Blinking red light</strong></td>
-              <td>Device is attempting to connect to the Spectrum network</td>
-              <td>Verify cable connections, restart the device, and wait 5&ndash;10 minutes</td>
-            </tr>
-            <tr>
-              <td><strong>Solid red light</strong></td>
-              <td>Critical connection failure or hardware/line fault</td>
-              <td>Check cables, power cycle the device, and contact Spectrum support</td>
-            </tr>
-            <tr>
-              <td><strong>Blinking blue light</strong></td>
-              <td>Device is booting, syncing channels, or receiving firmware updates</td>
-              <td>Wait 5&ndash;10 minutes for the light to turn solid; do not unplug</td>
-            </tr>
-            <tr>
-              <td><strong>Solid blue light</strong></td>
-              <td>Normal connection established; internet fully active</td>
-              <td>No action needed; network is operational</td>
-            </tr>
-            <tr>
-              <td><strong>No lights illuminated</strong></td>
-              <td>Power supply interruption, tripped GFCI outlet, or power supply failure</td>
-              <td>Check power cable, try another wall outlet, or test power strip</td>
-            </tr>
-            <tr>
-              <td><strong>Red light after a storm</strong></td>
-              <td>External utility line fault, surge damage, or regional power grid outage</td>
-              <td>Inspect physical wiring outside, restart equipment, and report outage to Spectrum</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-            <!-- Interactive Spectrum LED Status Simulator -->
-      <div class="spectrum-led-simulator" id="spectrum-simulator">
-        <div class="spectrum-led-header">
-          <div class="spectrum-led-eyebrow">
-            <span class="spectrum-led-live-dot"></span>
-            Hardware Telemetry &bull; Interactive Simulator
-          </div>
-          <h3 class="spectrum-led-title">Spectrum Router &amp; Modem LED Status Guide</h3>
-          <p class="spectrum-led-subtitle">Click any status tile below to simulate equipment telemetry, diagnose channel sync failures, and display step-by-step resolution actions.</p>
-        </div>
-
-        <div class="spectrum-led-grid" role="tablist" aria-label="Spectrum LED status options">
-          <!-- Card 1: Solid Blue -->
-          <div class="spectrum-led-card" role="tab" tabindex="0" data-state="solid-blue" style="--card-accent: #00d4ff;" aria-selected="false" aria-label="Solid Blue: Online and Connected">
-            <div class="spectrum-led-lens-container">
-              <div class="spectrum-led-lens led-solid-blue"></div>
-            </div>
-            <span class="spectrum-led-badge badge-blue">SOLID BLUE</span>
-            <div class="spectrum-led-label">Online / Connected</div>
-            <p class="spectrum-led-desc">Normal operation, active broadband connection.</p>
-          </div>
-
-          <!-- Card 2: Blinking Blue -->
-          <div class="spectrum-led-card" role="tab" tabindex="0" data-state="blinking-blue" style="--card-accent: #00b4d8;" aria-selected="false" aria-label="Blinking Blue: Booting or Syncing">
-            <div class="spectrum-led-lens-container">
-              <div class="spectrum-led-lens led-blinking-blue"></div>
-              <div class="spectrum-ripple-ring ripple-blue"></div>
-            </div>
-            <span class="spectrum-led-badge badge-cyan">BLINKING BLUE</span>
-            <div class="spectrum-led-label">Booting / Syncing</div>
-            <p class="spectrum-led-desc">Powering up or acquiring DOCSIS channel lock.</p>
-          </div>
-
-          <!-- Card 3: Blinking Red (Default Selected) -->
-          <div class="spectrum-led-card active-state" role="tab" tabindex="0" data-state="blinking-red" style="--card-accent: #ff3b30;" aria-selected="true" aria-label="Blinking Red: No Upstream Signal">
-            <div class="spectrum-led-lens-container">
-              <div class="spectrum-led-lens led-blinking-red"></div>
-              <div class="spectrum-ripple-ring ripple-red"></div>
-            </div>
-            <span class="spectrum-led-badge badge-red">BLINKING RED</span>
-            <div class="spectrum-led-label">No Upstream Signal</div>
-            <p class="spectrum-led-desc">Attempting connection; cable or headend fault.</p>
-          </div>
-
-          <!-- Card 4: Solid Red -->
-          <div class="spectrum-led-card" role="tab" tabindex="0" data-state="solid-red" style="--card-accent: #ff1e27;" aria-selected="false" aria-label="Solid Red: Critical Fault or Offline">
-            <div class="spectrum-led-lens-container">
-              <div class="spectrum-led-lens led-solid-red"></div>
-            </div>
-            <span class="spectrum-led-badge badge-red">SOLID RED</span>
-            <div class="spectrum-led-label">Critical Fault / Offline</div>
-            <p class="spectrum-led-desc">Hardware fault, severed cable, or line outage.</p>
-          </div>
-
-          <!-- Card 5: Alternating Red & Blue -->
-          <div class="spectrum-led-card" role="tab" tabindex="0" data-state="alternating" style="--card-accent: #c084fc;" aria-selected="false" aria-label="Alternating Red and Blue: Firmware Updating">
-            <div class="spectrum-led-lens-container">
-              <div class="spectrum-led-lens led-alternating"></div>
-              <div class="spectrum-ripple-ring ripple-blue"></div>
-            </div>
-            <span class="spectrum-led-badge badge-alt">ALT RED &amp; BLUE</span>
-            <div class="spectrum-led-label">Firmware Updating</div>
-            <p class="spectrum-led-desc">OTA software update; do not power off or unplug.</p>
-          </div>
-        </div>
-
-        <!-- Dynamic Diagnostic Inspector Drawer -->
-        <div class="spectrum-led-inspector" id="spectrum-inspector" aria-live="polite">
-          <div class="spectrum-inspector-top">
-            <span class="spectrum-inspector-badge" id="insp-badge" style="background: #ff3b30;">ACTIVE FAULT: BLINKING RED</span>
-            <span style="font-size: 0.78rem; color: #94a3b8;">Spectrum Wi-Fi 6 Router &amp; DOCSIS 3.1 Modem Telemetry</span>
-          </div>
-          <h4 class="spectrum-inspector-title" id="insp-title">Blinking Red &mdash; No Upstream Signal Connection</h4>
-          <p class="spectrum-inspector-body" id="insp-desc">The Spectrum router or modem is attempting to synchronize with the Spectrum cable headend (CMTS), but upstream frequencies cannot be acquired. This occurs when the coaxial cable is disconnected, loose at the wall plate, damaged by a splitter, or when an area outage disrupts the street node.</p>
-          
-          <div class="spectrum-inspector-chips" id="insp-chips">
-            <div class="spectrum-inspector-chip">
-              <strong>Primary Root Cause</strong>
-              <span id="insp-cause">Loose coaxial F-connector or failed cable splitter</span>
-            </div>
-            <div class="spectrum-inspector-chip">
-              <strong>Immediate 10-Second Fix</strong>
-              <span id="insp-fix">Finger-tighten coaxial connections at both wall and device</span>
-            </div>
-            <div class="spectrum-inspector-chip">
-              <strong>Next Escalation Step</strong>
-              <span id="insp-action">Power cycle 60s; check My Spectrum app for local outage</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- High-Resolution Graphic Toggle -->
-        <div class="spectrum-chart-toggle">
-          <button type="button" class="spectrum-toggle-btn" id="toggle-chart-btn" onclick="var fig = document.getElementById('spectrum-animated-graphic'); if(fig.style.display==='none'){ fig.style.display='block'; this.innerText='Hide Reference Diagram'; } else { fig.style.display='none'; this.innerText='View High-Resolution Animated Chart'; }">
-            View High-Resolution Animated Chart
-          </button>
-        </div>
-
-        <figure class="guide-figure" id="spectrum-animated-graphic" style="display: none; margin-top: 1.5rem;">
-          <picture>
-            <source srcset="/images/howto/spectrum-router-led-lights-diagnostic-chart.webp" type="image/webp">
-            <img src="/images/howto/spectrum-router-led-lights-diagnostic-chart.gif" width="1200" height="675" loading="lazy" alt="High-resolution animated LED diagnostic status guide for Spectrum routers and modems showing real-time blinking and solid light states">
-          </picture>
-          <figcaption>High-Definition Diagnostic Reference: Real-time visual comparison of Spectrum router and modem LED telemetry &mdash; solid blue, blinking blue, blinking red, solid red, and alternating firmware flash.</figcaption>
-        </figure>
-      </div>
-
-      <script>
-      (function(){
-        var stateData = {
-          'solid-blue': {
-            badge: 'ONLINE: SOLID BLUE',
-            badgeBg: '#0284c7',
-            title: 'Solid Blue &mdash; Online and Fully Connected',
-            desc: 'The Spectrum router or modem has established full downstream and upstream DOCSIS channel locking, acquired a WAN public IP via DHCP, and established an active handshake with Spectrum servers. Wi-Fi and Ethernet routing are fully operational.',
-            cause: 'Normal operational condition; internet connectivity active',
-            fix: 'No action required &mdash; equipment is functioning optimally',
-            action: 'Connect your devices to the 2.4 GHz or 5 GHz / 6 GHz SSID'
-          },
-          'blinking-blue': {
-            badge: 'INITIALIZING: BLINKING BLUE',
-            badgeBg: '#0284c7',
-            title: 'Blinking Blue &mdash; Booting and Downstream Syncing',
-            desc: 'The router or modem is powering up, executing POST self-diagnostics, or scanning downstream carrier frequencies. This is normal during initial boot or after a power cycle, and typically takes 2 to 5 minutes to complete.',
-            cause: 'Device power-up sequence or downstream channel scanning',
-            fix: 'Allow 3 to 5 minutes without touching power or reset buttons',
-            action: 'If blinking blue persists beyond 10 minutes, verify coaxial tightness'
-          },
-          'blinking-red': {
-            badge: 'ACTIVE FAULT: BLINKING RED',
-            badgeBg: '#ff3b30',
-            title: 'Blinking Red &mdash; No Upstream Signal Connection',
-            desc: 'The Spectrum router or modem is attempting to synchronize with the Spectrum cable headend (CMTS), but upstream frequencies cannot be acquired. This occurs when the coaxial cable is disconnected, loose at the wall plate, damaged by a splitter, or when an area outage disrupts the street node.',
-            cause: 'Loose coaxial F-connector or failed cable splitter',
-            fix: 'Finger-tighten coaxial connections at both wall and device',
-            action: 'Power cycle 60s; check My Spectrum app for local outage'
-          },
-          'solid-red': {
-            badge: 'CRITICAL FAILURE: SOLID RED',
-            badgeBg: '#dc2626',
-            title: 'Solid Red &mdash; Critical Hardware or Authentication Fault',
-            desc: 'A solid red LED indicates a complete disconnection from the internet network, an internal hardware failure, device overheating, or an account-level provisioning suspension. Unlike blinking red, the device is not attempting active network negotiation.',
-            cause: 'Severe line disconnection, power surge fault, or provisioning block',
-            fix: 'Unplug power for 60 full seconds, verify ambient ventilation, replug',
-            action: 'If red remains solid after restart, contact Spectrum support for replacement'
-          },
-          'alternating': {
-            badge: 'SYSTEM UPDATE: ALT RED & BLUE',
-            badgeBg: '#7c3aed',
-            title: 'Alternating Red & Blue &mdash; Firmware Upgrade in Progress',
-            desc: 'Spectrum is flashing official over-the-air (OTA) firmware to the device modem or router system memory. Interruption of power during this critical flash process will corrupt the NAND bootloader and permanently brick the router.',
-            cause: 'Scheduled overnight or maintenance firmware deployment by Spectrum',
-            fix: 'DO NOT UNPLUG. Keep power cord securely plugged into wall outlet',
-            action: 'Wait 10 to 15 minutes; the light will automatically transition to solid blue'
-          }
-        };
-
-        var cards = document.querySelectorAll('.spectrum-led-card');
-        var badge = document.getElementById('insp-badge');
-        var title = document.getElementById('insp-title');
-        var desc = document.getElementById('insp-desc');
-        var cause = document.getElementById('insp-cause');
-        var fix = document.getElementById('insp-fix');
-        var action = document.getElementById('insp-action');
-
-        cards.forEach(function(card){
-          function selectCard() {
-            cards.forEach(function(c){
-              c.classList.remove('active-state');
-              c.setAttribute('aria-selected', 'false');
-            });
-            card.classList.add('active-state');
-            card.setAttribute('aria-selected', 'true');
-            var st = card.getAttribute('data-state');
-            var data = stateData[st];
-            if(data && badge && title && desc){
-              badge.innerText = data.badge;
-              badge.style.background = data.badgeBg;
-              title.innerHTML = data.title;
-              desc.innerHTML = data.desc;
-              cause.innerText = data.cause;
-              fix.innerText = data.fix;
-              action.innerText = data.action;
-            }
-          }
-          card.addEventListener('click', selectCard);
-          card.addEventListener('keydown', function(e){
-            if(e.key === 'Enter' || e.key === ' '){
-              e.preventDefault();
-              selectCard();
-            }
-          });
-        });
-      })();
-      </script>
-
-      <h2>What the Red Light Means</h2>
-      <p>
-        Spectrum routers and modems use integrated multi-color LED rings and indicators to reflect low-level network state. A blinking red light generally means the device has physical power but has not established a bidirectional communication link with Spectrum&rsquo;s Cable Modem Termination System (CMTS).
-      </p>
-      <p>
-        Think of the indicator like a traffic signal: a blinking red light does not necessarily signify that your equipment is broken; rather, it indicates that the unit is stuck attempting to synchronize its upstream and downstream transmission channels.
-      </p>
-      <p>
-        Common triggers for this state include:
-      </p>
-      <ul style="line-height: 1.8; margin-left: 1.25rem;">
-        <li>A loose or disconnected coaxial, Ethernet, or power cable.</li>
-        <li>Temporary Spectrum service interruption or fiber/coax maintenance.</li>
-        <li>Low RF signal levels or excessive line noise in your local node.</li>
-        <li>Stale routing caches in the router or modem requiring a power cycle.</li>
-        <li>Over-the-air firmware updates being downloaded and verified.</li>
-        <li>Thermal throttling due to poor equipment ventilation.</li>
-        <li>Physical cable shielding damage or hardware component wear.</li>
-      </ul>
-
-      <h2>First Steps</h2>
-
-      <h3>1. Check the Cables</h3>
-      <p>
-        Physical cable disconnects and high-resistance connections account for over 50% of blinking red light issues on residential cable networks.
-      </p>
-      <ol style="line-height: 1.75; margin-left: 1.25rem;">
-        <li>Make sure the power cord is firmly seated into the back of the modem or router and not loose in the socket.</li>
-        <li>Confirm the power adapter is plugged directly into a working wall outlet rather than an overloaded extension board.</li>
-        <li>Inspect the screw-on <strong>coaxial cable</strong> connected to your Spectrum cable modem or gateway.</li>
-        <li>Ensure the coaxial connector is hand-tightened snugly at both the back of the modem and the wall outlet faceplate (do not over-tighten with a wrench).</li>
-        <li>Inspect the yellow or blue Ethernet cable connecting the modem&rsquo;s LAN port to the router&rsquo;s WAN/Internet port. Listen for a distinct click.</li>
-        <li>Examine cables for sharp 90-degree kinks, frayed insulation, or bent copper center conductor pins.</li>
-      </ol>
-      <div class="callout callout-info">
-        <strong>Coaxial Tightness:</strong> A loose coaxial cable allows external electromagnetic interference (LTE/5G ingress) into the cable line, corrupting upstream signal packets and triggering the blinking red state.
-      </div>
-
-      <h3>2. Restart the Device</h3>
-      <p>
-        Power cycling discharges internal capacitors, clears volatile packet buffers, and prompts the modem to negotiate a completely fresh DOCSIS connection.
-      </p>
-      <ol style="line-height: 1.75; margin-left: 1.25rem;">
-        <li>Unplug the power cables from both the Spectrum modem and the Wi-Fi router.</li>
-        <li>Wait a full <strong>60 seconds</strong> to ensure all residual hardware cache is cleared.</li>
-        <li>Plug the <strong>modem</strong> into power first.</li>
-        <li>Wait <strong>3 to 5 minutes</strong> until the modem&rsquo;s Online LED turns solid blue.</li>
-        <li>Next, plug the <strong>Spectrum router</strong> into power.</li>
-        <li>Allow <strong>5 to 10 minutes</strong> for the router to boot, authenticate, and turn solid blue.</li>
-        <li>Test internet connectivity on your smartphone, computer, or tablet.</li>
-      </ol>
-      <div class="callout callout-warning">
-        <strong>Do Not Press Reset Yet:</strong> Avoid pressing the pinhole Reset button during this phase. Pressing reset will wipe your network configurations, custom passwords, and Wi-Fi credentials.
-      </div>
-
-      <h2>Troubleshooting Decision Flowchart</h2>
-      <p>
-        Follow this structured troubleshooting decision path to resolve a blinking red light on your Spectrum hardware systematically:
-      </p>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/spectrum-router-blinking-red-flowchart.webp" width="1200" height="675" loading="lazy" alt="Step-by-step troubleshooting flowchart to fix a blinking red light on Spectrum routers and cable modems">
-        <figcaption>Troubleshooting Flowchart: Step-by-step decision sequence for resolving Spectrum router and modem blinking red indicators.</figcaption>
-      </figure>
-
-      <h2>Check for a Spectrum Outage</h2>
-      <p>
-        If the red light continues to blink after a clean power cycle, the underlying cause is frequently external to your home. Spectrum regularly conducts neighborhood maintenance and upgrades that temporarily disconnect lines.
-      </p>
-      <ol style="line-height: 1.75; margin-left: 1.25rem;">
-        <li>Open the <strong>My Spectrum app</strong> on your mobile phone using your cellular data connection.</li>
-        <li>Sign in with your Spectrum username and password.</li>
-        <li>Review the home dashboard banner for active outage alerts or estimated restoration times.</li>
-        <li>Alternatively, visit Spectrum&rsquo;s official service status page via a mobile browser.</li>
-        <li>If no outage is listed but your neighbors on Spectrum are also disconnected, contact customer support to report the localized drop.</li>
-      </ol>
-
-      <h2>Wait for the Device to Reconnect</h2>
-      <p>
-        Modern Spectrum Wi-Fi 6 gateways (<a href="/isp/spectrum-router-login-admin-access/">SAC2V1K and SAX1V1K</a>) perform multiple handshakes during boot, including channel bonding, security certificate exchanges, and cloud provisioning checks.
-      </p>
-      <ul style="line-height: 1.8; margin-left: 1.25rem;">
-        <li>Do not unplug the device repeatedly within a few minutes; repeated power cycles can corrupt firmware installation.</li>
-        <li>Do not press the reset button while the indicator is blinking.</li>
-        <li>Allow at least <strong>5 to 10 minutes</strong> for the sync process to finish.</li>
-        <li>Watch for the light to transition from blinking red &rarr; blinking blue &rarr; solid blue.</li>
-        <li>Once solid blue, run a speed test or load a website to verify throughput.</li>
-      </ul>
-      <p>
-        If the indicator remains blinking red after 15 to 20 continuous minutes, advance to environment and hardware checks below.
-      </p>
-
-      <h2>Check the Device Location &amp; Overheating</h2>
-      <p>
-        Thermal overload causes internal network processors to enter a protected low-power state, dropping radio transmitters and upstream signal synchronizers.
-      </p>
-      <ul style="line-height: 1.8; margin-left: 1.25rem;">
-        <li><strong>Maintain Open Airflow:</strong> Keep the router and modem in an open area with ample ventilation.</li>
-        <li><strong>Avoid Enclosed Cabinets:</strong> Never operate networking hardware inside closed TV entertainment centers, media cabinets, or closets.</li>
-        <li><strong>Keep Clear of Heat Radiators:</strong> Position devices at least three feet away from space heaters, gaming PCs, and amplifiers.</li>
-        <li><strong>Prevent Direct Sunlight:</strong> Avoid window sills where solar exposure can heat the enclosure beyond rated operating temperatures.</li>
-        <li><strong>Uncover Vents:</strong> Ensure device top and side ventilation grilles are free of papers, books, or fabric covers.</li>
-      </ul>
-      <p>
-        If your device feels hot to the touch, unplug it from power for 10 to 15 minutes to cool down, then restart it in a well-ventilated spot.
-      </p>
-
-      <h2>Check Your Spectrum Account Status</h2>
-      <p>
-        Spectrum hardware requires continuous authorization from account billing and provisioning databases. If an administrative block is triggered, the modem will be refused network access and display a blinking red light:
-      </p>
-      <ol style="line-height: 1.75; margin-left: 1.25rem;">
-        <li>Open the <strong>My Spectrum app</strong> or navigate to Spectrum.net.</li>
-        <li>Verify that your internet service tier shows an <strong>Active</strong> status.</li>
-        <li>Check for past-due balance alerts, pending service transfers, or equipment upgrade requirements.</li>
-        <li>If new replacement equipment was mailed to you, the old modem may have been automatically deactivated on the network.</li>
-      </ol>
-
-      <h2>Factory Reset: Last Resort</h2>
-      <p>
-        If all cable checks, power cycles, and outage verifications have failed, a hardware factory reset can resolve deep configuration corruption. Learn more in our <a href="/howto/30-second-hard-factory-reset/">clean router factory reset guide</a>.
-      </p>
-      <ol style="line-height: 1.75; margin-left: 1.25rem;">
-        <li>Locate the recessed <strong>Reset</strong> pinhole on the rear panel of your Spectrum router.</li>
-        <li>Keep the device plugged into power.</li>
-        <li>Insert a straightened paperclip into the pinhole and press gently until you feel a mechanical click.</li>
-        <li>Hold the button down for <strong>10 to 15 seconds</strong>.</li>
-        <li>Release the button when the front LED flashes or powers off.</li>
-        <li>Allow 5 to 10 minutes for the router to restore factory defaults and reboot.</li>
-        <li>Reconnect using the original default Wi-Fi network name and password printed on the router&rsquo;s rear sticker label.</li>
-      </ol>
-      <div class="callout callout-warning">
-        <strong>Warning:</strong> A factory reset wipes all customized Wi-Fi passwords, guest networks, and port forwarding rules. If the problem is an upstream line outage, a reset will not fix the issue and may require you to reactivate the equipment through the My Spectrum app.
-      </div>
-
-      <h2>When to Contact Spectrum Support</h2>
-      <p>
-        Contact Spectrum technical customer support (1-833-267-6094) or schedule a service visit if:
-      </p>
-      <ul style="line-height: 1.75; margin-left: 1.25rem;">
-        <li>The red indicator continues blinking after following all cabling and power cycle steps.</li>
-        <li>The light turns <strong>solid red</strong>, indicating a persistent hardware or upstream signal rejection.</li>
-        <li>No connected device can access the internet or resolve default gateway addresses at <a href="/ip/192-168-1-1/">192.168.1.1</a>.</li>
-        <li>The My Spectrum app displays an unresolved line signal alert on your specific address.</li>
-        <li>The equipment emits an unusual burning odor, excessive fan noise, or shows visible casing warping.</li>
-        <li>The connection failed immediately following severe weather, lightning storms, or utility pole work.</li>
-      </ul>
-      <p>
-        Spectrum can remotely run line tests to measure signal-to-noise ratio (SNR) and upstream power levels (dBmV). If signal levels are outside DOCSIS specifications, a field technician will replace the line drop, splitters, or equipment.
-      </p>
-
-      <h2>Common Misunderstandings</h2>
-
-      <h3>A Blinking Red Light Does Not Always Mean a Broken Router</h3>
-      <p>
-        Users frequently assume hardware failure when they see a blinking red light. In reality, the device is usually functioning properly and simply communicating that it cannot detect an incoming broadband signal from the wall outlet.
-      </p>
-
-      <h3>Restarting Is Different From Resetting</h3>
-      <p>
-        <strong>Restarting (power cycling)</strong> safely clears temporary memory and reboots the operating system without altering your personalized network names or passwords. <strong>Resetting (factory reset)</strong> restores firmware to original factory defaults and deletes all personalized network configurations.
-      </p>
-
-      <h3>A Red Light Does Not Always Mean You Must Replace the Device</h3>
-      <p>
-        Equipment swaps are costly and inconvenient. In the overwhelming majority of cases, tightening a loose coaxial cable, resolving a local utility outage, or performing a clean 60-second power cycle restores full solid-blue connectivity without requiring hardware replacement.
-      </p>
-
-      <h2>Frequently Asked Questions</h2>
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>Why is my Spectrum router or modem blinking red?</span>
-          <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
-        <div class="faq-answer">
-          <p>A blinking red light indicates that your Spectrum device is attempting to establish a connection but cannot sync with the Spectrum headend network. Common causes include a loose or disconnected coaxial cable, a regional ISP service outage, an unprovisioned hardware MAC address, or a temporary gateway firmware crash that requires a power cycle.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>How long should I wait for a Spectrum router to connect after a restart?</span>
-          <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
-        <div class="faq-answer">
-          <p>You should wait at least 5 to 10 minutes after plugging your Spectrum modem and router back in. The modem must lock onto downstream and upstream DOCSIS channels, perform ranging, and acquire an IP via DHCP before the router can turn solid blue. If the red light blinks continuously for over 15 to 20 minutes, an outage or physical line fault is likely present.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>What is the difference between a blinking red light and a solid red light on Spectrum equipment?</span>
-          <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
-        <div class="faq-answer">
-          <p>A blinking red light means the device is actively attempting to establish network handshake and signal acquisition. A solid red light signifies a critical failure, such as complete absence of broadband signal, an invalid account status, an incompatible hardware provisioning error, or a severe internal hardware fault.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>Should I press the red Reset button when the light is blinking red?</span>
-          <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
-        <div class="faq-answer">
-          <p>No. Do not press the pinhole Reset button as an initial troubleshooting step. Pressing Reset clears your custom Wi-Fi network name (SSID), Wi-Fi password, port forwarding rules, and can require time-consuming reactivation through the My Spectrum app. Always perform a 60-second power cycle (unplugging the power adapter) first.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>Can a loose coaxial cable cause the blinking red light?</span>
-          <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
-        <div class="faq-answer">
-          <p>Yes. A loose, corroded, or poorly shielded coaxial cable is one of the leading causes of blinking red lights on Spectrum modems. Even half a turn of looseness on the coaxial F-connector can introduce signal leakage (ingress/egress) and disrupt upstream DOCSIS bonding.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>How can I tell if the issue is a Spectrum area outage or my hardware?</span>
-          <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
-        <div class="faq-answer">
-          <p>Open the My Spectrum app on your smartphone using cellular data, or log into your account at Spectrum.net. Spectrum displays real-time banner alerts if your neighborhood is affected by an outage or maintenance event. You can also check if neighbors are experiencing connectivity loss.</p>
-        </div>
-      </div>
-"""
-    },
+    {'slug': 'spectrum-router-blinking-red-light',
+     'url': '/howto/spectrum-router-blinking-red-light/',
+     'anchor_id': 'spectrum-router-blinking-red-light',
+     'featured': False,
+     'badge': 'Spectrum Diagnostics',
+     'category': 'Resets & ISP Bridge',
+     'category_key': 'recovery',
+     'meta_title': 'What Does a Blinking Red Light Mean on a Spectrum Router or Modem?',
+     'meta_desc': 'See what a blinking red Spectrum router light means, how to read the modem’s Online light, '
+                  'and what to check before you restart or reset your setup.',
+     'headline': 'What Does a Blinking Red Light Mean on a Spectrum Router or Modem?',
+     'short_title': 'Spectrum Router Blinking Red Light',
+     'excerpt': 'Match the red light to your Spectrum model, then check the modem, cables, or service status '
+                'before restarting.',
+     'date_published': '2026-03-29',
+     'date_modified': '2026-12-18',
+     'read_time': '7 min read',
+     'tags': ['Spectrum', 'Router', 'Modem', 'Red Light', 'Troubleshooting'],
+     'faqs': [('Why is my Spectrum router or modem blinking red?',
+               'On the documented Advanced WiFi 6 router, a red pulse indicates no internet connection. On '
+               'Spectrum’s documented WiFi 7 models, a slowly fading red light can mean management access is '
+               'unavailable while the connection still works. On a D3.1 eMTA modem, a blinking red Battery light '
+               'can indicate a low optional battery.'),
+              ('How long should I wait for a Spectrum router to connect after a restart?',
+               'Give it several minutes. In a two-box setup, wait for the modem’s normal steady Online light '
+               'before restarting the router. If the router shows the firmware-update pattern, leave it powered. '
+               'Verify that a device can load a site before deciding service is back.'),
+              ('What is the difference between a blinking red light and a solid red light on Spectrum equipment?',
+               'The meaning is model- and light-specific. A red pulse on the documented Advanced WiFi 6 router '
+               'indicates no internet. Solid red signals router trouble on the documented WiFi 7 models; a '
+               'steady red Battery light on the eMTA modem can indicate low charge. Don’t use a router’s chart '
+               'to interpret a modem’s light.'),
+              ('Should I press the red Reset button when the light is blinking red?',
+               'No.\xa0Check for an outage and confirm the cables first. If a restart is appropriate, use the '
+               'power cord or My Spectrum’s restart option as directed. Only factory-reset after confirming the '
+               'model procedure and preparing to restore the settings.'),
+              ('Can a loose coaxial cable cause the blinking red light?',
+               'It can interrupt the modem’s connection, leaving the separate router without internet. If the '
+               'modem isn’t online, check its indoor coax connection. If the modem is already online, start with '
+               'the Ethernet connection to the router instead.'),
+              ('How can I tell if the issue is a Spectrum area outage or my hardware?',
+               'Look in My Spectrum for an alert for your address. If there’s no alert, record the exact light '
+               'on each box and whether a second device can load a page. Share those observations with Spectrum '
+               'if the connection problem persists.')],
+     'bottom_line': 'Match the light to your model and try opening a fresh webpage over Wi-Fi. If internet still '
+                    'works and the WiFi 7 light slowly fades red, check router management instead of treating it '
+                    'as a line outage. If internet is down, check the modem’s <strong>Online</strong> light. If '
+                    'it’s steady in the normal color for your modem, check Ethernet to the router’s '
+                    '<strong>Internet</strong> port. If it won’t settle, check the service alert and indoor '
+                    'coax. Use a fresh webpage to confirm recovery, not just a change of light.',
+     'body_html': '<h2 id="quick-answer-what-a-blinking-red-light-means-on-spectrum-devices">Quick Answer: What '
+                  'a Blinking Red Light Means on Spectrum Devices</h2>\n'
+                  '<p>On Spectrum’s documented Advanced WiFi 6 router, a red pulse means no internet. On the '
+                  'WiFi 7 SBE1V1K or SBE1V1R, slow red fading can mean the connection is up but management '
+                  'access is unavailable. Try a fresh webpage on your Wi-Fi first. If it won’t load, check the '
+                  'modem’s <strong>Online</strong> light before restarting or resetting anything.</p>\n'
+                  '<p>Find the printed name beside the light before you use a color chart. The front status '
+                  'light on the Wi-Fi router, the <strong>Online</strong> light on a cable modem, and the '
+                  '<strong>Battery</strong> light on a voice modem report different things. Start with the one '
+                  'on the box you’re troubleshooting.</p>\n'
+                  '<h2 id="quick-diagnostic-table">Quick Diagnostic Table</h2>\n'
+                  '<p>The first four rows refer to the front status light on the Advanced WiFi 6 router '
+                  'described in <a '
+                  'href="https://drupal-cms.spectrum.net/sites/default/files/2024-09/20240729%20WiFi%206%20User%20Guide.pdf#page=4" '
+                  'rel="nofollow noopener" target="_blank">Spectrum’s WiFi 6 router guide</a>. Match the device '
+                  'label to your guide if the light behaves differently.</p>\n'
+                  '<div class="table-wrap" style="overflow-x:auto" tabindex="0" role="region" aria-label="Quick '
+                  'Spectrum troubleshooting checks"><table>\n'
+                  '<colgroup>\n'
+                  '<col style="width: 33%" />\n'
+                  '<col style="width: 33%" />\n'
+                  '<col style="width: 33%" />\n'
+                  '</colgroup>\n'
+                  '<thead>\n'
+                  '<tr class="header">\n'
+                  '<th>What you see</th>\n'
+                  '<th>What you can tell</th>\n'
+                  '<th>First check</th>\n'
+                  '</tr>\n'
+                  '</thead>\n'
+                  '<tbody>\n'
+                  '<tr class="odd">\n'
+                  '<td>Router slowly pulses red</td>\n'
+                  '<td>It reports no internet; this does not locate the fault</td>\n'
+                  '<td>Check the separate modem’s Online light, then the router’s Internet cable</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td>Router flashes or pulses blue or green during startup</td>\n'
+                  '<td>It is starting up or connecting</td>\n'
+                  '<td>Leave it powered and watch for the connected light described in its guide</td>\n'
+                  '</tr>\n'
+                  '<tr class="odd">\n'
+                  '<td>Router stays blue or green</td>\n'
+                  '<td>The router reports that it is connected</td>\n'
+                  '<td>Reopen a site on two devices; if only one fails, troubleshoot that device</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td>Router alternates red with blue or green</td>\n'
+                  '<td>The documented router is updating</td>\n'
+                  '<td>Leave it plugged in and let it restart on its own</td>\n'
+                  '</tr>\n'
+                  '<tr class="odd">\n'
+                  '<td>WiFi 7 SBE1V1K or SBE1V1R slowly fades red</td>\n'
+                  '<td>Network connectivity may still work; router management is unavailable</td>\n'
+                  '<td>Try a fresh webpage with mobile data off. If it loads, leave the cables alone and check '
+                  'equipment status in My Spectrum</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td>WiFi 7 SBE1V1K or SBE1V1R shows solid red</td>\n'
+                  '<td>The router reports trouble; the light alone doesn’t identify the cause</td>\n'
+                  '<td>Check whether two devices get online and report the exact pattern if it persists</td>\n'
+                  '</tr>\n'
+                  '<tr class="odd">\n'
+                  '<td>Cable modem’s Online light never settles</td>\n'
+                  '<td>The modem has not shown its normal online state</td>\n'
+                  '<td>Check for an outage and reseat accessible indoor coax</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td>A device has no power light and appears off</td>\n'
+                  '<td>It may not be receiving power</td>\n'
+                  '<td>Check its own adapter, plug, and outlet before moving network cables</td>\n'
+                  '</tr>\n'
+                  '</tbody>\n'
+                  '</table></div>\n'
+                  '<p>LED reference • Check the device label</p>\n'
+                  '<div id="spectrum-simulator"></div>\n'
+                  '<h3 id="spectrum-router-modem-led-status-guide">Spectrum Router &amp; Modem LED Status '
+                  'Guide</h3>\n'
+                  '<p>Use this as an example, not a live reading of your equipment. The router colors above '
+                  'apply to the documented Advanced WiFi 6 router. The <a '
+                  'href="https://d15yx0mnc9teae.cloudfront.net/sites/default/files/20240320%20WiFi%207%20User%20Guide.pdf#page=4" '
+                  'rel="nofollow noopener" target="_blank">Spectrum WiFi 7 router guide</a> distinguishes a '
+                  'slowly fading red light from solid red and alternating red and blue during an update. The '
+                  'modem examples below are from the Spectrum D3.1 eMTA user guide, page 6.</p>\n'
+                  '<div id="spectrum-animated-graphic"></div>\n'
+                  '<div class="table-wrap" style="overflow-x:auto" tabindex="0" role="region" '
+                  'aria-label="Spectrum router and modem light meanings"><table>\n'
+                  '<colgroup>\n'
+                  '<col style="width: 33%" />\n'
+                  '<col style="width: 33%" />\n'
+                  '<col style="width: 33%" />\n'
+                  '</colgroup>\n'
+                  '<thead>\n'
+                  '<tr class="header">\n'
+                  '<th>Read this label</th>\n'
+                  '<th>Example light pattern</th>\n'
+                  '<th>What to check next</th>\n'
+                  '</tr>\n'
+                  '</thead>\n'
+                  '<tbody>\n'
+                  '<tr class="odd">\n'
+                  '<td><strong>Online</strong>, D3.1 eMTA</td>\n'
+                  '<td>Moving between blue and white</td>\n'
+                  '<td>The modem is still determining its connection; wait for a stable state</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td><strong>Online</strong>, D3.1 eMTA</td>\n'
+                  '<td>Steady white or steady blue</td>\n'
+                  '<td>Both can be normal. White indicates a DOCSIS 3.0 connection; blue indicates DOCSIS '
+                  '3.1</td>\n'
+                  '</tr>\n'
+                  '<tr class="odd">\n'
+                  '<td><strong>Battery</strong>, D3.1 eMTA with an optional battery</td>\n'
+                  '<td>Red or flashing red</td>\n'
+                  '<td>Check the battery status, especially if you use Spectrum Home Phone. Read '
+                  '<strong>Online</strong> separately</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td><strong>Front status</strong>, documented Advanced WiFi 6 router</td>\n'
+                  '<td>Pulsing red</td>\n'
+                  '<td>Check the upstream connection before resetting the router</td>\n'
+                  '</tr>\n'
+                  '</tbody>\n'
+                  '</table></div>\n'
+                  '<h4 id="blinking-red-check-the-modem-before-the-router">Blinking Red: Check the Modem Before '
+                  'the Router</h4>\n'
+                  '<p>A red router light plus a <strong>steady white Online light</strong> on a D3.1 eMTA is not '
+                  'the same as two boxes being offline. The modem’s white light can be normal. In that case, '
+                  'start with the Ethernet link between the boxes and check the equipment status in My Spectrum. '
+                  'A blinking red <strong>Battery</strong> light on that modem is not proof of a coax fault '
+                  'either.</p>\n'
+                  '<h2 id="what-the-red-light-means">What the Red Light Means</h2>\n'
+                  '<p>With separate devices, the cable modem links your home to Spectrum over the coax line. The '
+                  'router uses Ethernet to reach that modem and provides your home Wi-Fi. A phone can join the '
+                  'Wi-Fi network at full signal while the router still has no working internet connection.</p>\n'
+                  '<p>The useful distinction is whether the modem shows a normal <strong>Online</strong> light. '
+                  'If it doesn’t, changing Wi-Fi passwords, DNS, or the router login address won’t make the '
+                  'modem connect. If it does, avoid disturbing the coax until you’ve checked the Ethernet path. '
+                  'The online light shows a modem state, not a guarantee that your web traffic is working.</p>\n'
+                  '<p>If you have one combined gateway, use its model guide to find the internet or online '
+                  'indicator. If you have Spectrum fiber, look for an Ethernet connection from the fiber '
+                  'equipment instead of a screw-on coax lead. Do not disconnect the fiber itself to troubleshoot '
+                  'a router light.</p>\n'
+                  '<h2 id="first-steps">First Steps</h2>\n'
+                  '<h3 id="check-the-cables">1. Check the Cables</h3>\n'
+                  '<ol type="1">\n'
+                  '<li>Check which box has the light. The cable modem normally has a round screw-on coax '
+                  'connector; a separate Wi-Fi router uses a rectangular Ethernet port for its internet '
+                  'connection.</li>\n'
+                  '<li>Make sure each box is on its own supplied power adapter. If the power light is out, make '
+                  'sure the plug is seated and the outlet is working before touching the data cables.</li>\n'
+                  '<li>On a cable installation, check the connection you can safely reach at the '
+                  '<strong>modem</strong> and <strong>indoor wall outlet</strong>. Use your fingers to snug a '
+                  'loose coax connector. Don’t use a wrench or open an outside box.</li>\n'
+                  '<li>Press the Ethernet plugs into the modem’s Ethernet port and the router’s '
+                  '<strong>Internet</strong> or <strong>WAN</strong> port until they seat. A plug that clicks '
+                  'into a numbered <strong>LAN</strong> port is in the wrong place for this link.</li>\n'
+                  '<li>If the modem shows a steady Online light and the router still pulses red, try a '
+                  'known-good Ethernet cable between the same ports. Change one thing at a time so you can tell '
+                  'whether the cable made a difference.</li>\n'
+                  '</ol>\n'
+                  '<p>If an Ethernet link light is visible, use it as a hint that the boxes can see each other. '
+                  'Color and placement vary; even a lit link does not confirm internet service. If you find a '
+                  'damaged connector, report it instead of forcing it back into place.</p>\n'
+                  '<h3 id="restart-the-device">2. Restart the Device</h3>\n'
+                  '<p>Check for a reported outage and make sure the router isn’t showing the documented update '
+                  'pattern first. If your modem also provides a home phone line or uses backup power, follow '
+                  'Spectrum’s instructions for that equipment; unplugging it can interrupt calls, and backup '
+                  'power may keep it running.</p>\n'
+                  '<ol type="1">\n'
+                  '<li>For a standard two-box setup, unplug the router and modem from power. Wait at least one '
+                  'minute before restoring power to the modem.</li>\n'
+                  '<li>Plug the modem back in <strong>first</strong>. Watch the light labeled '
+                  '<strong>Online</strong>, not just the Power light. Wait for the normal steady Online state '
+                  'for your model.</li>\n'
+                  '<li>Reconnect the router to power and let it finish starting. Check for its normal connected '
+                  'light.</li>\n'
+                  '<li>Join the main Wi-Fi network, temporarily turn off mobile data on the test phone if it can '
+                  'switch automatically, and load a fresh web page. If possible, try a second device. Restore '
+                  'cellular data when you finish.</li>\n'
+                  '</ol>\n'
+                  '<p>With a combined gateway, there is only one power cord to reconnect. If the modem never '
+                  'gets to its normal Online state, no amount of restarting the separate router will move the '
+                  'diagnosis forward. Record the lights and check the outage and equipment status.</p>\n'
+                  '<p>A failed web test just after restart can come from reconnecting to the wrong network. If '
+                  'you have a mesh system or an extender, run the first check near the main router and verify '
+                  'the Wi-Fi name in your phone settings. If the phone works there but drops offline further '
+                  'away, note the room and which extender is nearby. That’s a different result from the main '
+                  'router and two nearby devices losing internet together.</p>\n'
+                  '<p>For a wired cross-check, plug a computer into a <strong>LAN</strong> port on the main '
+                  'router, not the modem. Turn off Wi-Fi on the computer briefly so it can’t switch networks and '
+                  'mask the result. If a new page loads over Ethernet but not over the main Wi-Fi, you can focus '
+                  'on the wireless network rather than restarting the modem again. Re-enable Wi-Fi after the '
+                  'test.</p>\n'
+                  '<h2 id="troubleshooting-decision-flowchart">Troubleshooting Decision Flowchart</h2>\n'
+                  '<p>Use the equipment status and a simple web test together. That helps distinguish a Wi-Fi '
+                  'problem inside your home from a problem getting service to the router.</p>\n'
+                  '<div class="table-wrap" style="overflow-x:auto" tabindex="0" role="region" '
+                  'aria-label="Spectrum restart and recovery checks"><table>\n'
+                  '<colgroup>\n'
+                  '<col style="width: 33%" />\n'
+                  '<col style="width: 33%" />\n'
+                  '<col style="width: 33%" />\n'
+                  '</colgroup>\n'
+                  '<thead>\n'
+                  '<tr class="header">\n'
+                  '<th>Check in this order</th>\n'
+                  '<th>If yes</th>\n'
+                  '<th>If no</th>\n'
+                  '</tr>\n'
+                  '</thead>\n'
+                  '<tbody>\n'
+                  '<tr class="odd">\n'
+                  '<td>Is there an outage for your service address?</td>\n'
+                  '<td>Wait for Spectrum’s restoration update; don’t factory-reset</td>\n'
+                  '<td>Check the modem’s Online light</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td>Is the modem Online light steady in its normal color?</td>\n'
+                  '<td>Verify the modem-to-router Ethernet cable and WAN port</td>\n'
+                  '<td>Check indoor coax and report the modem state if it persists after a restart</td>\n'
+                  '</tr>\n'
+                  '<tr class="odd">\n'
+                  '<td>Can both test devices load a fresh page?</td>\n'
+                  '<td>Stop troubleshooting; no further reset is needed</td>\n'
+                  '<td>Compare the two devices in the next row</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td>Does one device work while another fails?</td>\n'
+                  '<td>Use the <a href="/howto/wifi-connected-no-internet-android-iphone/">phone Wi-Fi '
+                  'troubleshooting guide</a> if only your phone is affected</td>\n'
+                  '<td>If neither works, check equipment status and contact support if needed</td>\n'
+                  '</tr>\n'
+                  '</tbody>\n'
+                  '</table></div>\n'
+                  '<h2 id="check-for-a-spectrum-outage">Check for a Spectrum Outage</h2>\n'
+                  '<p>Open <strong>My Spectrum</strong> on mobile data and check for a service alert at the '
+                  'affected address. You can also sign in to Spectrum.net on a connection that works. If the app '
+                  'doesn’t load while your phone is connected to the affected Wi-Fi, switch Wi-Fi off briefly '
+                  'and try again.</p>\n'
+                  '<p>Check the address if your account manages more than one location. When Spectrum lists an '
+                  'outage, use the status it provides. No alert just means no outage is listed for you at that '
+                  'moment. If everything went offline at once and the modem’s Online light still won’t settle '
+                  'after a restart, report what you see; don’t treat the missing alert as proof that your router '
+                  'is broken.</p>\n'
+                  '<h2 id="wait-for-the-device-to-reconnect">Wait for the Device to Reconnect</h2>\n'
+                  '<p>Watch the order in which the lights settle. Power comes up first; seeing Power on the '
+                  'modem is not the same as seeing <strong>Online</strong>. On the documented Advanced WiFi 6 '
+                  'router, a startup or connecting pattern can precede a steady connected light. If it '
+                  'alternates red with blue or green, leave it powered while the update finishes.</p>\n'
+                  '<p>Allow several minutes instead of starting a second reboot as soon as the lights flash. If '
+                  'the modem is steady but the router remains red, check the modem-to-router cable and try '
+                  'another cable if available. If both look normal but only your Windows PC cannot open a fresh '
+                  'page, use <a href="/howto/wifi-connected-no-internet-windows/">the Windows '
+                  'connected-but-no-internet checks</a>.</p>\n'
+                  '<p>If service comes back and then drops again, take a note of the time and which light '
+                  'changes first. A modem Online light falling back into its connecting pattern along with the '
+                  'outage is more useful to Spectrum than “Wi-Fi got slow.” If the modem light stays steady and '
+                  'only the router changes, include that instead. There’s no need to unplug equipment while you '
+                  'record it.</p>\n'
+                  '<h2 id="check-the-device-location-and-overheating">Check the Device Location &amp; '
+                  'Overheating</h2>\n'
+                  '<p>Give both devices space around their vents. A shelf in the open is better than a closed '
+                  'cabinet, underneath a pile of papers, or directly beside a heat source. If changing the '
+                  'position pulls on a cable, reseat it before judging the result.</p>\n'
+                  '<p>Spectrum’s Advanced WiFi 6 guide shows a separate red-and-white pattern for overheating on '
+                  'the documented router. Don’t use a red-only pulse to diagnose heat. If a device repeatedly '
+                  'reports overheating in a ventilated spot, contact Spectrum. If you see visible damage or '
+                  'smell burning, stop using it rather than starting another test.</p>\n'
+                  '<h2 id="check-your-spectrum-account-status">Check Your Spectrum Account Status</h2>\n'
+                  '<p>Open the equipment list in My Spectrum and check whether the box you’re looking at is the '
+                  'one registered for that address. This matters after a move, new installation, or replacement, '
+                  'especially if the old and new boxes look alike. Use the activation steps for your replacement '
+                  'if Spectrum prompts you to activate it.</p>\n'
+                  '<p>A status light by itself cannot tell you whether a bill is overdue or a replacement was '
+                  'activated. Read the actual alert in your account. If the listed device looks wrong, contact '
+                  'Spectrum through your signed-in account; don’t post the whole equipment sticker publicly, '
+                  'since it can contain identifiers and the default Wi-Fi password.</p>\n'
+                  '<h2 id="factory-reset-last-resort">Factory Reset: Last Resort</h2>\n'
+                  '<p>A restart leaves your usual settings in place. A factory reset can erase your custom Wi-Fi '
+                  'name and password and other network settings, so devices may need to reconnect. It won’t '
+                  'repair a line outage or reconnect a loose WAN plug.</p>\n'
+                  '<p>If Spectrum recommends resetting after it has checked the connection, confirm the device '
+                  'model and follow its own reset instructions. Some equipment uses the same button for a '
+                  'restart and a factory reset, with hold time deciding which you get. Before pressing it, make '
+                  'sure you can sign in to your Spectrum account and that you have a plan to reconnect essential '
+                  'devices. See the <a href="/howto/30-second-hard-factory-reset/">router factory reset '
+                  'guide</a> for what to record first.</p>\n'
+                  '<h2 id="when-to-contact-spectrum-support">When to Contact Spectrum Support</h2>\n'
+                  '<p>Use My Spectrum or Spectrum’s support site if the modem stays offline after one restart or '
+                  'the router still reports no internet with a normal modem light and a known-good Ethernet '
+                  'cable. Have the equipment model, exact light label, color pattern, outage status, and any '
+                  'recent equipment change ready.</p>\n'
+                  '<p>Start with the result you actually saw: “The modem’s Online light never became steady '
+                  'after the restart,” or “The modem light is steady white, but the router pulses red even with '
+                  'a second Ethernet cable.” That lets support investigate different paths. If the lights show '
+                  'connected but only one device fails, tell them that too. The router’s local login address is '
+                  'not a substitute for this check.</p>\n'
+                  '<p>Before asking for a replacement, say whether this is the first setup or whether that exact '
+                  'equipment previously worked at this address. A newly delivered modem with an unresolved '
+                  'activation prompt needs a different check from a modem that ran for months and went offline '
+                  'after service work. If you’re using your own router behind the Spectrum modem, give support '
+                  'both model names so you’re looking at the same box when they ask about the light.</p>\n'
+                  '<h2 id="common-misunderstandings">Common Misunderstandings</h2>\n'
+                  '<h3 id="a-blinking-red-light-does-not-always-mean-a-broken-router">A Blinking Red Light Does '
+                  'Not Always Mean a Broken Router</h3>\n'
+                  '<p>The router can be powered and serving Wi-Fi while it has no route to the internet. Check '
+                  'the status of the equipment feeding it. If you need to change the network name after service '
+                  'returns, see the <a href="/isp/spectrum-router-login-admin-access/">Spectrum router '
+                  'management guide</a> for model-specific access.</p>\n'
+                  '<h3 id="restarting-is-different-from-resetting">Restarting Is Different From Resetting</h3>\n'
+                  '<p>Unplugging and reconnecting power normally keeps your setup; a factory reset returns '
+                  'settings to defaults. If you only intend to restart, use the app’s restart option or the '
+                  'power cycle for your equipment, rather than guessing how long to hold a Reset button.</p>\n'
+                  '<h3 id="a-red-light-does-not-always-mean-you-must-replace-the-device">A Red Light Does Not '
+                  'Always Mean You Must Replace the Device</h3>\n'
+                  '<p>A router replacement won’t fix an area outage or put Ethernet into the correct port. If '
+                  'the modem is online, try the known-good cable before requesting a replacement. If the modem '
+                  'can’t get online, give Spectrum the modem light pattern first so it can check service and '
+                  'activation.</p>\n'
+                  '<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>\n'
+                  '<p>The most useful detail is the label beside the light. Use the answers below for the '
+                  'router’s status indicator, the modem’s Online light, or a separate Battery light as '
+                  'indicated.</p>'},
 
 ]
 
