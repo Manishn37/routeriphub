@@ -283,4 +283,4 @@ VB
 
 [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) Network Support Engineer • 12+ Yrs
 
-Verified against physical gateway hardware in the **RouterIPHub Engineering Lab**.
+Sources checked: Microsoft ipconfig, TP-Link support and Chrome Help.

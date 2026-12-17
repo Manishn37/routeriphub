@@ -1299,6 +1299,8 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
           </div>
         </div>
         """
+        if p.get("slug") == "why-is-192-168-1-1-not-working":
+            sidebar_review_html = sidebar_review_html.replace("Verified against physical gateway hardware in the <strong>RouterIPHub Engineering Lab</strong>.", "Sources checked: Microsoft ipconfig, TP-Link support and Chrome Help.")
         sidebar_html = f"""
         <div class="sidebar-widget">
           <h3 class="sidebar-widget-title">
