@@ -2310,77 +2310,104 @@ GUIDE_POSTS = [
         "badge": "DNS & Privacy",
         "category": "Security & DNS",
         "category_key": "security",
-        "meta_title": "How to Change Router DNS Settings (1.1.1.1 / Quad9)",
-        "meta_desc": "Switch your router from slow ISP DNS servers to Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 malware blocking, or AdGuard network-wide filtering.",
-        "headline": "How to Change Router DNS for Faster Browsing & Privacy",
+        "meta_title": 'How to Change Router DNS Settings',
+        "meta_desc": 'Change router DNS without changing your internet connection type. Compare public resolvers, find the WAN or DHCP setting, and verify it on one device.',
+        "headline": 'How to Change Router DNS Settings',
         "short_title": "Change Router DNS",
-        "excerpt": "Configure Cloudflare 1.1.1.1, Quad9, or AdGuard DNS once at the router WAN/LAN level to accelerate lookups and filter ads across every home device.",
+        "excerpt": 'Choose whether to change upstream router DNS or advertise a resolver to devices; test and undo the change when needed.',
         "date_published": "2026-02-15",
-        "date_modified": "2026-11-11",
+        "date_modified": '2026-12-18',
         "read_time": "4 min read",
         "tags": ["1.1.1.1", "Quad9", "AdGuard DNS", "Privacy"],
         "body_html": """
-      <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
-        Default ISP DNS resolvers are often slow under peak load, lack malware filtering, and log queried hostnames. Configuring custom DNS directly on your router pushes faster, cleaner name resolution automatically to every phone, smart TV, and console on your Wi-Fi network.
-      </p>
-      <h2>Recommended Public DNS Resolvers</h2>
-      <div class="table-responsive">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>DNS Provider</th>
-              <th>Primary IPv4</th>
-              <th>Secondary IPv4</th>
-              <th>Key Benefit</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="cell-brand">Cloudflare</td>
-              <td><code>1.1.1.1</code></td>
-              <td><code>1.0.0.1</code></td>
-              <td>Lowest anycast latency, 24h privacy purge</td>
-            </tr>
-            <tr>
-              <td class="cell-brand">Google Public DNS</td>
-              <td><code>8.8.8.8</code></td>
-              <td><code>8.8.4.4</code></td>
-              <td>Global stability and DNSSEC validation</td>
-            </tr>
-            <tr>
-              <td class="cell-brand">Quad9</td>
-              <td><code>9.9.9.9</code></td>
-              <td><code>149.112.112.112</code></td>
-              <td>Automatic malicious domain &amp; phishing blocking</td>
-            </tr>
-            <tr>
-              <td class="cell-brand">AdGuard DNS</td>
-              <td><code>94.140.14.14</code></td>
-              <td><code>94.140.15.15</code></td>
-              <td>Network-wide ad &amp; tracker domain blocking</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <h2>How to Apply Custom DNS on Your Router</h2>
-      <ol>
-        <li>Open your router settings page and navigate to <strong>Internet</strong>, <strong>WAN</strong>, or <strong>Advanced &rsaquo; Network &rsaquo; DNS</strong>. (Some ISP gateways restrict WAN DNS; check <strong>LAN &rsaquo; DHCP Server</strong> primary DNS instead.)</li>
-        <li>Switch DNS selection from <em>Get Automatically from ISP</em> to <strong>Use These DNS Servers</strong> (or <em>Manual</em>).</li>
-        <li>Type your chosen Primary DNS (such as <code>1.1.1.1</code>) and Secondary DNS (<code>1.0.0.1</code>). If your router supports <strong>DNS-over-HTTPS (DoH)</strong> or <strong>DNS-over-TLS (DoT)</strong>, enable it to encrypt queries from ISP snooping.</li>
-        <li>Save settings and flush OS DNS caches (<code>ipconfig /flushdns</code> on Windows or <code>sudo dscacheutil -flushcache</code> on macOS), or test live record responses using our <a href="/tools/dns-propagation/">DNS Propagation Checker</a>.</li>
-      </ol>
+<p style="font-size:1.075rem;color:var(--text-secondary);line-height:1.75;">To change router DNS, open the router’s settings and look for DNS under <strong>Internet/WAN</strong> or <strong>LAN/DHCP</strong>. The first changes the resolver the router uses upstream; the second can tell clients which resolver to use directly. Save your current settings first, change one setting, then test a device on your network.</p>
+<h2 id="recommended-public-dns-resolvers">Recommended Public DNS Resolvers</h2>
+<p>Use both addresses from one provider and one filtering option. A device might use the second address even if the first is reachable. Mixing a filtering resolver with an unfiltered one makes the result inconsistent.</p>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Resolver</th>
+<th>IPv4 pair</th>
+<th>Why you might choose it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cloudflare standard</td>
+<td><code>1.1.1.1</code>, <code>1.0.0.1</code></td>
+<td>Unfiltered public DNS. Cloudflare’s Families options use different addresses.</td>
+</tr>
+<tr class="even">
+<td>Google Public DNS</td>
+<td><code>8.8.8.8</code>, <code>8.8.4.4</code></td>
+<td>General-purpose public DNS with DNSSEC validation.</td>
+</tr>
+<tr class="odd">
+<td>Quad9 recommended</td>
+<td><code>9.9.9.9</code>, <code>149.112.112.112</code></td>
+<td>Blocks domains that Quad9’s threat feeds classify as malicious.</td>
+</tr>
+<tr class="even">
+<td>AdGuard DNS default</td>
+<td><code>94.140.14.14</code>, <code>94.140.15.15</code></td>
+<td>Blocks some ad and tracker domains. It won’t block everything or remove ads that share an address with content you use.</td>
+</tr>
+</tbody>
+</table></div>
+<p>There isn’t a fastest option for every network. DNS can affect how quickly a name lookup finishes, but it doesn’t raise the speed of your internet plan or fix weak Wi-Fi. A filtering resolver may also block a site or service you expect to use. For a first comparison, test on one device before changing settings for everyone.</p>
+<p>On a network that uses both IPv4 and IPv6, your clients can learn IPv6 DNS separately. Use the resolver’s documented IPv6 pair if your router offers a corresponding setting, rather than putting an IPv4 address into an IPv6 field. Don’t turn off IPv6 just to make the test fit. <a href="https://developers.google.com/speed/public-dns/docs/using" target="_blank" rel="nofollow noopener">Google Public DNS setup documentation</a> shows how settings differ by device and IP version.</p>
+<h2 id="how-to-apply-custom-dns-on-your-router">How to Apply Custom DNS on Your Router</h2>
+<h3 id="choose-whether-to-change-the-router-or-one-device">1. Choose whether to change the router or one device</h3>
+<p>If only one phone or browser has a problem, first check that device. A router change is useful when you administer the network and want a common setting for devices that use automatic DNS. If the whole network went offline suddenly, <a href="/howto/wifi-connected-no-internet-android-iphone/">check the connection first</a>. A new resolver won’t restore a disconnected line.</p>
+<h3 id="find-the-right-dns-controls">2. Find the right DNS controls</h3>
+<p>Open the <a href="/howto/access-my-router-settings-page/">router settings page</a> from your own network. Confirm you reached the expected router before signing in. If your router actually uses <a href="/ip/192-168-1-1/">192.168.1.1</a>, open that address directly; otherwise use the address shown on your device. Record the current DNS mode and addresses, or save a private copy of the relevant settings. Then check the model instructions. <a href="https://www.tp-link.com/us/support/faq/1712/" target="_blank" rel="nofollow noopener">TP-Link’s DNS guide</a> separates its wireless-router Internet setting from DHCP settings on its DSL modem routers.</p>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Setting</th>
+<th>What it can change</th>
+<th>What you might see on a client</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Internet/WAN DNS</td>
+<td>The router’s upstream resolver, if it provides DNS to clients.</td>
+<td>The client may still show the router’s LAN address as DNS. That can be normal if the router forwards lookups.</td>
+</tr>
+<tr class="even">
+<td>LAN/DHCP DNS</td>
+<td>The DNS servers handed to clients as they receive or renew a lease.</td>
+<td>A client set to automatic DNS may show the provider’s IP addresses after reconnecting.</td>
+</tr>
+<tr class="odd">
+<td>Device or browser DNS</td>
+<td>Resolver for that device or browser, according to its own settings.</td>
+<td>The client or app may continue using its custom DNS, even after a router change.</td>
+</tr>
+</tbody>
+</table></div>
+<p>If your printer or server uses a private hostname, keep local name resolution in mind. Pointing clients straight to public DNS can stop names supplied by the router or network from resolving. Test any local service you depend on before rolling the change out.</p>
+<h3 id="enter-the-pair-and-apply">3. Enter the pair and apply</h3>
+<p>Choose manual DNS in the <strong>DNS</strong> control, enter both addresses and save. Don’t switch the whole WAN connection to static IP just to make DNS fields editable. Address fields take numbers; an encrypted DNS feature may instead ask for a hostname or HTTPS endpoint. Use it only if your router and chosen resolver support the same protocol. Typing a public resolver’s IP into a regular DNS field doesn’t encrypt the connection.</p>
+<h3 id="verify-from-one-client">4. Verify from one client</h3>
+<p>Reconnect one device that uses automatic network settings or renew its lease as the device maker recommends. Check its DNS setting, then open two unrelated websites. If you changed WAN DNS and the client still lists the router, check the upstream DNS value in the router rather than treating that display as a failure. A manual lookup against a specific server checks that server; it doesn’t prove the browser is using it.</p>
+<p>Browser Secure DNS, a VPN, or a per-device DNS profile can override the router setting. Compare the app or device you actually use. If one website still opens an outdated address, the <a href="/howto/how-to-flush-dns-cache/">DNS cache guide</a> explains when clearing a local cache helps. There’s no need to flush every device automatically.</p>
+<h3 id="roll-back-if-normal-sites-stop-loading">5. Roll back if normal sites stop loading</h3>
+<p>Return the setting to its previous automatic or custom value, save, and reconnect the test device. If a local hostname broke after a LAN/DHCP edit, restore the previous DHCP DNS setting first. Check how the provider supplies DNS if your gateway does not expose the setting. Don’t factory-reset the router or change how the gateway connects just to undo a DNS edit.</p>
 """,
-        "faqs": [
-            (
-                "Does changing router DNS affect local devices like 192.168.1.1?",
-                "No. Local gateway IPs do not rely on external DNS, though if your router firmware uses custom local hostnames like routerlogin.net or tplinkwifi.net, configure custom DNS under the WAN/Internet tab rather than overriding LAN DHCP DNS if local domain interception occurs.",
-            ),
-            (
-                "Why does my ISP router grey out the DNS settings?",
-                "Some carrier-supplied gateways (Xfinity xFi, AT&T BGW320) lock WAN DNS fields; in that case configure DNS inside individual devices or attach your own personal router in Bridge/Passthrough mode.",
-            ),
-        ],
-        "bottom_line": "Set Primary and Secondary DNS under your router's WAN or DHCP Server settings to <code>1.1.1.1</code>/<code>1.0.0.1</code> for speed or <code>9.9.9.9</code> for malware filtering, then flush client caches.",
+        "faqs": [('Does changing router DNS affect local devices like 192.168.1.1?', 'A numeric IP such as 192.168.1.1 doesn’t need a DNS lookup. A local device name can still depend on the router or a local DNS server. Test names and network services you use before applying public DNS to all clients.'), ('Why does my ISP router grey out the DNS settings?', 'Some provider-managed gateways restrict those controls. Check the model’s documentation or ask the provider whether the setting is available. If you only need a different resolver on one device you manage, try the device’s settings rather than changing the gateway’s operating mode.')],
+        "bottom_line": 'Choose whether the router or the devices should make lookups, enter one matching resolver pair, and test. Write down the old setting so you can undo the change if public sites or local device names stop working.',
     },
     {'slug': 'guest-wifi-network-setup',
      'url': '/howto/guest-wifi-network-setup/',
