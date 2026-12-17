@@ -82,6 +82,10 @@ Read the gateway for the network you’re actually connected to. This check work
 2. Find the **Wi-Fi** or **Ethernet** adapter that’s connected to the router. Ignore disconnected and VPN adapters.
 3. Read the IPv4 address next to **Default Gateway** and try it in the browser. If the field is blank, check the connection first. [Microsoft’s ipconfig reference](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig) explains what the command reports.
 
+[Image: Windows ipconfig example with the Wi-Fi adapter Default Gateway row highlighted at 192.168.1.1.]
+
+Example: use the Default Gateway value for your active adapter. Your address may differ.
+
 ### On Mac
 
 1. Open **System Settings**.
