@@ -70,7 +70,7 @@ def destination(href, canonical):
 def render(n, canonical):
     if isinstance(n, str): return re.sub(r'\s+', ' ', n).replace('\\','\\\\').replace('[',r'\[').replace(']',r'\]').replace('<','&lt;').replace('>','&gt;').replace('*',r'\*')
     tag = n.tag
-    if tag in SKIP or 'hidden' in n.attrs: return ''
+    if tag in SKIP or 'hidden' in n.attrs or 'data-text-version' in n.attrs: return ''
     if tag == 'br': return '  \n'
     if tag == 'img':
         a = tidy(n.attrs.get('alt') or '')
@@ -153,6 +153,52 @@ def edition(public, path):
 def text_path(path):
     return '/text/'+(path.strip('/') or 'home')+'.md'
 
+
+TEXT_GUIDE = re.compile(r'/(?:howto|ip|routers|extenders|isp)/[a-z0-9-]+(?:/[a-z0-9-]+)*/')
+TEXT_ALTERNATE = re.compile(r'(?m)^[ \t]*<link data-text-version rel="alternate" type="text/markdown" href="[^"]+" title="Text version">[ \t]*\n')
+TEXT_LINK = re.compile(r'(?m)^[ \t]*<p data-text-version style="font-size:0\.875rem;margin:0\.35rem 0 1rem"><a href="[^"]+">Text version</a></p>[ \t]*\n')
+
+def add_text_version_links(public, paths):
+    """Expose existing Markdown copies on guide pages, without changing routing."""
+    eligible = set(paths)
+    changed = []
+    for section in ('howto', 'ip', 'routers', 'extenders', 'isp'):
+        for f in sorted((public/section).rglob('index.html')):
+            path = '/' + f.parent.relative_to(public).as_posix() + '/'
+            if not TEXT_GUIDE.fullmatch(path):
+                continue
+            before = f.read_bytes()
+            text = before.decode('utf-8').replace('\r\n','\n')
+            clean = TEXT_LINK.sub('', TEXT_ALTERNATE.sub('', text))
+            href = text_path(path)
+            copy = public/href.lstrip('/')
+            if path in eligible and copy.is_file():
+                target = BASE + path
+                md = copy.read_text(encoding='utf-8').splitlines()[:6]
+                doc = Document(clean).doc
+                canonical = {x.attrs.get('href') for x in nodes(doc,'link')
+                             if x.attrs.get('rel') == 'canonical'}
+                noindex = any('noindex' in (x.attrs.get('content') or '').lower()
+                              for x in nodes(doc,'meta')
+                              if x.attrs.get('name','').lower() in ('robots','googlebot','bingbot'))
+                if canonical == {target} and not noindex and 'Canonical HTML: ' + target in md:
+                    main = re.search(r'<main\b[^>]*>.*?</main\s*>',clean,re.I|re.S)
+                    h1 = re.search(r'</h1\s*>[ \t]*(?:\n|(?=<))',main[0],re.I) if main else None
+                    if not h1:
+                        raise ValueError('No title found in eligible guide: '+path)
+                    p = main.start() + h1.end()
+                    clean = (clean[:p].rstrip(' \t') + ('' if clean[:p].endswith('\n') else '\n')
+                             + f'        <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="{href}">Text version</a></p>\n'
+                             + clean[p:])
+                    clean,n = re.subn(r'(?m)^([ \t]*)</head>',lambda m: f'  <link data-text-version rel="alternate" type="text/markdown" href="{href}" title="Text version">\n{m[1]}</head>',clean,count=1)
+                    if n != 1:
+                        raise ValueError('No document head found in eligible guide: '+path)
+            after = (clean.replace('\n','\r\n') if b'\r\n' in before else clean).encode()
+            if after != before:
+                f.write_bytes(after)
+                changed.append(path)
+    return changed
+
 def apply_router_config(config, paths):
     def ours(route):
         return (route.get('destination','').startswith('/text/')
@@ -211,6 +257,7 @@ def generate(root):
         s=f.read_text(encoding='utf-8')
         if DISCOVERY not in s:
             f.write_text(s.rstrip()+'\n\n'+DISCOVERY,encoding='utf-8')
+    add_text_version_links(public, editions)
     print(f'Generated {len(editions)} public Markdown editions and their directory.')
     return editions
 
