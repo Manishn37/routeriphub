@@ -2827,321 +2827,177 @@ Example: Windows confirms the resolver cache flush. Test the site separately.
         "badge": "AT&T Fiber Setup & Bridging",
         "category": "Resets & ISP Bridge",
         "category_key": "recovery",
-        "meta_title": "Which Port to Plug Router Into on AT&T Gateway",
-        "meta_desc": "Connect your router to an AT&T gateway LAN port, use the BGW320 blue 5Gb port for multi-gig fiber, and configure IP Passthrough to eliminate Double NAT.",
-        "headline": "Which Port Do I Plug My Router Into on an AT&T Gateway?",
+        "meta_title": 'Which Port Do I Plug My Router Into on an AT&T Gateway?',
+        "meta_desc": 'Connect your router to the right AT&T gateway LAN port. Compare the BGW320 blue and yellow ports, check link speed, and see when IP Passthrough helps.',
+        "headline": 'Which Port Do I Plug My Router Into on an AT&T Gateway?',
         "short_title": "AT&T Gateway Router Ports",
-        "excerpt": "Step-by-step wiring guide for connecting a third-party router to an AT&T BGW320 or BGW210 gateway, choosing 5Gb vs 1Gb ports, and enabling IP Passthrough.",
+        "excerpt": 'Connect a personal router to the right AT&T Ethernet port and check the link rate before deciding whether you need IP Passthrough.',
         "date_published": "2026-11-13",
-        "date_modified": "2026-11-13",
+        "date_modified": '2026-12-18',
         "read_time": "5 min read",
         "tags": ["AT&T Gateway", "BGW320", "Router Setup", "IP Passthrough", "Double NAT"],
-        "image": "/images/howto/att-gateway-router-port-connection.webp",
-        "faqs": [
-            (
-                "Which port do I plug into on an AT&T BGW320 gateway?",
-                "Plug your Ethernet cable into one of the BGW320's LAN ports. For 2 Gig or 5 Gig fiber plans, plug into the Blue 5Gb Ethernet Port (Port 1). For plans up to 1 Gig, you can plug into any of the Yellow 1Gb LAN ports (Ports 2, 3, or 4). Connect the other end directly to your router's WAN or Internet port."
-            ),
-            (
-                "Can I plug my router into the green or fiber port on an AT&T gateway?",
-                "No. The green jack is an RJ11 telephone port for landline VoIP service, and the bottom SFP bay is the optical fiber transceiver that connects to AT&T's network. Connecting an Ethernet cable to either will not provide internet and can damage the physical connectors."
-            ),
-            (
-                "What is the blue Ethernet port on the AT&T BGW320?",
-                "The blue port on the BGW320 is a 5Gbps multi-gigabit Ethernet LAN port (Port 1). It allows connections exceeding 1,000 Mbps without bottlenecking, making it essential for AT&T 2 Gig and 5 Gig fiber subscribers connecting multi-gig third-party routers."
-            ),
-            (
-                "Why is my internet limited to 1 Gbps on an AT&T 2 Gig or 5 Gig plan?",
-                "If your speed is capped at approximately 940 Mbps on a 2 Gig or 5 Gig plan, your router is likely plugged into one of the yellow 1Gb LAN ports on the AT&T gateway, your router's WAN port only supports 1Gbps, or you are using an older Cat 5/5e Ethernet cable."
-            ),
-            (
-                "Why do I need to enable IP Passthrough on my AT&T gateway?",
-                "Connecting a third-party router without IP Passthrough creates Double NAT, where two firewalls and two DHCP routers manage the network simultaneously. This breaks port forwarding, causes Strict NAT in online gaming, disrupts VPNs, and disconnects smart home hubs."
-            ),
-            (
-                "Will IP Passthrough turn off Wi-Fi on my AT&T gateway?",
-                "No. IP Passthrough only delegates the public IP address to your router; it does not automatically disable the gateway's Wi-Fi radios. You should manually navigate to Home Network > Wi-Fi > Advanced Options on the gateway and turn both 2.4GHz and 5GHz Wi-Fi to Off to prevent radio interference."
-            )
-        ],
-        "bottom_line": "Use <strong>AT&amp;T gateway LAN port &rarr; your router WAN/Internet port</strong>. For a BGW320 with a 2 Gig or 5 Gig plan, use the <strong>blue 5Gb port</strong>; otherwise, use a yellow 1Gb LAN port.<br><br><strong>Fastest fix:</strong> Connect the cable from an AT&amp;T LAN port to your router&rsquo;s WAN port, restart both devices, and enable IP Passthrough if you need advanced network control.",
+        "image": None,
+        "faqs": [('Which port do I plug into on an AT&T BGW320 gateway?', "Connect a gateway Ethernet LAN port to your own router's WAN port. Use the blue 5Gb LAN port when you need and can negotiate more than gigabit. A yellow LAN port works for gigabit service or for a router with a gigabit WAN port."), ('Can I plug my router into the green or fiber port on an AT&T gateway?', "No. The phone connector and the optical connection aren't Ethernet LAN outputs. On a model with a separate red ONT Ethernet port, that jack is an incoming connection, not a port for your personal router."), ('What is the blue Ethernet port on the AT&T BGW320?', "It's the multi-gig Ethernet LAN port, labeled 5Gb on BGW320 hardware. It can give a compatible router more than a gigabit of wired link capacity. Actual throughput depends on what speed the ports negotiate and on the rest of the network."), ('Why is my internet limited to 1 Gbps on an AT&T 2 Gig or 5 Gig plan?', "Check the wired link rate in your router's WAN status. A yellow gigabit gateway port or gigabit-only router port explains a 1 Gbps link. If the WAN link is faster, look at the router's LAN port, the test device and any switch between them."), ('Why do I need to enable IP Passthrough on my AT&T gateway?', "You normally don't need it just to get online or extend Wi-Fi. Use it when your supported gateway needs to supply its WAN IPv4 address to your own router. If you only want more Wi-Fi coverage on the same network, access-point mode is usually the simpler fit."), ('Will IP Passthrough turn off Wi-Fi on my AT&T gateway?', 'No. The gateway Wi-Fi settings are separate. Leave them enabled if devices still use them. If you decide to disable them, move those clients and arrange a wired way to manage the gateway first.')],
+        "bottom_line": 'Connect LAN on the AT&amp;T gateway to WAN on your router. Confirm the link first, then the router’s WAN address, then that a client can browse. A BGW320’s blue 5Gb port is useful when both ends support multi-gig Ethernet. Change IP Passthrough only when you need the personal router to receive the WAN IPv4 address.',
         "body_html": """
-      <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.75rem;">
-        Plug your router&rsquo;s <strong>WAN/Internet port</strong> into one of the AT&amp;T gateway&rsquo;s <strong>Ethernet LAN ports</strong>. Do not use the fiber/ONT port, phone port, or power port.
-      </p>
-
-      <div class="answer-box">
-        <div class="answer-box-label">Quick Answer: AT&amp;T Gateway to Third-Party Router Port Mapping</div>
-        <div class="answer-box-main">
-          AT&amp;T Gateway Ethernet LAN Port &rarr; Ethernet Cable &rarr; Third-Party Router WAN/Internet Port
-        </div>
-        <div class="answer-box-sub">
-          On an <strong>AT&amp;T BGW320</strong>, connect to the <strong>Blue 5Gb LAN Port</strong> for 2 Gig or 5 Gig fiber plans, or any <strong>Yellow 1Gb LAN Port</strong> for plans up to 1 Gig. Connect the opposite end to the port labeled <strong>WAN</strong> or <strong>Internet</strong> (globe icon) on your personal router. Never connect to a router LAN port.
-        </div>
-      </div>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/att-gateway-router-port-connection.webp" width="1200" height="675" fetchpriority="high" alt="Connection diagram showing Ethernet cable running from AT&amp;T BGW320 gateway LAN port to third-party router WAN port">
-        <figcaption>Overview: Connecting an AT&amp;T BGW320 Fiber Gateway Ethernet LAN port to a third-party Wi-Fi router WAN/Internet port.</figcaption>
-      </figure>
-
-      <h2 id="correct-connection">Correct Connection</h2>
-      <p>
-        Establishing the physical link between an AT&amp;T gateway (such as the BGW320, BGW210, or NVG599) and your standalone Wi-Fi 6/7 router or mesh system requires connecting two specific network interfaces:
-      </p>
-
-      <div class="callout" style="background: var(--bg-secondary); border-left: 4px solid var(--border-accent); padding: 1.25rem; border-radius: var(--radius-sm); margin: 1.5rem 0;">
-        <pre style="margin: 0; background: transparent; border: none; padding: 0; font-family: var(--font-mono); font-size: 0.95rem; color: var(--text-primary); line-height: 1.6;"><code>AT&amp;T gateway Ethernet LAN port ── Ethernet cable ──&gt; Your router WAN/Internet port</code></pre>
-      </div>
-
-      <ul>
-        <li>On the <strong>AT&amp;T gateway</strong>, use a regular Ethernet/LAN port.</li>
-        <li>On the <strong>AT&amp;T BGW320</strong>, use the <strong>blue 5Gb Ethernet port</strong> if you subscribe to a 2 Gig or 5 Gig plan.</li>
-        <li>Use one of the <strong>yellow 1Gb LAN ports</strong> for fiber or broadband plans up to 1 Gig.</li>
-        <li>On <strong>your router</strong>, use the port labeled <strong>WAN</strong>, <strong>Internet</strong>, or marked with a globe icon.</li>
-        <li>Do <strong>not</strong> plug the cable into one of your router&rsquo;s LAN ports. That will prevent your router from obtaining a public IP address and will not deliver an internet connection.</li>
-      </ul>
-
-      <h2 id="which-att-port-to-use">Which AT&amp;T Port to Use</h2>
-      <p>
-        The port you choose on your AT&amp;T gateway determines your network throughput ceiling. The table below outlines the recommended port configuration based on your internet service tier:
-      </p>
-
-      <div style="overflow-x: auto; margin: 2rem 0;">
-        <table class="table" style="font-size: 0.95rem;">
-          <thead>
-            <tr>
-              <th>AT&amp;T Plan Tier</th>
-              <th>Recommended Gateway Port</th>
-              <th>Your Router Port</th>
-              <th>Maximum Supported Bandwidth</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Up to 1 Gig (300M, 500M, 1000M)</strong></td>
-              <td>Any yellow 1Gb Ethernet LAN port (Ports 2, 3, or 4)</td>
-              <td>WAN / Internet port</td>
-              <td>1,000 Mbps (1 Gbps) Full Duplex</td>
-            </tr>
-            <tr>
-              <td><strong>2 Gig or 5 Gig Hyper-Gigabit</strong></td>
-              <td>Blue 5Gb Ethernet LAN port (Port 1)</td>
-              <td>Multi-Gig (2.5G / 5G / 10G) WAN port</td>
-              <td>Up to 5,000 Mbps (5 Gbps) Full Duplex</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/att-bgw320-ports-ethernet-lan-wan.webp" width="1200" height="675" loading="lazy" alt="AT&amp;T BGW320 gateway rear panel port diagram highlighting blue 5Gb Ethernet port and yellow 1Gb LAN ports">
-        <figcaption>Figure 1: AT&amp;T BGW320 rear panel port layout highlighting the multi-gig blue 5Gb port, 1Gb yellow ports, and optical SFP ONT bay.</figcaption>
-      </figure>
-
-      <p>
-        On the <strong>AT&amp;T BGW320</strong>, the <strong>blue port</strong> is the dedicated 5Gbps multi-gigabit Ethernet port. Use it if you have a high-speed AT&amp;T Fiber plan and your third-party router supports 2.5Gbps, 5Gbps, or 10Gbps on its WAN interface.
-      </p>
-      <p>
-        The <strong>yellow ports</strong> support standard Gigabit Ethernet (up to 1,000 Mbps). If you plug a 2 Gig or 5 Gig fiber connection into a yellow port, your entire home network will be throttled to approximately 940 Mbps due to Gigabit hardware overhead.
-      </p>
-
-      <div class="verdict-box" style="margin: 2rem 0;">
-        <div class="verdict-tag" style="background: #dc2626; color: #fff;">Hardware Warning: Ports to Avoid</div>
-        <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem;">
-          Do Not Plug Your Router Into These Sockets
-        </h3>
-        <ul style="margin: 0; padding-left: 1.25rem; color: var(--text-secondary); line-height: 1.75;">
-          <li><strong>Optical SFP / Fiber ONT Port (Bottom):</strong> This is the incoming fiber-optic transceiver port that connects to AT&amp;T&rsquo;s central office optical network. Connecting an Ethernet cable here will damage the connector and disconnect your fiber service.</li>
-          <li><strong>Green Phone / VoIP Jack:</strong> This RJ11 jack carries analogue voice telephone service for AT&amp;T Voice, not internet data.</li>
-          <li><strong>Red ONT Port (BGW210 / older models):</strong> On gateways using an external Nokia/Alcatel ONT, the red Ethernet jack is the incoming WAN uplink from the fiber box. Your personal router cannot be plugged in here.</li>
-          <li><strong>USB Ports:</strong> Reserved for diagnostic utilities and low-power charging; does not support local area networking.</li>
-        </ul>
-      </div>
-
-      <h2 id="how-to-connect-your-router">How to Connect Your Router (Step-by-Step)</h2>
-      <p>
-        To ensure clean DHCP lease negotiation and prevent IP assignment conflicts, connect and boot your networking hardware in this precise sequence:
-      </p>
-
-      <div class="steps-grid" style="grid-template-columns: 1fr; gap: 1.25rem;">
-        <div class="step-card">
-          <div class="step-number">1</div>
-          <h3>Power Down Both Devices</h3>
-          <p>Unplug the power adapters from both the AT&amp;T gateway and your personal third-party router. Wait 30 seconds to allow the volatile memory buffers and active DHCP sessions to discharge completely.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">2</div>
-          <h3>Connect Ethernet Cable to AT&amp;T Gateway LAN</h3>
-          <p>Plug one end of a high-grade Cat 6 or Cat 6a Ethernet cable into an available LAN port on the AT&amp;T gateway. For 2 Gig/5 Gig plans on a BGW320, use the <strong>Blue 5Gb Port</strong>; for 300M to 1 Gig plans, use any <strong>Yellow 1Gb Port</strong>.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">3</div>
-          <h3>Connect Opposite End to Router WAN/Internet Port</h3>
-          <p>Insert the other end of the Ethernet cable into the port clearly labeled <strong>WAN</strong>, <strong>Internet</strong>, or marked with a globe icon on your third-party router. Do not plug it into any of the numbered LAN ports (1&ndash;4).</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">4</div>
-          <h3>Power On the AT&amp;T Gateway First</h3>
-          <p>Reconnect power to the AT&amp;T gateway. Allow 3 to 5 minutes for it to establish fiber synchronization, authenticate with AT&amp;T 802.1x network certificates, and display a solid green (or solid white on BGW320) status light.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">5</div>
-          <h3>Power On Your Third-Party Router</h3>
-          <p>Plug your personal router into power. Once booted, its WAN interface will broadcast a DHCP request to the AT&amp;T gateway and receive an IP assignment.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">6</div>
-          <h3>Connect Your Device and Test Access</h3>
-          <p>Connect your computer or phone to your own router&rsquo;s Wi-Fi network or plug directly into one of its LAN ports. Open a browser and verify that websites load promptly.</p>
-        </div>
-      </div>
-
-      <h2 id="avoid-double-nat">Avoid Double NAT: Why IP Passthrough Is Critical</h2>
-      <p>
-        When you connect a third-party router behind an AT&amp;T gateway out of the box, both devices operate as active routers performing <strong>Network Address Translation (NAT)</strong>. This condition is called <a href="/howto/two-routers-access-point-mode/">Double NAT</a>.
-      </p>
-      <p>
-        In a Double NAT topology, the AT&amp;T gateway assigns a private local IP (typically <code>192.168.1.64</code>&ndash;<code>192.168.1.253</code>) to your router&rsquo;s WAN port, while your router translates that into a secondary private subnet (such as <code>192.168.0.1</code> or <code>10.0.0.1</code>). Data traversing two firewalls and two NAT layers suffers severe connectivity degradation:
-      </p>
-
-      <ul>
-        <li><strong>Port Forwarding Breaks:</strong> Inbound traffic cannot reach local servers or services because the outer AT&amp;T firewall blocks unsolicited packets before they ever reach your inner router.</li>
-        <li><strong>Online Gaming NAT Type:</strong> Consoles (PlayStation 5, Xbox Series X/S, Nintendo Switch) will report <em>Strict NAT</em> or <em>Type 3</em>, preventing multiplayer peer-to-peer matchmaking and voice chat.</li>
-        <li><strong>VPN Tunnels:</strong> Enterprise IPsec, WireGuard, and OpenVPN client-to-site tunnels fail during phase 1 handshake negotiation due to nested IP header encapsulation.</li>
-        <li><strong>Smart Home Devices &amp; Security Cameras:</strong> Apple HomeKit hubs, Matter bridges, and security cameras lose cloud synchronization or display offline statuses.</li>
-        <li><strong>Remote Access to NAS:</strong> Direct domain access to Synology, QNAP, or Plex media servers is blocked without hairpin NAT translation.</li>
-      </ul>
-
-      <p>
-        To permanently eliminate Double NAT, configure the AT&amp;T gateway in <strong>IP Passthrough mode</strong>. IP Passthrough disables NAT on the gateway and transparently bridges AT&amp;T&rsquo;s public WAN IP address directly to your own router&rsquo;s WAN interface.
-      </p>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/att-gateway-ip-passthrough-settings.webp" width="1200" height="675" loading="lazy" alt="AT&amp;T gateway 192.168.1.254 web interface configuring IP Passthrough to prevent Double NAT on third-party router">
-        <figcaption>Figure 2: Configuring IP Passthrough in the AT&amp;T BGW320 web management portal at 192.168.1.254.</figcaption>
-      </figure>
-
-      <h2 id="enable-ip-passthrough">How to Enable IP Passthrough on an AT&amp;T Gateway</h2>
-      <p>
-        Follow these step-by-step instructions to configure IP Passthrough on an <a href="/isp/att-fiber-gateway-login-admin-access/">AT&amp;T BGW320</a>, BGW210, or NVG599 gateway using its internal web manager at <a href="/ip/192-168-1-254/">192.168.1.254</a>:
-      </p>
-
-      <div class="steps-grid" style="grid-template-columns: 1fr; gap: 1.25rem;">
-        <div class="step-card">
-          <div class="step-number">1</div>
-          <h3>Connect to the AT&amp;T Gateway</h3>
-          <p>Connect a computer directly to one of the AT&amp;T gateway&rsquo;s LAN ports using an Ethernet cable, or connect to the AT&amp;T factory Wi-Fi SSID shown on the gateway label.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">2</div>
-          <h3>Open the Gateway Management Page</h3>
-          <p>Launch your web browser and navigate to <code>http://192.168.1.254</code>. The AT&amp;T Gateway status overview dashboard will open.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">3</div>
-          <h3>Navigate to Firewall Settings</h3>
-          <p>Click the <strong>Firewall</strong> tab in the top navigation bar, then select <strong>IP Passthrough</strong> from the sub-menu.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">4</div>
-          <h3>Authenticate with Device Access Code</h3>
-          <p>When prompted, enter the <strong>Device Access Code</strong> printed on the gateway sticker (located on the back or underside of the unit) and click <strong>Submit</strong>.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">5</div>
-          <h3>Configure Passthrough Parameters</h3>
-          <p>Update the configuration fields as follows:</p>
-          <ul style="margin: 0.5rem 0 0 1.25rem; font-size: 0.9rem; line-height: 1.6;">
-            <li><strong>Allocation Mode:</strong> Select <code>Passthrough</code> from the dropdown.</li>
-            <li><strong>Passthrough Mode:</strong> Select <code>DHCPS-fixed</code>.</li>
-            <li><strong>Passthrough Fixed MAC Address:</strong> Click the dropdown list of detected devices and select your third-party router&rsquo;s WAN MAC address. If not listed, type the router&rsquo;s MAC address manually.</li>
-          </ul>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">6</div>
-          <h3>Disable AT&amp;T Gateway Wi-Fi Radios</h3>
-          <p>Go to <strong>Home Network &rarr; Wi-Fi &rarr; Advanced Options</strong>. Turn both <strong>2.4 GHz Wi-Fi Operation</strong> and <strong>5 GHz Wi-Fi Operation</strong> to <code>Off</code>. This eliminates 2.4 GHz and 5 GHz wireless interference with your new router.</p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number">7</div>
-          <h3>Save Settings and Reboot Both Units</h3>
-          <p>Click <strong>Save</strong> at the bottom of the page. Restart the AT&amp;T gateway, wait for the connection lights to turn solid, and then restart your third-party router.</p>
-        </div>
-      </div>
-
-      <p>
-        Once rebooted, log into your personal router&rsquo;s administrative dashboard. Check its WAN/Internet status: it should now display a public IPv4 address (e.g. <code>104.x.x.x</code> or <code>108.x.x.x</code>) rather than a private <code>192.168.1.x</code> address, verifying that IP Passthrough is working flawlessly.
-      </p>
-
-      <h2 id="common-mistakes">Common Mistakes to Avoid</h2>
-      <p>
-        When adding a separate router to an AT&amp;T gateway, avoid these frequent installation errors:
-      </p>
-      <ul>
-        <li><strong>Plugging into Router LAN Instead of WAN:</strong> If you connect the gateway cable to a router LAN port (1&ndash;4), your router acts as an unmanaged switch with competing DHCP servers, creating IP conflicts and blocking internet access.</li>
-        <li><strong>Subnet IP Collisions:</strong> The AT&amp;T gateway defaults to <code>192.168.1.254</code> on the <code>192.168.1.0/24</code> subnet. If your third-party router also defaults to <code>192.168.1.1</code>, their subnets will collide. Change your router&rsquo;s LAN subnet to <code>192.168.2.1</code> or <code>10.0.0.1</code>.</li>
-        <li><strong>Leaving AT&amp;T Wi-Fi Enabled:</strong> Leaving the gateway&rsquo;s internal Wi-Fi broadcast active causes severe 2.4 GHz and 5 GHz RF channel congestion, increasing latency and jitter for your router.</li>
-        <li><strong>Using a Damaged or Sub-Spec Cable:</strong> Using a Cat 5 cable (limited to 100 Mbps) or a damaged Cat 5e cable will cap your multi-gig fiber connection at 100 Mbps. Always deploy certified Cat 6 or Cat 6a cables.</li>
-        <li><strong>Connecting Devices to Both Gateways:</strong> Once IP Passthrough is active, connect all client devices (PCs, phones, TVs, consoles) exclusively to your personal router, not the AT&amp;T gateway LAN ports.</li>
-      </ul>
-
-      <h2 id="troubleshooting">Troubleshooting Connection Issues</h2>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>No Internet After Connecting the Router</span>
-          <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
-        <div class="faq-answer">
-          <p><strong>Cause:</strong> The Ethernet cable is plugged into a router LAN port rather than the WAN port, or the router has not renewed its DHCP lease.</p>
-          <p><strong>Fix:</strong> Confirm that the cable runs from an AT&amp;T gateway LAN port to your router&rsquo;s dedicated WAN/Internet port. Power off both devices, wait 30 seconds, boot the AT&amp;T gateway fully until its broadband light is solid green/white, and then power on your router.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>Internet Speed Is Limited to 1 Gbps on a Multi-Gig Plan</span>
-          <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
-        <div class="faq-answer">
-          <p><strong>Cause:</strong> The Ethernet cable is plugged into one of the yellow 1Gb ports on the AT&amp;T BGW320 instead of the blue 5Gb port, or your router&rsquo;s WAN port only supports 1 Gbps.</p>
-          <p><strong>Fix:</strong> Move the Ethernet cable to the <strong>Blue 5Gb Ethernet Port (Port 1)</strong> on the AT&amp;T BGW320. Ensure your third-party router features a 2.5G or 10G multi-gig WAN port and that you are using a certified Cat 6 or Cat 6a Ethernet patch cord.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>Port Forwarding Does Not Work</span>
-          <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
-        <div class="faq-answer">
-          <p><strong>Cause:</strong> Double NAT is active because IP Passthrough has not been configured on the AT&amp;T gateway.</p>
-          <p><strong>Fix:</strong> Open <code>192.168.1.254</code>, navigate to <strong>Firewall &rarr; IP Passthrough</strong>, select <code>Passthrough</code> and <code>DHCPS-fixed</code>, and choose your router&rsquo;s WAN MAC address. Once saved and rebooted, configure your <a href="/howto/port-forwarding-gaming-servers/">port forwarding rules</a> strictly inside your own router&rsquo;s management GUI.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>Router Gets No IP Address from AT&amp;T Gateway</span>
-          <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-        </button>
-        <div class="faq-answer">
-          <p><strong>Cause:</strong> The MAC address entered in IP Passthrough does not match your router&rsquo;s physical WAN MAC address, or an 802.1Q VLAN tag is enabled.</p>
-          <p><strong>Fix:</strong> Verify your router&rsquo;s WAN MAC address on its underside sticker or in its status page (note that WAN MAC is often 1 digit different from LAN MAC). In your router&rsquo;s Internet setup, ensure WAN connection type is set to <strong>Automatic IP / Dynamic DHCP</strong> with VLAN tagging disabled.</p>
-        </div>
-      </div>
-"""
+<p style="font-size:1.075rem;color:var(--text-secondary);line-height:1.75;">Connect an <strong>Ethernet LAN port on the AT&amp;T gateway</strong> to the <strong>WAN or Internet port on your own router</strong>. On a BGW320, use the blue 5Gb LAN port when both devices support a link above 1 Gbps. A yellow gigabit LAN port works for a standard gigabit connection. Leave the incoming fiber or ONT cable where it is.</p>
+<h2 id="correct-connection">Correct Connection</h2>
+<pre class="code-preview-box"><code>AT&amp;T gateway Ethernet LAN → Ethernet cable → your router WAN / Internet</code></pre>
+<p>The AT&amp;T gateway still handles the connection to your internet service. The cable above connects your router to that gateway; it doesn’t replace the fiber or the gateway itself. If the AT&amp;T connection already works, leave its incoming connection and power alone while seating the new Ethernet cable.</p>
+<p>Make sure your router is in <strong>router mode</strong> for this diagram. If you’re adding Wi-Fi coverage and want the AT&amp;T gateway to keep managing all devices, use your router’s documented <a href="/howto/two-routers-access-point-mode/">access-point mode</a>. Its uplink port can differ from the router-mode port. Follow the app or manual rather than assuming every access point uses the same jack.</p>
+<h2 id="which-att-port-to-use">Which AT&amp;T Port to Use</h2>
+<p>The BGW320 has three yellow gigabit LAN ports and a blue LAN port labeled <strong>5Gb</strong>. Follow labels rather than resemblance: the red <strong>ONT</strong> jack can accept an Ethernet plug, but it is the gateway’s incoming WAN port. The <a href="https://fccid.io/2ADZRBGW320/User-Manual/User-Manual-4471406.pdf#page=38" target="_blank" rel="nofollow noopener">Nokia BGW320-505 product guide</a> shows these jacks separately. Check the label on your unit, particularly if its ports look different from a product photo.</p>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Your connection</th>
+<th>AT&amp;T gateway end</th>
+<th>Your router end</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>BGW320 with gigabit service or a gigabit-only router</td>
+<td>A yellow Ethernet LAN port</td>
+<td>WAN / Internet</td>
+<td>The router reports a link at 1 Gbps, if it shows a link-rate value.</td>
+</tr>
+<tr class="even">
+<td>BGW320 with faster service and a compatible router</td>
+<td>Blue 5Gb Ethernet LAN port</td>
+<td>The port assigned as multi-gig WAN</td>
+<td>Check the actual negotiated rate. A port advertised at a higher maximum may not support every intermediate Ethernet speed.</td>
+</tr>
+<tr class="odd">
+<td>BGW210 or another gateway</td>
+<td>A port the model labels Ethernet LAN</td>
+<td>WAN / Internet</td>
+<td>Use your model’s manual to identify LAN ports and their speed. Don’t assume it has the BGW320’s blue port.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A link rated at 1 Gbps normally delivers less than 1 Gbps of measured application traffic. That figure describes the cable between these two devices, not the speed of every device connected straight to the AT&amp;T gateway. With a 2.5 Gbps WAN link, for example, a single connection behind your router can’t use a full 5 Gbps of service. Check the router’s WAN <strong>and</strong> LAN capabilities if one wired computer needs multi-gig speeds.</p>
+<h3 id="do-not-plug-your-router-into-these-sockets">Do Not Plug Your Router Into These Sockets</h3>
+<ul>
+<li>The <strong>fiber/SFP</strong> bay or <strong>red ONT</strong> port is for the connection coming into the gateway. Don’t unplug or move the existing service cable.</li>
+<li>The <strong>phone</strong> jack is for voice service. It doesn’t hand off internet service to your router.</li>
+<li>A <strong>USB</strong> connector and the power input also aren’t network ports. Use an Ethernet jack labeled LAN.</li>
+</ul>
+<h2 id="how-to-connect-your-router">How to Connect Your Router (Step-by-Step)</h2>
+<h3 id="check-that-the-gateway-works">Check That the Gateway Works</h3>
+<p>Before changing anything, open a known-working site from a device connected to the AT&amp;T gateway. If that connection already fails, a second router won’t restore it. Resolve the gateway or service problem first. Write down which mode your personal router is in if you may need to undo the setup.</p>
+<h3 id="connect-ethernet-cable-to-att-gateway-lan">Connect Ethernet Cable to AT&amp;T Gateway LAN</h3>
+<p>Choose an unused LAN port and push in the connector until it clicks. Use a known-good Ethernet cable rated for the speeds and distance in your setup. For a multi-gig plan on BGW320, start with the blue jack, then measure the link rather than assuming that buying a different cable will fix it.</p>
+<h3 id="connect-opposite-end-to-router-waninternet-port">Connect Opposite End to Router WAN/Internet Port</h3>
+<p>Look for <strong>WAN</strong>, <strong>Internet</strong> or a globe icon. On hardware with a configurable WAN/LAN jack, the label alone isn’t enough: select the intended port in the router’s setup screen. Leave the rest of the router’s LAN ports available for your own wired devices.</p>
+<h3 id="if-needed-restart-the-att-gateway-first">If Needed, Restart the AT&amp;T Gateway First</h3>
+<p>A reboot isn’t required just to insert a cable. If a link or lease won’t come up and you choose to reboot, expect service to pause for everyone using it. Restart the gateway first and wait for its service indicator to reach the normal state documented for that model. Don’t use the factory-reset button.</p>
+<h3 id="power-on-your-third-party-router">Power On Your Third-Party Router</h3>
+<p>If it was already on, check its WAN status before rebooting it. In a normal setup behind this gateway the router’s WAN should obtain addressing automatically. On a BGW320, a lit Ethernet link indicator shows a connected device; it doesn’t prove that your router has an address or that internet service is up.</p>
+<h3 id="connect-your-device-and-test-access">Connect Your Device and Test Access</h3>
+<p>Join the personal router’s Wi-Fi by name or plug the test computer into one of its LAN ports. Open two websites and check the personal router’s WAN page. If websites load but the WAN IPv4 address is in the gateway’s private LAN range, that’s a working connection behind another router. It’s a separate question whether you want to change that routing arrangement.</p>
+<h2 id="avoid-double-nat">Avoid Double NAT: When IP Passthrough Helps</h2>
+<p>If both boxes are routing, traffic from your personal router’s LAN may be translated twice. This is called double NAT. Everyday browsing can work under double NAT, so a working setup doesn’t need to change just because two boxes are connected.</p>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>What you want</th>
+<th>Configuration worth considering</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>More Wi-Fi coverage with one home network</td>
+<td>Keep the AT&amp;T gateway routing and use the other unit’s supported access-point mode.</td>
+</tr>
+<tr class="even">
+<td>A separate network for your own router and no need for incoming access</td>
+<td>Router mode can work behind the gateway without changing passthrough. Ensure the two LAN subnets differ.</td>
+</tr>
+<tr class="odd">
+<td>Personal router handles your network and needs the gateway-assigned WAN IPv4 address</td>
+<td>On a supported model, consider IP Passthrough to the router’s WAN interface. Keep the personal router’s firewall on.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Double NAT can complicate some inbound connections or games. It does not automatically break every VPN, game or smart-home device. IP Passthrough is also not the same as removing the AT&amp;T gateway or bridging every downstream device. It hands the gateway-assigned WAN address to the selected device; other clients can still use the gateway’s private network.</p>
+<h2 id="enable-ip-passthrough">How to Enable IP Passthrough on an AT&amp;T Gateway</h2>
+<p>These steps apply to BGW210/BGW320 firmware with <strong>Firewall → IP Passthrough</strong>. If the control isn’t present, check your exact model with AT&amp;T rather than substituting another model’s procedure. Do the change while you can still connect to the gateway directly, and note the current setting so you can roll it back.</p>
+<h3 id="connect-to-the-att-gateway">Connect to the AT&amp;T Gateway</h3>
+<p>Use a gateway LAN port or its Wi-Fi. If the personal router is already connected, make sure you’re connected to the gateway itself for these changes, not just the router’s downstream Wi-Fi.</p>
+<h3 id="open-the-gateway-management-page">Open the Gateway Management Page</h3>
+<p>On the gateway’s network, type <a href="/ip/192-168-1-254/">192.168.1.254</a> in the address bar using the local management address for your model. Confirm the screen belongs to your own AT&amp;T gateway before entering anything. If that address doesn’t open, use the gateway’s label or <a href="/isp/att-fiber-gateway-login-admin-access/">model login help</a> rather than forcing a different address.</p>
+<h3 id="navigate-to-firewall-settings">Navigate to Firewall Settings</h3>
+<p>Open <strong>Firewall</strong> and then <strong>IP Passthrough</strong>. Don’t disable packet filters or your router’s firewall to get through these steps. AT&amp;T documents a dedicated setting for the selected device.</p>
+<h3 id="authenticate-with-device-access-code">Authenticate with Device Access Code</h3>
+<p>If prompted, use the gateway’s <strong>Device Access Code</strong>, or the replacement you set. It isn’t necessarily the Wi-Fi password. Keep it private and don’t post a photo of the label when troubleshooting.</p>
+<h3 id="configure-passthrough-parameters">Configure Passthrough Parameters</h3>
+<p>In <strong>Allocation Mode</strong>, choose <strong>Passthrough</strong>. In <strong>Passthrough Mode</strong>, choose <strong>DHCPS-fixed</strong>. Pick the personal router’s actual <strong>WAN MAC address</strong> for the Ethernet WAN port you’re using, then save the setting. Get the MAC from its Internet or WAN status page or the documentation for that port. The Wi-Fi or LAN MAC may be different, and guessing from the last character can select the wrong device.</p>
+<p>The personal router’s Internet connection should be set to obtain its address via DHCP. The fixed choice on the gateway identifies the one device receiving the lease; it doesn’t mean you should manually type a static WAN address into your own router. See <a href="https://www.att.com/support/article/internet/KM1322413/" target="_blank" rel="nofollow noopener">AT&amp;T’s model guidance</a>.</p>
+<h3 id="decide-whether-to-keep-att-gateway-wi-fi">Decide Whether to Keep AT&amp;T Gateway Wi-Fi</h3>
+<p>IP Passthrough doesn’t turn off the gateway’s Wi-Fi. Keep it on if devices still depend on it. If you intend to use only the personal router’s network, move those devices first and confirm you can reach the gateway by Ethernet before disabling its Wi-Fi. This is a separate choice, not a passthrough requirement.</p>
+<h3 id="save-settings-and-renew-the-routers-wan-lease">Save Settings and Renew the Router’s WAN Lease</h3>
+<p>Follow any restart prompt from the gateway, let it reconnect, then renew the personal router’s WAN lease or restart that router. Check its WAN IPv4 address against the gateway’s broadband IPv4 address and open a website from the personal router’s network. That confirms the address and ordinary internet connection; it doesn’t guarantee any particular inbound service works.</p>
+<p>If the setting interrupts service, reconnect directly to the AT&amp;T gateway and restore the allocation mode you recorded. Save it and renew the router’s lease again. A factory reset isn’t needed to reverse this change.</p>
+<h2 id="common-mistakes">Common Mistakes to Avoid</h2>
+<p><strong>Overlapping LAN subnets.</strong> If the personal router’s LAN and the AT&amp;T gateway LAN are both using the same private subnet, the router may not know which side to reach. In router mode, put the personal LAN on a free private subnet using its own setup guide. Changing that address will disconnect current clients briefly. If you just want one network, use access-point mode instead.</p>
+<p><strong>Treating WAN link rate as a speed test.</strong> The port status can show a 2.5 Gbps link while Wi-Fi or a downstream Ethernet port is slower. Check each link in the path. If the WAN status itself shows 100 Mbps unexpectedly, reseat the plug and try a known-good cable and port before changing firewall or IP settings.</p>
+<p><strong>Mixing separate networks unintentionally.</strong> Devices on AT&amp;T Wi-Fi and devices behind the personal router can still reach the internet. They may not discover each other locally. For devices such as a phone and its printer, try joining both to the same LAN before troubleshooting the hardware.</p>
+<h2 id="troubleshooting">Troubleshooting Connection Issues</h2>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>What you see</th>
+<th>First check</th>
+<th>What to do next</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>No Ethernet link</td>
+<td>Check that both devices have power, both plugs click in, and the router jack is assigned to WAN.</td>
+<td>Try a known-good cable; test an alternate LAN port. Don’t move the service cable.</td>
+</tr>
+<tr class="even">
+<td>Link is up but your router has no WAN address</td>
+<td>Confirm its Internet type is DHCP and that the gateway already works directly.</td>
+<td>Renew the router’s WAN lease and check that the two LAN subnets aren’t overlapping.</td>
+</tr>
+<tr class="odd">
+<td>Personal router has a private WAN IPv4 and internet works</td>
+<td>Check whether IP Passthrough was configured, and whether it was needed.</td>
+<td>Leave a working setup alone if you only need everyday internet. If you configured passthrough, confirm the selected WAN MAC and renew the lease.</td>
+</tr>
+<tr class="even">
+<td>Speed stops near gigabit</td>
+<td>Read both the negotiated WAN rate and the test computer’s wired link rate.</td>
+<td>Check for a yellow gigabit gateway port, a gigabit-only router port or an intermediate switch.</td>
+</tr>
+<tr class="odd">
+<td>Gateway works but a printer or local app can’t see a device</td>
+<td>Check which Wi-Fi or LAN each device uses.</td>
+<td>Put them on the same intended network before trying settings changes.</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the gateway connection works by itself but fails through your router, keep the test on Ethernet until you know which step fails. A Wi-Fi device can remain attached to the wrong saved network even after you move the cable. Check the network name before attributing a speed result to the new router. For the first speed check, pause large downloads and compare a wired test behind the personal router with a wired test at the gateway. If either Ethernet adapter reports only 1 Gbps, that test cannot establish whether the service itself is delivering 2 or 5 Gbps.</p>
+""",
     },
 
     {
