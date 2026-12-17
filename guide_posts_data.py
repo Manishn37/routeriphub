@@ -2690,260 +2690,133 @@ GUIDE_POSTS = [
         "badge": "DNS & Network Troubleshooting",
         "category": "Security & DNS",
         "category_key": "security",
-        "meta_title": "How to Flush DNS Cache on Windows, Mac & Chrome",
-        "meta_desc": "Flush DNS cache on Windows 11/10, macOS, and Chrome using ipconfig /flushdns, terminal commands, and host cache reset to fix DNS_PROBE_FINISHED_NXDOMAIN.",
-        "headline": "How to Flush DNS Cache on Windows, Mac, and Chrome",
+        "meta_title": 'How to Flush DNS Cache on Windows, Mac, and Chrome',
+        "meta_desc": 'Clear the DNS cache on Windows, Mac or Chrome. See when a flush helps, what to expect, and how to narrow down a name lookup error that keeps coming back.',
+        "headline": 'How to Flush DNS Cache on Windows, Mac, and Chrome',
         "short_title": "Flush DNS Cache",
-        "excerpt": "Purge outdated or corrupted DNS records across Windows 11/10, macOS, and Google Chrome using ipconfig /flushdns, terminal commands, and internal host cache reset.",
+        "excerpt": 'Clear the local DNS cache, then compare browsers, devices and networks to find where a name lookup fails.',
         "date_published": "2026-11-13",
-        "date_modified": "2026-11-13",
+        "date_modified": '2026-12-18',
         "read_time": "5 min read",
         "tags": ["Flush DNS", "Windows 11", "macOS", "Chrome", "DNS Troubleshooting"],
-        "image": "/images/howto/how-to-flush-dns-cache-windows-mac-chrome.webp",
-        "faqs": [
-            (
-                "What does flushing the DNS cache actually do?",
-                "Flushing the DNS cache erases your operating system and web browser's local database of recently resolved domain-to-IP address translations. This forces your device to perform a fresh DNS lookup from configured resolvers (e.g. Cloudflare 1.1.1.1, Google 8.8.8.8, or your ISP gateway)."
-            ),
-            (
-                "When should I flush my DNS cache?",
-                "You should flush your DNS cache whenever a website fails to load with errors like DNS_PROBE_FINISHED_NXDOMAIN or ERR_NAME_NOT_RESOLVED, after changing your router or computer DNS servers, or when a recently migrated domain still displays its old server content."
-            ),
-            (
-                "Does flushing DNS delete my browsing history or saved passwords?",
-                "No. Flushing the DNS cache only deletes IP resolution records in the operating system resolver and browser host cache. It does not affect cookies, browsing history, form autofill data, or saved login credentials."
-            ),
-            (
-                "What does 'Successfully flushed the DNS Resolver Cache' mean?",
-                "This confirmation message means that Windows has wiped all cached A, AAAA, and CNAME records from memory. Your next web request will immediately query your active DNS server for current routing information."
-            ),
-            (
-                "Why do I need to clear Chrome's DNS cache separately from Windows or Mac?",
-                "Google Chrome maintains an internal, independent socket pool and host resolver cache designed to speed up browsing. Even if you clear your OS cache, Chrome may continue serving stale IP mappings until you clear chrome://net-internals/#dns and restart the browser."
-            ),
-            (
-                "What if flushing DNS does not fix my connection error?",
-                "If flushing DNS fails to restore access, power cycle your router to clear its internal DNS forwarding proxy, switch your router DNS to Cloudflare (1.1.1.1) or Google (8.8.8.8), disable any active VPN or proxy software, and test the website on another device connected to the same network."
-            )
-        ],
-        "bottom_line": "Use <code>ipconfig /flushdns</code> on Windows, the Terminal command on Mac, and <strong>Clear host cache</strong> in Chrome. These steps remove stored DNS records and force your device or browser to request fresh information.<br><br><strong>Fastest fix:</strong> Flush DNS on your operating system first, then clear Chrome&rsquo;s host cache if the website still fails to load.",
+        "image": '/images/howto/windows-flush-dns-command-prompt.webp',
+        "faqs": [('What does flushing the DNS cache actually do?', 'It removes the cached lookup entries for the layer you clear. Windows’ command clears the Windows DNS resolver cache. Chrome’s button clears its host cache. Neither clears the DNS service’s cache or updates a website’s records.'), ('When should I flush my DNS cache?', 'Try it when one device or browser still cannot resolve an address that works elsewhere, especially after a hostname change. A comparison with another device is more useful than repeatedly flushing when the same error appears everywhere.'), ('Does flushing DNS delete my browsing history or saved passwords?', 'No. The cache commands in this guide don’t clear browser history, saved passwords or cookies. You don’t need to use Chrome’s Delete browsing data control.'), ("What does 'Successfully flushed the DNS Resolver Cache' mean?", 'It means the Windows cache command completed. It doesn’t confirm that the hostname now resolves or that the website is reachable. Reopen the address to check that separately.'), ("Why do I need to clear Chrome's DNS cache separately from Windows or Mac?", 'You may not need to. Try Chrome’s host cache if the problem appears in Chrome but the same address already works in another browser, or if the operating-system flush did not change what Chrome shows.'), ('What if flushing DNS does not fix my connection error?', 'Compare the same hostname in another browser, on another device, then on a different network. The pattern helps distinguish a browser, home connection or website problem. Don’t factory-reset your router for a single failing website.')],
+        "bottom_line": 'Clear the cache where the problem shows up, then retry the same address. If a single hostname fails from multiple networks, a local cache flush is unlikely to fix it. If every site fails only on your Wi-Fi, troubleshoot the connection before changing DNS.',
         "body_html": """
-      <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.75rem;">
-        Flushing the DNS cache removes outdated or incorrect website-address records stored on your device or browser. Use it when a website will not load, shows the wrong server, or you recently changed DNS settings.
-      </p>
-
-      <div class="answer-box">
-        <div class="answer-box-label">Quick Answer: How to Flush DNS Cache Across Operating Systems</div>
-        <div class="answer-box-main">
-          Windows: <code>ipconfig /flushdns</code> &bull; Mac: <code>sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder</code> &bull; Chrome: <code>chrome://net-internals/#dns</code> &rarr; Clear host cache
-        </div>
-        <div class="answer-box-sub">
-          Flushing the DNS cache purges cached domain-to-IP address translations stored locally by your operating system and web browser. This forces your system to retrieve fresh records from your DNS servers, instantly fixing <code>DNS_PROBE_FINISHED_NXDOMAIN</code> and server mismatch errors.
-        </div>
-      </div>
-
-      <div style="overflow-x: auto; margin: 2rem 0;">
-        <table class="table" style="font-size: 0.95rem;">
-          <thead>
-            <tr>
-              <th>Operating System / Browser</th>
-              <th>Tool to Open</th>
-              <th>Command or Navigation Path</th>
-              <th>Expected Output</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Windows 11 &amp; 10</strong></td>
-              <td>Command Prompt (Admin)</td>
-              <td><code>ipconfig /flushdns</code></td>
-              <td><em>Successfully flushed the DNS Resolver Cache.</em></td>
-            </tr>
-            <tr>
-              <td><strong>Windows 8 &amp; 7</strong></td>
-              <td>Command Prompt (Admin)</td>
-              <td><code>ipconfig /flushdns</code></td>
-              <td><em>Successfully flushed the DNS Resolver Cache.</em></td>
-            </tr>
-            <tr>
-              <td><strong>macOS (Modern)</strong></td>
-              <td>Terminal</td>
-              <td><code>sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder</code></td>
-              <td>Password prompt &rarr; Silent clean exit</td>
-            </tr>
-            <tr>
-              <td><strong>macOS (Legacy)</strong></td>
-              <td>Terminal</td>
-              <td><code>sudo killall -HUP mDNSResponder</code></td>
-              <td>Silent daemon reload</td>
-            </tr>
-            <tr>
-              <td><strong>Google Chrome DNS</strong></td>
-              <td>Chrome Omnibox</td>
-              <td><code>chrome://net-internals/#dns</code></td>
-              <td>Click <strong>Clear host cache</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Google Chrome Sockets</strong></td>
-              <td>Chrome Omnibox</td>
-              <td><code>chrome://net-internals/#sockets</code></td>
-              <td>Click <strong>Flush socket pools</strong></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/how-to-flush-dns-cache-windows-mac-chrome.webp" width="1200" height="675" fetchpriority="high" alt="Technical diagram showing how to flush DNS cache on Windows via Command Prompt, macOS via Terminal, and Google Chrome via net-internals">
-        <figcaption>Overview: How to purge the local DNS resolver cache on Windows, macOS, and Google Chrome to resolve host unreachable and DNS timeout errors.</figcaption>
-      </figure>
-
-      <h2 id="windows-dns-flush">Windows</h2>
-
-      <h3>Windows 11 and Windows 10</h3>
-      <ol style="margin-left: 1.5rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.5rem;">
-        <li>Press <strong>Windows + R</strong> on your keyboard to open the Run dialog.</li>
-        <li>Type <code>cmd</code> and press <strong>Ctrl + Shift + Enter</strong> to open Command Prompt with administrator privileges.</li>
-        <li>Type the command below and press <strong>Enter</strong>:
-          <pre style="margin: 0.75rem 0; background: var(--bg-secondary); padding: 0.85rem 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); font-family: var(--font-mono); font-size: 0.95rem;"><code>ipconfig /flushdns</code></pre>
-        </li>
-        <li>Wait for the confirmation message:
-          <pre style="margin: 0.75rem 0; background: var(--bg-secondary); padding: 0.85rem 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); font-family: var(--font-mono); font-size: 0.95rem; color: #10b981;"><code>Successfully flushed the DNS Resolver Cache.</code></pre>
-        </li>
-        <li>Close Command Prompt and reopen the website in your browser.</li>
-      </ol>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/windows-flush-dns-command-prompt.webp" width="1200" height="675" loading="lazy" alt="Windows 11 Command Prompt running ipconfig /flushdns with successful resolver cache flush confirmation">
-        <figcaption>Figure 1: Executing ipconfig /flushdns with elevated administrator privileges in Windows 11.</figcaption>
-      </figure>
-
-      <h3>Windows 8 and Windows 7</h3>
-      <ol style="margin-left: 1.5rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 2rem;">
-        <li>Click <strong>Start</strong>.</li>
-        <li>Type <code>cmd</code> in the search box.</li>
-        <li>Right-click <strong>Command Prompt</strong> and choose <strong>Run as administrator</strong>.</li>
-        <li>Enter:
-          <pre style="margin: 0.75rem 0; background: var(--bg-secondary); padding: 0.85rem 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); font-family: var(--font-mono); font-size: 0.95rem;"><code>ipconfig /flushdns</code></pre>
-        </li>
-        <li>Press <strong>Enter</strong>.</li>
-      </ol>
-
-      <h2 id="mac-dns-flush">Mac</h2>
-
-      <h3>macOS Ventura, Monterey, Big Sur, Catalina</h3>
-      <ol style="margin-left: 1.5rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.5rem;">
-        <li>Open <strong>Terminal</strong> from <strong>Applications &gt; Utilities</strong> or via Spotlight (Cmd + Space).</li>
-        <li>Enter this command:
-          <pre style="margin: 0.75rem 0; background: var(--bg-secondary); padding: 0.85rem 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); font-family: var(--font-mono); font-size: 0.95rem;"><code>sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder</code></pre>
-        </li>
-        <li>Press <strong>Enter</strong>.</li>
-        <li>Enter your Mac login password when prompted (characters will not show on screen for security).</li>
-        <li>Press <strong>Enter</strong> again.</li>
-      </ol>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
-        The command does not always display a confirmation message. Once it completes and returns to the prompt, the DNS cache has been cleared.
-      </p>
-
-      <h3>Older macOS Versions</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 0.75rem;">
-        For older macOS versions (macOS Sierra, El Capitan, Yosemite), use:
-      </p>
-      <pre style="margin: 0.75rem 0; background: var(--bg-secondary); padding: 0.85rem 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); font-family: var(--font-mono); font-size: 0.95rem;"><code>sudo killall -HUP mDNSResponder</code></pre>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-top: 1rem; margin-bottom: 0.75rem;">
-        If that does not work (OS X Yosemite 10.10.0&ndash;10.10.3), try:
-      </p>
-      <pre style="margin: 0.75rem 0 2rem 0; background: var(--bg-secondary); padding: 0.85rem 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); font-family: var(--font-mono); font-size: 0.95rem;"><code>sudo discoveryutil mdnsflushcache</code></pre>
-
-      <h2 id="google-chrome-dns-flush">Google Chrome</h2>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.25rem;">
-        Chrome keeps its own internal DNS cache, separate from Windows or macOS.
-      </p>
-      <ol style="margin-left: 1.5rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.5rem;">
-        <li>Open Chrome.</li>
-        <li>Type this into the address bar:
-          <pre style="margin: 0.5rem 0; background: var(--bg-secondary); padding: 0.65rem 1rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); font-family: var(--font-mono); font-size: 0.95rem;"><code>chrome://net-internals/#dns</code></pre>
-        </li>
-        <li>Press <strong>Enter</strong>.</li>
-        <li>Click <strong>Clear host cache</strong>.</li>
-        <li>Open a new tab and test the website again.</li>
-      </ol>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/chrome-net-internals-clear-host-cache.webp" width="1200" height="675" loading="lazy" alt="Google Chrome net-internals DNS settings page showing Clear host cache and Flush socket pools buttons">
-        <figcaption>Figure 2: Clearing Chrome's internal host resolver cache and flushing socket pools in chrome://net-internals.</figcaption>
-      </figure>
-
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-top: 1.5rem; margin-bottom: 0.75rem;">
-        Chrome may also store open socket connections to previous IP addresses. To clear those as well:
-      </p>
-      <ol style="margin-left: 1.5rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 2.25rem;">
-        <li>Type this in the address bar:
-          <pre style="margin: 0.5rem 0; background: var(--bg-secondary); padding: 0.65rem 1rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); font-family: var(--font-mono); font-size: 0.95rem;"><code>chrome://net-internals/#sockets</code></pre>
-        </li>
-        <li>Click <strong>Flush socket pools</strong>.</li>
-        <li>Restart Chrome.</li>
-      </ol>
-
-      <h2 id="when-to-flush-dns">When to Flush DNS</h2>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 1rem;">
-        Flush your DNS cache if:
-      </p>
-      <ul style="margin-left: 1.5rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.75rem;">
-        <li>A website will not load even though it works on another device.</li>
-        <li>You changed DNS servers, such as moving to Google DNS or Cloudflare DNS.</li>
-        <li>A website recently changed servers but still opens the old version.</li>
-        <li>You see DNS-related errors such as <code>DNS_PROBE_FINISHED_NXDOMAIN</code>.</li>
-        <li>You changed hosting, domain settings, or website DNS records.</li>
-      </ul>
-
-      <div style="overflow-x: auto; margin: 1.75rem 0 2.5rem 0;">
-        <table class="table" style="font-size: 0.95rem;">
-          <thead>
-            <tr>
-              <th>Browser Error Code</th>
-              <th>Root Cause</th>
-              <th>Recommended Fix</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><code>DNS_PROBE_FINISHED_NXDOMAIN</code></td>
-              <td>Negative DNS cache or unpropagated A-record</td>
-              <td>Run <code>ipconfig /flushdns</code> &amp; test in Chrome Incognito</td>
-            </tr>
-            <tr>
-              <td><code>ERR_NAME_NOT_RESOLVED</code></td>
-              <td>Operating system resolver cannot resolve host</td>
-              <td>Flush DNS &amp; reboot your home router</td>
-            </tr>
-            <tr>
-              <td><code>DNS_PROBE_STARTED</code></td>
-              <td>DNS lookup request is timing out</td>
-              <td>Disconnect VPN/proxy &amp; switch to Cloudflare (1.1.1.1)</td>
-            </tr>
-            <tr>
-              <td><code>DNS_PROBE_FINISHED_BAD_CONFIG</code></td>
-              <td>Invalid DNS IP entered in network adapter</td>
-              <td>Set DNS to Automatic (DHCP) or Google (8.8.8.8)</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2 id="if-the-problem-continues">If the Problem Continues</h2>
-      <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 1rem;">
-        If flushing DNS does not fix the issue:
-      </p>
-      <ol style="margin-left: 1.5rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 2rem;">
-        <li><strong>Restart your router:</strong> Power cycle your router by disconnecting its power adapter for 30 seconds. Routers maintain an internal DNS proxy cache that can serve stale translations to all connected home devices (see our <a href="/howto/30-second-hard-factory-reset/">30-Second Hard Reset Guide</a>).</li>
-        <li><strong>Restart your computer or phone:</strong> Reboots system-level networking services and cleans temporary socket bindings.</li>
-        <li><strong>Change your DNS servers to Cloudflare DNS or Google DNS:</strong> Switch from your ISP's default resolver to Cloudflare (<code>1.1.1.1</code> and <code>1.0.0.1</code>) or Google (<code>8.8.8.8</code> and <code>8.8.4.4</code>) using our complete <a href="/howto/change-router-dns/">How to Change Router DNS Guide</a>.</li>
-        <li><strong>Disable VPN, proxy, or browser extensions temporarily:</strong> VPN clients (such as NordVPN or ExpressVPN) and proxy extensions reroute DNS traffic through encrypted virtual network interfaces, bypassing your local DNS resolver cache.</li>
-        <li><strong>Test the website in another browser:</strong> Open the target URL in Firefox, Microsoft Edge, or Safari to determine if the issue is restricted to Chrome's local profile.</li>
-        <li><strong>Check whether the website works on another device:</strong> Connect your smartphone to cellular data or verify with our <a href="/tools/dns-propagation/">DNS Propagation Checker</a> to confirm whether the issue is local or server-side.</li>
-      </ol>
-"""
+<p style="font-size:1.075rem;color:var(--text-secondary);line-height:1.75;">If one website fails to open on your computer but works on another device on the same Wi-Fi, a stale DNS entry is one possibility. On Windows, run <code>ipconfig /flushdns</code>. If only Chrome fails, clear its host cache first. On a Mac that uses <code>mDNSResponder</code>, see the Terminal steps below.</p>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Where it fails</th>
+<th>What to clear</th>
+<th>What you should see</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Several Windows apps</td>
+<td>Windows DNS resolver cache: <code>ipconfig /flushdns</code></td>
+<td>Windows confirms that the DNS Resolver Cache was flushed.</td>
+</tr>
+<tr class="even">
+<td>Several Mac apps</td>
+<td>Follow the Mac steps below if your version uses <code>mDNSResponder</code></td>
+<td>Check for errors, then retry the same hostname.</td>
+</tr>
+<tr class="odd">
+<td>Only Chrome on this device</td>
+<td>Chrome host cache: <code>chrome://net-internals/#dns</code></td>
+<td>The <strong>Clear host cache</strong> button may not show a success message. Retry the site.</td>
+</tr>
+</tbody>
+</table></div>
+<p>DNS is how your device looks up the address for a hostname. A local cache can remember an old answer or a failed lookup. Clearing the cache makes that device or app drop what it remembered; the DNS service it asks next may still have its own cached answer. That’s why flushing won’t correct a typo, publish a missing record, or bring an offline website back.</p>
+<h2 id="windows-dns-flush">Windows</h2>
+<h3 id="windows-11-and-windows-10">Windows 11 and Windows 10</h3>
+<ol type="1">
+<li>Open Start, search for <strong>Command Prompt</strong>, and select <strong>Run as administrator</strong>. If this is a managed computer, don’t bypass the administrator prompt.</li>
+<li>Run <code>ipconfig /flushdns</code> and press Enter.</li>
+<li>Look for <strong>Successfully flushed the DNS Resolver Cache</strong>. Open the exact hostname again and see whether the browser still shows the same error. If Chrome alone still fails, follow the Chrome steps below.</li>
+</ol>
+<p><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig" target="_blank" rel="nofollow noopener">Microsoft’s ipconfig documentation</a> explains that the command clears cached entries, including negative entries (cached failed lookups). It doesn’t change adapter settings, choose a different DNS server or clear the caches of other devices. If your command shows an error, don’t assume the cache was cleared.</p>
+<figure>
+<img src="/images/howto/windows-flush-dns-command-prompt.webp" width="1200" height="675" loading="lazy" alt="Example of Windows Command Prompt showing ipconfig /flushdns and the DNS Resolver Cache success message">
+<figcaption>
+Example: Windows confirms the resolver cache flush. Test the site separately.
+</figcaption>
+</figure>
+<h3 id="windows-8-and-windows-7">Windows 8 and Windows 7</h3>
+<p>On these older Windows versions, open Start, find <strong>Command Prompt</strong>, right-click it, and select <strong>Run as administrator</strong>. Use <code>ipconfig /flushdns</code> and look for the confirmation. Reopen the same site. The command won’t fix a browser that can no longer connect to a modern site, and it isn’t a reason to keep using an unsupported Windows release online.</p>
+<h2 id="mac-dns-flush">Mac</h2>
+<h3 id="macos-with-mdnsresponder">macOS with mDNSResponder</h3>
+<p>Check <strong>Apple menu → About This Mac</strong> so you know which version you’re troubleshooting. If only one app fails, quit and reopen that app before changing anything system-wide. If several apps on this Mac disagree with another device on the same Wi-Fi, a local cache check makes more sense.</p>
+<p>If your Mac uses <code>mDNSResponder</code> as its system resolver and you have administrator access, open <strong>Terminal</strong> and run:</p>
+<pre class="code-preview-box"><code>sudo killall -HUP mDNSResponder</code></pre>
+<p>The <code>-HUP</code> part matters. It sends a signal to the named service; it is not a command to force it to quit. <a href="https://github.com/apple-oss-distributions/mDNSResponder/blob/mDNSResponder-2559.40.32/mDNSMacOSX/daemon.c#L621-L634" target="_blank" rel="nofollow noopener">Apple’s published macOS resolver source</a> shows the handler purging cached records and restarting DNS queries in that release. Don’t assume all older releases use the same service.</p>
+<p>If Terminal asks for your password, it won’t echo what you type. Only proceed on a Mac you administer. A quiet return to the prompt doesn’t confirm that the site is fixed. Reopen the same hostname. If Terminal reports that no matching process was found or you don’t have permission, stop rather than trying a different service name.</p>
+<h3 id="older-macos-versions">Older macOS Versions</h3>
+<p>Don’t assume the same Terminal instructions apply to every old Mac. Some past releases used different services. Confirm instructions for the exact version before using an administrator command. For a lower-risk first step, quit and reopen the affected apps, or restart the Mac if the problem affects multiple apps and you can interrupt your work. Retry the same hostname before changing DNS settings.</p>
+<h2 id="google-chrome-dns-flush">Google Chrome</h2>
+<p>If another browser on the same device opens the site but Chrome doesn’t, start with Chrome rather than the router.</p>
+<ol type="1">
+<li>Enter <code>chrome://net-internals/#dns</code> in Chrome’s address bar.</li>
+<li>Click <strong>Clear host cache</strong>. It may do nothing visible when clicked.</li>
+<li>Open the same hostname again. If you’re comparing browsers, make sure both use the same hostname, including any <code>www.</code> prefix.</li>
+</ol>
+<p>The <strong>Sockets</strong> tab at <code>chrome://net-internals/#sockets</code> has a separate <strong>Flush socket pools</strong> control. You generally don’t need it to clear Chrome’s host cache. If you still suspect a reused connection, save active browser work and quit and reopen Chrome. Flushing open connections can interrupt tabs in use. Don’t clear your cookies, browsing history or saved passwords just to troubleshoot a hostname.</p>
+<p>On a managed browser, the internal page may be unavailable. If it doesn’t open, compare with another browser and ask your administrator rather than changing policies or installing an extension.</p>
+<h2 id="when-to-flush-dns">When to Flush DNS</h2>
+<p>DNS can also be working when a site shows <strong>HTTP 403</strong>, <strong>404</strong> or a certificate warning. Those are different failure modes. A cache flush isn’t a reason to bypass a browser warning. If a router login fails at a numeric address such as <a href="/ip/192-168-1-1/">192.168.1.1</a>, the numeric address itself doesn’t need DNS lookup. Start with the <a href="/howto/access-my-router-settings-page/">router access checks</a> instead.</p>
+<p>The cleanest clues are a recently moved website still opening on its old server on just one device, or a hostname that used to fail but now works on another device. Check the exact URL first. If almost everything fails, see whether the device has internet access before assuming DNS is at fault.</p>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Symptom</th>
+<th>First check</th>
+<th>What the result tells you</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>DNS_PROBE_FINISHED_NXDOMAIN</code></td>
+<td>Check the spelling and compare the same hostname on another device.</td>
+<td>If both devices fail, a missing record or upstream answer is possible. Repeated local flushes are unlikely to help.</td>
+</tr>
+<tr class="even">
+<td><code>ERR_NAME_NOT_RESOLVED</code></td>
+<td>Try the exact address in a second browser.</td>
+<td>If only Chrome fails, clear Chrome’s host cache. If both fail, compare another device before changing settings.</td>
+</tr>
+<tr class="odd">
+<td><code>DNS_PROBE_STARTED</code> doesn’t go away</td>
+<td>Try an unrelated known-working site.</td>
+<td>If multiple sites fail, troubleshoot the connection or resolver first. The message alone doesn’t identify the cause.</td>
+</tr>
+<tr class="even">
+<td><code>DNS_PROBE_FINISHED_BAD_CONFIG</code></td>
+<td>Check whether this is a work/VPN network or a home device with manually configured DNS.</td>
+<td>Don’t overwrite required settings. On a home device, compare with a working device first.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="if-the-problem-continues">If the Problem Continues</h2>
+<ul>
+<li><strong>Only this device fails:</strong> Try a second browser and compare with another device on the same network. If you recently changed a browser setting, check that before making router-wide changes.</li>
+<li><strong>Everything on home Wi-Fi fails, but cellular works:</strong> Check whether other websites work on Wi-Fi. If none do, start with <a href="/howto/wifi-connected-no-internet-android-iphone/">Wi-Fi connected but no internet</a>. If you reboot the router, use its power control or unplug and reconnect it. Expect a brief outage for everyone on the network. Wait for the internet indicator to return to its usual state before retesting. Don’t press the factory-reset button, which can erase its configuration.</li>
+<li><strong>The same domain fails on unrelated networks:</strong> If you own the domain, compare DNS answers using the <a href="/tools/dns-propagation/">DNS Propagation Checker</a>. A result there is a comparison point, not proof of what your browser is using. If you don’t own the site and other sites work, the site operator may need to fix the record. When a record has just changed, an upstream resolver may keep the previous answer until its cache lifetime expires. A local flush doesn’t shorten that wait.</li>
+<li><strong>The problem only occurs on a VPN or work network:</strong> Ask the network administrator before changing DNS or disabling required protections. Some private hostnames only resolve through the approved connection. For your own home equipment, review the <a href="/howto/change-router-dns/">router DNS guide</a> before making a change that affects everyone.</li>
+</ul>
+""",
     },
 
     {
