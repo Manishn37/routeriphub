@@ -5,50 +5,64 @@ Canonical HTML: https://routeriphub.com/howto/30-second-hard-factory-reset/
 Resets & Recovery 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-A restart keeps your settings. A factory reset erases custom settings and can leave you offline until you set the router up again. If you’re only trying to reconnect a phone or recover a password, check the options below before pressing Reset.
+Restart the router first if you’re troubleshooting a connection. A restart keeps saved settings; a factory reset erases them. Use a factory reset only if a restart and the model’s recovery options haven’t helped, or you’re clearing the router before passing it on. Check how you’ll set it up again before pressing Reset.
 
 ## Checklist Before Pressing Reset
 
-- **The internet stopped working:** Try a normal restart first. If your provider reports an outage, resetting your router won't fix it.
-- **You forgot the Wi-Fi password:** Check a device that already saved your own network. If you can sign in to the router, change the Wi-Fi password in settings instead.
-- **You can’t sign in:** [Check the router’s current address](https://routeriphub.com/find-router-ip/) and make sure you’re using its administrator password, not the Wi-Fi password. Look up the recovery options for your model.
-- **Your provider supplied the gateway:** Ask the provider what you’ll need to reconnect before resetting. A reset can erase settings such as Wi-Fi names, bridge mode and internet connection details. If you can sign in, save the settings you’ll need to restore.
+| What you’re trying to fix | What to try before a factory reset |
+| --- | --- |
+| All devices lost internet | Check your provider for an outage. If there isn’t one, try a normal restart and wait for the connection to come back. |
+| One phone or laptop can’t connect | Test another device on the same Wi-Fi. If it works, troubleshoot the affected device before touching the router. |
+| You forgot the Wi-Fi password | On your own network, use a device that already saved it, or [change the Wi-Fi password](https://routeriphub.com/howto/change-wifi-password/) if you can still sign in to the router. |
+| You can’t open the settings page | [Find the gateway address your device is actually using](https://routeriphub.com/find-router-ip/). Verify the screen belongs to your router before signing in. Look for the model’s login recovery steps if the admin password fails. |
+| You’re selling or giving away the router | Check how to remove it from your account as well as how to erase local settings. For rented equipment, follow the provider’s return instructions. |
+
+Write down the **model and hardware revision**. A provider-branded gateway can run different software from a retail model even if the boxes look alike. If the provider supplied yours, ask what a reset will remove and whether it can restore your connection without a technician.
+
+If you can reach the settings, save the configuration or record what you need to rebuild it: Wi-Fi names, provider connection information, bridge or access-point mode, and settings you rely on for calls or other services. Store any backup securely. If you’re resetting to get rid of a suspected bad configuration, don’t immediately restore it wholesale.
+
+Plan for a temporary outage. Let people know if they’re working or using a service that depends on that connection. Have the manufacturer’s setup instructions available on a phone or another offline device so you don’t need the router’s internet connection to find them.
 
 ## Step-by-Step Reset Procedure
 
-1. Find the model number and hardware revision on the label. Open the manufacturer’s instructions for that exact version.
-2. Check which button or menu the manual specifies, whether the router should be powered on, and what its completion indicator looks like. Some devices share a WPS and Reset button. Don’t use timings or light colors from another router.
-3. If recovery didn’t work and you have what you need to reconnect, follow that procedure. Let the router finish as described by the manual before trying to sign in.
+1. **Find the official procedure for your exact version.** Use the model number, hardware revision and any provider branding. Check whether the instructions start in the app, in the browser, or at a physical button on the unit.
+2. **Choose the documented factory reset method.** If you can still sign in, the settings page or app may provide an explicit **Factory Reset** or **Restore Factory Defaults** option. Read the confirmation. A button labeled **Restart** or **Reboot** won’t erase the configuration.
+3. **For a physical reset, read the entire procedure first.** Verify which hole or button the directions mean, whether the router should already be powered on, what signals you to release it, and how the device indicates setup is ready. Some routers share Reset with WPS. Don’t borrow the hold time or light color from a different model, and don’t use a universal “30-30-30” sequence.
+4. **Let the reset finish.** Leave the device powered while it resets unless the official procedure explicitly says otherwise. Don’t press Reset again just because Wi-Fi temporarily disappears. Use the model’s setup-ready indicator or wait period rather than guessing from a brief light change.
 
-[TP-Link’s reset guide](https://www.tp-link.com/us/blog/2944/) explains why button behavior varies. [ASUS’s model list](https://www.asus.com/support/faq/1039074/) distinguishes a standard factory reset from alternate methods it documents for specific models.
+[TP-Link’s factory-reset index](https://www.tp-link.com/us/support/faq/140/) breaks the steps out by product and button type. [Google’s Nest Wifi reset guide](https://support.google.com/googlehome/answer/6246619) separates the app and physical-button paths and explains what happens to app and cloud data. Use the entry for your device rather than assuming both methods do the same thing.
 
 ## What Happens After Reboot?
 
-Follow the first-time setup for your model. Some routers use details on the label; others ask you to create an administrator password or finish setup in an app. Restore any provider settings you need, set your Wi-Fi name and password, then check that one device gets online before reconnecting the rest.
+Follow the first-time setup for your model. Some devices broadcast the setup network printed on the label; others prompt you to use an app or create a new admin password. Connect to the expected setup network or use a LAN cable, then confirm you’re on the correct setup screen before entering credentials.
+
+Restore the provider’s internet settings if they’re needed. Then set a Wi-Fi name and password, keep the admin password separate, and test a single device. Confirm it’s using Wi-Fi and can load a website. If it joins Wi-Fi but never gets online, check the router’s Internet status or contact the provider before resetting again. Setup-ready Wi-Fi does not mean the broadband connection is active.
+
+If the router is working, reconnect your remaining devices. Restore only settings you still need. If you’re handing the device to someone else, stop at the documented reset or account-removal confirmation instead of putting your own credentials back.
 
 ## FAQs
 
 ### How long should I hold the router reset button?
 
-There is no standard hold time. Check the official instructions for your model and hardware revision. The button and completion indicator can also vary.
+There’s no universal hold time. Use the official procedure for your exact model and hardware revision. It should tell you where to press, whether the device should be powered on, and the light or other cue that means you should release the button.
 
 ### Will a factory reset disconnect my internet service?
 
-It can take your network offline and erase settings you need to reconnect. Ask your provider before resetting a supplied gateway, and have any required setup details ready.
+It will interrupt the local network during the reset, and it can erase settings needed to reconnect. It doesn’t cancel your internet subscription. For an ISP gateway, ask what the ISP restores automatically and what you’ll need to enter or set up afterward.
 
 ## The Bottom Line
 
-Try the recovery option for your exact model first. If you still need a factory reset, use that model’s instructions and make sure you can reconnect afterward.
+Restart first if you’re troubleshooting. If you need to erase the configuration, plan how you’ll reconnect, then follow the factory-reset instructions for the exact model. After setup, check one device for Wi-Fi and internet access before reconnecting the rest.
 
 VB
 
-Written & Tested by [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
+Sources TP-Link factory reset documentation and Google Nest Wifi reset guidance
 
-Updated Dec 15, 2026
+Updated Dec 18, 2026
 
 ### Default Gateway Directories & Subnets
 
@@ -99,4 +113,4 @@ VB
 
 [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) Network Support Engineer • 12+ Yrs
 
-Verified against physical gateway hardware in the **RouterIPHub Engineering Lab**.
+Reset and recovery guidance checked against manufacturer instructions.
