@@ -2490,70 +2490,64 @@ GUIDE_POSTS = [
         "badge": "Next-Gen Wireless",
         "category": "Wi-Fi & Mesh",
         "category_key": "wifi",
-        "meta_title": "Wi-Fi 7 (802.11be) & 6 GHz 320 MHz Setup Guide (2026)",
-        "meta_desc": "Configure 320 MHz channels, Multi-Link Operation (MLO), and mandatory WPA3 security on Wi-Fi 7 and Wi-Fi 6E routers for maximum multi-gig speeds.",
-        "headline": "Wi-Fi 7 (802.11be) & Wi-Fi 6E 6 GHz Configuration Guide",
+        "meta_title": 'Wi-Fi 7 and Wi-Fi 6E: How to Set Up 6 GHz',
+        "meta_desc": 'Set up 6 GHz Wi-Fi on a Wi-Fi 7 or 6E router. Check device support, choose secure settings, verify the band, and know when 320 MHz or MLO can help.',
+        "headline": 'Wi-Fi 7 and Wi-Fi 6E: How to Set Up 6 GHz',
         "short_title": "Wi-Fi 7 & 6 GHz Setup",
-        "excerpt": "Unlock 320 MHz ultra-wide channels, Multi-Link Operation (MLO), and uncongested 6 GHz spectrum while avoiding WPA2 client incompatibility traps.",
+        "excerpt": 'Enable a compatible 6 GHz network, verify the client band, and test channel width or multi-link operation only if supported.',
         "date_published": "2026-03-01",
-        "date_modified": "2026-11-11",
+        "date_modified": '2026-12-18',
         "read_time": "5 min read",
         "tags": ["Wi-Fi 7", "6 GHz", "320 MHz", "MLO"],
         "body_html": """
-      <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
-        Next-generation Wi-Fi 7 (802.11be) and Wi-Fi 6E routers unlock the uncongested <strong>6 GHz radio band</strong>, ultra-wide <strong>320 MHz channel bandwidth</strong>, and <strong>Multi-Link Operation (MLO)</strong> to deliver multi-gigabit wireless throughput and sub-5ms gaming latency.
-      </p>
-
-      <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; margin: 1.5rem 0; box-shadow: var(--shadow);">
-        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
-          <span style="font-weight: 700; font-size: 0.9rem; color: var(--text-accent);">GUI Reference: Wi-Fi 7 / 6 GHz Professional Settings</span>
-          <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">802.11be / 802.11ax</span>
-        </div>
-        <svg viewBox="0 0 700 240" width="100%" height="auto" role="img" aria-label="Wi-Fi 7 320 MHz and MLO configuration layout diagram" style="border-radius: var(--radius-md); background: var(--bg-primary); border: 1px solid var(--border-color);">
-          <rect x="0" y="0" width="700" height="36" fill="var(--bg-secondary)"/>
-          <circle cx="20" cy="18" r="5" fill="#ef4444"/>
-          <circle cx="36" cy="18" r="5" fill="#f59e0b"/>
-          <circle cx="52" cy="18" r="5" fill="#10b981"/>
-          <text x="75" y="22" fill="var(--text-secondary)" font-size="12" font-family="sans-serif">Wireless &gt; Professional Settings (6 GHz Band)</text>
-          <rect x="25" y="55" width="200" height="35" rx="4" fill="var(--bg-card)" stroke="var(--border-color)"/>
-          <text x="35" y="77" fill="var(--text-muted)" font-size="12" font-family="sans-serif">Channel Bandwidth:</text>
-          <rect x="240" y="55" width="430" height="35" rx="4" fill="var(--bg-card)" stroke="#0284c7"/>
-          <text x="255" y="77" fill="var(--text-primary)" font-size="12" font-weight="bold" font-family="monospace">160/320 MHz (Ultra-Wide Channel Active)</text>
-          <rect x="25" y="105" width="200" height="35" rx="4" fill="var(--bg-card)" stroke="var(--border-color)"/>
-          <text x="35" y="127" fill="var(--text-muted)" font-size="12" font-family="sans-serif">Multi-Link Operation (MLO):</text>
-          <rect x="240" y="105" width="180" height="35" rx="4" fill="#064e3b" stroke="#059669"/>
-          <text x="255" y="127" fill="#34d399" font-size="12" font-weight="bold" font-family="sans-serif">Enabled (2.4G + 5G + 6G)</text>
-          <rect x="25" y="155" width="200" height="35" rx="4" fill="var(--bg-card)" stroke="var(--border-color)"/>
-          <text x="35" y="177" fill="var(--text-muted)" font-size="12" font-family="sans-serif">Authentication Method:</text>
-          <rect x="240" y="155" width="430" height="35" rx="4" fill="var(--bg-card)" stroke="var(--border-color)"/>
-          <text x="255" y="177" fill="var(--text-primary)" font-size="12" font-family="monospace">WPA3-Personal (Mandatory for 6 GHz)</text>
-          <text x="25" y="220" fill="var(--text-accent)" font-size="11" font-family="sans-serif">Tip: Wi-Fi 6E/7 enforces WPA3 encryption. Legacy devices supporting only WPA2 cannot join the 6 GHz SSID.</text>
-        </svg>
-      </div>
-
-      <h2>Essential Wi-Fi 7 Configuration Steps</h2>
-      <ol>
-        <li><strong>Choose Separate SSID vs. Unified MLO Network:</strong> Wi-Fi 7 MLO aggregates throughput across 5 GHz and 6 GHz simultaneously using a single unified SSID. If older WPA2-only printers or smart bulbs refuse to authenticate under WPA3-Mixed mode, enable MLO only on a modern network or keep a dedicated 2.4 GHz IoT SSID.</li>
-        <li><strong>Enable 320 MHz Channel Width:</strong> Inside <em>Wireless &rsaquo; 6 GHz &rsaquo; Channel Bandwidth</em>, select <strong>320 MHz</strong> (doubles peak lane capacity vs. Wi-Fi 6&rsquo;s 160 MHz ceiling).</li>
-        <li><strong>Avoid 5 GHz DFS Stalls:</strong> Unlike 5 GHz DFS channels that pause broadcasting when nearby weather radar scans, 6 GHz delivers clean non-overlapping channels without radar interruption.</li>
-        <li><strong>Pair With Multi-Gig WAN/LAN:</strong> Connect fiber ONTs or gaming PCs to 2.5G or 10G Ethernet ports so wired uplinks do not bottleneck 6 GHz wireless links.</li>
-      </ol>
-      <h2>6 GHz Range, Wall Attenuation &amp; AFC Notes</h2>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Because higher-frequency 6 GHz radio waves attenuate faster through drywall, brick, and concrete floors than 2.4 GHz or 5 GHz bands, peak 320 MHz speeds require clear line-of-sight or adjacent-room placement. In supported regions (such as US/Canada FCC Standard Power mode), enabling <strong>Automated Frequency Coordination (AFC)</strong> allows compliant Wi-Fi 7 routers to boost 6 GHz transmit power safely without interfering with licensed microwave links. Check supported router models in our <a href="/routers/">Hardware Model Directory</a>.
-      </p>
+<p style="font-size:1.075rem;color:var(--text-secondary);line-height:1.75;">To set up 6 GHz Wi-Fi, check that both your router and the device you’re connecting support the band. Enable the router’s 6 GHz network and use WPA3-Personal for a password-protected home network. Start with automatic channel width, connect one device close to the router, and verify it actually joined at 6 GHz.</p>
+<h2 id="essential-wi-fi-7-configuration-steps">Essential Wi-Fi 7 Configuration Steps</h2>
+<p><strong>Check the specifications, not just the box label.</strong> Wi-Fi 6E adds 6 GHz to Wi-Fi 6. Wi-Fi 7 can also use 6 GHz, but a particular Wi-Fi 7 router may have only 2.4 GHz and 5 GHz radios. Look for 6 GHz in the specifications for both your router and client, and check the client’s operating system and driver. The band has to be available for that device and region.</p>
+<div class="table-wrap" style="overflow-x:auto"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Router and client combination</th>
+<th>What to test first</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Router has 6 GHz; client supports Wi-Fi 6E</td>
+<td>Join the 6 GHz network and verify the band. Don’t expect Wi-Fi 7 MLO or 320 MHz operation on that client.</td>
+</tr>
+<tr class="even">
+<td>Router has 6 GHz; client supports Wi-Fi 7 and 6 GHz</td>
+<td>Confirm a normal 6 GHz connection first. Test MLO or 320 MHz separately if both devices support the feature.</td>
+</tr>
+<tr class="odd">
+<td>Either device lacks 6 GHz, or support isn’t enabled in the region</td>
+<td>Use a supported 5 GHz or 2.4 GHz network. Changing the Wi-Fi name or password can’t add a missing radio.</td>
+</tr>
+<tr class="even">
+<td>Older printer, camera or smart plug</td>
+<td>Keep a compatible 2.4 GHz or 5 GHz network for it. Don’t weaken 6 GHz security to make an older device join.</td>
+</tr>
+</tbody>
+</table></div>
+<ol type="1">
+<li><strong>Enable the 6 GHz radio.</strong> Open the <a href="/howto/access-my-router-settings-page/">router’s settings</a> and confirm you are on the expected device before signing in. Look for 6 GHz under Wireless or Wi-Fi. For home Wi-Fi with a password, select <strong>WPA3-Personal</strong> where the router requires it for 6 GHz. Leave older devices on a compatible network. If you change the network name or password, follow the <a href="/howto/change-wifi-password/">Wi-Fi credentials guide</a> and keep a way back into settings.</li>
+<li><strong>Connect one compatible client close to the router.</strong> If your model lets you assign a separate 6 GHz name, it can make the first test easier. Some models expect a shared network name or manage the band automatically. If the name is shared, look at the client’s current band in the router’s connected-devices view instead of assuming that seeing the network means you joined 6 GHz.</li>
+<li><strong>Leave channel width on Auto initially.</strong> A 320 MHz channel is a Wi-Fi 7 option, not a requirement. Both ends need to support it, and the region and available spectrum must permit it. A 160 MHz or narrower connection can be stable and useful. If changing width makes the client stop joining or performance drops, return to Auto and verify the band again.</li>
+<li><strong>Try Multi-Link Operation only after the base connection works.</strong> MLO lets compatible Wi-Fi 7 devices use more than one link. Which radios are used and whether links are active simultaneously depend on hardware and software. A shared network name alone doesn’t prove MLO is in use. Look for a multi-link status indicator in the router or client. Some mesh nodes have different capabilities from the main router; check the manufacturer before enabling MLO across a mixed system.</li>
+<li><strong>Measure the path you actually care about.</strong> Check the negotiated Wi-Fi and wired link rates before interpreting a speed test. A 1 Gbps Ethernet port or internet plan can cap an internet test even when the Wi-Fi link is faster. Test close to the router first, then from your usual spot. No channel-width setting guarantees a particular download speed or gaming latency.</li>
+</ol>
+<p>On a capable Windows PC, Microsoft documents Wi-Fi 7 support starting with <strong>Windows 11, version 24H2</strong>. In <strong>Settings → Network &amp; internet → Wi-Fi</strong>, check the properties of the active connection for the band and protocol. In a shared-name network, check the connection you actually made rather than relying on the router’s advertised maximum. See <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/faster-and-more-secure-wi-fi-in-windows" target="_blank" rel="nofollow noopener">Microsoft’s Wi-Fi support notes</a>.</p>
+<h2 id="6-ghz-range-wall-attenuation-and-afc-notes">6 GHz Range, Wall Attenuation &amp; AFC Notes</h2>
+<p>If the client joins 6 GHz near the router but falls back to 5 GHz in an upstairs or distant room, check placement before changing security or channel settings. Walls, floors and distance can make a short-range connection unreliable even when the router and client are both compatible. Compare the band and performance from both locations. If the near-router test works, you’ve established that the band works; the remaining problem may be coverage rather than setup.</p>
+<p><strong>AFC is not a range boost toggle.</strong> Automated Frequency Coordination has a role in certain certified standard-power deployments in the U.S. It is different from ordinary low-power indoor operation. Use the router’s approved mode for where you live and the manufacturer’s instructions for the exact model. Don’t change the country setting to reveal extra channels or power options.</p>
+<p>If the client never sees or joins 6 GHz even next to the router, recheck the exact device specs, supported region, Wi-Fi driver and WPA3 setting. Try the main router before testing a mesh node. <a href="https://www.intel.com/content/www/us/en/support/articles/000059385/wireless/intel-wi-fi-6e-products.html" target="_blank" rel="nofollow noopener">Intel’s 6 GHz troubleshooting note</a> explains why the adapter alone isn’t sufficient.</p>
 """,
-        "faqs": [
-            (
-                "Why won't my older laptop see the 6 GHz Wi-Fi SSID?",
-                "6 GHz hardware requires a Wi-Fi 6E or Wi-Fi 7 network adapter and mandatory WPA3 security; older Wi-Fi 5/6 devices only see 2.4 GHz and 5 GHz radios.",
-            ),
-            (
-                "Does Multi-Link Operation (MLO) require WPA3?",
-                "Yes. Under the 802.11be specification, MLO requires WPA3-Personal (SAE) authentication across participating bands.",
-            ),
-        ],
-        "bottom_line": "Turn on WPA3-Personal authentication, select 320 MHz channel bandwidth on the 6 GHz band, enable MLO for Wi-Fi 7 flagship phones/laptops, and leave older WPA2 smart gadgets on a separate 2.4 GHz SSID.",
+        "faqs": [("Why won't my older laptop see the 6 GHz Wi-Fi SSID?", 'Many older Wi-Fi 5 and Wi-Fi 6 adapters don’t have a 6 GHz radio. Even with a Wi-Fi 6E or suitable Wi-Fi 7 adapter, check the operating system, driver, device’s regional support and the router’s 6 GHz security settings.'), ('Does Multi-Link Operation (MLO) require WPA3?', 'A password-protected 6 GHz network uses WPA3-Personal. MLO isn’t a single universal security menu for all routers and band combinations. Check the MLO network options for your router and client, especially on mixed-band or mixed-generation mesh setups. Don’t downgrade security to force MLO.')],
+        "bottom_line": 'Verify that one client actually joins 6 GHz before adjusting channel width or turning on MLO. Start with automatic width and the required security mode. If it only works near the router, troubleshoot coverage. If it never joins, check model support, software and region first.',
     },
     {
         "slug": "mesh-wifi-backhaul-optimization",
