@@ -7,37 +7,46 @@ Troubleshooting 3 min read • [All Setup Guides](https://routeriphub.com/howto/
 
 [Image: A phone showing a Wi-Fi icon next to an indoor gateway, beside the Jio AirFiber troubleshooting guide title.]
 
-Your phone shows the Wi-Fi icon, but nothing loads. That icon tells you the phone joined the router’s network. It doesn’t tell you whether the router can reach the internet.
-
-Before you touch the reset button, try one other device on the same Wi-Fi. What happens on that second device tells you where to look next.
+If JioAirFiber Wi-Fi connects but nothing loads, test two devices near the indoor router on the same network, with mobile data off. If only one fails, troubleshoot that device. If both fail, turn mobile data back on and run **MyJio → JioCare → Run Diagnostics** for your AirFiber account.
 
 ## Test two devices near the main router
 
-Stand near the AirFiber router and connect a phone and a laptop, or two phones, to the same home Wi-Fi. On the phones, turn mobile data off just for this test so they can’t quietly switch to cellular. Try opening two unrelated websites that aren’t already open.
+Use a phone and a laptop, or two phones, near the JioAirFiber indoor router. Check that they’ve joined the same home Wi-Fi name. If you have a separate extender or guest network, don’t use that for the first test. On phones, temporarily turn off mobile data so a successful test really came through AirFiber. Restore mobile data afterward.
 
-[Image: Use two devices on the same Wi-Fi near the router with mobile data off. If only one fails, check that device. If both fail, switch to mobile data and open MyJio.]
+Open two unrelated sites in a new browser tab on both devices. An app can show cached content even while internet access is down. If only one app or site fails and everything else loads, check that app or site before troubleshooting AirFiber.
 
-- **One device works.** Leave the router alone for now. On the device that fails, turn Wi-Fi off and back on, then reconnect to your home network. If it still fails, restart that device. Forget and rejoin the network only if you know the Wi-Fi password.
-- **Both work near the router but fail in one room.** Look at Wi-Fi coverage or the extender serving that room. Test the main router’s Wi-Fi before restarting or changing anything on the extender.
-- **Both fail next to the router.** A shared problem is more likely. That still doesn’t prove there’s an outage in your area. Run the service check in MyJio.
+[Image: Test two devices on the same Wi-Fi near the AirFiber router with mobile data off. If both fail, open MyJio over mobile data.]
 
-If websites work and only one app fails on both devices, troubleshoot the app before treating it as an AirFiber outage.
+| What you see | What to do next |
+| --- | --- |
+| One device works and the other fails | Leave the router settings alone. Turn Wi-Fi off and on on the affected device, then restart it if needed. Forget and rejoin only if you have the Wi-Fi password. |
+| Both work near the router but fail in a distant room | Troubleshoot coverage or the extender serving that room. First confirm that both devices still work beside the main router. |
+| Neither device loads websites near the router | Switch the phone to mobile data and run the AirFiber diagnostics in MyJio. This test alone doesn’t prove a neighborhood outage. |
+| A wired laptop on the main router works, but neither Wi-Fi device works | Check the Wi-Fi side of the indoor router or extender before treating it as an upstream line problem. Use this comparison only if there’s an available port labeled LAN on your unit. |
+
+For the optional wired check, plug the laptop into an available LAN port and briefly turn off the laptop’s Wi-Fi so you know which link you’re testing. Don’t disturb the AirFiber unit’s installed connection or unplug a cable to make room. If the trouble follows one phone onto another known-working Wi-Fi network, see the [Android and iPhone Wi-Fi checks](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/).
 
 ## Switch your phone back to mobile data for MyJio
 
-Turn off Wi-Fi on the phone temporarily and turn mobile data back on so MyJio can load. Open **MyJio** and select your AirFiber account, not your mobile number. At the top, look for **Home** or **Fiber**; Jio uses both names in its support instructions. Then open **JioCare → Run Diagnostics**, choose the internet service, and start the test. [Jio’s AirFiber diagnostics guide](https://www.jio.com/help/faq/jiofiber/set-top-box/run-diagnostics/how-can-i-fix-my-jioairfiber-service-using-run-diagnostics/)
+Turn Wi-Fi off on the phone and mobile data back on. Confirm a site opens so you know the phone can reach MyJio independently of AirFiber. If mobile data doesn’t work at that location, use another working internet connection to run the check.
 
-[Image: Illustrated MyJio path: Home or Fiber, then JioCare, Run Diagnostics, and choose the internet service.]
+1. Open **MyJio** and select the account for the **AirFiber installation** you’re troubleshooting, not just the mobile number logged in to the app.
+2. On the top menu, look for **Home** or **Fiber**. Jio’s two support pages use different labels for this step.
+3. Open **JioCare → Run Diagnostics**. Select the relevant internet service and tap **Run Diagnostics**. Follow the result for that connection. [Jio’s AirFiber diagnostics guide](https://www.jio.com/help/faq/jiofiber/set-top-box/run-diagnostics/how-can-i-fix-my-jioairfiber-service-using-run-diagnostics/)
 
-Follow the fix MyJio offers. If it asks you to restart the indoor router, let the router come back up before testing again on Wi-Fi with mobile data off. Restarting and factory resetting are different things. Leave the reset pin, outdoor unit, and rooftop cabling alone while you diagnose the problem.
+[Image: Illustrated MyJio path: Home or Fiber, JioCare, Run Diagnostics, then choose the internet service.]
 
-You don’t need a router password for the MyJio check. If you’re separately troubleshooting something on your local network, [find the router address your device is actually using](https://routeriphub.com/find-router-ip/) instead of guessing one. If you’re using a pocket hotspot, the [JioFi login guide](https://routeriphub.com/howto/jiofi-local-html-login/) covers that product separately.
+If MyJio offers a fix, follow the prompts. If it asks you to restart the indoor router, let it return to its normal working state. Then reconnect to AirFiber and test the two sites again with mobile data off. That second test matters: loading MyJio over cellular does not mean the AirFiber connection is restored.
+
+You don’t need the router password to run MyJio diagnostics. If you’re checking the local network separately, [find the router address your device actually uses](https://routeriphub.com/find-router-ip/) instead of guessing a gateway IP. Keep the reset pin, outdoor unit, and installed cabling untouched. A restart is not a factory reset. If you have a pocket hotspot rather than installed AirFiber, use the [JioFi guide](https://routeriphub.com/howto/jiofi-local-html-login/).
 
 ## If the internet comes back, then drops again
 
-Write down the time it drops and whether both Wi-Fi devices fail together. A photo of the router’s lights can help support see what happened. Don’t assume a light colour means the same thing on every model. If MyJio reports no problem between dropouts, try it again while the connection is down.
+Note when each dropout begins, whether the two devices fail at the same time, and what the indoor router shows. A photo of the status lights can help Jio support, but don’t post a full equipment label or your password. Don’t infer the fault from a color alone; indicators differ by model. If diagnostics look normal after service returns, run them again while the failure is happening.
 
-When the app detects a fault it can’t fix, choose **Raise a Service Request**. If MyJio offers an engineer visit, choose an available slot and finish the confirmation. Keep the request number if the app shows one. Tell support you tested two devices near the main router with mobile data off, and give the time of the last failure. That gives them something specific to investigate. [Jio’s AirFiber service-request instructions](https://www.jio.com/help/faq/jiofiber/set-top-box/run-diagnostics/how-can-i-raise-a-jioairfiber-internet-complaint/)
+If the app finds an issue it can’t fix, choose **Raise a Service Request**. When an engineer visit is offered, choose a slot, finish the confirmation and keep the request number. [Jio’s AirFiber service-request instructions](https://www.jio.com/help/faq/jiofiber/set-top-box/run-diagnostics/how-can-i-raise-a-jioairfiber-internet-complaint/) show the request flow.
+
+Tell support the date and time of the last failure, that you tested two devices next to the indoor router with mobile data off, and whether a wired test worked if you could do one. If the app doesn’t offer a service request but the same fault keeps returning, share that record with JioCare rather than repeatedly restarting or resetting the equipment.
 
 VB
 
@@ -47,7 +56,7 @@ Senior Technical Support & Network Engineer
 
 Sources Jio AirFiber support
 
-Updated Dec 14, 2026
+Updated Dec 18, 2026
 
 ### Default Gateway Directories & Subnets
 
