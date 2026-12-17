@@ -3,347 +3,7 @@
 Structured Guide / Blog Posts Catalog for /howto/ Index & Individual /howto/<slug>/ Pages
 """
 
-ACCESS_SETTINGS_BODY = """
-      <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
-        To access your router&rsquo;s settings page, connect to your home Wi-Fi network, open a browser, and enter your router&rsquo;s management IP address&mdash;commonly <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> or <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>. Then sign in with the administrator credentials for that specific router.
-      </p>
-      <p style="color: var(--text-secondary); line-height: 1.75;">
-        The settings page is usually called the router admin panel, web management page, or gateway interface. It lets you manage Wi-Fi names, passwords, connected devices, security settings, and other router functions.
-      </p>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/access-router-settings-page-steps.webp" width="1200" height="675" fetchpriority="high" alt="Three-step diagram to access your router settings page: connect over Wi-Fi or Ethernet, enter 192.168.1.1 or 192.168.0.1 in browser address bar, and sign in to the router admin panel">
-        <figcaption>Standard workflow to open any router admin dashboard: connect locally, type the gateway IP into the address bar, and log in.</figcaption>
-      </figure>
-
-      <h2>Quick Answer</h2>
-      <div class="table-responsive">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Step</th>
-              <th>What to do</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>1</strong></td>
-              <td>Connect your phone or computer to the router&rsquo;s Wi-Fi network, or use an Ethernet cable</td>
-            </tr>
-            <tr>
-              <td><strong>2</strong></td>
-              <td>Open a browser such as Chrome, Firefox, Edge, or Safari</td>
-            </tr>
-            <tr>
-              <td><strong>3</strong></td>
-              <td>Enter the router&rsquo;s management address in the browser&rsquo;s address bar</td>
-            </tr>
-            <tr>
-              <td><strong>4</strong></td>
-              <td>Sign in with the router&rsquo;s administrator username and password</td>
-            </tr>
-            <tr>
-              <td><strong>5</strong></td>
-              <td>Open the settings section you need</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Common router management addresses include <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>, <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>, and <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a>. The correct address depends on the router brand, model, and network configuration.
-      </p>
-
-      <h2>Find Your Router&rsquo;s Management Address</h2>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Try these addresses first, one at a time:
-      </p>
-      <div class="table-responsive">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Router type</th>
-              <th>Common management address</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="cell-brand"><a href="/brands/tp-link/">TP-Link standard router</a></td>
-              <td><a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a> or <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a></td>
-            </tr>
-            <tr>
-              <td class="cell-brand">TP-Link DSL modem router</td>
-              <td><a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a></td>
-            </tr>
-            <tr>
-              <td class="cell-brand"><a href="/brands/linksys/">Linksys</a>, <a href="/brands/asus/">ASUS</a>, and many other routers</td>
-              <td><a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a></td>
-            </tr>
-            <tr>
-              <td class="cell-brand"><a href="/isp/xfinity-gateway-login-admin-access/">Xfinity gateway</a></td>
-              <td><a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a></td>
-            </tr>
-            <tr>
-              <td class="cell-brand"><a href="/isp/att-fiber-gateway-login-admin-access/">AT&amp;T gateway</a></td>
-              <td><a href="/ip/192-168-1-254/"><code>192.168.1.254</code></a></td>
-            </tr>
-            <tr>
-              <td class="cell-brand">Router with a custom address</td>
-              <td>Check the router label or your network&rsquo;s <a href="/find-router-ip/">gateway address</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        For TP-Link routers, <code>tplinkwifi.net</code> or <code>192.168.0.1</code> are commonly used. TP-Link DSL modem routers may use <code>tplinkmodem.net</code> or <code>192.168.1.1</code>.
-      </p>
-
-      <h2>Check the Router Label</h2>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Turn the router over or look at its back panel. The label often lists:
-      </p>
-      <ul>
-        <li>The router&rsquo;s default management IP address.</li>
-        <li>The default administrator username.</li>
-        <li>The default administrator password.</li>
-        <li>The Wi-Fi network name.</li>
-        <li>The Wi-Fi password.</li>
-      </ul>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Use the administrator credentials&mdash;not the Wi-Fi password&mdash;when the settings page asks for a router login. Some newer routers require you to create an administrator password during first-time setup instead of using a default one.
-      </p>
-
-      <figure class="guide-figure">
-        <img src="/images/howto/router-bottom-label-admin-ip-password.webp" width="1200" height="675" loading="lazy" alt="Diagram of a router underside sticker label highlighting the difference between Router Admin Login fields (Default IP, Username, Admin Password) and the Wi-Fi Key">
-        <figcaption>How to distinguish your Router Admin Login (Default IP, Username, Admin Password) from your wireless Wi-Fi Key on a router sticker.</figcaption>
-      </figure>
-
-      <h2>Step-by-Step: Open Router Settings</h2>
-
-      <h3>1. Connect to the router</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Connect your device to the router&rsquo;s Wi-Fi network. For more reliable access, use an Ethernet cable between your computer and one of the router&rsquo;s LAN ports.
-      </p>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Do not rely on mobile data. The settings page is a local interface, so your device must be connected to the router&rsquo;s network.
-      </p>
-
-      <h3>2. Open a browser</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Use Chrome, Firefox, Edge, or Safari. Open a new tab and find the address bar at the top of the browser window.
-      </p>
-
-      <h3>3. Enter the management address</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Type the address directly into the browser&rsquo;s address bar and press Enter. Common examples:
-      </p>
-      <ul>
-        <li><code>http://192.168.1.1</code></li>
-        <li><code>http://192.168.0.1</code></li>
-        <li><code>http://10.0.0.1</code></li>
-        <li><code>http://192.168.1.254</code></li>
-      </ul>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Do not enter the address into a search engine. A search result page is not the router&rsquo;s settings page.
-      </p>
-
-      <h3>4. Sign in</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Enter the administrator username and password:
-      </p>
-      <div class="table-responsive">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Login situation</th>
-              <th>What to use</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Router label lists a default username and password</td>
-              <td>Use those exact details</td>
-            </tr>
-            <tr>
-              <td>You created a password during setup</td>
-              <td>Use your custom administrator password</td>
-            </tr>
-            <tr>
-              <td>The page asks you to create a password</td>
-              <td>Create and save a strong new password</td>
-            </tr>
-            <tr>
-              <td>The page asks for Wi-Fi credentials</td>
-              <td>You may be on the wrong login page or entering the wrong password</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Some older routers use <code>admin</code> as both the default username and password. Other brands and models use different credentials, so check the label or search our <a href="/routers/">router model directory</a> before trying generic passwords.
-      </p>
-
-      <h3>5. Open the setting you need</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        After signing in, look for menus such as:
-      </p>
-      <ul>
-        <li>Wireless or Wi-Fi</li>
-        <li>LAN</li>
-        <li>WAN or Internet</li>
-        <li>Security</li>
-        <li>Administration</li>
-        <li>Connected Devices</li>
-        <li>Parental Controls</li>
-        <li>Port Forwarding</li>
-        <li>Firmware Update</li>
-      </ul>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Menu names vary by brand and model. Do not change settings you do not recognize.
-      </p>
-
-      <h2>Find the Router IP If Common Addresses Fail</h2>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        If <code>192.168.1.1</code> and <code>192.168.0.1</code> do not open your settings page, find your network&rsquo;s gateway address (or try our <a href="/tools/detect-gateway/">Gateway Auto-Detector tool</a>).
-      </p>
-
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
-        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); background: var(--bg-card); border-radius: var(--radius-md);">
-          <h3 style="margin-top: 0; font-size: 1.05rem;">On Windows</h3>
-          <ol style="margin-bottom: 0; padding-left: 1.25rem;">
-            <li>Open <strong>Settings</strong>.</li>
-            <li>Go to <strong>Network &amp; Internet</strong>.</li>
-            <li>Open your active Wi-Fi or Ethernet connection.</li>
-            <li>Find the <strong>Default gateway</strong> or <strong>IPv4 Default Gateway</strong>.</li>
-            <li>Enter that address in your browser.</li>
-          </ol>
-        </div>
-        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); background: var(--bg-card); border-radius: var(--radius-md);">
-          <h3 style="margin-top: 0; font-size: 1.05rem;">On Mac</h3>
-          <ol style="margin-bottom: 0; padding-left: 1.25rem;">
-            <li>Open <strong>System Settings</strong>.</li>
-            <li>Go to <strong>Wi-Fi</strong> or <strong>Network</strong>.</li>
-            <li>Open the details for your active connection.</li>
-            <li>Find <strong>Router</strong> or <strong>Gateway</strong>.</li>
-            <li>Enter that address in your browser.</li>
-          </ol>
-        </div>
-        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); background: var(--bg-card); border-radius: var(--radius-md);">
-          <h3 style="margin-top: 0; font-size: 1.05rem;">On Android</h3>
-          <ol style="margin-bottom: 0; padding-left: 1.25rem;">
-            <li>Open <strong>Settings</strong>.</li>
-            <li>Go to <strong>Network &amp; internet</strong> or <strong>Connections</strong>.</li>
-            <li>Open <strong>Wi-Fi</strong>.</li>
-            <li>Tap your connected network.</li>
-            <li>Look for <strong>Gateway</strong> or <strong>Router</strong>.</li>
-          </ol>
-        </div>
-        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); background: var(--bg-card); border-radius: var(--radius-md);">
-          <h3 style="margin-top: 0; font-size: 1.05rem;">On iPhone or iPad</h3>
-          <ol style="margin-bottom: 0; padding-left: 1.25rem;">
-            <li>Open <strong>Settings</strong>.</li>
-            <li>Go to <strong>Wi-Fi</strong>.</li>
-            <li>Tap the information icon next to your connected network.</li>
-            <li>Find <strong>Router</strong>.</li>
-            <li>Enter that address in your browser.</li>
-          </ol>
-        </div>
-      </div>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        The gateway address is the address to use for the router&rsquo;s local management interface. For terminal commands across every operating system, read our complete <a href="/find-router-ip/">Router IP Discovery Guide</a>.
-      </p>
-
-      <h2>If the Settings Page Will Not Open</h2>
-
-      <h3>1. Confirm the connection</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Make sure your device is connected to the correct router. If you have a modem, mesh system, extender, or separate router, you may be reaching a different device.
-      </p>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Use a direct Ethernet connection to the router when possible. This removes Wi-Fi signal problems from the troubleshooting process.
-      </p>
-
-      <h3>2. Check the address</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Enter the IP address exactly. Do not add <code>.com</code> to an IP address.
-      </p>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem 0;">
-        <div style="background: var(--success-bg); border: 1px solid var(--border-color); padding: 1rem; border-radius: var(--radius-md);">
-          <div style="font-weight: 700; color: var(--success-text); margin-bottom: 0.4rem;">Correct examples</div>
-          <ul style="margin: 0; padding-left: 1.25rem;">
-            <li><code>http://192.168.1.1</code></li>
-            <li><code>http://192.168.0.1</code></li>
-          </ul>
-        </div>
-        <div style="background: var(--warning-bg); border: 1px solid var(--border-color); padding: 1rem; border-radius: var(--radius-md);">
-          <div style="font-weight: 700; color: var(--warning-text); margin-bottom: 0.4rem;">Incorrect examples</div>
-          <ul style="margin: 0; padding-left: 1.25rem;">
-            <li><code>192.168.l.1</code> (lowercase letter l)</li>
-            <li><code>192.168.1.l</code></li>
-            <li><code>192.168.1.1.com</code></li>
-            <li><code>192.168.1.1 router login</code></li>
-          </ul>
-        </div>
-      </div>
-
-      <h3>3. Try another common address</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        If one address does not load, try:
-      </p>
-      <ul>
-        <li><code>http://192.168.0.1</code></li>
-        <li><code>http://192.168.1.1</code></li>
-        <li><code>http://10.0.0.1</code></li>
-      </ul>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Do not change router settings at random. Use the address shown on the router label or found through your device&rsquo;s gateway settings.
-      </p>
-
-      <h3>4. Disable VPN or proxy temporarily</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        A VPN, proxy, or privacy-focused browser setting can interfere with access to a local router address. Temporarily disconnect the VPN and try again.
-      </p>
-
-      <h3>5. Restart the router</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Turn the router off, wait about 30 seconds, then turn it back on. Wait for the Wi-Fi and internet lights to stabilize before trying again.
-      </p>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Restarting is different from factory resetting. A restart preserves your settings; a factory reset removes them.
-      </p>
-
-      <h2>If the Router Password Is Rejected</h2>
-
-      <h3>Check the correct password field</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        The router administrator password is not necessarily the same as the Wi-Fi password. Check the label field labeled Admin Password, Router Password, or Network Settings Password.
-      </p>
-
-      <h3>Check whether the password was changed</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        If you or someone else changed the administrator password, the label&rsquo;s original password will no longer work.
-      </p>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Use the password created during setup. If you cannot recover it, follow the recovery procedure for your exact router model.
-      </p>
-
-      <h3>Do not reset immediately</h3>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        A factory reset can erase custom Wi-Fi names, passwords, parental controls, port-forwarding rules, and other configuration. Record any settings you need before resetting.
-      </p>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Use a reset only after checking the exact instructions for your router model. When a reset is genuinely required, see our <a href="/howto/30-second-hard-factory-reset/">30-Second Factory Reset Guide</a>.
-      </p>
-
-      <h2>Common Mistakes</h2>
-      <ul>
-        <li>Using mobile data instead of connecting to the router&rsquo;s network.</li>
-        <li>Typing the management address into a search engine.</li>
-        <li>Entering the Wi-Fi password as the router administrator password.</li>
-        <li>Assuming every router uses <code>192.168.1.1</code>.</li>
-        <li>Adding <code>.com</code> to an IP address.</li>
-        <li>Factory resetting before checking model-specific recovery instructions.</li>
-      </ul>
-"""
+ACCESS_SETTINGS_BODY = '<p>Connect to the main Wi-Fi or a LAN port on the router you manage. Find its local management address, type it into your browser’s address bar, and check that the expected router login or status page opens before entering the admin password. If your provider uses an app instead, follow its instructions.</p>\n<p>The settings page may be called the admin panel, web interface, or gateway interface. Once you’re in, use it to check connected devices, change Wi-Fi settings, or review the router’s security options. You don’t have to change anything to confirm that you’re on the right device.</p>\n<figure class="guide-figure">\n        <img src="/images/howto/access-router-settings-page-steps.webp" width="1200" height="675" fetchpriority="high" alt="Three-step diagram to access your router settings page: connect over Wi-Fi or Ethernet, enter 192.168.1.1 or 192.168.0.1 in browser address bar, and sign in to the router admin panel">\n        <figcaption>Example workflow for a router with browser-based management. Use the address documented for your model or configured for your network.</figcaption>\n      </figure>\n\n<h2 id="quick-answer">Quick Answer</h2>\n<div class="table-responsive"><table class="data-table">\n<thead>\n<tr class="header">\n<th>Step</th>\n<th>What to do</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td><strong>1</strong></td>\n<td>Connect your phone or computer to the router’s Wi-Fi network, or use an Ethernet cable</td>\n</tr>\n<tr class="even">\n<td><strong>2</strong></td>\n<td>Open a browser such as Chrome, Firefox, Edge, or Safari</td>\n</tr>\n<tr class="odd">\n<td><strong>3</strong></td>\n<td>Enter the router’s management address in the browser’s address bar</td>\n</tr>\n<tr class="even">\n<td><strong>4</strong></td>\n<td>Check that the page belongs to your router, then use the sign-in method your model requests</td>\n</tr>\n<tr class="odd">\n<td><strong>5</strong></td>\n<td>Open the settings section you need</td>\n</tr>\n</tbody>\n</table></div>\n<p>Common router management addresses include <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>, <a href="/ip/192-168-0-1/"><code>192.168.0.1</code></a>, and <a href="/ip/10-0-0-1/"><code>10.0.0.1</code></a>. The correct address depends on the router brand, model, and network configuration.</p>\n<h2 id="find-your-routers-management-address">Find Your Router’s Management Address</h2>\n<p>Start with the network you’re connected to. The <strong>Default Gateway</strong> or <strong>Router</strong> value usually points to the device routing traffic for that network. If you’re trying to manage a separate access point or a mesh node, the gateway may belong to the main router. Look for that other device in the main router’s connected-device list or in the manufacturer’s app.</p>\n<div class="table-responsive"><table class="data-table">\n<thead>\n<tr class="header">\n<th>Your setup</th>\n<th>Where to start</th>\n<th>What confirms you found the right device</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td>A home router you set up yourself</td>\n<td>Look up the active connection’s gateway. <a href="/ip/192-168-1-1/">192.168.1.1</a> and <a href="/ip/192-168-0-1/">192.168.0.1</a> are examples, not addresses to cycle through.</td>\n<td>The page identifies the expected brand, model or provider.</td>\n</tr>\n<tr class="even">\n<td>An ASUS router with web management</td>\n<td>Follow <a href="https://www.asus.com/support/faq/1005263/" rel="nofollow noopener" target="_blank">ASUS’s Web GUI instructions</a> for its documented hostname or current LAN address.</td>\n<td>The ASUS sign-in or setup screen loads.</td>\n</tr>\n<tr class="odd">\n<td>An Xfinity gateway</td>\n<td>If your model supports the Admin Tool access toggle, check it in the Xfinity app before trying <a href="/ip/10-0-0-1/">10.0.0.1</a>. Older models do not necessarily have this toggle.</td>\n<td>The Xfinity Admin Tool appears; don’t change an access setting unless you manage the gateway and need it.</td>\n</tr>\n<tr class="even">\n<td>Separate router and access point</td>\n<td>Use the main router’s connected-device list or the secondary unit’s documented discovery method. See <a href="/howto/two-routers-access-point-mode/">two-router access point mode</a>.</td>\n<td>The device name or model matches the unit you want, even if the address differs from your default gateway.</td>\n</tr>\n</tbody>\n</table></div>\n<p>The factory address printed on a label may no longer apply if someone changed the router’s LAN address or its operating mode.</p>\n<h2 id="check-the-router-label">Check the Router Label</h2>\n<p>Turn the router over or look at its back panel. The label often lists:</p>\n<ul>\n<li>The router’s default management IP address.</li>\n<li>The default administrator username.</li>\n<li>The default administrator password.</li>\n<li>The Wi-Fi network name.</li>\n<li>The Wi-Fi password.</li>\n</ul>\n<p>Look for fields specifically marked <strong>Admin</strong>, <strong>Login</strong>, or <strong>Device Access Code</strong>. The label may only list the Wi-Fi name and key. Don’t assume the fields in the example below will appear on yours, or share a photo of the sticker. Use the model’s documentation to tell which credential belongs on the login screen. Some models ask you to create it during first-time setup.</p>\n<figure class="guide-figure">\n        <img src="/images/howto/router-bottom-label-admin-ip-password.webp" width="1200" height="675" loading="lazy" alt="Diagram of a router underside sticker label highlighting the difference between Router Admin Login fields (Default IP, Username, Admin Password) and the Wi-Fi Key">\n        <figcaption>Example label only. The pictured address and username are not defaults to try. Check your model’s documentation for its admin sign-in and keep the Wi-Fi key separate.</figcaption>\n      </figure>\n\n<h2 id="step-by-step-open-router-settings">Step-by-Step: Open Router Settings</h2>\n<h3 id="1-connect-to-the-router">1. Connect to the router</h3>\n<p>Connect your device to the router’s Wi-Fi network. For more reliable access, use an Ethernet cable between your computer and one of the router’s LAN ports.</p>\n<p>Use your main Wi-Fi rather than a guest network, which may block the local interface. On Ethernet, use a LAN port, not the WAN or Internet port. If your computer is still using Wi-Fi, briefly switch it off to check whether the page opens over the wired connection. Turn Wi-Fi back on when you’re done.</p>\n<h3 id="2-open-a-browser">2. Open a browser</h3>\n<p>Use Chrome, Firefox, Edge, or Safari. Open a new tab and find the address bar at the top of the browser window.</p>\n<h3 id="3-enter-the-management-address">3. Enter the management address</h3>\n<p>Type your confirmed address in the top address bar and press Enter. Follow the model’s instructions for the hostname and whether to use HTTP or HTTPS. If you end up on a search results page, retype the address as a URL in the address bar.</p>\n<p>Confirm that the router login or status page you expect actually loads. If the brand is wrong, the address leads to a public website, or the browser presents an unexpected certificate warning, stop before entering a password. Recheck the network, the exact address and the model documentation.</p>\n<h3 id="4-sign-in">4. Sign in</h3>\n<p>The label, setup record and manual have different jobs. The manual tells you what the screen expects; the setup record tells you whether someone changed the factory credential.</p>\n<div class="table-responsive"><table class="data-table">\n<thead>\n<tr class="header">\n<th>What the screen asks for</th>\n<th>What to use</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td>Administrator password or password-only prompt</td>\n<td>The current admin password for this router. Add a username only if the model asks for one.</td>\n</tr>\n<tr class="even">\n<td>A device access code before changing a setting</td>\n<td>The current device code, as documented by your provider. An original label code won’t work if it was changed.</td>\n</tr>\n<tr class="odd">\n<td>A new password during confirmed first-time setup</td>\n<td>Create a unique admin password and save it in your password manager. If an already configured router unexpectedly asks for setup, verify the device before continuing.</td>\n</tr>\n<tr class="even">\n<td>The provider’s app or a provider account</td>\n<td>Follow the official instructions for that gateway. <a href="https://www.xfinity.com/support/articles/admin-tool-access" rel="nofollow noopener" target="_blank">Xfinity’s Admin Tool instructions</a> explain which models use an app setting.</td>\n</tr>\n</tbody>\n</table></div>\n<p>If the expected screen rejects your password, skip the list of common defaults. Trying a guessed credential doesn’t tell you whether you’re on the correct device or whether someone changed its password.</p>\n<h3 id="5-open-the-setting-you-need">5. Open the setting you need</h3>\n<p>After signing in, look for menus such as:</p>\n<ul>\n<li>Wireless or Wi-Fi</li>\n<li>LAN</li>\n<li>WAN or Internet</li>\n<li>Security</li>\n<li>Administration</li>\n<li>Connected Devices</li>\n<li>Parental Controls</li>\n<li>Port Forwarding</li>\n<li>Firmware Update</li>\n</ul>\n<p>Menu names vary by brand and model. Do not change settings you do not recognize.</p>\n<h2 id="find-the-router-ip-if-common-addresses-fail">Find the Router IP If Common Addresses Fail</h2>\n<p>Use the operating system’s network details rather than assuming a common IP. Pick the adapter that is actually connected to the router; a disconnected Ethernet interface or a virtual adapter can show a different address.</p>\n<h3 id="on-windows">On Windows</h3>\n<ol type="1">\n<li>Open <strong>Settings</strong>.</li>\n<li>Go to <strong>Network &amp; Internet</strong>.</li>\n<li>Open your active Wi-Fi or Ethernet connection.</li>\n<li>Find the <strong>Default gateway</strong> or <strong>IPv4 Default Gateway</strong>.</li>\n<li>If that label isn’t visible, open Command Prompt and run <code>ipconfig</code>. Under the active adapter, note the IPv4 value next to <strong>Default Gateway</strong>.</li>\n</ol>\n<h3 id="on-mac">On Mac</h3>\n<ol type="1">\n<li>Open <strong>System Settings</strong>.</li>\n<li>Go to <strong>Wi-Fi</strong> or <strong>Network</strong>.</li>\n<li>Open the details for your active connection.</li>\n<li>Find <strong>Router</strong> or <strong>Gateway</strong>.</li>\n<li>Enter that address in your browser.</li>\n</ol>\n<h3 id="on-android">On Android</h3>\n<ol type="1">\n<li>Open <strong>Settings</strong>.</li>\n<li>Go to <strong>Network &amp; internet</strong> or <strong>Connections</strong>.</li>\n<li>Open <strong>Wi-Fi</strong>.</li>\n<li>Tap your connected network.</li>\n<li>Look for <strong>Gateway</strong> or <strong>Router</strong>.</li>\n</ol>\n<h3 id="on-iphone-or-ipad">On iPhone or iPad</h3>\n<ol type="1">\n<li>Open <strong>Settings</strong>.</li>\n<li>Go to <strong>Wi-Fi</strong>.</li>\n<li>Tap the information icon next to your connected network.</li>\n<li>Find <strong>Router</strong>.</li>\n<li>Enter that address in your browser.</li>\n</ol>\n<p>Enter the address in the browser and verify the expected login page or status screen before signing in. If Android doesn’t show a gateway on your model, use another device on the same network or the <a href="/find-router-ip/">router IP discovery guide</a>. Some gateways can route traffic without exposing a local web interface.</p>\n<h2 id="if-the-settings-page-will-not-open">If the Settings Page Will Not Open</h2>\n<h3 id="1-confirm-the-connection">1. Confirm the connection</h3>\n<p>Make sure your device is connected to the correct router. If you have a modem, mesh system, extender, or separate router, you may be reaching a different device.</p>\n<p>Use a direct Ethernet connection to the router when possible. This removes Wi-Fi signal problems from the troubleshooting process.</p>\n<h3 id="2-check-the-address">2. Check the address</h3>\n<p>Enter the IP address exactly. Do not add <code>.com</code> to an IP address.</p>\n<p>Correct examples</p>\n<ul>\n<li><code>http://192.168.1.1</code></li>\n<li><code>http://192.168.0.1</code></li>\n</ul>\n<p>Incorrect examples</p>\n<ul>\n<li><code>192.168.l.1</code> (lowercase letter l)</li>\n<li><code>192.168.1.l</code></li>\n<li><code>192.168.1.1.com</code></li>\n<li><code>192.168.1.1 router login</code></li>\n</ul>\n<h3 id="3-confirm-the-address-before-trying-another">3. Confirm the address before trying another</h3>\n<p>If the page times out, check whether the active connection still has the expected gateway. If it belongs to a different router, connect to the right network or use the separately assigned management address for the device you want. For a confirmed <code>192.168.1.1</code> timeout, use the <a href="/howto/why-is-192-168-1-1-not-working/">address-specific troubleshooting guide</a>.</p>\n<h3 id="4-check-whether-your-vpn-or-proxy-blocks-local-access">4. Check whether your VPN or proxy blocks local access</h3>\n<p>A VPN or managed browser may restrict local connections. Use another personal device on your own network if it’s available. Don’t disconnect a required work VPN, change a managed proxy, or bypass a browser security warning to access the page.</p>\n<h3 id="5-restart-the-router">5. Restart the router</h3>\n<p>If the router also seems unresponsive from another device and no update is running, restart it according to the manual. Other users will briefly lose their connection. Wait until its normal lights or app status return, reconnect, and check the gateway again before retrying.</p>\n<p>Restarting is different from factory resetting. A restart preserves your settings; a factory reset removes them.</p>\n<h2 id="if-the-router-password-is-rejected">If the Router Password Is Rejected</h2>\n<h3 id="check-the-correct-password-field">Check the correct password field</h3>\n<p>The router administrator password is not necessarily the same as the Wi-Fi password. Check the label field labeled Admin Password, Router Password, or Network Settings Password.</p>\n<h3 id="check-whether-the-password-was-changed">Check whether the password was changed</h3>\n<p>If you or someone else changed the administrator password, the label’s original password will no longer work.</p>\n<p>Use the password created during setup. If you cannot recover it, follow the recovery procedure for your exact router model.</p>\n<h3 id="do-not-reset-immediately">Do not reset immediately</h3>\n<p>A factory reset can erase custom Wi-Fi names, passwords, parental controls, port-forwarding rules, and other configuration. Before considering a reset, check that you can restore internet service afterward. Depending on your provider, you may need activation, an account sign-in, or settings you can’t recover from the router label. If the router is provider-managed, ask the provider before resetting.</p>\n<p>Use a reset only after checking the exact instructions for your router model. When a reset is genuinely required, see our <a href="/howto/30-second-hard-factory-reset/">30-Second Factory Reset Guide</a>.</p>\n<h2 id="common-mistakes">Common Mistakes</h2>\n<ul>\n<li>Using mobile data instead of connecting to the router’s network.</li>\n<li>Typing the management address into a search engine.</li>\n<li>Entering the Wi-Fi password as the router administrator password.</li>\n<li>Assuming every router uses <code>192.168.1.1</code>.</li>\n<li>Adding <code>.com</code> to an IP address.</li>\n<li>Factory resetting before checking model-specific recovery instructions.</li>\n</ul>'
 
 WHY_192_168_1_1_NOT_WORKING_BODY = '<p><strong>Quick answer:</strong> Join your router’s main Wi-Fi or connect to a LAN port. Check the IPv4 gateway on that connection before trying <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a> again. If the expected admin screen opens but rejects your password, the address is working. Use your model’s admin-password recovery steps before considering a reset.</p>\n<figure class="guide-figure">\n        <img src="/images/howto/access-router-settings-page-steps.webp" width="1200" height="675" fetchpriority="high" alt="Connect to your own router, enter your gateway address in the browser, and verify the router login screen">\n        <figcaption>Connect to your own network and verify your router’s gateway before signing in.</figcaption>\n      </figure>\n\n<h2>Quick Answer</h2>\n<div class="table-responsive"><table class="data-table">\n<thead>\n<tr class="header">\n<th>Likely cause</th>\n<th>What to check</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td>Wrong network connection</td>\n<td>Connect to the router’s Wi-Fi or use an Ethernet cable</td>\n</tr>\n<tr class="even">\n<td>Router uses a different address</td>\n<td>Read your <a href="/find-router-ip/">gateway address</a> first. If the device you need is an access point, check its assigned management address.</td>\n</tr>\n<tr class="odd">\n<td>Same address works in another browser</td>\n<td>Check the original browser’s settings for this address, not the router.</td>\n</tr>\n<tr class="even">\n<td>Typing mistake</td>\n<td>Enter <code>192.168.1.1</code> exactly, without <code>.com</code></td>\n</tr>\n<tr class="odd">\n<td>Gateway is blank on the active connection</td>\n<td>Check Wi-Fi or the Ethernet link before retrying an address.</td>\n</tr>\n<tr class="even">\n<td>An unexpected sign-in page appears</td>\n<td>Stop. Verify the network and device before entering anything.</td>\n</tr>\n</tbody>\n</table></div>\n<p><code>192.168.1.1</code> is a private IP address used by many routers. It is not a public website address, so it must be opened from a device connected to the router’s local network.</p>\n<h2>First: Confirm You Are on the Right Network</h2>\n<p>Connect your phone, tablet, or computer to the Wi-Fi network broadcast by the router you want to manage. For a more reliable test, connect a computer directly to one of the router’s LAN ports using Ethernet.</p>\n<p>Use the main Wi-Fi, not mobile data or a guest network that may block management access. During a direct Ethernet test, briefly turn off Wi-Fi on the computer and confirm that the Ethernet adapter shows a gateway. That tells you you’re testing the cable connection rather than the old Wi-Fi path.</p>\n<p>The gateway is usually the router that handles traffic for your current network. A mesh node, extender, or second router in access-point mode may have a different management address. If you own or manage the network, look up that device’s assigned address in the main router’s device list or follow the manufacturer’s management instructions. See <a href="/howto/two-routers-access-point-mode/">what changes in access-point mode</a>.</p>\n<h2>Check the Address First</h2>\n<p>Enter the address directly into your browser’s address bar:</p>\n<p><code>http://192.168.1.1</code></p>\n<p>Do not type it into a search engine. A search result page is not your router’s login page.</p>\n<p>Correct entry</p>\n<ul>\n<li><code>http://192.168.1.1</code></li>\n</ul>\n<p>Common incorrect entries</p>\n<ul>\n<li><code>192.168.l.1</code></li>\n<li><code>192.168.1.l</code></li>\n<li><code>192.168.1.1.com</code></li>\n<li><code>192.168.1.1 router login</code></li>\n<li><code>192.168.1.1/admin</code> when you only need the main login page</li>\n</ul>\n<p>The lowercase letter <code>l</code> looks like the number <code>1</code>, so double-check the digits. Use the address and HTTP or HTTPS scheme your model documents. Some browsers try HTTPS automatically. If you see a certificate warning or land on an unexpected page, stop and check the address, network and manufacturer’s instructions before entering credentials.</p>\n<figure class="guide-figure">\n        <img src="/images/howto/browser-address-bar-vs-search-bar-192-168-1-1.webp" width="1200" height="675" loading="lazy" alt="Browser UI comparison showing http://192.168.1.1 entered directly in the top address bar instead of typing 192.168.1.1.com into a web search box, with VPN and proxy turned off">\n        <figcaption>Type the confirmed router address into the browser address bar. The graphic’s VPN and proxy settings are examples, not steps you need to follow.</figcaption>\n      </figure>\n\n<h2>Try Another Common Router Address</h2>\n<p>These are examples, not a list to guess from. Check the gateway or your exact model’s documentation before opening a different address. If you’re looking for an extender or access point, use its assigned management address when the manual calls for it.</p>\n<div class="table-responsive"><table class="data-table">\n<thead>\n<tr class="header">\n<th>Address</th>\n<th>Common use</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td><a href="/ip/192-168-0-1/"><code>http://192.168.0.1</code></a></td>\n<td>Common on <a href="/brands/tp-link/">TP-Link</a>, <a href="/brands/d-link/">D-Link</a>, and some other routers</td>\n</tr>\n<tr class="even">\n<td><a href="/ip/192-168-1-1/"><code>http://192.168.1.1</code></a></td>\n<td>Common on <a href="/brands/linksys/">Linksys</a>, <a href="/brands/asus/">ASUS</a>, <a href="/brands/netgear/">Netgear</a>, and many other routers</td>\n</tr>\n<tr class="odd">\n<td><a href="/ip/10-0-0-1/"><code>http://10.0.0.1</code></a></td>\n<td>Common on <a href="/isp/xfinity-gateway-login-admin-access/">Xfinity gateways</a> and some other networks</td>\n</tr>\n<tr class="even">\n<td><a href="/ip/192-168-1-254/"><code>http://192.168.1.254</code></a></td>\n<td>Common on <a href="/isp/att-fiber-gateway-login-admin-access/">AT&amp;T gateways</a></td>\n</tr>\n<tr class="odd">\n<td><code>http://192.168.1.253</code></td>\n<td>Used by some repeaters and <a href="/extenders/">extenders</a></td>\n</tr>\n</tbody>\n</table></div>\n<p>Do not assume that every device in your home uses the same address. A repeater, extender, mesh node, or separate router may have its own management address.</p>\n<h2>Find Your Router’s Real Gateway Address</h2>\n<p>Read the gateway for the network you’re actually connected to. This check works even if the internet is down. The <a href="/tools/detect-gateway/">Gateway Auto-Detector</a> can help, but use the active adapter’s settings to confirm any result.</p>\n<h3>On Windows</h3>\n<ol type="1">\n<li>Open <strong>Command Prompt</strong> and run <code>ipconfig</code>.</li>\n<li>Find the <strong>Wi-Fi</strong> or <strong>Ethernet</strong> adapter that’s connected to the router. Ignore disconnected and VPN adapters.</li>\n<li>Read the IPv4 address next to <strong>Default Gateway</strong> and try it in the browser. If the field is blank, check the connection first. <a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig" rel="nofollow noopener" target="_blank">Microsoft’s ipconfig reference</a> explains what the command reports.</li>\n</ol>\n<figure class="guide-figure"><img src="/images/howto/windows-ipconfig-default-gateway-example.webp" width="1200" height="446" loading="lazy" decoding="async" alt="Windows ipconfig example with the Wi-Fi adapter Default Gateway row highlighted at 192.168.1.1."><figcaption>Example: use the Default Gateway value for your active adapter. Your address may differ.</figcaption></figure>\n<h3>On Mac</h3>\n<ol type="1">\n<li>Open <strong>System Settings</strong>.</li>\n<li>Go to <strong>Wi-Fi</strong> or <strong>Network</strong>.</li>\n<li>Open the details for your active connection.</li>\n<li>Find <strong>Router</strong> or <strong>Gateway</strong>.</li>\n<li>Enter that address in your browser.</li>\n</ol>\n<h3>On Android</h3>\n<ol type="1">\n<li>Open <strong>Settings</strong>.</li>\n<li>Go to <strong>Network &amp; internet</strong> or <strong>Connections</strong>.</li>\n<li>Open <strong>Wi-Fi</strong>.</li>\n<li>Tap your connected network.</li>\n<li>Look in the network details for <strong>Gateway</strong> or <strong>Router</strong>. Labels vary by device. If neither is listed, check from another device on the same Wi-Fi instead of changing the phone to a static IP.</li>\n</ol>\n<h3>On iPhone or iPad</h3>\n<ol type="1">\n<li>Open <strong>Settings</strong>.</li>\n<li>Go to <strong>Wi-Fi</strong>.</li>\n<li>Tap the information icon next to your connected network.</li>\n<li>Find <strong>Router</strong>.</li>\n<li>Enter that address in your browser.</li>\n</ol>\n<p>Enter the verified IPv4 address directly. If it shows the expected admin or status page, the browser reached the device. If it shows another router, you may have found the main gateway rather than the device you’re trying to configure.</p>\n<h2>Fix Browser and Network Settings</h2>\n<h3>1. Try another browser</h3>\n<p>Open the address in Chrome, Firefox, Edge, or Safari. If it works in another browser, clear the cache and site data in the original browser.</p>\n<h3>2. Disable VPN temporarily</h3>\n<p>Some VPNs restrict local network access. For your own router, try another trusted device that isn’t using the VPN, or use the VPN’s documented local-network option. If you briefly pause a personal VPN to compare the result, turn it back on after the check. Leave workplace or school settings alone.</p>\n<h3>3. Disable proxy settings</h3>\n<p>If you use a proxy you set up yourself, compare with a device that isn’t using it. If only the proxied device fails, check your proxy’s documentation for handling local addresses. Don’t turn off a managed proxy to reach the page.</p>\n<h3>4. Check private DNS</h3>\n<p>Private DNS resolves names, not a numeric IP typed directly into the address bar. Leave it enabled while checking a local IP. If only a setup hostname fails, verify the name or alternate address in your model’s manual.</p>\n<h3>5. Disable browser extensions</h3>\n<p>Try a private window or another browser first. If the page works there, check extensions and site data for that local address. Private windows can still run extensions you explicitly allowed, so use a second browser if the result isn’t clear.</p>\n<h2>Restart the Router</h2>\n<p>If the router page still will not open:</p>\n<ol type="1">\n<li>If nobody is relying on the connection, use the normal restart option or follow your model’s power-cycle instructions. Don’t press the reset button.</li>\n<li>Wait for the normal startup indicators for your model. You don’t need to wait for internet service to test the local page.</li>\n<li>Reconnect to the main Wi-Fi or LAN. Confirm the IPv4 gateway again, then open that address.</li>\n</ol>\n<p>A restart preserves your router settings. Do not confuse it with a factory reset.</p>\n<h2>Check the Router Status Lights</h2>\n<div class="table-responsive"><table class="data-table">\n<thead>\n<tr class="header">\n<th>Light behavior</th>\n<th>What it may mean</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td>No power light</td>\n<td>Check the power adapter and outlet</td>\n</tr>\n<tr class="even">\n<td>Wi-Fi light off</td>\n<td>Wi-Fi may be disabled or the router may need a restart</td>\n</tr>\n<tr class="odd">\n<td>Internet light off</td>\n<td>The router may be connected but not receiving service</td>\n</tr>\n<tr class="even">\n<td>Lights flashing normally</td>\n<td>The router may be working; check the management address</td>\n</tr>\n<tr class="odd">\n<td>Lights stuck or unusual</td>\n<td>Restart the router and check its manual</td>\n</tr>\n</tbody>\n</table></div>\n<p>A router can be online without its settings page opening. The issue may be the address, connection, or browser rather than the internet service itself.</p>\n<h2>If the Page Opens but Login Fails</h2>\n<p>If the expected router sign-in form opens at the verified address, the local connection is working. Check which kind of sign-in the router wants before typing a password. Some models use a local admin password, while others use a manufacturer or ISP account.</p>\n<div class="table-responsive"><table class="data-table">\n<thead>\n<tr class="header">\n<th>Login situation</th>\n<th>What to use</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td>Router label lists admin credentials</td>\n<td>Use them only if your model says they’re for administration and they haven’t been changed.</td>\n</tr>\n<tr class="even">\n<td>You created a password during setup</td>\n<td>Use your custom administrator password</td>\n</tr>\n<tr class="odd">\n<td>The page asks you to create a password</td>\n<td>Create and save a strong new password</td>\n</tr>\n<tr class="even">\n<td>The page asks for Wi-Fi credentials</td>\n<td>Check whether you are on the correct login page</td>\n</tr>\n</tbody>\n</table></div>\n<p>The router administrator password is not necessarily the Wi-Fi password. Check the label field labeled Admin Password, Router Password, or Network Settings Password, or review our <a href="/howto/access-my-router-settings-page/">Router Settings Login Guide</a>.</p>\n<h2>When to Factory Reset the Router</h2>\n<p>Before a factory reset, confirm the device and address, test another local connection, and try the model’s account or password recovery if available. For an ISP-managed gateway, ask the provider first. A factory reset can erase:</p>\n<ul>\n<li>Custom Wi-Fi names and passwords.</li>\n<li>Administrator passwords.</li>\n<li>Parental-control settings.</li>\n<li>Port-forwarding rules.</li>\n<li>Other custom router configuration.</li>\n</ul>\n<p>Before resetting, record the settings you need to restore. Follow the reset instructions for your exact router model, because reset-button timing and recovery behavior vary (<a href="/howto/30-second-hard-factory-reset/">see factory reset steps</a>).</p>\n<h2>Common Mistakes</h2>\n<ul>\n<li>Using mobile data instead of connecting to the router’s network.</li>\n<li>Typing <code>192.168.1.1</code> into a search engine.</li>\n<li>Adding <code>.com</code> to an IP address.</li>\n<li>Assuming every router uses <code>192.168.1.1</code>.</li>\n<li>Using the Wi-Fi password as the administrator password.</li>\n<li>Factory resetting before checking the router’s exact recovery instructions.</li>\n</ul>'
 
@@ -2155,38 +1815,36 @@ GUIDE_POSTS = [
         "short_title": "Access Router Settings Page",
         "excerpt": "Connect to your home Wi-Fi or LAN, enter your router management IP (192.168.1.1, 192.168.0.1, or 10.0.0.1), find credentials on your label, and resolve rejected logins.",
         "date_published": "2026-11-12",
-        "date_modified": "2026-11-12",
+        "date_modified": '2026-12-18',
         "read_time": "6 min read",
         "tags": ["192.168.1.1", "192.168.0.1", "Admin Panel", "Login Fixes"],
         "image": "/images/howto/access-router-settings-page-steps.webp",
         "body_html": ACCESS_SETTINGS_BODY,
-        "faqs": [
-            (
-                "What is the most common router settings-page address?",
-                "The most common addresses are 192.168.1.1 and 192.168.0.1. Some routers and gateways use different addresses, such as 10.0.0.1 or 192.168.1.254.",
-            ),
-            (
-                "Do I need internet access to open router settings?",
-                "No. You need a connection to the router's local network, not necessarily an active internet connection.",
-            ),
-            (
-                "What username and password should I use?",
-                "Check the router label for the default administrator credentials. If you changed the password during setup, use your custom password instead.",
-            ),
-            (
-                "Why can I connect to Wi-Fi but not open the router page?",
-                "You may be using the wrong management address, connected to a different device, or using a browser setting that blocks the local address. Confirm the gateway address and try a direct Ethernet connection.",
-            ),
-            (
-                "Can I access router settings from my phone?",
-                "Yes. Connect your phone to the router's Wi-Fi network, open a browser, and enter the router's management address in the address bar.",
-            ),
-            (
-                "Is the router settings page safe to use?",
-                "Yes, when you access it from your own home network and use a strong, unique administrator password. Avoid changing security settings you do not understand.",
-            ),
-        ],
-        "bottom_line": "Connect to your router&rsquo;s network, enter its management address directly into the browser&rsquo;s address bar, and sign in with the administrator credentials. Start with <code>192.168.1.1</code> or <code>192.168.0.1</code>, then check the router label or your device&rsquo;s gateway address if those do not work.",
+        "faqs": [('What is the most common router settings-page address?',
+                  'The most common addresses are 192.168.1.1 and 192.168.0.1. Some routers and gateways use '
+                  'different addresses, such as 10.0.0.1 or 192.168.1.254.'),
+                 ('Do I need internet access to open router settings?',
+                  'A supported local web interface can work even when your internet service is down. Your phone '
+                  'or computer still needs a working connection to the router, and the model must allow local '
+                  'web access. Some provider apps or cloud-managed systems may require internet for their own '
+                  'sign-in.'),
+                 ('What username and password should I use?',
+                  'Use the current administrator password for this router and enter a username only if the model '
+                  'asks for one. A label that shows only a Wi-Fi key does not supply the administrator '
+                  'password.'),
+                 ('Why can I connect to Wi-Fi but not open the router page?',
+                  'You may be using the wrong management address, connected to a different device, or using a '
+                  'browser setting that blocks the local address. Confirm the gateway address and try a direct '
+                  'Ethernet connection.'),
+                 ('Can I access router settings from my phone?',
+                  "Yes. Connect your phone to the router's Wi-Fi network, open a browser, and enter the router's "
+                  'management address in the address bar.'),
+                 ('Is the router settings page safe to use?',
+                  'Use a trusted local connection and a strong, unique admin password. Check that the page '
+                  'belongs to your router before signing in. Stop if the page looks unfamiliar or the browser '
+                  'shows an unexpected security warning, and verify the address and any certificate instructions '
+                  'with the manufacturer.')],
+        "bottom_line": 'Find the address for the device you intend to manage, then check the screen before signing in. If the login page opens but rejects your password, the connection is no longer the first thing to troubleshoot; check the current admin credential and the manufacturer’s recovery options.',
     },
     {
         "slug": "why-is-192-168-1-1-not-working",
