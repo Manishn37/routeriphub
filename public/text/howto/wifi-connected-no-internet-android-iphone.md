@@ -1,22 +1,11 @@
-# How to Fix Wi-Fi Connected but No Internet Access on Android / iPhone
+# Wi-Fi Connected but No Internet on Android & iPhone
 
 Canonical HTML: https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/
 
 Wi-Fi & Mesh 8 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-If your Android or iPhone says it is connected to Wi-Fi but websites and apps will not load, the issue is usually a temporary network glitch, router problem, DNS error, or saved Wi-Fi configuration. Start by restarting your phone and router, then forget and reconnect to the Wi-Fi network.
-
-Quick Answer: How to Fix Wi-Fi Connected but No Internet
-
-1. **Turn Wi-Fi off and back on:** Toggle Wi-Fi in your phone’s quick settings to trigger an instant handshake reset.
-2. **Restart your Android or iPhone:** Power cycling purges transient network stack caches and renews local IP addressing.
-3. **Restart your router:** Unplug the router power adapter for 30 seconds to clear congested NAT tables and restore ISP WAN links.
-4. **Forget the Wi-Fi network and reconnect:** Wipe corrupted Wi-Fi credentials and renegotiate a fresh WPA3/WPA2 security profile.
-5. **Reset network settings if the problem continues:** Revert mobile network configurations, routing tables, and DNS bindings to clean factory defaults.
-6. **Check whether other devices can use the same Wi-Fi:** Isolate whether the outage is localized to your smartphone or affects the entire home network.
-
-**Fastest fix:** Restart your phone and router first. If that does not work, forget the Wi-Fi network and reconnect using the correct password.
+If your Android or iPhone is connected to Wi-Fi but pages won’t load, test a second device on the same network first. If both fail, check the router or internet provider. If only your phone fails, reconnect it and check its network settings. On hotel or airport Wi-Fi, finish the sign-in before changing anything.
 
 [Image: A hand holds a smartphone with a blank screen beside a home Wi-Fi router.]
 
@@ -24,265 +13,186 @@ Test another device on the same Wi-Fi before changing router settings.
 
 ## Quick Diagnostic Table
 
-Use this triage matrix to identify your specific connectivity failure mode and execute the exact remedy without wasting time:
+The Wi-Fi symbol tells you the phone joined a network. It doesn’t prove the network can reach the internet. Use the results below to decide whether to work on the phone, the Wi-Fi, or the internet connection.
 
-| Symptom | Likely Cause | Quick Fix |
+| What happens | What it narrows down | Try this next |
 | --- | --- | --- |
-| **Wi-Fi connects but no internet on one phone** | Temporary phone network glitch or stale DHCP lease | Turn Wi-Fi off and on, then restart the phone |
-| **No internet on all devices** | Router, modem, or internet provider outage | Restart the router and check with your internet provider |
-| **Websites fail but apps work** | DNS resolution failure or timed-out ISP nameservers | Change DNS to Cloudflare (`1.1.1.1`) or Google (`8.8.8.8`) |
-| **Wi-Fi connects after entering password but no internet** | Saved network configuration or security handshake corrupted | Forget the network and reconnect with the password |
-| **Internet works on another Wi-Fi network** | Issue with your home router gateway or ISP upstream connection | Restart the router or inspect your ISP status page |
-| **Internet works on Ethernet but not Wi-Fi** | Router Wi-Fi wireless radio lockup or severe RF interference | Restart the router and check 2.4 GHz / 5 GHz wireless band settings |
-| **No internet after changing router settings** | Incorrect DNS, static IP subnet mask, or DHCP pool allocation | Reset phone network settings or restore router defaults via [192.168.1.1](https://routeriphub.com/ip/192-168-1-1/) |
+| Only this phone fails on home Wi-Fi | The phone or its connection to this particular network needs a closer look. | Test the phone on another known-working Wi-Fi network. Check the saved connection before changing the router. |
+| Two devices on the same home Wi-Fi can’t load two unrelated sites | It’s less likely that one app or one phone is the cause. | Check your gateway status and provider outage information. |
+| Home Wi-Fi fails, but a wired computer works | The internet reaches at least one wired device; the wireless path or network settings may differ. | Check the Wi-Fi network name, signal and guest settings before touching WAN settings. |
+| A hotel, airport or café network shows “No internet” | A sign-in, time limit or device limit may apply. | Look for the network’s sign-in prompt and confirm the network with staff. |
+| One website fails, but other pages open | The whole connection isn’t down. | Try the same address on another device. Check the site or browser before changing DNS. |
+| The problem started just after you changed VPN, DNS or router settings | The last change gives you a specific, reversible test. | Restore that one setting where authorized, then retry the same pages. |
 
 ## First Steps
 
+Open Wi-Fi settings and check the exact network name. You may be on a guest network, an extender’s separately named network, or a remembered hotspot rather than your usual home Wi-Fi. Stand near the router for the first test so an unreliable signal at the edge of coverage doesn’t confuse the result.
+
+Open two unrelated websites in a fresh browser tab. An app that still shows messages or photos may be displaying content it already loaded. If the phone can switch to cellular, briefly turn off mobile data while testing if you can do so without interrupting anything important, then restore it. Do the same on the second phone, or use a Wi-Fi-only laptop. This makes a successful test mean the **Wi-Fi** worked.
+
 ### Turn Wi-Fi Off and On
 
-Toggling the wireless radio forces the smartphone operating system to terminate its current 802.11 association and establish a clean physical link.
+On Android, open **Settings** and find **Internet** or **Wi-Fi**. On a Pixel, start at **Network & internet → Internet**; other phones can use a different menu name. On iPhone, open **Settings → Wi-Fi** and use the switch there. Turn Wi-Fi off, turn it back on and select the intended network if it doesn’t reconnect by itself.
 
-On Android
-
-1. Open **Settings**.
-2. Tap **Network & internet** or **Connections**.
-3. Tap **Internet** or **Wi-Fi**.
-4. Turn Wi-Fi off.
-5. Wait 10 seconds.
-6. Turn Wi-Fi back on.
-7. Reconnect to your network.
-
-On iPhone (iOS)
-
-1. Open **Settings**.
-2. Tap **Wi-Fi** (do not merely disconnect in Control Center).
-3. Toggle the main Wi-Fi switch off.
-4. Wait 10 seconds.
-5. Turn Wi-Fi back on.
-6. Tap your network and reconnect.
+Check that the phone shows the expected network name, then reload both test pages. You don’t need to wait an exact number of seconds. If the phone repeatedly joins a different network, choose manually and resolve that mix-up first.
 
 ### Restart Your Phone
 
-Restarting clears temporary network errors, flushes corrupted socket memory, and refreshes the low-level connection handshake between your phone and router.
+If a second device works on the same Wi-Fi and toggling Wi-Fi didn’t help, restart your phone using its normal power controls. For Android, use the power menu or your model’s documented restart method; the side-button combination isn’t the same on every device. For iPhone, use the normal shutdown and startup steps for your model. A normal restart does not erase your settings.
 
-- **Android:** Press and hold the **Power** button (or Power + Volume Down on modern Samsung / Pixel devices), then tap **Restart**.
-- **iPhone:** Press and hold the **Side button** and either **Volume button** until the slider appears, then slide to power off. Wait 30 seconds, then hold the Side button until the Apple logo appears.
+After the phone starts, rejoin the network and try the same pages. If the phone works now, stop rather than changing DNS or clearing all your network settings. If the phone works everywhere except this Wi-Fi, keep the next checks specific to that network.
+
+### Finish Public Wi-Fi Sign-in
+
+On public Wi-Fi, wait for the sign-in screen after joining. If it doesn’t appear, open the Wi-Fi details and look for the sign-in option or ask the venue for the official network name and login instructions. On iPhone, the network’s info button may offer **Join Network**. If you selected **Without Internet** earlier, reconnect and finish the network’s welcome screen.
+
+Use only the network and sign-in page you expect. If the portal asks for unexpected sensitive information or the browser warns that the page isn’t safe, stop and ask the venue instead of bypassing the warning. If other visitors can get online but yours expires after a few minutes, ask whether the venue limits the number of devices per room, ticket or account.
 
 ## Restart the Router
 
-If no device on your premises can access the internet, or if multiple phones encounter the same “Connected without internet” warning, the issue is almost always within the router, modem, or upstream ISP fiber/cable circuit.
+Restart the router if more than one device is affected, or if you’ve narrowed the issue to your own home Wi-Fi. Check the provider’s outage page first using cellular data if available. While an outage is confirmed, restarting repeatedly won’t bring the line back.
 
-1. Unplug the power cable from the back of your router and modem.
-2. Wait a full **30 seconds** to allow the onboard capacitors to discharge completely and clear the volatile routing cache.
-3. Plug the power cable back in.
-4. Wait **2 to 5 minutes** for the router to complete its self-test and establish WAN synchronization.
-5. Verify that the Internet / WAN LED indicator turns solid green or white (never blinking red or amber).
-6. Reconnect your phone to Wi-Fi and open a fresh web browser tab to test the connection.
+Use the equipment’s documented restart control, or its power cable if the provider’s instructions call for that. This temporarily affects everyone on the network, including devices that might rely on it for calls or monitoring. If there is a separate modem or fiber unit, check the provider’s instructions for what to restart and in what order. Don’t disconnect the fiber cable or press a recessed Reset button.
 
-**Separate Modem and Router Setup:** If your internet provider supplies a standalone modem or ONT (Optical Network Terminal) paired with a separate Wi-Fi router (such as an [AT&T gateway](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/) or [Spectrum router](https://routeriphub.com/isp/spectrum-router-login-admin-access/)), always power on the modem/ONT first. Wait for its WAN connection light to turn solid, and only then power on your Wi-Fi router.
+Wait for the normal **service-ready state for your model**. Some equipment has a single status light; others report internet or broadband status separately. Check the label or device manual instead of assuming a particular color always means connected. Once service looks ready, test the same two pages on two devices. If nothing changed, write down what the device reports rather than restarting again.
 
 ## Forget and Reconnect to Wi-Fi
 
-Over time, saved Wi-Fi profiles can retain outdated IP leasing parameters, expired gateway security certificates, or conflicting BSSID references. Forgetting the network purges this profile and prompts a clean DHCP negotiation.
+Forget **only the affected network** if the phone can’t reconnect properly after a restart or after its password changed. Check that you have the correct Wi-Fi password first. On school or office Wi-Fi, ask the administrator before removing a connection that uses a profile or certificate.
 
-Android
+### Forget Network on Android
 
-#### Forget Network on Android
+1. In **Settings**, open **Internet** or **Wi-Fi**.
+2. Select the affected saved network. Look for **Forget** in its details or in the saved-network list.
+3. Choose the network again, enter the correct password and confirm the phone rejoins.
+4. Try the same two websites. If the phone won’t join at all, check the password or sign-in instructions before troubleshooting internet access.
 
-1. Open **Settings** → **Network & internet** or **Connections**.
-2. Tap **Internet** or **Wi-Fi**.
-3. Locate your active network name.
-4. Tap the **gear icon** or long-press the network name.
-5. Tap **Forget** or **Forget network**.
-6. Select the network name from the available list, enter your Wi-Fi password carefully, and tap **Connect**.
+### Forget Network on iPhone
 
-iPhone
-
-#### Forget Network on iPhone
-
-1. Open **Settings** → **Wi-Fi**.
-2. Tap the blue **info icon (i)** next to your connected Wi-Fi network.
-3. Tap **Forget This Network** at the top of the screen.
-4. Confirm by tapping **Forget** in the prompt.
-5. Return to the Wi-Fi list, tap your network, enter the Wi-Fi password, and tap **Join**.
+1. Go to **Settings → Wi-Fi** and tap the info button next to the affected network.
+2. Choose **Forget This Network**, if available, and confirm.
+3. Select the same network again and enter the Wi-Fi password. Check for a network sign-in prompt if this is a public hotspot.
+4. Look for the checkmark beside the expected network and retest the sites. The checkmark alone doesn’t confirm internet access.
 
 ## Check Other Devices
 
-Testing network behavior across multiple hardware clients immediately isolates whether the root issue is local to your smartphone hardware or an environmental network failure:
+For the cleanest comparison, use the same network name, the same two sites, and roughly the same location. A laptop connected to the main network can work while your phone is on a guest network with different restrictions. Likewise, a phone that automatically switches to mobile data can make an outage look like a Wi-Fi problem affecting only one device.
 
-[Image: Technical diagnostic decision tree troubleshooting flowchart for isolating smartphone Wi-Fi network issues versus router ISP outages]
-
-Diagnostic Flowchart: Follow this decision logic to isolate device-specific network errors from router gateway faults or ISP circuit dropouts.
-
-| Diagnostic Result | What It Means | Immediate Next Step |
-| --- | --- | --- |
-| **Other devices have normal internet** | The issue is strictly isolated to your smartphone network stack | Proceed to DNS configuration and network settings reset below |
-| **No device has internet access** | Upstream ISP service failure, line cutoff, or router hardware lockup | Power cycle modem/router or inspect provider service outage status |
-| **Ethernet works, but Wi-Fi fails on all devices** | Router wireless radio crash, band steering bug, or severe channel interference | Access router admin at [192.168.1.1](https://routeriphub.com/ip/192-168-1-1/) or [192.168.0.1](https://routeriphub.com/ip/192-168-0-1/) and update Wi-Fi channel |
-| **Phone works on cellular data, fails only on Wi-Fi** | The issue is restricted to the Wi-Fi handshake or gateway DNS routing | Check Private DNS, disable third-party VPNs, and renew local IP lease |
+| Comparison | How to interpret it |
+| --- | --- |
+| Another device works on the same SSID, and your phone works on a different Wi-Fi network | Focus on the phone’s relationship with the original network: saved credentials, the guest network, a connection limit, or a recent setting change. |
+| Your phone fails on two unrelated Wi-Fi networks that work for other devices | Phone settings, software or hardware are stronger candidates. Work through the device checks and use manufacturer support if it persists. |
+| Two devices fail over both home Wi-Fi and direct wired LAN | Contact your provider or check the gateway’s service status. This result does not by itself tell you whether it’s a modem, line, or account issue. |
+| Direct wired LAN works but multiple Wi-Fi devices fail | Check the router’s wireless status, SSID and access point or mesh connection. Don’t change the internet connection type just because Wi-Fi is failing. |
 
 ## Fix DNS Settings
 
-The Domain Name System (DNS) translates human-readable web addresses (such as `routeriphub.com`) into numerical IP addresses. When your internet provider’s default DNS servers experience downtime or return NXDOMAIN errors, your phone remains securely connected to Wi-Fi but cannot load websites or external server endpoints. You can also review our guide on [how to flush DNS cache](https://routeriphub.com/howto/how-to-flush-dns-cache/) for complete platform steps.
+DNS translates names such as your bank’s website into network addresses. A failed lookup is one possible reason pages don’t open. A captive portal, a browser-specific issue, a broken upstream connection or a VPN that isn’t connected can look similar. Don’t switch DNS servers just because the phone says “No internet.”
 
-[Image: Side-by-side comparison of Android Private DNS setup using Cloudflare and iOS Manual DNS server configuration]
-
-DNS Setup: Android Private DNS hostname configuration using one.one.one.one (left) compared with iOS manual DNS server IP entry (right).
+First, confirm the problem affects more than one hostname. If you recently changed DNS on your own phone, restore the previous known-working setting, try the same addresses, and see whether the error changes. If every device fails on the same Wi-Fi, test the gateway or service before editing each phone.
 
 ### Change DNS on Android
 
-Android utilizes system-wide **Private DNS** (DNS-over-TLS), which encrypts DNS lookups and bypasses buggy ISP recursive resolvers:
+On a supported Android phone, search **Settings** for **Private DNS**. For Pixel, look under **Network & internet**. If you entered a custom provider hostname and the issue began afterward, note what was there and switch to **Automatic** for a short comparison on your own device. A provider hostname field expects a hostname, not a raw IPv4 address.
 
-1. Open **Settings** → **Network & internet** (or **More connection settings** on Samsung One UI).
-2. Tap **Private DNS**.
-3. Select **Private DNS provider hostname**.
-4. Enter either:
-   - `one.one.one.one` (Cloudflare Privacy-first DNS)
-   - `dns.google` (Google Public DNS)
-5. Tap **Save** and toggle Wi-Fi off and back on.
+Open the same two sites again. If Automatic works, that points to a difference in how your custom resolver is reached, not necessarily a fault on the router. If nothing changes, return to the configuration you intended to use. Don’t override managed or work DNS settings. Ask the administrator if the options are controlled or the failed names are private services.
 
 ### Change DNS on iPhone
 
-iOS allows granular DNS configuration per individual Wi-Fi connection:
+For a personal Wi-Fi network, open **Settings → Wi-Fi** and tap the info button beside the affected network. If **Configure DNS** is available and someone set it to **Manual**, make a note of the current entries and compare with **Automatic**. This control is for the selected Wi-Fi network; it isn’t the same as a DNS app, VPN or work profile that manages the device more broadly.
 
-1. Open **Settings** → **Wi-Fi**.
-2. Tap the blue **info icon (i)** beside your connected network.
-3. Scroll down and tap **Configure DNS**.
-4. Switch from **Automatic** to **Manual**.
-5. Under **DNS Servers**, tap the red minus icon to remove existing ISP servers.
-6. Tap **Add Server** and input:
-   - Cloudflare: `1.1.1.1` (Primary) and `1.0.0.1` (Secondary)
-   - Google DNS: `8.8.8.8` (Primary) and `8.8.4.4` (Secondary)
-7. Tap **Save** in the upper right corner to activate changes immediately.
-
-*Tip:* To protect your entire home network at the source, learn [how to change router DNS](https://routeriphub.com/howto/change-router-dns/) inside your main gateway dashboard.
+Try the two addresses again after saving. If only one site fails on multiple devices and networks, a local DNS change is less likely to be useful. For a computer on the same connection, the [DNS cache guide](https://routeriphub.com/howto/how-to-flush-dns-cache/) explains how to distinguish a stale local lookup from an upstream one.
 
 ## Reset Network Settings
 
-If reconnecting and swapping DNS does not restore web connectivity, underlying cellular-to-Wi-Fi routing tables or IP sockets may be corrupted. Resetting network settings rebuilds the phone’s entire networking stack from scratch.
+Save this for a phone that keeps failing after the targeted checks. It’s broader than forgetting one network. Make sure you can reconnect to important Wi-Fi networks and restore any settings you rely on. On a managed phone, ask the administrator before running a reset. You should not have to erase all content or factory-reset the router for this step.
 
-Reset Network Settings on Android
+| Phone | What to expect |
+| --- | --- |
+| iPhone | Apple says **Reset Network Settings** removes saved Wi-Fi networks and passwords and resets cellular, VPN and APN settings. Note any settings you’ll need to restore. |
+| Android | The reset menus and what they reset vary by device. A combined Wi-Fi/Bluetooth reset can remove saved networks and pairings. A mobile network reset may be separate. Read the confirmation on your model. |
 
-1. Open **Settings**.
-2. Scroll down and select **System** (or **General management** on Samsung).
-3. Tap **Reset** or **Reset options**.
-4. Tap **Reset Wi-Fi, mobile & Bluetooth** (or **Reset network settings**).
-5. Tap **Reset settings** and confirm with your device PIN or pattern.
-6. Once rebooted, select your Wi-Fi network and input the password.
+On iPhone, open **Settings → General → Transfer or Reset iPhone → Reset → Reset Network Settings**. Don’t pick **Erase All Content and Settings**. On Android, search Settings for **Reset options** and check the specific choice related to Wi-Fi. If the screen lists more settings than you intend to clear, stop and check the device’s support instructions.
 
-Reset Network Settings on iPhone
-
-1. Open **Settings** → **General**.
-2. Scroll to the bottom and tap **Transfer or Reset iPhone**.
-3. Tap **Reset** at the bottom of the screen.
-4. Select **Reset Network Settings**.
-5. Enter your iPhone lock screen passcode when prompted.
-6. Confirm by tapping **Reset Network Settings**.
-7. Allow the iPhone to reboot automatically, then reconnect to Wi-Fi.
-
-**What Network Reset Erases:** Resetting network settings deletes saved Wi-Fi networks and passwords, paired Bluetooth accessories, VPN profile configurations, and cellular roaming preferences. **It does not touch your personal data**, photos, apps, contacts, or stored files.
+After the reset finishes, reconnect to a trusted network, enter its password and test in the browser before restoring an optional custom DNS setting or personal VPN. If the phone still fails on several known-working networks, contact Apple or the Android phone maker instead of trying another reset.
 
 ## Check Router Settings
 
-When multiple client devices report “No Internet Access” despite showing full Wi-Fi signal bars, the router’s internal services or security rules may be blocking outgoing traffic. Use our [default router IP discovery guide](https://routeriphub.com/find-router-ip/) to log in to your administrative dashboard:
+Use this section after the second-device check points toward the network. Confirm the router’s normal power and internet status in its app, on its screen or through its model-specific indicators. On a separate gateway and router, check that the Ethernet connection to the router’s WAN/Internet port is seated. Leave provider fiber or coax connections alone unless support instructs you otherwise.
 
-- **Verify Power and WAN LEDs:** Check that the router power light and Internet/Globe LED show continuous green or white illumination.
-- **Inspect Physical Cabling:** Ensure the Ethernet patch cord connecting your modem to the router’s WAN/Internet port is firmly seated (listen for an audible click).
-- **Verify Active Service Plan:** Log in to your ISP customer portal to rule out account suspensions or regional billing holds.
-- **Check for Regional ISP Outages:** Check Downdetector or your provider’s outage page ([Spectrum](https://www.spectrum.net/support/internet/troubleshooting-your-spectrum-services-after-outage), [AT&T outage status](https://www.att.com/outages/), or [Verizon outage status](https://www.verizon.com/support/residential/service-outage)).
-- **Disable Parental Controls & MAC Filtering:** Inspect whether access scheduling, bedtime pauses, or MAC address access control lists are mistakenly blocking your smartphone.
-- **Update Router Firmware:** Outdated router software can crash under high concurrent Wi-Fi 6 / 6E traffic. Update firmware via the manufacturer’s support site for your exact model and hardware revision.
-- **Verify DHCP Scope Exhaustion:** Ensure your router’s DHCP server has spare available IP addresses in its allocation pool (e.g., `192.168.1.100` to `192.168.1.250`).
+For a settings check, [find the router address the device reports](https://routeriphub.com/find-router-ip/) and open the expected management screen before entering credentials. If the gateway address happens to be [192.168.1.1](https://routeriphub.com/ip/192-168-1-1/), that usually reaches a local device and does not prove the internet is up. Look for an Internet/WAN status or model-specific diagnostics. If a change you just made caused the outage, undo that one change if you know the previous value.
+
+If your phone connects to one Wi-Fi network on the router but not another, compare the names, or move closer to the primary access point and test again. A restricted guest network, a paused device in a parental-control app, or an offline mesh node can affect some devices while the gateway is up. Don’t disable security or [factory reset the router](https://routeriphub.com/howto/30-second-hard-factory-reset/) as a first response to one phone’s connection problem.
 
 ## Check VPN and DNS separately
 
-A VPN can affect network routing; Private DNS resolves website names. If only domain names fail, check whether a recently added DNS provider hostname is reachable. If a verified local numeric IP also fails, look at Wi-Fi and routing instead.
+A VPN connection and a DNS setting are different checks. If a problem began after changing either one, compare a single change at a time on a network you trust. A work VPN may intentionally block traffic when it can’t connect. Don’t disable a required VPN, profile or protection; ask your IT administrator.
 
 ### On Android
 
-1. Open **Settings** → **Network & internet** → **VPN**.
-2. Check whether the VPN can reach your local network. Keep managed VPN settings in place and ask your administrator if needed.
-3. If the problem began after setting a custom Private DNS hostname, try **Automatic** and restore your original setting after the test. A local numeric IP does not rely on DNS.
+Check the VPN app or Android’s VPN settings first. On your personal phone, if you normally use a VPN you control, reconnect it and see whether the browser works. If its settings allow a short comparison without it on a trusted network, restore it immediately after testing. Check **Private DNS** separately, especially if you entered a custom hostname shortly before the failure.
 
 ### On iPhone
 
-1. Open **Settings** → **General** → **VPN & Device Management**.
-2. Under **VPN**, verify that the status toggle is set to **Not Connected**.
-3. If the problem is limited to one VPN app, check its connection status and local-network settings. Do not delete a work or school profile.
-4. Reconnect to your local Wi-Fi and test website loading in Safari.
+Check whether a VPN app or installed profile is managing the connection. If it’s a personal VPN and you can test without it safely, compare on your trusted Wi-Fi, then re-enable it. Don’t delete work or school profiles to troubleshoot a home connection. Apply the per-network DNS check separately so you know which change, if any, affected the result.
 
 ## Update Your Phone
 
-Operating system updates frequently patch Wi-Fi driver regressions, WPA3 enterprise handshake incompatibilities, and power-saving sleep bugs that disconnect devices from the internet.
+If the issue follows the phone across networks, check for software updates using a connection that works. On iPhone, look under **Settings → General → Software Update**. On Android, search Settings for **System update** or **Software update** and follow the device maker’s instructions. Don’t start a large update over cellular without checking your data plan. After installing any available update, reconnect and run the same comparison.
 
-- **Android:** Open **Settings** → **System** → **System update** (or **Software update** on Samsung), tap **Check for updates**, and install any pending release.
-- **iPhone:** Open **Settings** → **General** → **Software Update**, download and install available iOS updates, then restart your device.
+If pages are slow rather than completely unavailable, try near the main router and then where you usually use the phone. A failure that reliably appears only farther away is a different problem from a failure right beside the router. Note whether the phone is on a mesh node or extender and whether the issue follows that node. If a wired device works and Wi-Fi works beside the main router, the internet feed is probably not the first thing to change.
+
+If one browser or app alone is broken, test another browser, then check the affected app’s own settings or service status. Don’t clear all browsing data or reset the phone to repair one site until you’ve checked whether the same site fails elsewhere.
 
 ## When to Contact Your Internet Provider
 
-If you have completed phone restarts, network forgetting, router power cycles, and DNS adjustments without success, the breakdown is external to your premises. Contact your ISP customer support when:
+Contact the provider when at least two devices on your home network consistently fail, especially if a wired test also fails or the gateway reports it can’t connect. Share the gateway model, the status it shows, approximately when the problem started and whether a normal restart changed anything. Never include your router password or a full device-label photo in a public support post.
 
-- All connected smartphones, laptops, and smart TVs report no internet access simultaneously.
-- The router or optical fiber gateway’s Internet/PON indicator LED remains solid red or flashes amber continuously.
-- The outage persists across power cycles of both the modem and router.
-- Your ISP subscriber account portal confirms a scheduled area maintenance outage or optical fiber node failure.
-- You recently replaced hardware, altered external coaxial/fiber wiring, or modified account subscription speed tiers.
+If the same phone fails on unrelated networks that work for other devices, contact the phone maker instead. If only a hotel or workplace network fails, ask that network’s operator. [Apple’s Wi-Fi troubleshooting guidance](https://support.apple.com/en-us/111786) and [Google’s Pixel Wi-Fi guide](https://support.google.com/pixelphone/answer/6183600) both use second-network testing to narrow down the problem.
 
 ## Frequently Asked Questions
 
-This status message appears when your Android or iPhone successfully associates with your local Wi-Fi router via DHCP, but fails the operating system's automatic HTTP/HTTPS connectivity check. The phone cannot ping captive portal servers or resolve domain names via DNS, usually due to upstream ISP modem outages, stale DHCP leases, DNS server timeouts, or corrupt saved network profiles.
-
-No. Resetting network settings on Android or iPhone only clears saved Wi-Fi networks and passwords, paired Bluetooth peripherals, VPN profiles, and cellular network preferences. It does not erase your personal files, photos, contacts, downloaded apps, or device accounts.
-
-When other devices connect normally, your home router and ISP gateway are functioning properly. The phone failure is typically isolated to a corrupted local Wi-Fi profile, an invalid static IP assignment, a malfunctioning VPN or Private DNS configuration, or an aggressive randomized MAC address conflict in the router's DHCP table.
-
-Check the Wi-Fi icon and internet access on a second device (laptop, tablet, or another phone). If multiple devices lack internet access or the router's WAN/Internet LED is red or flashing amber, the issue lies in your router, modem, or ISP line. If all other devices load web pages seamlessly, the issue is isolated to your phone.
-
-Messaging apps like WhatsApp often communicate directly using cached IP addresses or proprietary sockets that bypass standard domain lookups. If web browsers fail to load websites while chat notifications come through, your local DNS server is malfunctioning or timing out. Switching to Cloudflare (1.1.1.1) or Google DNS (8.8.8.8) resolves this immediately.
-
-Android uses Private DNS (DNS-over-TLS / DoT) at the system level using an encrypted hostname like one.one.one.one or dns.google across all Wi-Fi and mobile networks. iOS configures DNS per individual Wi-Fi SSID under network settings using standard IPv4 addresses (such as 1.1.1.1 and 8.8.8.8) or via installed Encrypted DNS configuration profiles.
+Use these answers to distinguish a failed Wi-Fi connection, an internet outage and a change to the phone’s network settings.
 
 ## FAQs
 
 ### Why does my phone say Connected without internet or No internet connection?
 
-This status message appears when your Android or iPhone successfully associates with your local Wi-Fi router via DHCP, but fails the operating system's automatic HTTP/HTTPS connectivity check. The phone cannot ping captive portal servers or resolve domain names via DNS, usually due to upstream ISP modem outages, stale DHCP leases, DNS server timeouts, or corrupt saved network profiles.
+The phone has joined Wi-Fi but hasn’t confirmed internet access. The network may require sign-in, have an upstream outage, or block the phone’s connectivity check. Try two sites and a second device on the same network to narrow it down.
 
 ### Will resetting network settings delete my photos, messages, or apps?
 
-No. Resetting network settings on Android or iPhone only clears saved Wi-Fi networks and passwords, paired Bluetooth peripherals, VPN profiles, and cellular network preferences. It does not erase your personal files, photos, contacts, downloaded apps, or device accounts.
+The network-only reset does not erase those items. It does remove or reset network settings, and the exact effects depend on the phone and reset option. Read the confirmation and make sure you haven’t selected a full phone erase.
 
 ### Why does Wi-Fi work on my laptop or TV but not on my phone?
 
-When other devices connect normally, your home router and ISP gateway are functioning properly. The phone failure is typically isolated to a corrupted local Wi-Fi profile, an invalid static IP assignment, a malfunctioning VPN or Private DNS configuration, or an aggressive randomized MAC address conflict in the router's DHCP table.
+First make sure they’re using the same network name. Then test your phone on a different known-working Wi-Fi network. That distinction is more useful than changing router settings when everyone else can get online.
 
 ### How do I know if the Wi-Fi problem is my phone or my router?
 
-Check the Wi-Fi icon and internet access on a second device (laptop, tablet, or another phone). If multiple devices lack internet access or the router's WAN/Internet LED is red or flashing amber, the issue lies in your router, modem, or ISP line. If all other devices load web pages seamlessly, the issue is isolated to your phone.
+Try the same sites on a second device on the same Wi-Fi. If both fail, try a wired device where possible. If only the phone fails, see whether it works on another network before assuming the phone itself needs repair.
 
 ### Why do apps like WhatsApp work on Wi-Fi but web browsers will not open pages?
 
-Messaging apps like WhatsApp often communicate directly using cached IP addresses or proprietary sockets that bypass standard domain lookups. If web browsers fail to load websites while chat notifications come through, your local DNS server is malfunctioning or timing out. Switching to Cloudflare (1.1.1.1) or Google DNS (8.8.8.8) resolves this immediately.
+The app might show cached content, use cellular data, or reach a different service that still works. With cellular temporarily off, compare two unrelated sites and verify the app can fetch something new. Browser-only failures don’t prove a DNS outage.
 
 ### What is the difference between Android Private DNS and iPhone Manual DNS?
 
-Android uses Private DNS (DNS-over-TLS / DoT) at the system level using an encrypted hostname like one.one.one.one or dns.google across all Wi-Fi and mobile networks. iOS configures DNS per individual Wi-Fi SSID under network settings using standard IPv4 addresses (such as 1.1.1.1 and 8.8.8.8) or via installed Encrypted DNS configuration profiles.
+Android Private DNS is a device setting that can specify an encrypted DNS provider by hostname. Manual DNS in iPhone Wi-Fi settings applies to the selected network. Apps, VPNs and installed profiles may use separate settings.
 
 ## The Bottom Line
 
-If Wi-Fi is connected but there is no internet access, start with a phone and router restart. Then forget the Wi-Fi network, reconnect, and change DNS if websites still will not load.
-
-**Fastest fix:** Restart your phone and router, forget the Wi-Fi network, reconnect with the correct password, and test the connection again.
+Use the second-device test before you start changing settings. When both devices fail, check the home connection or finish the public network’s sign-in. When one phone fails, start with reconnecting it. Save network resets and router changes for cases where the simpler checks point to them.
 
 VB
 
-Written & Tested by [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
+Sources Apple Support and Google Pixel/Android Help
 
-Updated Dec 13, 2026
+Updated Dec 18, 2026
 
 ### Default Gateway Directories & Subnets
 
@@ -342,4 +252,4 @@ VB
 
 [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) Network Support Engineer • 12+ Yrs
 
-Verified against physical gateway hardware in the **RouterIPHub Engineering Lab**.
+Phone and network troubleshooting steps checked against Apple and Google support.
