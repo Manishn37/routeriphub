@@ -109,7 +109,7 @@
       "inLanguage": "en",
       "mainEntityOfPage": "https://routeriphub.com/howto/check-router-security-updates/",
       "datePublished": "2026-12-14T06:08:31+00:00",
-      "dateModified": "2026-12-14T06:08:31+00:00",
+      "dateModified": "2026-12-17T20:05:34+00:00",
       "author": {
         "@type": "Organization",
         "name": "RouterIPHub",
@@ -384,7 +384,7 @@
         <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="/text/howto/check-router-security-updates.md">Text version</a></p>
 
         <figure><img src="/images/howto/check-router-security-updates.webp" alt="Home Wi-Fi router beside a laptop, with the article title Is Your Router Still Getting Security Updates?" width="1200" height="675" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:var(--radius-md)"></figure>
-        <p>You can check in about five minutes. Read the <strong>model and hardware revision</strong> from the label on your router, note the <strong>installed firmware version</strong> from its settings, and look up that exact device on the manufacturer’s support site. If your internet provider supplied or manages the router, check with the provider instead.</p>
+<p>Check two things: whether your router is running the newest stable firmware for its exact model and hardware revision, and whether its maker still provides security fixes. Use the manufacturer’s lifecycle information for a retail router. If your internet provider manages the gateway, ask the provider about that model.</p>
 <p>A router can keep working after security updates stop. And an app saying “you’re up to date” may only mean there’s no newer firmware being offered to your device. It doesn’t tell you whether the manufacturer will fix the next security issue.</p>
 <h2 id="1-write-down-three-details-before-you-search">1. Write down three details before you search</h2>
 <ul>
@@ -393,55 +393,62 @@
 <li><strong>Installed firmware:</strong> Look in the router app or under Status, System, or Administration in the router’s settings. Copy the full version and build number, if shown.</li>
 </ul>
 <figure><img src="/images/howto/router-firmware-model-revision-example.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Illustrative router label showing model and hardware revision beside settings showing the installed firmware version and build number."></figure>
+
+<p>For a mesh kit, check each type of unit if the main router and satellites have different model numbers. Record only the model, revision, region and firmware in your notes; don’t post a full label photo containing the default password or serial number.</p>
 <p>The distinction matters. If your label says <strong>V2</strong> and the support page defaults to <strong>V1</strong>, switch the page to V2 before reading the release notes or downloading anything. A newer file for V1 doesn’t tell you anything about the support status of your V2 unit.</p>
 <h2 id="2-check-support-status-separately-from-the-installed-version">2. Check support status separately from the installed version</h2>
-<p>Find the manufacturer’s official downloads page for your model and revision. Open the firmware release notes and look for a date, a version number, and fixes that apply to your device. Then look for the manufacturer’s end-of-life or security-support list. <a href="https://www.asus.com/support/faq/1047671/" target="_blank" rel="noopener nofollow">ASUS’s lifecycle guidance</a> is one example of where a vendor explains which devices no longer receive updates.</p>
-<p>Here’s how to read what you find:</p>
-<ul>
-<li><strong>Supported, with a newer stable version:</strong> Read the release notes and follow the manufacturer’s update instructions for your exact device.</li>
-<li><strong>Supported, already on the latest version:</strong> No update is due right now. Check again when the manufacturer posts an advisory for your model.</li>
-<li><strong>Explicitly end of life:</strong> Plan to replace it if it is your main router. Installing the last available release doesn’t restore support.</li>
-<li><strong>Old download, no published status:</strong> Treat support as <strong>unconfirmed</strong>. An old firmware date isn’t proof the device has been dropped. Ask the manufacturer about the exact model and revision before buying a replacement.</li>
-</ul>
-<p>If the device is supplied or managed by your ISP, ask whether it still receives security patches and whether there’s a supported replacement. Don’t install retail firmware on an ISP-managed model unless your provider explicitly tells you to.</p>
+<p>Find the manufacturer’s official downloads page for your model and revision. Open the firmware release notes and look for a date, a version number, and fixes that apply to your device. Then look for the manufacturer’s end-of-life or security-support list. <a href="https://www.asus.com/support/faq/1047671/" rel="nofollow noopener" target="_blank">ASUS’s lifecycle guidance</a> is one example of where a vendor explains which devices no longer receive updates.</p>
+<p>For TP-Link home products, start at its <a href="https://www.tp-link.com/us/support/faq/3562/" rel="nofollow noopener" target="_blank">end-of-life lookup</a>. Match the model, revision and region. If a listing distinguishes the sales milestone from the end-of-support date, use the support date to judge security coverage.</p>
+<div class="table-responsive"><table class="data-table">
+<thead>
+<tr class="header">
+<th>What you find</th>
+<th>What it tells you</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Support is active and a newer stable build matches your unit</td>
+<td>An update is available</td>
+<td>Read its release notes and follow the official update instructions.</td>
+</tr>
+<tr class="even">
+<td>Support is active and your build matches</td>
+<td>No newer stable build is listed for your unit</td>
+<td>Leave it installed and watch for model-specific advisories.</td>
+</tr>
+<tr class="odd">
+<td>Vendor confirms security support has ended</td>
+<td>That last download may still be online, but future fixes aren't promised</td>
+<td>Plan to replace the unsupported router. Don't let a successful update check delay the plan.</td>
+</tr>
+<tr class="even">
+<td>No matching policy entry, or only an old build</td>
+<td>Status is unconfirmed</td>
+<td>Ask support about the exact model, revision and region. Absence from a list doesn't establish coverage.</td>
+</tr>
+</tbody>
+</table></div>
+<p>If your ISP manages the gateway, ask: “Does this exact gateway model still receive security patches, and is there a support end date or a supported replacement?” An app may say updates are automatic without answering that question. Don’t flash retail firmware onto provider-managed equipment unless the provider explicitly instructs you to.</p>
 <h2 id="3-if-you-run-openwrt-check-two-things">3. If you run OpenWrt, check two things</h2>
 <p>Check whether <strong>your installed OpenWrt release series</strong> still receives fixes and whether <strong>your exact router revision</strong> is supported by a maintained release. The two answers can differ.</p>
-<p>For example, OpenWrt’s <a href="https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html" target="_blank" rel="noopener nofollow">December 2026 policy announcement</a> says OpenWrt 24.10 reached end of life in September 2026 and identifies 25.12 as the supported stable series at the time of the announcement. If you’re still on 24.10, look up your exact model and hardware revision in OpenWrt’s Table of Hardware or Firmware Selector. Then read that device’s upgrade instructions for a supported release. Don’t assume a newer image is safe for your device or that your old settings can be carried over.</p>
+<p>Even if the router maker has stopped updating its own firmware, the OpenWrt project may still support some hardware revisions. Check the exact device in the Firmware Selector and read its device-specific notes. Then check the support status of the release series you installed. If you’re on 24.10, see the <a href="/howto/openwrt-24-10-end-of-life-upgrade/">OpenWrt 24.10 end-of-life guide</a> for the dated policy and how to check an upgrade path. Don't treat an image for a similarly named revision as a match.</p>
 <h2 id="before-you-install-anything">Before you install anything</h2>
 <p>Match the model, revision, and region. Back up your settings if the manufacturer recommends it, and keep power on throughout the update. Use the official update path; avoid third-party download mirrors and files meant for a similarly named router. After the router restarts, reopen its app or settings and compare the reported firmware version and build number with the release you meant to install. If the old build is still shown, check the manufacturer’s instructions before trying again.</p>
-<p>If your router is unsupported and you can’t replace it immediately, turn off internet-facing remote administration and remove port forwards you no longer need. Those steps reduce exposure; they don’t replace security patches.</p>
-
-        <h2 id="faqs">FAQs</h2>
-        <div style="margin-top: 1rem;">
-
-        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
-          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Does changing my Wi-Fi password fix outdated firmware?</h3>
-          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">No. It protects access to your Wi-Fi but doesn’t patch bugs in the router’s software.</p>
-        </div>
-        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
-          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Does a factory reset install newer firmware?</h3>
-          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">No. It typically clears your settings and leaves the installed firmware version in place.</p>
-        </div>
-        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
-          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Is the model name on the box enough?</h3>
-          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">Not always. Check the label on the device itself for the full model and hardware revision.</p>
-        </div>
-        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
-          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">Should I install a beta just because it’s newer?</h3>
-          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">For routine maintenance, use the vendor’s recommended stable release for your device. Follow different instructions only if a manufacturer advisory specifically directs you to.</p>
-        </div>
-        <div class="card" style="padding: 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-card); margin-bottom: 1rem;">
-          <h3 style="font-size: 1.075rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.45rem 0;">What if my ISP says the firmware updates automatically?</h3>
-          <p style="color: var(--text-secondary); line-height: 1.65; margin: 0;">Ask whether your specific gateway model still receives security fixes. Automatic installation and ongoing support are separate questions.</p>
-        </div>
-        </div>
-
-        <h2 id="bottom-line">The Bottom Line</h2>
-        <div class="bottom-line-callout">
-          <p style="font-size: 1.025rem; line-height: 1.7; color: var(--text-primary); margin: 0;">
-            Need to find your device’s settings first? Start with the <a href="/ip/">RouterIPHub IP address directory</a> and use the guide for the address your own network reports.
-          </p>
-        </div>
+<p>If your router is unsupported and you can’t replace it immediately, turn off internet-facing remote administration and remove port forwards you no longer need. Those steps reduce exposure; they don’t replace security patches. If you shop for a replacement, look for a published security-support date for the exact regional model rather than assuming a newer Wi-Fi generation buys a longer support window.</p>
+<h2 id="faqs">FAQs</h2>
+<h3 id="does-changing-my-wi-fi-password-fix-outdated-firmware">Does changing my Wi-Fi password fix outdated firmware?</h3>
+<p>No. It protects access to your Wi-Fi but doesn’t patch bugs in the router’s software.</p>
+<h3 id="does-a-factory-reset-install-newer-firmware">Does a factory reset install newer firmware?</h3>
+<p>No. It typically clears your settings and leaves the installed firmware version in place.</p>
+<h3 id="is-the-model-name-on-the-box-enough">Is the model name on the box enough?</h3>
+<p>Not always. Check the label on the device itself for the full model and hardware revision.</p>
+<h3 id="should-i-install-a-beta-just-because-its-newer">Should I install a beta just because it’s newer?</h3>
+<p>For routine maintenance, use the vendor’s recommended stable release for your device. Follow different instructions only if a manufacturer advisory specifically directs you to.</p>
+<h3 id="what-if-my-isp-says-the-firmware-updates-automatically">What if my ISP says the firmware updates automatically?</h3>
+<p>Ask whether your specific gateway model still receives security fixes. Automatic installation and ongoing support are separate questions.</p>
+<h2 id="bottom-line">The Bottom Line</h2><div class="bottom-line-callout"><p>Need to find your device’s settings first? Start with the <a href="/ip/">RouterIPHub IP address directory</a> and use the guide for the address your own network reports.</p></div>
 
         <div class="byline-meta-card">
           <div class="byline-author-group">
@@ -463,7 +470,7 @@
           <div class="byline-divider"></div>
           <div class="byline-date-group">
             <span class="byline-role">Updated</span>
-            <time datetime="2026-12-14" class="byline-date">Dec 14, 2026</time>
+            <time datetime="2026-12-18" class="byline-date">Dec 18, 2026</time>
           </div>
         </div>
 

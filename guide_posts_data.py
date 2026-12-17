@@ -940,112 +940,148 @@ GUIDE_POSTS = [
                     'before keeping settings, and both the version and your normal network tasks after '
                     'reboot.'},
     {'slug': 'check-router-security-updates',
- 'reference_only': True,
- 'url': '/howto/check-router-security-updates/',
- 'anchor_id': 'check-router-security-updates',
- 'featured': False,
- 'badge': 'Firmware & Security',
- 'category': 'Security & DNS',
- 'category_key': 'security',
- 'meta_title': 'Is Your Router Still Getting Security Updates?',
- 'meta_desc': 'Find your router’s exact model, hardware revision, and firmware version. Check official '
-              'support status and learn when to update, ask your ISP, or replace it.',
- 'headline': 'Is Your Router Still Getting Security Updates?',
- 'short_title': 'Check Router Security Updates',
- 'excerpt': 'Find your exact router model and firmware version, check official security support, and decide '
-            'whether to update, contact your ISP, or replace it.',
- 'date_published': '2026-12-14',
- 'date_modified': '2026-12-14',
- 'publish_timestamp': '2026-12-14T06:08:31+00:00',
- 'read_time': '4 min read',
- 'tags': ['Router Firmware', 'Router Security', 'OpenWrt'],
- 'image': '/images/howto/check-router-security-updates.webp',
- 'image_alt': 'Home Wi-Fi router beside a laptop, with the article title Is Your Router Still Getting '
-              'Security Updates?',
- 'body_html': '<p>You can check in about five minutes. Read the <strong>model and hardware revision</strong> '
-              'from the label on your router, note the <strong>installed firmware version</strong> from its '
-              'settings, and look up that exact device on the manufacturer’s support site. If your internet '
-              'provider supplied or manages the router, check with the provider instead.</p>\n'
-              '<p>A router can keep working after security updates stop. And an app saying “you’re up to '
-              'date” may only mean there’s no newer firmware being offered to your device. It doesn’t tell '
-              'you whether the manufacturer will fix the next security issue.</p>\n'
-              '<h2>1. Write down three details before you search</h2>\n'
-              '<ul>\n'
-              '<li><strong>Model:</strong> Use the full model number on the label, not the name of your '
-              'Wi-Fi network or the product family printed on the front.</li>\n'
-              '<li><strong>Hardware revision:</strong> Look for a marking such as “Ver: 2.0” or “V2.” Two '
-              'routers sold under the same name may need different firmware. If the support site also asks '
-              'for a region, use the region for your unit.</li>\n'
-              '<li><strong>Installed firmware:</strong> Look in the router app or under Status, System, or '
-              'Administration in the router’s settings. Copy the full version and build number, if '
-              'shown.</li>\n'
-              '</ul>\n'
-              '<figure><img src="/images/howto/router-firmware-model-revision-example.webp" width="1200" '
-              'height="675" loading="lazy" decoding="async" alt="Illustrative router label showing model and '
-              'hardware revision beside settings showing the installed firmware version and build '
-              'number."></figure>\n'
-              '<p>The distinction matters. If your label says <strong>V2</strong> and the support page '
-              'defaults to <strong>V1</strong>, switch the page to V2 before reading the release notes or '
-              'downloading anything. A newer file for V1 doesn’t tell you anything about the support status '
-              'of your V2 unit.</p>\n'
-              '<h2>2. Check support status separately from the installed version</h2>\n'
-              '<p>Find the manufacturer’s official downloads page for your model and revision. Open the '
-              'firmware release notes and look for a date, a version number, and fixes that apply to your '
-              'device. Then look for the manufacturer’s end-of-life or security-support list. <a '
-              'href="https://www.asus.com/support/faq/1047671/" target="_blank" rel="noopener '
-              'nofollow">ASUS’s lifecycle guidance</a> is one example of where a vendor explains which '
-              'devices no longer receive updates.</p>\n'
-              '<p>Here’s how to read what you find:</p>\n'
-              '<ul>\n'
-              '<li><strong>Supported, with a newer stable version:</strong> Read the release notes and '
-              'follow the manufacturer’s update instructions for your exact device.</li>\n'
-              '<li><strong>Supported, already on the latest version:</strong> No update is due right now. '
-              'Check again when the manufacturer posts an advisory for your model.</li>\n'
-              '<li><strong>Explicitly end of life:</strong> Plan to replace it if it is your main router. '
-              'Installing the last available release doesn’t restore support.</li>\n'
-              '<li><strong>Old download, no published status:</strong> Treat support as '
-              '<strong>unconfirmed</strong>. An old firmware date isn’t proof the device has been dropped. '
-              'Ask the manufacturer about the exact model and revision before buying a replacement.</li>\n'
-              '</ul>\n'
-              '<p>If the device is supplied or managed by your ISP, ask whether it still receives security '
-              'patches and whether there’s a supported replacement. Don’t install retail firmware on an '
-              'ISP-managed model unless your provider explicitly tells you to.</p>\n'
-              '<h2>3. If you run OpenWrt, check two things</h2>\n'
-              '<p>Check whether <strong>your installed OpenWrt release series</strong> still receives fixes '
-              'and whether <strong>your exact router revision</strong> is supported by a maintained release. '
-              'The two answers can differ.</p>\n'
-              '<p>For example, OpenWrt’s <a '
-              'href="https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html" '
-              'target="_blank" rel="noopener nofollow">December 2026 policy announcement</a> says OpenWrt '
-              '24.10 reached end of life in September 2026 and identifies 25.12 as the supported stable '
-              'series at the time of the announcement. If you’re still on 24.10, look up your exact model '
-              'and hardware revision in OpenWrt’s Table of Hardware or Firmware Selector. Then read that '
-              'device’s upgrade instructions for a supported release. Don’t assume a newer image is safe for '
-              'your device or that your old settings can be carried over.</p>\n'
-              '<h2>Before you install anything</h2>\n'
-              '<p>Match the model, revision, and region. Back up your settings if the manufacturer '
-              'recommends it, and keep power on throughout the update. Use the official update path; avoid '
-              'third-party download mirrors and files meant for a similarly named router. After the router '
-              'restarts, reopen its app or settings and compare the reported firmware version and build '
-              'number with the release you meant to install. If the old build is still shown, check the '
-              'manufacturer’s instructions before trying again.</p>\n'
-              '<p>If your router is unsupported and you can’t replace it immediately, turn off '
-              'internet-facing remote administration and remove port forwards you no longer need. Those '
-              'steps reduce exposure; they don’t replace security patches.</p>',
- 'faqs': [('Does changing my Wi-Fi password fix outdated firmware?',
-           'No. It protects access to your Wi-Fi but doesn’t patch bugs in the router’s software.'),
-          ('Does a factory reset install newer firmware?',
-           'No. It typically clears your settings and leaves the installed firmware version in place.'),
-          ('Is the model name on the box enough?',
-           'Not always. Check the label on the device itself for the full model and hardware revision.'),
-          ('Should I install a beta just because it’s newer?',
-           'For routine maintenance, use the vendor’s recommended stable release for your device. Follow '
-           'different instructions only if a manufacturer advisory specifically directs you to.'),
-          ('What if my ISP says the firmware updates automatically?',
-           'Ask whether your specific gateway model still receives security fixes. Automatic installation '
-           'and ongoing support are separate questions.')],
- 'bottom_line': 'Need to find your device’s settings first? Start with the <a href="/ip/">RouterIPHub IP '
-                'address directory</a> and use the guide for the address your own network reports.'},
+     'reference_only': True,
+     'url': '/howto/check-router-security-updates/',
+     'anchor_id': 'check-router-security-updates',
+     'featured': False,
+     'badge': 'Firmware & Security',
+     'category': 'Security & DNS',
+     'category_key': 'security',
+     'meta_title': 'Is Your Router Still Getting Security Updates?',
+     'meta_desc': 'Find your router’s exact model, hardware revision, and firmware version. Check official '
+                  'support status and learn when to update, ask your ISP, or replace it.',
+     'headline': 'Is Your Router Still Getting Security Updates?',
+     'short_title': 'Check Router Security Updates',
+     'excerpt': 'Find your exact router model and firmware version, check official security support, and '
+                'decide whether to update, contact your ISP, or replace it.',
+     'date_published': '2026-12-14',
+     'date_modified': '2026-12-18',
+     'publish_timestamp': '2026-12-14T06:08:31+00:00',
+     'read_time': '4 min read',
+     'tags': ['Router Firmware', 'Router Security', 'OpenWrt'],
+     'image': '/images/howto/check-router-security-updates.webp',
+     'image_alt': 'Home Wi-Fi router beside a laptop, with the article title Is Your Router Still Getting '
+                  'Security Updates?',
+     'body_html': '<p>Check two things: whether your router is running the newest stable firmware for its '
+                  'exact model and hardware revision, and whether its maker still provides security fixes. '
+                  'Use the manufacturer’s lifecycle information for a retail router. If your internet '
+                  'provider manages the gateway, ask the provider about that model.</p>\n'
+                  '<p>A router can keep working after security updates stop. And an app saying “you’re up to '
+                  'date” may only mean there’s no newer firmware being offered to your device. It doesn’t '
+                  'tell you whether the manufacturer will fix the next security issue.</p>\n'
+                  '<h2 id="1-write-down-three-details-before-you-search">1. Write down three details before '
+                  'you search</h2>\n'
+                  '<ul>\n'
+                  '<li><strong>Model:</strong> Use the full model number on the label, not the name of your '
+                  'Wi-Fi network or the product family printed on the front.</li>\n'
+                  '<li><strong>Hardware revision:</strong> Look for a marking such as “Ver: 2.0” or “V2.” '
+                  'Two routers sold under the same name may need different firmware. If the support site '
+                  'also asks for a region, use the region for your unit.</li>\n'
+                  '<li><strong>Installed firmware:</strong> Look in the router app or under Status, System, '
+                  'or Administration in the router’s settings. Copy the full version and build number, if '
+                  'shown.</li>\n'
+                  '</ul>\n'
+                  '<figure><img src="/images/howto/router-firmware-model-revision-example.webp" width="1200" '
+                  'height="675" loading="lazy" decoding="async" alt="Illustrative router label showing model '
+                  'and hardware revision beside settings showing the installed firmware version and build '
+                  'number."></figure>\n'
+                  '\n'
+                  '<p>For a mesh kit, check each type of unit if the main router and satellites have '
+                  'different model numbers. Record only the model, revision, region and firmware in your '
+                  'notes; don’t post a full label photo containing the default password or serial '
+                  'number.</p>\n'
+                  '<p>The distinction matters. If your label says <strong>V2</strong> and the support page '
+                  'defaults to <strong>V1</strong>, switch the page to V2 before reading the release notes '
+                  'or downloading anything. A newer file for V1 doesn’t tell you anything about the support '
+                  'status of your V2 unit.</p>\n'
+                  '<h2 id="2-check-support-status-separately-from-the-installed-version">2. Check support '
+                  'status separately from the installed version</h2>\n'
+                  '<p>Find the manufacturer’s official downloads page for your model and revision. Open the '
+                  'firmware release notes and look for a date, a version number, and fixes that apply to '
+                  'your device. Then look for the manufacturer’s end-of-life or security-support list. <a '
+                  'href="https://www.asus.com/support/faq/1047671/" rel="nofollow noopener" '
+                  'target="_blank">ASUS’s lifecycle guidance</a> is one example of where a vendor explains '
+                  'which devices no longer receive updates.</p>\n'
+                  '<p>For TP-Link home products, start at its <a '
+                  'href="https://www.tp-link.com/us/support/faq/3562/" rel="nofollow noopener" '
+                  'target="_blank">end-of-life lookup</a>. Match the model, revision and region. If a '
+                  'listing distinguishes the sales milestone from the end-of-support date, use the support '
+                  'date to judge security coverage.</p>\n'
+                  '<div class="table-responsive"><table class="data-table">\n'
+                  '<thead>\n'
+                  '<tr class="header">\n'
+                  '<th>What you find</th>\n'
+                  '<th>What it tells you</th>\n'
+                  '<th>What to do</th>\n'
+                  '</tr>\n'
+                  '</thead>\n'
+                  '<tbody>\n'
+                  '<tr class="odd">\n'
+                  '<td>Support is active and a newer stable build matches your unit</td>\n'
+                  '<td>An update is available</td>\n'
+                  '<td>Read its release notes and follow the official update instructions.</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td>Support is active and your build matches</td>\n'
+                  '<td>No newer stable build is listed for your unit</td>\n'
+                  '<td>Leave it installed and watch for model-specific advisories.</td>\n'
+                  '</tr>\n'
+                  '<tr class="odd">\n'
+                  '<td>Vendor confirms security support has ended</td>\n'
+                  "<td>That last download may still be online, but future fixes aren't promised</td>\n"
+                  "<td>Plan to replace the unsupported router. Don't let a successful update check delay the "
+                  'plan.</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td>No matching policy entry, or only an old build</td>\n'
+                  '<td>Status is unconfirmed</td>\n'
+                  "<td>Ask support about the exact model, revision and region. Absence from a list doesn't "
+                  'establish coverage.</td>\n'
+                  '</tr>\n'
+                  '</tbody>\n'
+                  '</table></div>\n'
+                  '<p>If your ISP manages the gateway, ask: “Does this exact gateway model still receive '
+                  'security patches, and is there a support end date or a supported replacement?” An app may '
+                  'say updates are automatic without answering that question. Don’t flash retail firmware '
+                  'onto provider-managed equipment unless the provider explicitly instructs you to.</p>\n'
+                  '<h2 id="3-if-you-run-openwrt-check-two-things">3. If you run OpenWrt, check two '
+                  'things</h2>\n'
+                  '<p>Check whether <strong>your installed OpenWrt release series</strong> still receives '
+                  'fixes and whether <strong>your exact router revision</strong> is supported by a '
+                  'maintained release. The two answers can differ.</p>\n'
+                  '<p>Even if the router maker has stopped updating its own firmware, the OpenWrt project '
+                  'may still support some hardware revisions. Check the exact device in the Firmware '
+                  'Selector and read its device-specific notes. Then check the support status of the release '
+                  'series you installed. If you’re on 24.10, see the <a '
+                  'href="/howto/openwrt-24-10-end-of-life-upgrade/">OpenWrt 24.10 end-of-life guide</a> for '
+                  "the dated policy and how to check an upgrade path. Don't treat an image for a similarly "
+                  'named revision as a match.</p>\n'
+                  '<h2 id="before-you-install-anything">Before you install anything</h2>\n'
+                  '<p>Match the model, revision, and region. Back up your settings if the manufacturer '
+                  'recommends it, and keep power on throughout the update. Use the official update path; '
+                  'avoid third-party download mirrors and files meant for a similarly named router. After '
+                  'the router restarts, reopen its app or settings and compare the reported firmware version '
+                  'and build number with the release you meant to install. If the old build is still shown, '
+                  'check the manufacturer’s instructions before trying again.</p>\n'
+                  '<p>If your router is unsupported and you can’t replace it immediately, turn off '
+                  'internet-facing remote administration and remove port forwards you no longer need. Those '
+                  'steps reduce exposure; they don’t replace security patches. If you shop for a '
+                  'replacement, look for a published security-support date for the exact regional model '
+                  'rather than assuming a newer Wi-Fi generation buys a longer support window.</p>',
+     'faqs': [('Does changing my Wi-Fi password fix outdated firmware?',
+               'No. It protects access to your Wi-Fi but doesn’t patch bugs in the router’s software.'),
+              ('Does a factory reset install newer firmware?',
+               'No. It typically clears your settings and leaves the installed firmware version in place.'),
+              ('Is the model name on the box enough?',
+               'Not always. Check the label on the device itself for the full model and hardware revision.'),
+              ('Should I install a beta just because it’s newer?',
+               'For routine maintenance, use the vendor’s recommended stable release for your device. Follow '
+               'different instructions only if a manufacturer advisory specifically directs you to.'),
+              ('What if my ISP says the firmware updates automatically?',
+               'Ask whether your specific gateway model still receives security fixes. Automatic '
+               'installation and ongoing support are separate questions.')],
+     'bottom_line': 'Need to find your device’s settings first? Start with the <a href="/ip/">RouterIPHub IP '
+                    'address directory</a> and use the guide for the address your own network reports.'},
     {'slug': 'fritz-repeater-not-working',
  'url': '/extenders/fritz-repeater-not-working/',
  'anchor_id': 'fritz-repeater-not-working',

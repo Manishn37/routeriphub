@@ -7,7 +7,7 @@ Security & DNS 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 [Image: Home Wi-Fi router beside a laptop, with the article title Is Your Router Still Getting Security Updates?]
 
-You can check in about five minutes. Read the **model and hardware revision** from the label on your router, note the **installed firmware version** from its settings, and look up that exact device on the manufacturer’s support site. If your internet provider supplied or manages the router, check with the provider instead.
+Check two things: whether your router is running the newest stable firmware for its exact model and hardware revision, and whether its maker still provides security fixes. Use the manufacturer’s lifecycle information for a retail router. If your internet provider manages the gateway, ask the provider about that model.
 
 A router can keep working after security updates stop. And an app saying “you’re up to date” may only mean there’s no newer firmware being offered to your device. It doesn’t tell you whether the manufacturer will fix the next security issue.
 
@@ -19,32 +19,36 @@ A router can keep working after security updates stop. And an app saying “you�
 
 [Image: Illustrative router label showing model and hardware revision beside settings showing the installed firmware version and build number.]
 
+For a mesh kit, check each type of unit if the main router and satellites have different model numbers. Record only the model, revision, region and firmware in your notes; don’t post a full label photo containing the default password or serial number.
+
 The distinction matters. If your label says **V2** and the support page defaults to **V1**, switch the page to V2 before reading the release notes or downloading anything. A newer file for V1 doesn’t tell you anything about the support status of your V2 unit.
 
 ## 2. Check support status separately from the installed version
 
 Find the manufacturer’s official downloads page for your model and revision. Open the firmware release notes and look for a date, a version number, and fixes that apply to your device. Then look for the manufacturer’s end-of-life or security-support list. [ASUS’s lifecycle guidance](https://www.asus.com/support/faq/1047671/) is one example of where a vendor explains which devices no longer receive updates.
 
-Here’s how to read what you find:
+For TP-Link home products, start at its [end-of-life lookup](https://www.tp-link.com/us/support/faq/3562/). Match the model, revision and region. If a listing distinguishes the sales milestone from the end-of-support date, use the support date to judge security coverage.
 
-- **Supported, with a newer stable version:** Read the release notes and follow the manufacturer’s update instructions for your exact device.
-- **Supported, already on the latest version:** No update is due right now. Check again when the manufacturer posts an advisory for your model.
-- **Explicitly end of life:** Plan to replace it if it is your main router. Installing the last available release doesn’t restore support.
-- **Old download, no published status:** Treat support as **unconfirmed**. An old firmware date isn’t proof the device has been dropped. Ask the manufacturer about the exact model and revision before buying a replacement.
+| What you find | What it tells you | What to do |
+| --- | --- | --- |
+| Support is active and a newer stable build matches your unit | An update is available | Read its release notes and follow the official update instructions. |
+| Support is active and your build matches | No newer stable build is listed for your unit | Leave it installed and watch for model-specific advisories. |
+| Vendor confirms security support has ended | That last download may still be online, but future fixes aren't promised | Plan to replace the unsupported router. Don't let a successful update check delay the plan. |
+| No matching policy entry, or only an old build | Status is unconfirmed | Ask support about the exact model, revision and region. Absence from a list doesn't establish coverage. |
 
-If the device is supplied or managed by your ISP, ask whether it still receives security patches and whether there’s a supported replacement. Don’t install retail firmware on an ISP-managed model unless your provider explicitly tells you to.
+If your ISP manages the gateway, ask: “Does this exact gateway model still receive security patches, and is there a support end date or a supported replacement?” An app may say updates are automatic without answering that question. Don’t flash retail firmware onto provider-managed equipment unless the provider explicitly instructs you to.
 
 ## 3. If you run OpenWrt, check two things
 
 Check whether **your installed OpenWrt release series** still receives fixes and whether **your exact router revision** is supported by a maintained release. The two answers can differ.
 
-For example, OpenWrt’s [December 2026 policy announcement](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html) says OpenWrt 24.10 reached end of life in September 2026 and identifies 25.12 as the supported stable series at the time of the announcement. If you’re still on 24.10, look up your exact model and hardware revision in OpenWrt’s Table of Hardware or Firmware Selector. Then read that device’s upgrade instructions for a supported release. Don’t assume a newer image is safe for your device or that your old settings can be carried over.
+Even if the router maker has stopped updating its own firmware, the OpenWrt project may still support some hardware revisions. Check the exact device in the Firmware Selector and read its device-specific notes. Then check the support status of the release series you installed. If you’re on 24.10, see the [OpenWrt 24.10 end-of-life guide](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/) for the dated policy and how to check an upgrade path. Don't treat an image for a similarly named revision as a match.
 
 ## Before you install anything
 
 Match the model, revision, and region. Back up your settings if the manufacturer recommends it, and keep power on throughout the update. Use the official update path; avoid third-party download mirrors and files meant for a similarly named router. After the router restarts, reopen its app or settings and compare the reported firmware version and build number with the release you meant to install. If the old build is still shown, check the manufacturer’s instructions before trying again.
 
-If your router is unsupported and you can’t replace it immediately, turn off internet-facing remote administration and remove port forwards you no longer need. Those steps reduce exposure; they don’t replace security patches.
+If your router is unsupported and you can’t replace it immediately, turn off internet-facing remote administration and remove port forwards you no longer need. Those steps reduce exposure; they don’t replace security patches. If you shop for a replacement, look for a published security-support date for the exact regional model rather than assuming a newer Wi-Fi generation buys a longer support window.
 
 ## FAQs
 
@@ -78,9 +82,9 @@ Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Sources ASUS lifecycle guidance and OpenWrt announcements
+Sources ASUS lifecycle guidance, TP-Link End of Life Products, and OpenWrt lifecycle documentation
 
-Updated Dec 14, 2026
+Updated Dec 18, 2026
 
 ### Default Gateway Directories & Subnets
 
