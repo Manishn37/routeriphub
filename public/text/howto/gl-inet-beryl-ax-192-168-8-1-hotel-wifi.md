@@ -9,40 +9,44 @@ Wi-Fi & Mesh 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 The Beryl’s local admin page and the hotel's Wi-Fi sign-in are two different pages. Generated photo example.
 
-**Quick answer:** Connect your phone or laptop to the Beryl AX’s own Wi-Fi and open [192.168.8.1](https://routeriphub.com/ip/192-168-8-1/) in the browser’s address bar. The admin page works without internet. If it still won’t open, check the gateway address for the Beryl connection. Once the admin page loads, tackle the hotel login separately.
+**Quick answer:** Join the Beryl AX’s own Wi-Fi and enter [192.168.8.1](https://routeriphub.com/ip/192-168-8-1/) in the browser address bar. The router’s admin page doesn’t need internet. If it won’t open, check the gateway on that connection or connect to the LAN port. If the admin page opens but websites don’t, troubleshoot the hotel sign-in separately.
 
 | What you see | What to check next |
 | --- | --- |
-| Your phone shows the hotel’s network name | Switch to the Beryl’s main Wi-Fi. |
-| You’re on the Beryl’s Wi-Fi, but the page won’t load | Check the gateway for that connection, then try the Beryl’s LAN port if needed. |
+| Your phone shows the hotel’s network name | Switch to the Beryl’s main Wi-Fi. Confirm the name again before opening the admin page. |
+| You’re on the Beryl’s Wi-Fi, but the page won’t load | Check the gateway for that connection. Try the Beryl’s LAN port if Wi-Fi still doesn’t work. |
 | The admin page opens, but websites don’t | Check **Internet → Repeater** and complete the hotel’s sign-in. |
-| The Beryl reports a LAN/WAN subnet conflict | Resolve the overlap before retrying the hotel login. |
+| The Beryl reports a LAN/WAN subnet conflict | Resolve the overlap and confirm the new local admin address before retrying the hotel login. |
 
 ## 1. Get into the Beryl AX without hotel internet
 
-Start with the Wi-Fi name. A phone can switch back to the hotel's network when the Beryl loses internet, so confirm the name in Settings before you retry.
+Start with the Wi-Fi name. Your phone may reconnect to the hotel’s network while the Beryl has no internet. If it warns that the Beryl connection has no internet, stay connected long enough to test the local admin page.
 
-1. Join the main Wi-Fi of your **Beryl AX (GL-MT3000)**. Use the name and password you set, or the label on your router if you never changed them.
-2. On iPhone, go to **Settings → Wi-Fi**, tap **ⓘ** beside the Beryl network, and look for **Router**. On Windows, check the **IPv4 Default Gateway** for the active adapter. In the Beryl’s normal router mode, that’s the address to try if you’ve changed the default. [Find your router IP](https://routeriphub.com/find-router-ip/).
-3. Still stuck? Connect your laptop to the Beryl’s **LAN** port and temporarily turn off Wi-Fi on the laptop. Check its Ethernet gateway again, then open that address.
+1. Join the main Wi-Fi of your **Beryl AX (GL-MT3000)**. Use the Wi-Fi name and password you set, or check the router’s label if you never changed them.
+2. On iPhone, go to **Settings → Wi-Fi**, tap **ⓘ** beside the Beryl network, and look for **Router**. On Windows, run `ipconfig` and read **Default Gateway** under the adapter connected to the Beryl. In the Beryl’s normal Router mode, try that IPv4 address if you previously changed the default. [Find your router IP](https://routeriphub.com/find-router-ip/).
+3. If Wi-Fi still leaves you guessing, plug a laptop into the Beryl’s **LAN** port and briefly turn off Wi-Fi on the laptop. Look for the IPv4 gateway under the Ethernet adapter and enter it in the browser. If Ethernet shows no gateway, confirm the cable is in the port labeled LAN and that the laptop reports an Ethernet connection before trying another address.
 
 [Image: An Ethernet cable connects a compact blue travel router to a laptop.]
 
 For a direct check, use the port labeled LAN on your own router. Generated photo example.
 
-The GL.iNet sign-in screen is your checkpoint. Use the Beryl admin password you created. If you see an unexpected sign-in page or security warning, stop and verify the network and address before entering anything.
+Look for the GL.iNet admin screen before you enter the administrator password. If a hotel login, an unfamiliar admin page, or a browser security warning appears, don’t enter the router password. Recheck the network name and gateway first.
+
+If you previously switched the Beryl to **Access Point or WDS mode**, the gateway field may point to the upstream router, not the Beryl. On a network you manage, look for the Beryl’s assigned address in the upstream router’s device list. At a hotel, ask staff for help or check the Beryl’s documented way to return to Router mode on your own device. Don’t try to sign in to the hotel’s router.
 
 ## 2. The admin page works: now connect to hotel Wi-Fi
 
-If the hotel permits travel routers, open **Internet → Repeater → Connect** and select the network name the hotel gave you. Keep your phone or laptop on the Beryl’s Wi-Fi while completing the hotel’s sign-in page. When you’re done, open a normal website on that same connection to confirm internet access.
+If the hotel allows travel routers, open **Internet → Repeater**, choose **Connect**, and select the network name the hotel gave you. Keep your phone or laptop on the Beryl’s Wi-Fi while completing the hotel’s sign-in. Once the portal accepts the code or terms, open a regular website from that same connection to check that you have internet.
 
-If Repeater shows it’s connected but websites still won’t load, check whether the hotel expects you to accept terms or enter an access code. Ask the front desk how to authorize the router if the page never appears. [GL.iNet’s hotel hotspot guide](https://docs.gl-inet.com/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/).
+If Repeater says it’s connected but websites won’t load, the Beryl may have joined the hotel’s Wi-Fi without completing the hotel’s sign-in. If the router offers **Login Mode for Public Hotspots**, GL.iNet documents this option on firmware 4.6 and later. Use it for the hotel sign-in only. GL.iNet says this mode changes DNS to automatic and pauses some services, so check that any VPN or custom DNS you rely on is back before using the connection for sensitive work. If the portal still doesn’t appear, ask the front desk how to authorize a travel router. [GL.iNet’s hotel hotspot guide](https://docs.gl-inet.com/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/).
 
 ## 3. If it only fails after the Beryl joins the hotel network
 
-Try the direct LAN connection first. If it gets you back into the admin panel, disconnect the hotel network under **Repeater**, then reload the same verified local address while the Beryl is offline to see whether the panel stays reachable without the hotel connection. Still locked out over LAN? Leave your settings intact and check with GL.iNet support.
+Reconnect directly over LAN, with the laptop’s Wi-Fi off. If that brings the admin panel back, disconnect the hotel network under **Repeater**, then reopen the same verified address while the Beryl is offline. If the panel still opens, you’ve confirmed that the local connection works without the hotel. If the panel is still unreachable over LAN, keep your settings intact and use GL.iNet support before trying a reset.
 
-If the Beryl shows a **LAN/WAN subnet conflict**, the two networks are using overlapping address ranges. Use the router’s **Change LAN Subnet** prompt on your own Beryl and choose a range that doesn’t overlap the hotel network. After applying, reconnect and check that the **Router** or **Default Gateway** field shows the new address. Your old bookmark won’t follow the change. [GL.iNet’s subnet conflict instructions](https://docs.gl-inet.com/router/en/4/faq/how_to_resolve_a_subnet_conflict/).
+If the Beryl reports a **LAN/WAN subnet conflict**, the hotel-side network and the Beryl’s local network overlap. Use **Change LAN Subnet** on your own Beryl and choose a range that doesn’t overlap the upstream network. For example, if the hotel uses `192.168.8.0/24` and doesn’t also use `192.168.10.0/24`, `192.168.10.1` is a possible new Beryl address. Simply changing the last number from `.1` to `.2` stays on the same `/24` network and won’t resolve the overlap.
+
+After applying the change, reconnect to the Beryl and confirm **Router** or **Default Gateway** shows the new address. Open it and confirm the GL.iNet screen loads before retrying Repeater. An old bookmark won’t update itself. [GL.iNet’s subnet conflict instructions](https://docs.gl-inet.com/router/en/4/faq/how_to_resolve_a_subnet_conflict/).
 
 ## FAQs
 
@@ -62,7 +66,7 @@ Senior Technical Support & Network Engineer
 
 Sources GL.iNet hotspot and subnet conflict documentation
 
-Updated Dec 16, 2026
+Updated Dec 17, 2026
 
 ### Default Gateway Directories & Subnets
 
