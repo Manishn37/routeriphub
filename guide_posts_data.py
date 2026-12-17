@@ -2421,53 +2421,158 @@ GUIDE_POSTS = [
         ],
         "bottom_line": "Try the recovery option for your exact model first. If you still need a factory reset, use that model’s instructions and make sure you can reconnect afterward.",
     },
-    {
-        "slug": "two-routers-access-point-mode",
-        "url": "/howto/two-routers-access-point-mode/",
-        "anchor_id": "access-point",
-        "featured": False,
-        "badge": "Network Topology",
-        "category": "Wi-Fi & Mesh",
-        "category_key": "wifi",
-        "meta_title": "Connect Two Routers Together (Access Point Mode) (2026)",
-        "meta_desc": "Configure a second wireless router in transparent Access Point (AP) mode to expand Ethernet and Wi-Fi coverage while eliminating Double NAT errors.",
-        "headline": "How to Connect Two Routers Together (Access Point Mode)",
-        "short_title": "Two Routers AP Mode",
-        "excerpt": "Turn any spare wireless router into a wired Access Point via LAN-to-LAN cabling, static IP assignment outside DHCP, and disabled secondary NAT.",
-        "date_published": "2026-02-15",
-        "date_modified": "2026-11-11",
-        "read_time": "5 min read",
-        "tags": ["Access Point", "Double NAT", "LAN-to-LAN"],
-        "body_html": """
-      <p style="font-size: 1.075rem; color: var(--text-secondary); line-height: 1.75;">
-        Plugging a second router&rsquo;s WAN port directly into your main router creates <strong>Double NAT</strong>, causing Strict NAT alerts on Xbox/PlayStation consoles, broken port forwarding, and isolated smart-home devices. Configuring the secondary unit as a transparent Access Point (AP) gives you full Ethernet switch ports and Wi-Fi expansion on one flat subnet.
-      </p>
-      <h2>Access Point Configuration Steps</h2>
-      <ol>
-        <li><strong>Configure Secondary Router Standalone:</strong> Before cabling it to your main network, connect a laptop directly to LAN Port 1 on the secondary router.</li>
-        <li><strong>Check for Dedicated AP Mode Toggle:</strong> Many ASUS, TP-Link, and Netgear routers offer an <em>Operation Mode &rsaquo; Access Point (AP) Mode</em> toggle that automates steps 3 and 4. If unavailable, continue manually below.</li>
-        <li><strong>Change Secondary LAN IP:</strong> Open the secondary router&rsquo;s console and change its LAN IP to a static address in the main router&rsquo;s subnet, outside the active DHCP range. For instance, if Router 1 uses <code>192.168.1.1</code> with DHCP <code>.100&ndash;.254</code>, assign Router 2 to <a href="/ip/192-168-1-2/"><code>192.168.1.2</code></a>.</li>
-        <li><strong>Disable DHCP Server:</strong> Inside LAN settings on Router 2, set <strong>DHCP Server</strong> to <strong>Disabled</strong> so only Router 1 hands out IP leases.</li>
-        <li><strong>Align Wi-Fi Settings Without Channel Overlap:</strong> Set matching SSID names and WPA2/WPA3 passphrases for smooth roaming, but pick separate non-overlapping 2.4 GHz channels (e.g., Channel 1 on Router 1, Channel 6 or 11 on Router 2).</li>
-        <li><strong>Connect via LAN-to-LAN:</strong> Run Cat6 Ethernet from a yellow <strong>LAN port</strong> on Router 1 into a <strong>LAN port</strong> on Router 2. <em>Leave the Internet/WAN port on Router 2 empty</em> unless dedicated AP Mode firmware instructs otherwise.</li>
-      </ol>
-      <h2>Verifying Zero Double NAT</h2>
-      <p style="color: var(--text-secondary); line-height: 1.7;">
-        Devices connected wirelessly to Router 2 should pull an IP from Router 1&rsquo;s subnet and pass local ping/SMB/AirPlay traffic seamlessly to devices wired into Router 1. You can still reach Router 2&rsquo;s admin UI anytime at its reserved IP (such as <code>http://192.168.1.2</code>). Calculate subnet boundaries safely using our <a href="/tools/subnet-calculator/">CIDR Subnet Calculator</a>.
-      </p>
-""",
-        "faqs": [
-            (
-                "Which port do I plug the Ethernet cable into on the second router?",
-                "In manual Access Point setups, connect a LAN port on Router 1 to a LAN port on Router 2 and leave Router 2's WAN/Internet port empty (unless the router's built-in AP Mode explicitly reassigns WAN to uplink).",
-            ),
-            (
-                "Why must I disable DHCP on the second router?",
-                "Two active DHCP servers on the same broadcast domain hand out conflicting IP leases and incorrect default gateway routes, breaking internet access intermittently.",
-            ),
-        ],
-        "bottom_line": "Assign Router 2 a static IP outside Router 1's DHCP pool (like <code>192.168.1.2</code>), turn off Router 2's DHCP server, and link LAN-to-LAN so all rooms share one seamless subnet without Double NAT.",
-    },
+    {'slug': 'two-routers-access-point-mode',
+     'url': '/howto/two-routers-access-point-mode/',
+     'anchor_id': 'access-point',
+     'featured': False,
+     'badge': 'Network Topology',
+     'category': 'Wi-Fi & Mesh',
+     'category_key': 'wifi',
+     'meta_title': 'How to Connect Two Routers Together (Access Point Mode)',
+     'meta_desc': 'Use a second router as a wired access point. Learn when to use built-in AP mode or '
+                  'LAN-to-LAN setup, and verify that your main router still assigns addresses.',
+     'headline': 'How to Connect Two Routers Together (Access Point Mode)',
+     'short_title': 'Two Routers AP Mode',
+     'excerpt': 'Choose built-in access-point mode or a manual LAN-to-LAN setup, then verify the client '
+                'uses the main router as its gateway.',
+     'date_published': '2026-02-15',
+     'date_modified': '2026-12-18',
+     'read_time': '5 min read',
+     'tags': ['Access Point', 'Double NAT', 'LAN-to-LAN'],
+     'body_html': '<p>Use the second router’s built-in <strong>Access Point (AP) Mode</strong> if it has '
+                  'one, and connect the Ethernet cable to the port its manual specifies. If there’s no AP '
+                  'mode, use a manual LAN-to-LAN setup only if the second router lets you change its LAN '
+                  'address and turn off its DHCP server. Leave the main router in charge.</p>\n'
+                  '<p>The cable alone doesn’t determine how the second box behaves. A WAN port in '
+                  '<strong>router mode</strong> normally puts clients behind a second router; the same port '
+                  'can be the correct uplink on a model that repurposes it in <strong>AP mode</strong>. '
+                  'Check the mode setting before moving cables.</p>\n'
+                  '<h2 id="access-point-configuration-steps">Access Point Configuration Steps</h2>\n'
+                  '<div class="table-wrap"><table>\n'
+                  '<colgroup>\n'
+                  '<col style="width: 33%" />\n'
+                  '<col style="width: 33%" />\n'
+                  '<col style="width: 33%" />\n'
+                  '</colgroup>\n'
+                  '<thead>\n'
+                  '<tr class="header">\n'
+                  '<th>What the second router supports</th>\n'
+                  '<th>Which instructions to use</th>\n'
+                  '<th>Uplink from the main router</th>\n'
+                  '</tr>\n'
+                  '</thead>\n'
+                  '<tbody>\n'
+                  '<tr class="odd">\n'
+                  '<td>Built-in AP mode</td>\n'
+                  '<td>Enable the mode and follow the setup wizard</td>\n'
+                  '<td>Main router LAN → the AP port specified for your model</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td>No AP mode, but editable LAN address and DHCP settings</td>\n'
+                  '<td>Configure the second router manually before joining the networks</td>\n'
+                  '<td>Main router LAN → secondary router LAN</td>\n'
+                  '</tr>\n'
+                  '<tr class="odd">\n'
+                  '<td>Neither option is documented or available</td>\n'
+                  '<td>Stop and check the exact model or use a dedicated access point</td>\n'
+                  '<td>Don’t connect two routers with conflicting LAN settings</td>\n'
+                  '</tr>\n'
+                  '</tbody>\n'
+                  '</table></div>\n'
+                  '<ol type="1">\n'
+                  '<li><strong>Set up the second router separately.</strong> First check the <a '
+                  'href="/find-router-ip/">main router’s current address</a>. If you need the manual '
+                  'method, also find its subnet mask and DHCP range in its settings. Then connect a laptop '
+                  'to a LAN port on the second router, leaving the Ethernet link between routers unplugged. '
+                  'Temporarily turn off the laptop’s Wi-Fi if it’s still connected to the main router. '
+                  'Confirm you’ve opened the second router’s settings before changing anything.</li>\n'
+                  '<li><strong>Look for built-in AP mode.</strong> Select it if your model supports it. The '
+                  '<a href="https://www.asus.com/support/faq/1015009/" rel="nofollow noopener" '
+                  'target="_blank">ASUS AP-mode instructions</a> show one example: let the main router '
+                  'assign an address, then connect to the supported WAN or LAN uplink on the AP. Do not '
+                  'apply the manual address and DHCP steps below on top of the built-in setup unless the '
+                  'model instructions call for them. After connecting, check that the settings page reports '
+                  '<strong>Access Point Mode</strong>.</li>\n'
+                  '<li><strong>Manual only: give Router 2 its own LAN address.</strong> Follow the manual '
+                  'path in <a href="https://www.tp-link.com/us/support/faq/1384/" rel="nofollow noopener" '
+                  'target="_blank">TP-Link’s AP setup guide</a> for supported devices. Use a free address '
+                  'on Router 1’s subnet but outside its automatic address pool. For example, with Router 1 '
+                  'at <code>192.168.1.1/24</code> and a pool of <code>192.168.1.100</code> to '
+                  '<code>192.168.1.254</code>, you could use <a '
+                  'href="/ip/192-168-1-2/"><code>192.168.1.2</code></a> for Router 2 <strong>if it isn’t '
+                  'already assigned or reserved</strong>. Write it down. You may have to reconnect and open '
+                  'the new address after saving.</li>\n'
+                  '<li><strong>Manual only: turn off DHCP on Router 2.</strong> Disable its <strong>DHCP '
+                  'Server</strong> before connecting both routers. Leave DHCP enabled on Router 1. If your '
+                  'laptop loses its connection to Router 2 at this point, that doesn’t mean the setting '
+                  'failed: no device on the isolated cable is handing out new addresses. After making the '
+                  'uplink, reconnect the laptop so the main router can give it a fresh lease.</li>\n'
+                  '<li><strong>Give the access point a Wi-Fi name.</strong> A different name makes the '
+                  'first connection test easy: you can tell exactly which unit the phone joined. You can '
+                  'use the same name, password and compatible security settings later, but devices decide '
+                  'when to switch; matching names won’t add mesh roaming. If you set 2.4 GHz channels '
+                  'manually, avoid using the same busy channel on nearby access points.</li>\n'
+                  '<li><strong>Connect one Ethernet uplink.</strong> With built-in AP mode, use the '
+                  'designated port in the model guide. With the manual setup, run an Ethernet cable between '
+                  'one <strong>LAN</strong> port on each router and leave the secondary WAN/Internet port '
+                  'unused. Read the printed port labels rather than relying on color.</li>\n'
+                  '</ol>\n'
+                  '<h2 id="verifying-zero-double-nat">Verifying Zero Double NAT</h2>\n'
+                  '<p>Start with a client on the second router’s Wi-Fi. In the client’s network details, '
+                  'check the IP, subnet and <strong>Router</strong> or <strong>Default Gateway</strong> '
+                  'field. In the example above, the client should receive an address in the main subnet and '
+                  'show <code>192.168.1.1</code> as its gateway. The secondary access point has its own '
+                  'management address, which isn’t the client’s gateway.</p>\n'
+                  '<div class="table-wrap"><table>\n'
+                  '<colgroup>\n'
+                  '<col style="width: 50%" />\n'
+                  '<col style="width: 50%" />\n'
+                  '</colgroup>\n'
+                  '<thead>\n'
+                  '<tr class="header">\n'
+                  '<th>What you see</th>\n'
+                  '<th>What to check next</th>\n'
+                  '</tr>\n'
+                  '</thead>\n'
+                  '<tbody>\n'
+                  '<tr class="odd">\n'
+                  '<td>The client gets an address from the main network and lists Router 1 as gateway</td>\n'
+                  '<td>Load a fresh webpage over Wi-Fi. For a phone, briefly turn off mobile data so it '
+                  'can’t mask a failed Wi-Fi connection.</td>\n'
+                  '</tr>\n'
+                  '<tr class="even">\n'
+                  '<td>The client still lists Router 2 as gateway on a different subnet</td>\n'
+                  '<td>Recheck the operating mode, the selected uplink port and, for manual conversion, '
+                  'whether Router 2’s DHCP server is disabled. Reconnect the client before reading the '
+                  'address again.</td>\n'
+                  '</tr>\n'
+                  '<tr class="odd">\n'
+                  '<td>Internet works, but the old Router 2 login address no longer opens</td>\n'
+                  '<td>Look up the AP in Router 1’s connected devices if it uses automatic addressing. For '
+                  'manual setup, use the address you assigned. The gateway field normally points to Router '
+                  '1, not to the AP.</td>\n'
+                  '</tr>\n'
+                  '</tbody>\n'
+                  '</table></div>\n'
+                  '<p>If your mask is different from the example, use the <a '
+                  'href="/tools/subnet-calculator/">subnet calculator</a> to check the address range. Local '
+                  'printing and casting can still depend on guest-network isolation or device settings. '
+                  'This check tells you whether the second box is acting as a separate router. It does not '
+                  'prove that an upstream ISP gateway or carrier network isn’t using NAT.</p>',
+     'faqs': [('Which port do I plug the Ethernet cable into on the second router?',
+               'Use the model’s documented uplink in built-in AP mode. Some devices, including the ASUS '
+               'example, permit WAN or LAN. With manual conversion, connect LAN on the main router to LAN '
+               'on the second router, leaving the second router’s WAN port empty.'),
+              ('Why must I disable DHCP on the second router?',
+               'In a manual LAN-to-LAN setup, the two boxes share one network. If both assign addresses, '
+               'some devices can receive the wrong gateway or other settings. Keep the main router’s DHCP '
+               'server enabled. In built-in AP mode, follow the model instructions rather than manually '
+               'disabling features the mode already handles.')],
+     'bottom_line': 'Choose built-in AP mode when your model supports it and follow its uplink '
+                    'instructions. For a manual conversion, use an unused address in the main subnet, '
+                    'disable the secondary DHCP server and connect LAN-to-LAN. Confirm the client can '
+                    'browse and uses the main router as gateway; save the AP’s separate address for future '
+                    'changes.'},
     {
         "slug": "port-forwarding-gaming-servers",
         "url": "/howto/port-forwarding-gaming-servers/",

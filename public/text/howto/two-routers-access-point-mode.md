@@ -5,44 +5,60 @@ Canonical HTML: https://routeriphub.com/howto/two-routers-access-point-mode/
 Wi-Fi & Mesh 5 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-Plugging a second router’s WAN port directly into your main router creates **Double NAT**, causing Strict NAT alerts on Xbox/PlayStation consoles, broken port forwarding, and isolated smart-home devices. Configuring the secondary unit as a transparent Access Point (AP) gives you full Ethernet switch ports and Wi-Fi expansion on one flat subnet.
+Use the second router’s built-in **Access Point (AP) Mode** if it has one, and connect the Ethernet cable to the port its manual specifies. If there’s no AP mode, use a manual LAN-to-LAN setup only if the second router lets you change its LAN address and turn off its DHCP server. Leave the main router in charge.
+
+The cable alone doesn’t determine how the second box behaves. A WAN port in **router mode** normally puts clients behind a second router; the same port can be the correct uplink on a model that repurposes it in **AP mode**. Check the mode setting before moving cables.
 
 ## Access Point Configuration Steps
 
-1. **Configure Secondary Router Standalone:** Before cabling it to your main network, connect a laptop directly to LAN Port 1 on the secondary router.
-2. **Check for Dedicated AP Mode Toggle:** Many ASUS, TP-Link, and Netgear routers offer an *Operation Mode › Access Point (AP) Mode* toggle that automates steps 3 and 4. If unavailable, continue manually below.
-3. **Change Secondary LAN IP:** Open the secondary router’s console and change its LAN IP to a static address in the main router’s subnet, outside the active DHCP range. For instance, if Router 1 uses `192.168.1.1` with DHCP `.100–.254`, assign Router 2 to [`192.168.1.2`](https://routeriphub.com/ip/192-168-1-2/).
-4. **Disable DHCP Server:** Inside LAN settings on Router 2, set **DHCP Server** to **Disabled** so only Router 1 hands out IP leases.
-5. **Align Wi-Fi Settings Without Channel Overlap:** Set matching SSID names and WPA2/WPA3 passphrases for smooth roaming, but pick separate non-overlapping 2.4 GHz channels (e.g., Channel 1 on Router 1, Channel 6 or 11 on Router 2).
-6. **Connect via LAN-to-LAN:** Run Cat6 Ethernet from a yellow **LAN port** on Router 1 into a **LAN port** on Router 2. *Leave the Internet/WAN port on Router 2 empty* unless dedicated AP Mode firmware instructs otherwise.
+| What the second router supports | Which instructions to use | Uplink from the main router |
+| --- | --- | --- |
+| Built-in AP mode | Enable the mode and follow the setup wizard | Main router LAN → the AP port specified for your model |
+| No AP mode, but editable LAN address and DHCP settings | Configure the second router manually before joining the networks | Main router LAN → secondary router LAN |
+| Neither option is documented or available | Stop and check the exact model or use a dedicated access point | Don’t connect two routers with conflicting LAN settings |
+
+1. **Set up the second router separately.** First check the [main router’s current address](https://routeriphub.com/find-router-ip/). If you need the manual method, also find its subnet mask and DHCP range in its settings. Then connect a laptop to a LAN port on the second router, leaving the Ethernet link between routers unplugged. Temporarily turn off the laptop’s Wi-Fi if it’s still connected to the main router. Confirm you’ve opened the second router’s settings before changing anything.
+2. **Look for built-in AP mode.** Select it if your model supports it. The [ASUS AP-mode instructions](https://www.asus.com/support/faq/1015009/) show one example: let the main router assign an address, then connect to the supported WAN or LAN uplink on the AP. Do not apply the manual address and DHCP steps below on top of the built-in setup unless the model instructions call for them. After connecting, check that the settings page reports **Access Point Mode**.
+3. **Manual only: give Router 2 its own LAN address.** Follow the manual path in [TP-Link’s AP setup guide](https://www.tp-link.com/us/support/faq/1384/) for supported devices. Use a free address on Router 1’s subnet but outside its automatic address pool. For example, with Router 1 at `192.168.1.1/24` and a pool of `192.168.1.100` to `192.168.1.254`, you could use [`192.168.1.2`](https://routeriphub.com/ip/192-168-1-2/) for Router 2 **if it isn’t already assigned or reserved**. Write it down. You may have to reconnect and open the new address after saving.
+4. **Manual only: turn off DHCP on Router 2.** Disable its **DHCP Server** before connecting both routers. Leave DHCP enabled on Router 1. If your laptop loses its connection to Router 2 at this point, that doesn’t mean the setting failed: no device on the isolated cable is handing out new addresses. After making the uplink, reconnect the laptop so the main router can give it a fresh lease.
+5. **Give the access point a Wi-Fi name.** A different name makes the first connection test easy: you can tell exactly which unit the phone joined. You can use the same name, password and compatible security settings later, but devices decide when to switch; matching names won’t add mesh roaming. If you set 2.4 GHz channels manually, avoid using the same busy channel on nearby access points.
+6. **Connect one Ethernet uplink.** With built-in AP mode, use the designated port in the model guide. With the manual setup, run an Ethernet cable between one **LAN** port on each router and leave the secondary WAN/Internet port unused. Read the printed port labels rather than relying on color.
 
 ## Verifying Zero Double NAT
 
-Devices connected wirelessly to Router 2 should pull an IP from Router 1’s subnet and pass local ping/SMB/AirPlay traffic seamlessly to devices wired into Router 1. You can still reach Router 2’s admin UI anytime at its reserved IP (such as `http://192.168.1.2`). Calculate subnet boundaries safely using our [CIDR Subnet Calculator](https://routeriphub.com/tools/subnet-calculator/).
+Start with a client on the second router’s Wi-Fi. In the client’s network details, check the IP, subnet and **Router** or **Default Gateway** field. In the example above, the client should receive an address in the main subnet and show `192.168.1.1` as its gateway. The secondary access point has its own management address, which isn’t the client’s gateway.
+
+| What you see | What to check next |
+| --- | --- |
+| The client gets an address from the main network and lists Router 1 as gateway | Load a fresh webpage over Wi-Fi. For a phone, briefly turn off mobile data so it can’t mask a failed Wi-Fi connection. |
+| The client still lists Router 2 as gateway on a different subnet | Recheck the operating mode, the selected uplink port and, for manual conversion, whether Router 2’s DHCP server is disabled. Reconnect the client before reading the address again. |
+| Internet works, but the old Router 2 login address no longer opens | Look up the AP in Router 1’s connected devices if it uses automatic addressing. For manual setup, use the address you assigned. The gateway field normally points to Router 1, not to the AP. |
+
+If your mask is different from the example, use the [subnet calculator](https://routeriphub.com/tools/subnet-calculator/) to check the address range. Local printing and casting can still depend on guest-network isolation or device settings. This check tells you whether the second box is acting as a separate router. It does not prove that an upstream ISP gateway or carrier network isn’t using NAT.
 
 ## FAQs
 
 ### Which port do I plug the Ethernet cable into on the second router?
 
-In manual Access Point setups, connect a LAN port on Router 1 to a LAN port on Router 2 and leave Router 2's WAN/Internet port empty (unless the router's built-in AP Mode explicitly reassigns WAN to uplink).
+Use the model’s documented uplink in built-in AP mode. Some devices, including the ASUS example, permit WAN or LAN. With manual conversion, connect LAN on the main router to LAN on the second router, leaving the second router’s WAN port empty.
 
 ### Why must I disable DHCP on the second router?
 
-Two active DHCP servers on the same broadcast domain hand out conflicting IP leases and incorrect default gateway routes, breaking internet access intermittently.
+In a manual LAN-to-LAN setup, the two boxes share one network. If both assign addresses, some devices can receive the wrong gateway or other settings. Keep the main router’s DHCP server enabled. In built-in AP mode, follow the model instructions rather than manually disabling features the mode already handles.
 
 ## The Bottom Line
 
-Assign Router 2 a static IP outside Router 1's DHCP pool (like `192.168.1.2`), turn off Router 2's DHCP server, and link LAN-to-LAN so all rooms share one seamless subnet without Double NAT.
+Choose built-in AP mode when your model supports it and follow its uplink instructions. For a manual conversion, use an unused address in the main subnet, disable the secondary DHCP server and connect LAN-to-LAN. Confirm the client can browse and uses the main router as gateway; save the AP’s separate address for future changes.
 
 VB
 
-Written & Tested by [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
+Sources: ASUS and TP-Link access-point setup documentation
 
-Updated Nov 11, 2026
+Updated Dec 18, 2026
 
 ### Default Gateway Directories & Subnets
 
@@ -92,4 +108,4 @@ VB
 
 [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) Network Support Engineer • 12+ Yrs
 
-Verified against physical gateway hardware in the **RouterIPHub Engineering Lab**.
+Setup methods checked against ASUS and TP-Link documentation.
