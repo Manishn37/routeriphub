@@ -4,6 +4,10 @@ Canonical HTML: https://routeriphub.com/extenders/sewot-sw-01/
 
 **Quick answer:** Check the SEWOT SW-01 label or matching setup card for its local address before opening a browser. Join the extender’s documented setup Wi-Fi if it’s new. If it already extends your network, look for its confirmed address in your router’s device list before considering a factory reset.
 
+[Image: Example of a wall-plug Wi-Fi extender in a home hallway]
+
+Example installation. Check the label on your SEWOT SW-01 for its setup details.
+
 ## SEWOT SW-01 Login Details
 
 The model number identifies the unit, but it doesn’t tell you which address it uses today. We couldn’t verify a manufacturer manual establishing `192.168.188.1`, a default admin login, or a reset timing for this exact revision. This guide shows how to use the information supplied with your own unit instead of trying combinations from another extender.

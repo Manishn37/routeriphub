@@ -11,7 +11,7 @@ def apply(html_text,p):
         elif label in ('og:title','twitter:title'):value=esc(p['title'])
         elif label in ('og:image','og:image:secure_url','twitter:image'):value=esc(BASE+p['image'])
         elif label in ('og:image:alt','twitter:image:alt'):value=esc(p['image_alt'])
-        elif label=='og:image:type' and p['image'].endswith('.png'):value='image/png'
+        elif label=='og:image:type':value='image/png' if p['image'].endswith('.png') else 'image/webp'
         elif label in ('og:image:width','og:image:height'):value=str(p['image_dimensions'][label.rsplit(':',1)[-1]=='height'])
         return before+value+end
     html_text=re.sub(r'<title>[^<]*</title>',lambda _:f"<title>{esc(p['title'])}</title>",html_text,count=1)
@@ -30,7 +30,7 @@ def apply(html_text,p):
                     if k in o:o[k]=p['description' if k=='description' else 'title']
                 o['dateModified']=p['date']
                 o.pop('reviewedBy',None)
-                if 'image' in o:
+                if 'image' in o or typ in ('Article','TechArticle'):
                     if p['image'].startswith('/images/extenders/'):o['image']=BASE+p['image']
                     else:o.pop('image')
             nodes.append(o)
