@@ -1,282 +1,193 @@
-# ap.setup — Wavlink Extender Setup & 192.168.10.1 Login
+# ap.setup: Wavlink Extender Setup and Login
 
 Canonical HTML: https://routeriphub.com/extenders/ap-setup/
 
-Technical Guide
-
-
-If you searched `ap.setup` expecting to open your Wavlink extender, you are in the right place—but the page will only load when your phone or computer is connected directly to the Wavlink device. `ap.setup` is Wavlink’s local setup address for its Wi-Fi repeaters and outdoor access points cataloged in our [Wi-Fi extenders directory](https://routeriphub.com/extenders/), while `192.168.10.1` is the default management IP address.
-
 Quick Answer
 
-`ap.setup` is the local setup portal for Wavlink Wi-Fi repeaters and outdoor access points, and `192.168.10.1` is the default IP address used to access the device’s admin page.
+For a new Wavlink extender, join the extender’s setup Wi-Fi and type the address on its label or in the matching manual. Some units use `ap.setup` or `192.168.10.1`; others use a different address. If it already works as an access point or bridge, check the main router’s device list before resetting.
 
-Connect your phone or computer directly to the Wavlink extender’s Wi-Fi network or Ethernet port, then enter one of these addresses in your browser:
-
-| Access Method | Address | When to Use It |
-| --- | --- | --- |
-| **Wavlink setup domain** | `http://ap.setup` | First choice for most Wavlink repeaters & access points |
-| **Default fallback IP** | `http://192.168.10.1` | Use when the domain does not load or no DHCP server is detected |
-| **Alternate setup URLs** | `http://wavlogin.link` / `http://waplogin.link` | Supported on select Wavlink repeater revisions |
-
-Default Login Credentials:
-
-- **Username:** `admin` (or leave blank)
-- **Password:** `admin`
-
-If the Wavlink device was configured before, use the admin password you created during setup. If you cannot remember it, a factory reset is required.
-
-[Open http://ap.setup →](http://ap.setup)   [Open http://192.168.10.1](http://192.168.10.1)   [All Wi-Fi Extenders](https://routeriphub.com/extenders/)
-
-[Image: Three-step Wavlink extender setup diagram: connect to WAVLINK SSID, open ap.setup or 192.168.10.1, and sign in with password admin]
-
-Quick 3-step Wavlink extender login flow via http://ap.setup or fallback gateway IP 192.168.10.1.
+A browser can fail to open the management page even when the extender still passes traffic. Keep those problems separate: a working internet connection through the extender points you toward its current administration address, not a fresh Wi-Fi setup.
 
 ## Which Wavlink Devices Use ap.setup?
 
-`ap.setup` is commonly used by Wavlink wireless repeaters, range extenders, and outdoor access points. Some models may also use `wavlogin.link` or `waplogin.link`, but `ap.setup` remains one of the most common local setup addresses.
+The device label is more useful than a list of possible Wavlink addresses. Find the **WL-WN** model code and check the instructions that match that unit. Wavlink publishes different login paths, including for the same product name across its support pages.
 
-| Wavlink Device Type | Example Models / Series | Default IP | Setup URL |
-| --- | --- | --- | --- |
-| **Wireless repeaters** | WL-WN527A2, WAVLINK-N, WAVLINK-AC | `192.168.10.1` | [http://ap.setup](http://ap.setup) |
-| **Outdoor access points** | Wavlink outdoor AP and repeater models | `192.168.10.1` | [http://ap.setup](http://ap.setup) |
-| **Multi-segment models** | Some Wavlink repeater variants | `192.168.20.1`, `192.168.30.1`, or `192.168.40.1` | [http://ap.setup](http://ap.setup) |
+| Wavlink example | Address in manufacturer documentation | How to use that information |
+| --- | --- | --- |
+| Repeater workflow in Wavlink’s support FAQ | `ap.setup` or `192.168.10.1` | Use this path when the setup label or manual for your device agrees. |
+| AERIAL S2 WL-WN578R2 | `waplogin.link` or `192.168.10.1` in its product FAQ | The FAQ says to use the upstream router’s assigned IP if the device is in AP mode and the setup address no longer opens. |
+| Outdoor AERIAL HD2 WL-WN570HA1 | Its product FAQ lists `waplogin.link` and `192.168.30.1`; a separate Wavlink bridge walkthrough demonstrates `ap.setup` or `192.168.10.1`. | Don’t assume both examples apply to your unit. Check the printed information and matching manual first; in AP mode look for the current IP in your router’s device list. |
 
-The default IP is mainly a **fallback address**. After the Wavlink device connects to your router in Repeater or [Access Point (AP) mode](https://routeriphub.com/howto/two-routers-access-point-mode/), your router may assign it a new dynamic LAN IP through DHCP.
+Sources: [Wavlink repeater setup-address FAQ](https://www.wavlink.com/en_us/faq/details/Why_describes_the_transmission_distance.html), [WL-WN578R2 product support](https://www.wavlink.com/index.php/en_us/product/WL-WN578R2.html), [WL-WN570HA1 product support](https://www.wavlink.com/en_us/product/WL-WN570HA1), and [Wavlink bridge and AP walkthrough](https://www.wavlink.com/en_us/faq/details/How_to_set_your_WAVLINK_Wi-Fi_range_extender_to_the_same_network_segment_as_your_main_router.html).
 
 ## Network Role: Extender vs. Router
 
-| Device | Typical Address | What It Controls |
+| Mode or role | Connection back to the main network | Where to look for management |
 | --- | --- | --- |
-| **Main router / gateway** | Often `192.168.1.1` or `192.168.0.1` | Internet connection, DHCP, firewall, primary Wi-Fi |
-| **Wavlink extender before setup** | `192.168.10.1` | Extender setup, Wi-Fi extension, local settings |
-| **Wavlink extender after pairing** | New DHCP-assigned IP | Extended Wi-Fi coverage and connected devices |
-| **Phone, laptop, or smart TV** | Assigned by router | Ordinary client device on your network |
+| Main router or gateway | Internet service or upstream network | The main router’s admin screen and connected-device list. |
+| Wireless repeater in Bridge mode, where offered | Wi-Fi | Check the main router’s client list for the Wavlink unit if it obtains its address there. |
+| Wired Access Point (AP) mode | Ethernet uplink; supported outdoor units may use a specified PoE adapter | Check the main router’s assigned address after the AP joins it. |
+| Gateway or Router mode, where offered | Depends on the model and setup | Join the Wavlink device’s network and use its documented management method. It can manage a separate subnet. |
 
-So, if `192.168.10.1` does not open your main router’s admin page, that is expected. This address is intended to reach the **Wavlink extender or access point**, not the router itself.
+If a Wavlink device is acting as a bridge, the gateway shown in your phone’s Wi-Fi details usually belongs to the main router. In Gateway mode the Wavlink device may itself be the gateway for clients on its network. Don’t assume that the same IP applies in either mode.
 
 ## Diagnostic: What Are You Trying to Do?
 
-| Your Situation | What You Actually Need | What to Do |
+| What you see | Start here | What confirms it |
 | --- | --- | --- |
-| **You want to set up a new Wavlink extender** | Wavlink setup wizard | Connect to the extender and open `http://ap.setup` or `http://192.168.10.1` |
-| **You want to change extender settings** | Wavlink admin page | Connect directly to the extender and log in using the correct credentials |
-| **You want to log into your main router** | Router gateway address | Use [192.168.1.1](https://routeriphub.com/ip/192-168-1-1/), [192.168.0.1](https://routeriphub.com/ip/192-168-0-1/), or the address printed on your router |
-| **ap.setup will not load** | Direct extender connection | Connect to the extender’s Wi-Fi or Ethernet port, then retry |
-| **The extender is already paired** | Its new DHCP-assigned IP | Check the main router’s Attached Devices or DHCP client list |
-| **You forgot the extender password** | Factory reset | Hold the Reset button until the LED changes, then set it up again |
+| The new extender broadcasts a setup Wi-Fi name | Join that Wi-Fi and type the address documented for your unit. | The expected Wavlink setup or login screen appears. |
+| The extended Wi-Fi works, but the old setup page fails | Check the router’s device list for a bridged repeater or wired AP. | Its current IP opens the Wavlink settings. |
+| The extended Wi-Fi is visible but has no internet | Check that the main router’s Wi-Fi can get online first, then check the Wavlink uplink. | The chosen host Wi-Fi shows as connected, or the wired link is active, and a known website loads from the extended network. |
+| The admin screen rejects the password | Identify whether the screen asks for the extender’s admin password or the home network’s Wi-Fi password. | You see the expected setup or management screen; do not enter passwords on an unexpected page. |
+| You see multiple Wavlink entries | Match the label’s model or MAC rather than opening devices by guesswork. | The device you open reports the expected model. |
 
 ## Why ap.setup May Not Load
 
-`ap.setup` is not a public website. It is a local address that works only when your device is connected directly to the Wavlink extender or access point.
+`ap.setup` is a local setup name on supported equipment. It is not a public place to enter a Wi-Fi password. During initial setup, the extender’s network may have no internet yet. If your phone leaves that network for its usual Wi-Fi, the settings page can stop responding even though the extender is still powered up.
 
-If you are connected to your main router’s Wi-Fi instead of the Wavlink device, the browser cannot resolve `ap.setup`. Connect to the extender’s setup Wi-Fi network or use an Ethernet cable, then try again.
-
-[Image: Network diagram showing ap.setup and 192.168.10.1 active in factory setup mode vs router DHCP IP after pairing]
-
-How Wavlink extenders transition from 192.168.10.1 / ap.setup during initial setup to a router-assigned DHCP IP after pairing.
+After setup, check the operation mode before retrying any factory IP. AP and Bridge modes can put the extender on the main network with an assigned address. A model operating as a separate router may still need you to join its own network. If you can get to the Wavlink page by the correct IP, there’s no need to make the older shortcut work.
 
 ## Step-by-Step: Set Up a Wavlink Extender
 
-Step 1
-
 ### Plug in the extender
 
-Place the Wavlink extender near your main router during the first-time setup. Wait for it to power on completely before connecting to it.
-
-Step 2
+For a wireless setup, start within reach of your router and give the extender time to boot. An outdoor unit may require its specified power-over-Ethernet injector. Follow the diagram for the exact unit and cable ports. On the documented outdoor AP example, the injector’s **PoE** side goes to the unit’s **PoE IN**, and **LAN/DATA IN** is used for the AP uplink to the router.
 
 ### Connect to the extender
 
-On your phone or computer, open the Wi-Fi list and connect to the Wavlink extender’s default Wi-Fi network. The network name may look like **WAVLINK**, **Wavlink-Ext**, **WAVLINK-N**, or another name printed on the device label. If the extender has an Ethernet port, you can also connect directly using an Ethernet cable.
-
-Step 3
+Select the Wi-Fi name on the label or in the model’s setup instructions. Keep your phone connected if it reports no internet while the wizard is still waiting for an uplink. Use a direct Ethernet setup connection only if the instructions show an appropriate data port for it.
 
 ### Open the setup page
 
-In your browser address bar, enter one of the following:
- • `http://ap.setup`
- • `http://192.168.10.1`
- • `http://wavlogin.link`
- • `http://waplogin.link`
- Do not type the address into a Google or Bing search box. Enter it directly into the browser address bar.
-
-Step 4
+Enter the printed hostname or IP in the browser address bar, including `http://` if the manual specifies it. Check what loaded before you enter a password. If your browser shows a search result, a public site, a different network vendor, or an unexpected security warning, stop and verify the address and network.
 
 ### Log in
 
-For many Wavlink repeaters and access points, use:
- • **Username:** `admin` or leave blank
- • **Password:** `admin`
- If that does not work, check the label on the extender or use the password created during the original setup.
-
-Step 5
+For an existing setup, use the admin password previously set on the extender. For a factory-state unit, use only the first-login instructions for that model. Some documented Wavlink wizards use one password field; a generic router login example may show two. Don’t infer a username from the other screen or use an example password from a different device. Set a unique admin password if the wizard permits it.
 
 ### Choose your home Wi-Fi network
 
-The setup wizard will scan for nearby Wi-Fi networks. Select your main router’s network, enter its Wi-Fi password, and follow the prompts to complete the extender setup.
+For wireless repeating, select Repeater mode and choose your own router’s Wi-Fi from the wizard. If the model offers **Bridge** and **Gateway**, Bridge is the documented path when you want the main router to keep managing connected devices on the same subnet. Confirm the host network name before applying changes, especially if nearby networks have similar names.
 
-Step 6
+Choose a wired AP workflow only if you plan to connect the uplink cable; see the model’s instructions and the [wired access point setup guide](https://routeriphub.com/howto/two-routers-access-point-mode/). After a rename or reboot, reconnect to the final Wi-Fi and confirm a website loads over that network. On a phone, temporarily turn off mobile data for the check.
 
 ### Move the extender to its final location
 
-After setup, unplug the extender and place it halfway between your router and the dead zone (refer to our [mesh and extender backhaul placement guide](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/)). Do not place it too far from the router, because a weak incoming signal will also create a weak extended signal.
+For a wireless uplink, place the extender where it still receives a reliable signal, not at the far edge of the dead zone. If a phone shows strong bars beside the extender but pages stall, retest with the extender closer to the router. Those bars measure the phone’s connection to the extender, not whether the extender can hear the router well. With a wired AP, check the cable link instead.
 
 ## If ap.setup Will Not Load
 
 ### 1. Connect directly to the extender
 
-Disconnect from your main router’s Wi-Fi and connect to the Wavlink extender’s Wi-Fi network. Alternatively, connect a computer to the extender using an Ethernet cable and disable Wi-Fi on that computer.
+For initial setup, verify the active Wi-Fi name is the extender’s setup network. If you’re using a computer that’s also wired into the main router, disconnect that unrelated link long enough to test the intended setup connection. Don’t disconnect the extender’s own AP uplink on a working installation just to test a hostname.
 
-### 2. Turn off mobile data and VPN
+### 2. Turn off mobile data long enough to test
 
-On a phone, disable mobile data, VPNs, and proxy settings. The extender’s setup network may not have internet access, and your phone may try to route the request through cellular data instead.
+If a phone keeps switching away from the setup network because it lacks internet, turn off cellular data for the test, then restore it. Use a personal device if a required VPN or managed network control prevents access; don’t bypass workplace security settings.
 
 ### 3. Use the browser address bar
 
-Type `http://ap.setup` directly into the browser address bar. Do not search for it in Google, Bing, or another search engine.
+Copy the address from the label exactly. Enter it into the browser’s address bar rather than a search field. A page advertising Wavlink support or asking you to install anything is not evidence that you reached your own extender.
 
-### 4. Try the fallback IP
+### 4. Try the documented fallback IP
 
-Enter `http://192.168.10.1` in the browser. This address works when the Wavlink extender is in factory condition or cannot detect a DHCP server.
+Use `192.168.10.1` only where documented for your unit and setup state. If the correct model lists a different address, follow that instead. On a previously configured device, check the live address before assuming any factory fallback is still active.
 
-### 5. Try the alternate Wavlink URLs
+### 5. Try the alternate Wavlink URL only if your documentation lists it
 
-If `ap.setup` does not load, try:
- • `http://wavlogin.link`
- • `http://waplogin.link`
- These local management domains work only while you are connected to the Wavlink extender’s network or Ethernet port.
+Wavlink distinguishes addresses including `ap.setup`, `waplogin.link`, and `wavlogin.link` in its guidance. They aren’t interchangeable on every model. Use the exact spelling and verify the page is actually for your equipment before signing in.
 
-### 6. Check your device IP address (Set Temporary Static IP)
+### 6. Check your device IP address
 
-If your device shows an IP address starting with `169.x.x.x` or `0.0.0.0`, the extender may not have assigned a valid DHCP address. Set a temporary static IP in the `192.168.10.x` range, such as `192.168.10.100`, with subnet mask `255.255.255.0` and gateway `192.168.10.1`. After setup, switch your device back to automatic DHCP.
+For supported initial setup workflows Wavlink recommends automatic IP addressing. Switch back to automatic settings if your adapter was manually configured for a different network, then reconnect. A self-assigned `169.254.x.x` address indicates it did not get a normal IPv4 lease on that adapter. Check the setup Wi-Fi or correct Ethernet port instead of applying a generic static-IP recipe.
 
 ### 7. Try another browser or private window
 
-Open an Incognito or InPrivate window, disable browser extensions, and try Chrome, Edge, Firefox, or Safari. This helps rule out cached DNS results, extensions, or browser-security warnings.
+Try a second browser or phone if the correct local site starts to load but the interface is blank or incomplete. If no device reaches it, verify the model’s documented address, operating mode and active network before spending time clearing browser data.
 
 ### 8. Find the extender’s new IP
 
-If the extender is already paired, log into your [main router settings page](https://routeriphub.com/howto/access-my-router-settings-page/) (or see how to [find your router's IP address](https://routeriphub.com/find-router-ip/)) and open the **Attached Devices**, **Connected Devices**, or **DHCP Client List** page. Find the Wavlink extender, copy its assigned IP address, and enter that IP into your browser.
+Open your [main router’s settings](https://routeriphub.com/howto/access-my-router-settings-page/) and find the attached-device or DHCP list. When the Wavlink device is in AP or Bridge mode and online there, open its current IP. Match the model or a device identifier from the label. If the extender runs its own gateway network, follow the exact model’s login steps from that network instead of assuming a home-router entry is its management address.
 
 ## Factory Reset a Wavlink Extender
 
-Reset the extender only if you cannot log in, are moving it to a new router, or the setup page will not load after troubleshooting.
+Reset only when the existing setup can’t be recovered and you can reconfigure it. A reset removes the saved Wi-Fi and operation mode settings. A working extender with an inaccessible shortcut does not need a reset just for that reason.
 
-1. Keep the Wavlink extender powered on.
-2. Find the small **Reset** or **RST** button or pinhole on the side, bottom, or back panel.
-3. Press and hold it with a paperclip for about **3 seconds**.
-4. Release when all indicator lights turn on momentarily or begin flashing.
-5. Wait for the extender to reboot completely.
-6. Reconnect to the extender’s Wi-Fi network and open `http://ap.setup` or `http://192.168.10.1`.
-
-Some Wavlink support guides recommend holding the Reset button for 6–8 seconds or up to 15 seconds, depending on the model. If 3 seconds does not work, try holding it longer while watching the LED behavior.
+For the **WL-WN578R2**, the product FAQ calls for pressing Reset for **six seconds** while the device is powered on. Use the documented duration and restart cue for your own model. After the unit has rebooted, find the setup Wi-Fi again and use the original label address; the previously assigned IP may no longer apply.
 
 ## Wavlink Extender vs. Router Login
 
-| Login Type | Address | Default Credentials |
-| --- | --- | --- |
-| **Wavlink repeater or access point** | `http://ap.setup` or `192.168.10.1` | Often `admin` / `admin`; some models use a blank username |
-| **Main router** | Usually `192.168.1.1` or `192.168.0.1` | Router-specific credentials or password created during setup |
-
-Do not confuse the Wavlink extender login with the main router login. A Wavlink extender extends your existing Wi-Fi signal; it does not replace your router or manage your internet connection.
+The Wavlink extender page is where you change the extender’s operation mode, Wi-Fi and related settings. The main router controls the home network’s upstream connection and is where you can look up an AP’s assigned address. If you aren’t sure which router address to open, [find your main gateway](https://routeriphub.com/find-router-ip/) first.
 
 ## Common Mistakes
 
-- **Trying `ap.setup` while connected to the main router.** Connect directly to the Wavlink extender’s Wi-Fi network or Ethernet port first.
-- **Assuming `192.168.10.1` opens the main router.** It is the Wavlink extender’s factory management address, not a typical router gateway address.
-- **Using the wrong credentials.** Many Wavlink devices use `admin` / `admin`, but some models use a blank username or different default password.
-- **Using mobile data during setup.** Turn off mobile data, VPNs, and proxies before opening the local setup page.
-- **Resetting before checking the DHCP list.** If the extender is already paired, its new IP may be listed in your router’s client list.
+- Using one factory IP for every Wavlink model instead of checking the label.
+- Selecting Gateway when you intended a bridge and wanted clients to stay on the same home network.
+- Testing on cellular data or expecting access to devices across separated networks.
+- Sharing screenshots of login fields, password labels, or QR codes. Keep setup credentials private.
+- Resetting before checking the assigned address of an otherwise working extender.
 
 ## Common Typos to Watch Out For
 
-Misspelling the Wavlink setup domain or IP address is the most common reason the portal fails to load:
-
-apsetup → http://ap.setup
-
-ap.setup.com → http://ap.setup
-
-ap.setup login → http://ap.setup
-
-192.168.l0.1 → http://192.168.10.1
-
-192.168.10.l → http://192.168.10.1
-
-192.168.10.1.com → http://192.168.10.1
+Type `ap.setup`, not `apsetup` or `ap.setup.com`, when the device calls for that name. In `192.168.10.1`, use digits, not a lowercase “l”. Keep the spelling of `waplogin.link` or `wavlogin.link` exactly as printed on your unit.
 
 ## Frequently Asked Questions
 
-Is ap.setup a real website?
+### Is ap.setup a real website?
 
-No. It is a local setup address used by Wavlink Wi-Fi repeaters and outdoor access points. It only works when your phone or computer is connected directly to the Wavlink device’s Wi-Fi network or Ethernet port.
+It’s a local management address on some Wavlink devices. Use it on your own network in the documented setup state. If that hostname takes you to a public page or search results, don’t enter credentials there. Check the device label or find its current IP.
 
-What is the default password for a Wavlink extender?
+### What is the default password for a Wavlink extender?
 
-Many Wavlink repeaters and access points use `admin` as both the username and password. Some models use a blank username, while others may use a different default password printed on the device label.
+Use the first-login instructions for your exact model when it is at factory settings. If it was previously configured, use the admin password set at that time. Your home Wi-Fi password is the value you supply when the wizard asks to join the host network, not necessarily the extender’s login password.
 
-Why does ap.setup not work?
+### Why does ap.setup not work?
 
-The most common reason is that you are connected to your main router instead of the Wavlink extender. Other causes include mobile data, VPN interference, browser search behavior, or the extender already receiving a new DHCP-assigned IP address.
+You could be on the wrong network, your unit may expect another address, or the extender may be using a new IP after pairing. If the extender is otherwise working, start with the assigned address rather than resetting it.
 
-How do I find my Wavlink extender after setup?
+### How do I find my Wavlink extender after setup?
 
-Log into your main router and open the connected-devices or DHCP client list. Find the Wavlink extender, copy its assigned IP address, and enter that address in your browser.
+For a bridged or AP-mode unit, open the main router’s connected-device list and match the Wavlink entry before trying its IP. If your model is operating in Gateway mode, join the Wavlink network and use the model’s specified login method.
 
-Can I use ap.setup on a phone?
+### Can I use ap.setup on a phone?
 
-Yes. Connect your phone to the Wavlink extender’s Wi-Fi network, turn off mobile data and VPN, then enter `http://ap.setup` or `http://192.168.10.1` in the browser address bar.
+Yes, if that is your model’s documented address. Join the extender’s setup Wi-Fi and type the full address into a browser. Leave the phone connected to that Wi-Fi during setup even if it temporarily has no internet.
 
 ### The Bottom Line
 
-**ap.setup almost always means you are trying to reach a Wavlink Wi-Fi repeater or outdoor access point, not your main router.** Connect directly to the Wavlink device, enter `http://ap.setup` or `http://192.168.10.1` in the browser address bar, and use the correct credentials for your model. If the page will not load, check the extender’s new DHCP-assigned IP in your router’s client list.
+Start with the address on your unit, then check its current address after pairing. Choose the correct uplink mode before troubleshooting Wi-Fi placement, and save factory reset for a real recovery need.
+
+[Browse other extender setup addresses](https://routeriphub.com/extenders/).
 
 VB
 
-Written & Tested by [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+Site owner[Vikas Behl](https://routeriphub.com/authors/vikas-behl/)12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
+**Sources:** Wavlink product support for WL-WN578R2 and WL-WN570HA1, and Wavlink repeater, Bridge and AP setup documentation. Steps were checked against documentation; this revision does not claim hardware testing.
 
-Last Updated December 2026
-
-### Extender Setup & Mesh Optimization Guides
-
-Detailed walk-throughs for Wi-Fi range extenders, access point configuration, and backhaul:
-
-[Mesh Backhaul & Node Placement →](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/)[Connect Two Routers (AP Mode) →](https://routeriphub.com/howto/two-routers-access-point-mode/)[How to Access Router Settings →](https://routeriphub.com/howto/access-my-router-settings-page/)[Hard Reset Procedure →](https://routeriphub.com/howto/30-second-hard-factory-reset/)[Change Wi-Fi Password →](https://routeriphub.com/howto/change-wifi-password/)
-
-### Related Extender & Router Gateway IPs
-
-[192.168.1.250 Extender IP →](https://routeriphub.com/ip/192-168-1-250/)[192.168.1.1 Main Router →](https://routeriphub.com/ip/192-168-1-1/)[192.168.0.1 Alt Gateway →](https://routeriphub.com/ip/192-168-0-1/)[All Gateway IPs →](https://routeriphub.com/ip/)
-
-### Peer Extender Setup Portals & Tools
-
-[NETGEAR mywifiext.net →](https://routeriphub.com/extenders/mywifiext-net/)[TP-Link Repeater Guide →](https://routeriphub.com/extenders/tplinkrepeater-net/)[Linksys Extender Setup →](https://routeriphub.com/extenders/extender-linksys-com/)[All Wi-Fi Extenders Hub →](https://routeriphub.com/extenders/)[Auto-Detect Gateway →](https://routeriphub.com/tools/detect-gateway/)
+Last UpdatedDec 18, 2026
 
 ### Table of Contents
 
-- [→ Which Wavlink Devices Use ap.setup?](https://routeriphub.com/extenders/ap-setup/#which-wavlink-devices-use-ap-setup)
-- [→ Network Role: Extender vs. Router](https://routeriphub.com/extenders/ap-setup/#network-role-extender-vs-router)
-- [→ Diagnostic: What Are You Trying to Do?](https://routeriphub.com/extenders/ap-setup/#diagnostic-what-are-you-trying-to-do)
-- [→ Why ap.setup May Not Load](https://routeriphub.com/extenders/ap-setup/#why-ap-setup-may-not-load)
-- [→ Step-by-Step: Set Up a Wavlink Extender](https://routeriphub.com/extenders/ap-setup/#step-by-step-set-up-a-wavlink-extender)
-- [→ If ap.setup Will Not Load](https://routeriphub.com/extenders/ap-setup/#if-ap-setup-will-not-load)
-- [→ Factory Reset a Wavlink Extender](https://routeriphub.com/extenders/ap-setup/#factory-reset-a-wavlink-extender)
-- [→ Wavlink Extender vs. Router Login](https://routeriphub.com/extenders/ap-setup/#wavlink-extender-vs-router-login)
-- [→ Common Mistakes](https://routeriphub.com/extenders/ap-setup/#common-mistakes)
-- [→ Common Typos to Watch Out For](https://routeriphub.com/extenders/ap-setup/#common-typos-to-watch-out-for)
-- [→ Frequently Asked Questions](https://routeriphub.com/extenders/ap-setup/#frequently-asked-questions)
+- [Which Wavlink Devices Use ap.setup?](https://routeriphub.com/extenders/ap-setup/#which-wavlink-devices-use-ap-setup)
+- [Network Role: Extender vs. Router](https://routeriphub.com/extenders/ap-setup/#network-role-extender-vs-router)
+- [Diagnostic: What Are You Trying to Do?](https://routeriphub.com/extenders/ap-setup/#diagnostic-what-are-you-trying-to-do)
+- [Why ap.setup May Not Load](https://routeriphub.com/extenders/ap-setup/#why-ap-setup-may-not-load)
+- [Step-by-Step: Set Up a Wavlink Extender](https://routeriphub.com/extenders/ap-setup/#step-by-step-set-up-a-wavlink-extender)
+- [If ap.setup Will Not Load](https://routeriphub.com/extenders/ap-setup/#if-ap-setup-will-not-load)
+- [Factory Reset a Wavlink Extender](https://routeriphub.com/extenders/ap-setup/#factory-reset-a-wavlink-extender)
+- [Wavlink Extender vs. Router Login](https://routeriphub.com/extenders/ap-setup/#wavlink-extender-vs-router-login)
+- [Common Mistakes](https://routeriphub.com/extenders/ap-setup/#common-mistakes)
+- [Common Typos to Watch Out For](https://routeriphub.com/extenders/ap-setup/#common-typos-to-watch-out-for)
+- [Frequently Asked Questions](https://routeriphub.com/extenders/ap-setup/#frequently-asked-questions)
 
-### Extender Specs
+### Extender login details
 
-- Brand::; Wavlink
-- Local Domain::; ap.setup
-- Fallback IP::; 192.168.10.1
-- Default Admin::; admin (or leave blank)
-- Default Password::; admin
-- Hardware Series::; Wavlink Wireless Repeater
+**Setup address:** Read the label and exact model manual
+
+**After pairing:** Check the router device list
 
 ### Related Wavlink Guides
 
@@ -286,7 +197,3 @@ Detailed walk-throughs for Wi-Fi range extenders, access point configuration, an
 - [→ Subnet Calculator](https://routeriphub.com/tools/subnet-calculator/)
 - [→ mywifiext.net Setup](https://routeriphub.com/extenders/mywifiext-net/)
 - [→ tplinkrepeater.net Setup](https://routeriphub.com/extenders/tplinkrepeater-net/)
-
-### Editorial Verification
-
-Verified and maintained by **Vikas Behl** and the RouterIPHub Technical Testing Lab. Tested on Wavlink ap.setup hardware under controlled lab conditions.
