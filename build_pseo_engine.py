@@ -4751,7 +4751,8 @@ def generate_router_model_pages():
             continue
         elif slug == "netgear-nighthawk-rax50":
             with open(os.path.join(model_dir, "index.html"), "w", encoding="utf-8") as f:
-                f.write(generate_custom_netgear_nighthawk_rax50_page(m))
+                from rax50_editorial import render as render_rax50_editorial
+                f.write(render_rax50_editorial(generate_custom_netgear_nighthawk_rax50_page(m)))
             continue
         elif slug == "netgear-nighthawk-rax120":
             with open(os.path.join(model_dir, "index.html"), "w", encoding="utf-8") as f:
