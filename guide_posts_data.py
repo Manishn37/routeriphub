@@ -1187,76 +1187,22 @@ GUIDE_POSTS = [
  'category': 'Login & Access',
  'category_key': 'login',
  'meta_title': 'ATTWiFiManager Login: Open Your AT&T Hotspot Settings',
- 'meta_desc': 'Open ATTWiFiManager on a compatible AT&T Nighthawk hotspot. Find the right local address, fix '
-              'a page that won’t load, and identify the right password.',
+ 'meta_desc': 'Open ATTWiFiManager on a compatible AT&T Nighthawk hotspot. Find the right local address, fix a page that won’t load, and identify the right password.',
  'headline': 'ATTWiFiManager Login: Open Your AT&T Hotspot Settings',
  'short_title': 'ATTWiFiManager Login',
  'excerpt': 'Open the local settings page on a compatible AT&T Nighthawk hotspot, find the current address, '
             'and troubleshoot before resetting.',
  'date_published': '2026-12-10',
- 'date_modified': '2026-12-10',
+ 'date_modified': '2026-12-18',
  'read_time': '3 min read',
  'tags': ['ATTWiFiManager', 'AT&T', 'Mobile Hotspot'],
  'image': '/images/howto/attwifimanager-login.webp',
  'image_alt': 'Illustration of a portable Wi-Fi hotspot beside a laptop with attwifimanager in the browser '
               'address bar.',
  'image_caption': 'Illustration of the local browser address, not an actual hotspot dashboard.',
- 'body_html': '<p>To open ATTWiFiManager, join your AT&amp;T hotspot’s Wi-Fi and type '
-              '<code>http://attwifimanager</code> directly into your browser’s address bar. If the browser '
-              'searches the web or opens a different router, check the connected Wi-Fi network before '
-              'entering a password.</p>\n'
-              '<h2>Use the address for your hotspot model</h2>\n'
-              '<ul>\n'
-              '<li><strong>Nighthawk LTE (MR1100):</strong> AT&amp;T documents '
-              '<code>http://attwifimanager</code> and <code>http://192.168.1.1</code>. <a '
-              'href="https://www.att.com/device-support/article/147739/Netgear/mr1100/">AT&amp;T MR1100 Web '
-              'Manager</a></li>\n'
-              '<li><strong>Nighthawk M6 (MR6110):</strong> AT&amp;T’s walkthrough uses '
-              '<code>http://attwifimanager</code>. The M6 manual also lists <code>http://192.168.1.1</code>. '
-              'Use the current local IP if the hotspot’s LAN address was changed. <a '
-              'href="https://www.att.com/device-support/article/149685/netgear/nighthawk-m6/">AT&amp;T M6 '
-              'walkthrough</a> and <a '
-              'href="https://www.att.com/idpassets/images/support/device-support/Piranha-and-Aku-User-Guide-final-4-4-2022.pdf#page=18">M6 '
-              'manual</a></li>\n'
-              '<li><strong>AT&amp;T home or business gateway:</strong> Check the model’s instructions '
-              'instead. The similarly named <code>attwifi.manager</code>, with a dot, appears in AT&amp;T’s '
-              'Internet Air for Business documentation. It is not the Nighthawk address. <a '
-              'href="https://www.att.com/device-support/article/147826/at%26t/air-for-business-5g-gateway/">AT&amp;T '
-              'Internet Air for Business guide</a></li>\n'
-              '</ul>\n'
-              '<h2>Sign in with the right password</h2>\n'
-              '<ol>\n'
-              '<li>Wake the hotspot. Join its Wi-Fi using the network name and Wi-Fi key shown on the device '
-              'or its label.</li>\n'
-              '<li>Type the full local address, including http://, in the address bar. Don’t pick a search '
-              'result that asks you to sign in.</li>\n'
-              '<li>Enter the hotspot’s <strong>admin password</strong>. It’s separate from the Wi-Fi key and '
-              'your myAT&amp;T password. If the hotspot is still on its factory settings, check the exact '
-              'model’s documentation. Confirm the dashboard is for your hotspot before changing '
-              'settings.</li>\n'
-              '</ol>\n'
-              '<h2>What if ATTWiFiManager won’t load?</h2>\n'
-              '<p><strong>A different router opens:</strong> Disconnect from home Wi-Fi or Ethernet and '
-              'reconnect to the hotspot. Many devices use <a '
-              'href="https://routeriphub.com/ip/192-168-1-1/">192.168.1.1</a>. Use <a '
-              'href="https://routeriphub.com/find-router-ip/">the gateway lookup guide</a> to find the '
-              'active connection’s address.</p>\n'
-              '<p><strong>The page times out:</strong> Stay on the hotspot Wi-Fi even if your phone says it '
-              'has no internet. Try another browser or another device on the same hotspot network. If the '
-              'name fails and the current IP opens, you can keep using the IP.</p>\n'
-              '<p><strong>The password fails:</strong> Check the model’s recovery process before a reset. A '
-              'factory reset erases custom settings and forces you to reconnect your devices. <a '
-              'href="https://www.att.com/device-support/article/149704/Netgear/nighthawk-m6/">AT&amp;T M6 '
-              'reset guide</a></p>',
- 'faqs': [('Can I open ATTWiFiManager without internet access?',
-           'Yes. The settings page runs on the hotspot. Stay connected to its Wi-Fi and enter the local '
-           'address in your browser.'),
-          ('Is the admin password the same as the Wi-Fi password?',
-           'No. The Wi-Fi password joins the network; the admin password signs in to the settings page. '
-           'Follow the instructions for your model.')],
- 'bottom_line': 'Connect to your hotspot, type <code>http://attwifimanager</code>, and use its admin '
-                'password. If the hostname does not load, check the current gateway before considering a '
-                'reset.'},
+ 'body_html': '<div class="answer-box"><p><strong>Quick answer:</strong> To open ATTWiFiManager, join your AT&amp;T hotspot’s Wi-Fi and type <code>http://attwifimanager</code> directly into your browser’s address bar. If the browser searches the web or opens a different router, check the connected Wi-Fi network before entering a password. If the name still fails, use the hotspot’s current local IP.</p></div>\n<h2 id="use-the-address-for-your-hotspot-model">Use the address for your hotspot model</h2>\n<div class="table-wrap" tabindex="0" role="region" aria-label="Local management addresses by model" style="overflow-x:auto"><table>\n<colgroup>\n<col style="width: 50%" />\n<col style="width: 50%" />\n</colgroup>\n<thead>\n<tr class="header">\n<th scope="col">Device</th>\n<th scope="col">Address to check</th>\n</tr>\n</thead>\n<tbody>\n<tr class="odd">\n<td>Nighthawk LTE (MR1100)</td>\n<td>AT&amp;T lists <code>http://attwifimanager</code> and <code>http://192.168.1.1</code> in its <a href="https://www.att.com/device-support/article/147739/Netgear/mr1100/" target="_blank" rel="nofollow noopener">MR1100 Web Manager guide</a>.</td>\n</tr>\n<tr class="even">\n<td>Nighthawk M6 (MR6110)</td>\n<td>Start with <code>http://attwifimanager</code>. The <a href="https://www.att.com/idpassets/images/support/device-support/Piranha-and-Aku-User-Guide-final-4-4-2022.pdf#page=18" target="_blank" rel="nofollow noopener">M6 manual</a> also lists <code>http://192.168.1.1</code>; use the current local IP if you changed the hotspot’s address.</td>\n</tr>\n<tr class="odd">\n<td>AT&amp;T home or business gateway</td>\n<td>Look up the exact model. AT&amp;T documents <code>attwifi.manager</code>, with a dot, for its <a href="https://www.att.com/device-support/article/147826/at%26t/air-for-business-5g-gateway/" target="_blank" rel="nofollow noopener">Internet Air for Business gateway</a>. That isn’t the Nighthawk address.</td>\n</tr>\n</tbody>\n</table></div>\n<p>An M6, an M6 Pro, and an AT&amp;T home gateway are not interchangeable. Check the model number on your unit or its documentation before following a model-specific recovery guide.</p>\n<h2 id="sign-in-with-the-right-password">Sign in with the right password</h2>\n<ol type="1">\n<li>Wake the hotspot. Join its Wi-Fi using the network name and Wi-Fi key shown on the device or its label. Confirm the network name in your phone or computer’s Wi-Fi settings before you open the browser.</li>\n<li>Type the full local address, including http://, in the address bar. Don’t pick a search result that asks you to sign in. If your browser searches, check that you entered the complete address in the address bar.</li>\n<li>Enter the hotspot’s <strong>admin password</strong>. It’s separate from the Wi-Fi key and your myAT&amp;T password. If the hotspot is still on its factory settings, check the exact model’s documentation. Confirm the page is the expected local hotspot login before entering credentials. If it looks like a public AT&amp;T account page or another router, stop and check the connection.</li>\n</ol>\n<h2 id="what-if-attwifimanager-won-t-load">What if ATTWiFiManager won’t load?</h2>\n<p><strong>A different router opens:</strong> Disconnect from home Wi-Fi or Ethernet and reconnect to the hotspot. Many devices use <a href="/ip/192-168-1-1/">192.168.1.1</a>. Use <a href="/find-router-ip/">the gateway lookup guide</a> to find the active connection’s address. On an iPhone, check <strong>Router</strong> in the details for that Wi-Fi network. On Windows, read <strong>Default Gateway</strong> under the connected Wi-Fi adapter. The address from an Ethernet or VPN adapter won’t tell you where to find your hotspot.</p>\n<p><strong>The page times out:</strong> Stay on the hotspot Wi-Fi even if your phone says it has no internet. Temporarily turn off mobile data on a phone that keeps falling back to cellular, then confirm it still shows the hotspot name. Try the local IP from a second device on that same Wi-Fi. If the second device works, check the first device’s network and browser before rebooting the hotspot. If the name fails and the current IP opens, you can keep using the IP.</p>\n<p><strong>The page opens, but websites don’t:</strong> The local Wi-Fi link is working. Check the signal or mobile connection status on the hotspot and see if a second connected device can browse before blaming the admin page.</p>\n<p><strong>The password fails:</strong> If you’re looking at the right local login screen, focus on the admin password rather than trying new IP addresses. Check the model’s recovery process before a reset. A factory reset erases custom settings and forces you to reconnect your devices. If you need to reset your own hotspot, have the starting Wi-Fi details and setup instructions ready first. <a href="https://www.att.com/device-support/article/149704/Netgear/nighthawk-m6/" target="_blank" rel="nofollow noopener">AT&amp;T M6 reset guide</a></p>\n',
+ 'faqs': [('Can I open ATTWiFiManager without internet access?', 'Yes. The settings page runs on the hotspot. Stay connected to its Wi-Fi and enter the local address in your browser.'), ('Is the admin password the same as the Wi-Fi password?', 'No. The Wi-Fi password joins the network; the admin password signs in to the settings page. Follow the instructions for your model.')],
+ 'bottom_line': 'Connect to your hotspot, type `http://attwifimanager`, and use its admin password. If the hostname does not load, check the current gateway before considering a reset.'},
     {'slug': 'wifi-connected-no-internet-windows',
      'reference_only': True,
      'url': '/howto/wifi-connected-no-internet-windows/',
