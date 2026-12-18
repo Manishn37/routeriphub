@@ -4,6 +4,10 @@ Canonical HTML: https://routeriphub.com/extenders/topvision-extender/
 
 **Quick answer:** Read the model label and use the setup address listed in its instructions. Join the Topvision extender’s setup Wi-Fi if it’s new; if it already works, check the router’s device list for its current address. Use `192.168.188.1` only if the paperwork for your own unit lists it.
 
+[Image: Example of a wall-plug Wi-Fi extender in a living room]
+
+Example installation, not a photo of a particular Topvision model.
+
 ## Which Topvision Extenders Use 192.168.188.1?
 
 We couldn’t verify a Topvision source that identifies `192.168.188.1` as the default across its extender line. Topvision’s [dual-band extender product page](https://topvisiontec.com/product/wifi-extender-1200mbps-dual-band-wi-fi-signal-repeaters-coverage-up-to-8800-sq-ft-new/) describes one device with 2.4 GHz and 5 GHz support, Repeater and AP modes, and Ethernet ports. The listing isn’t a setup manual and doesn’t establish the address, credentials, reset sequence, or features of other units.

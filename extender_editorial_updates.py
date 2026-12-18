@@ -32,7 +32,7 @@ def apply(html_text,p):
                 o.pop('reviewedBy',None)
                 if 'image' in o or typ in ('Article','TechArticle'):
                     if p['image'].startswith('/images/extenders/'):o['image']=BASE+p['image']
-                    else:o.pop('image')
+                    else:o.pop('image',None)
             nodes.append(o)
         g['@graph']=nodes
         return m[1]+'\n'+json.dumps(g,ensure_ascii=False,indent=2).replace('</','<\\/')+'\n'+m[3]
