@@ -185,6 +185,33 @@
     ]
   }
   </script>
+<style id="routeriphub-task-hub">
+.rh-start,.rh-guide-lane{--rh-guide:#167ca3;--rh-tool:#116d60;--rh-brand:#5847a3;text-align:left}
+.rh-start{margin:clamp(1.15rem,3vw,2.1rem) 0}
+.rh-start-head{display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;flex-wrap:wrap;margin-bottom:.7rem}
+.rh-start-head h2{margin:0;font-size:clamp(1.25rem,2.5vw,1.65rem);line-height:1.2;color:var(--text-primary)}
+.rh-start-head p{margin:0;font-size:.88rem;color:var(--text-secondary)}
+.rh-start-grid,.rh-guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.rh-entry{--rh-accent:var(--rh-guide);display:grid;grid-template-columns:2.45rem minmax(0,1fr);gap:.72rem;align-items:center;text-align:left;border:1px solid var(--border-color);border-left:3px solid var(--rh-accent);background:var(--bg-card);color:var(--text-primary);border-radius:.85rem;padding:.92rem .85rem;text-decoration:none;line-height:1.35;transition:background-color .18s,border-color .18s}
+.rh-entry:nth-child(2){--rh-accent:var(--rh-tool)}.rh-entry:nth-child(3){--rh-accent:var(--rh-brand)}
+.rh-entry svg{width:1.2rem;height:1.2rem;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.rh-entry-icon{width:2.45rem;height:2.45rem;display:grid;place-items:center;background:color-mix(in srgb,var(--rh-accent) 12%,var(--bg-card));color:var(--text-primary);border-radius:.65rem}
+.rh-entry strong{display:block;font-weight:750;font-size:.99rem;margin-bottom:.15rem}
+.rh-entry small{display:block;color:var(--text-secondary);font-size:.81rem}
+.rh-entry:hover,.rh-guide-item:hover{border-color:var(--rh-accent,var(--rh-guide));background:color-mix(in srgb,var(--rh-accent,var(--rh-guide)) 6%,var(--bg-card));color:var(--text-primary)}
+.rh-entry:focus-visible,.rh-guide-item:focus-visible,.rh-view:focus-visible{outline:2px solid var(--text-accent);outline-offset:3px}
+.rh-arrow{font-size:1.1rem;line-height:1;color:var(--text-accent)}
+.rh-guide-lane{margin:1.7rem 0 2.4rem}
+.rh-guide-lane .rh-start-head{margin-bottom:.5rem}
+.rh-guide-lane>p{margin:0 0 .8rem;color:var(--text-secondary);font-size:.94rem}
+.rh-guide-item{border-radius:.8rem;border:1px solid var(--border-color);background:var(--bg-card);padding:1rem;display:flex;flex-direction:column;gap:.3rem;color:var(--text-primary);text-decoration:none;min-height:7.4rem}
+.rh-guide-item strong{font-size:.96rem;line-height:1.3}.rh-guide-item small{font-size:.84rem;color:var(--text-secondary);line-height:1.4}
+.rh-guide-item .rh-label{font-size:.7rem;text-transform:uppercase;letter-spacing:.065em;color:var(--text-accent);font-weight:750}
+.rh-view{font-size:.87rem;font-weight:700}
+#rh-guides,#tools-heading,#brands-heading{scroll-margin-top:6rem}
+@media(max-width:780px){.rh-start-grid,.rh-guide-grid{grid-template-columns:1fr;gap:.5rem}.rh-entry{padding:.69rem .8rem}.rh-guide-item{min-height:0;padding:.84rem}.rh-start-head p{display:none}}
+@media(prefers-reduced-motion:reduce){.rh-entry{transition:none}}
+</style>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -395,6 +422,7 @@
         <a href="/ip/" class="quick-ip-tag quick-ip-all">View All IPs &rarr;</a>
       </div>
 
+<nav class="rh-start" aria-labelledby="rh-start"><div class="rh-start-head"><h2 id="rh-start">What do you need to do?</h2><p>Choose a starting point.</p></div><div class="rh-start-grid"><a class="rh-entry" href="#rh-guides"><span class="rh-entry-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a1 1 0 0 1 1-1h14v15H5a1 1 0 0 0 0 2h14"/><path d="M8 8h7m-7 4h7"/></svg></span><span><strong>Setup &amp; troubleshooting</strong><small>Fix login or Wi-Fi issues.</small></span></a><a class="rh-entry" href="#tools-heading"><span class="rh-entry-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12 4 18a2 2 0 0 0 2 2l6-6"/><path d="M20 4a5 5 0 0 1-6 7l-3-3a5 5 0 0 1 7-6l-3 3 2 2z"/></svg></span><span><strong>Network tools</strong><small>Find your gateway or calculate a subnet.</small></span></a><a class="rh-entry" href="#brands-heading"><span class="rh-entry-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 13V6m10 7V6M7 17h.01M11 17h.01"/></svg></span><span><strong>Router brands</strong><small>Find support for your make and model.</small></span></a></div></nav>
       <!-- Declarative GEO / AI Overview Answer Snippet -->
       <div class="content-container">
         <div class="answer-box">
@@ -409,6 +437,7 @@
       </div>
     </section>
 
+<section class="rh-guide-lane" aria-labelledby="rh-guides"><div class="rh-start-head"><h2 id="rh-guides">Start with a guide</h2><a class="rh-view" href="/howto/">All setup &amp; troubleshooting guides</a></div><p>Find the next check for what’s happening on your network.</p><div class="rh-guide-grid"><a href="/howto/why-is-192-168-1-1-not-working/" class="rh-guide-item"><span class="rh-label">Router login</span><strong>192.168.1.1 won’t open</strong><small>Check the address your device is actually using.</small></a><a href="/howto/wifi-connected-no-internet-windows/" class="rh-guide-item"><span class="rh-label">Connection problems</span><strong>Wi-Fi connected, no internet on Windows</strong><small>Tell a device problem from a router or ISP issue.</small></a><a href="/howto/guest-wifi-network-setup/" class="rh-guide-item"><span class="rh-label">Wi-Fi setup</span><strong>Set up a guest Wi-Fi network</strong><small>Give visitors a separate network without sharing your main password.</small></a></div></section>
     <!-- Reference Directories Exploration Grid -->
     <section class="home-section" aria-labelledby="dirs-heading">
       <div class="home-section-header">
