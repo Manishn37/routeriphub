@@ -24066,6 +24066,8 @@ def main():
     generate_brand_pages()
     generate_ip_pages()
     generate_extender_pages()
+    from extender_editorial_updates import apply_releases as apply_extender_editorial_releases
+    apply_extender_editorial_releases(PUBLIC_DIR)
     generate_author_and_about_pages()
     generate_tool_pages()
     generate_trust_and_legal_pages(PUBLIC_DIR, get_header, get_footer)
