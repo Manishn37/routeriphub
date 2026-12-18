@@ -19,7 +19,7 @@ Web Domains: myrouter.local
 
 | Model Name | Default IP | Username | Password | Action |
 | --- | --- | --- | --- | --- |
-| [**Linksys Velop Micro 6 Mesh (LN1301)**](https://routeriphub.com/routers/linksys-velop-micro-6-mesh-ln1301/) | 192.168.1.1 | admin | admin | [Setup Sheet →](https://routeriphub.com/routers/linksys-velop-micro-6-mesh-ln1301/) |
+| [**Linksys MX4300 (LN1301)**](https://routeriphub.com/routers/linksys-velop-micro-6-mesh-ln1301/) | 192.168.1.1 | Not requested | See bottom label | [Setup Sheet →](https://routeriphub.com/routers/linksys-velop-micro-6-mesh-ln1301/) |
 | [**Linksys Velop Pro 6E (MX6200)**](https://routeriphub.com/routers/linksys-velop-pro-6e-mx6200/) | 192.168.1.1 | admin | admin | [Setup Sheet →](https://routeriphub.com/routers/linksys-velop-pro-6e-mx6200/) |
 | [**Linksys Velop Pro 7 (MBE7000)**](https://routeriphub.com/routers/linksys-velop-pro-7-mbe7000/) | 192.168.1.1 | admin | admin | [Setup Sheet →](https://routeriphub.com/routers/linksys-velop-pro-7-mbe7000/) |
 | [**Linksys Atlas Pro 6 (MX5500)**](https://routeriphub.com/routers/linksys-atlas-pro-6-mx5500/) | 192.168.1.1 | admin | admin | [Setup Sheet →](https://routeriphub.com/routers/linksys-atlas-pro-6-mx5500/) |

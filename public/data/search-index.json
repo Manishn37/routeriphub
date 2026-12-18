@@ -696,12 +696,12 @@
     "keywords": "asus rt-ac86u (ac2900) 192.168.1.1 asus-rt-ac86u password reset dual-band gaming router"
   },
   {
-    "title": "Linksys Velop Micro 6 Mesh (LN1301) Setup Sheet",
+    "title": "Linksys MX4300 (LN1301): Router Setup and Login",
     "category": "Router Model",
     "badge": "Linksys",
     "url": "/routers/linksys-velop-micro-6-mesh-ln1301/",
-    "snippet": "Default IP 192.168.1.1, username 'admin', password 'admin', Wi-Fi 6 (AX3000).",
-    "keywords": "linksys velop micro 6 mesh (ln1301) 192.168.1.1 linksys-velop-micro-6-mesh-ln1301 password reset dual-band wi-fi 6 mesh"
+    "snippet": "Tri-band Wi-Fi 6 standalone router. Default IP 192.168.1.1; use the password on the bottom label at factory settings.",
+    "keywords": "linksys mx4300 ln1301 192.168.1.1 linksys-velop-micro-6-mesh-ln1301 setup password factory reset"
   },
   {
     "title": "Linksys Velop Pro 6E (MX6200) Setup Sheet",

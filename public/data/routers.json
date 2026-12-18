@@ -4319,41 +4319,29 @@
     "slug": "linksys-velop-micro-6-mesh-ln1301",
     "brand": "Linksys",
     "brand_slug": "linksys",
-    "model_name": "Velop Micro 6 Mesh (LN1301)",
-    "hardware_type": "Dual-Band Wi-Fi 6 Mesh",
+    "model_name": "MX4300 (LN1301)",
+    "hardware_type": "Tri-Band Wi-Fi 6 Router",
     "default_ip": "192.168.1.1",
-    "web_domain": "http://myrouter.local",
-    "fallback_ip": "192.168.0.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "web_domain": "https://192.168.1.1",
+    "fallback_ip": "",
+    "default_username": "Not requested",
+    "default_password": "See bottom label",
     "password_on_sticker": true,
-    "default_ssid_pattern": "LinksysXXXXX",
-    "wifi_standard": "Wi-Fi 6 (AX3000)",
-    "reset_instructions": "Locate the red Reset button on the back or bottom. Press and hold for 10 seconds until the top status light pulses red/amber. Release and wait 2 minutes.",
+    "default_ssid_pattern": "See bottom label",
+    "wifi_standard": "Wi-Fi 6 (AX4200)",
+    "reset_instructions": "Hold Reset about 15 seconds until the top light turns red, fades and flashes bright red again. Release and wait for solid purple.",
     "led_indicators": [
       {
-        "name": "Top LED (Velop) / Power",
-        "normal": "Solid Blue",
-        "error": "Solid Red (No Internet) / Blinking Red (Out of range)",
-        "desc": "Overall mesh node status."
-      },
-      {
-        "name": "Internet",
-        "normal": "Solid Green",
-        "error": "Blinking Amber (Negotiating) / Off",
-        "desc": "Ethernet WAN connection."
-      },
-      {
-        "name": "WPS",
-        "normal": "Blinking White (Pairing)",
-        "error": "Amber (Pairing failed)",
-        "desc": "Wi-Fi Protected Setup."
+        "name": "Top status indicator",
+        "normal": "Solid blue (connected) / solid purple (ready for setup)",
+        "error": "Solid red (no Internet connection)",
+        "desc": "Blinking blue: starting. Blinking white: Plug-and-Play setup."
       }
     ],
-    "mobile_app": "Linksys App",
-    "companion_app_store_url": "https://apps.apple.com/app/linksys/id633514718",
-    "official_manual_url": "https://www.linksys.com/support-product?sku=LN1301",
-    "notes": "Compact plug-and-play mesh router distributed through major broadband providers."
+    "mobile_app": "",
+    "companion_app_store_url": "",
+    "official_manual_url": "https://support.linksys.com/kb/article/1012-en/",
+    "notes": "Standalone tri-band router with local browser setup; no Linksys app or Velop mesh."
   },
   {
     "slug": "linksys-velop-pro-6e-mx6200",

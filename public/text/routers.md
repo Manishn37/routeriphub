@@ -681,9 +681,9 @@ Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/asus-rt-ac86u/)
 
 Linksys Dual-Band
 
-## [Velop Micro 6 Mesh (LN1301)](https://routeriphub.com/routers/linksys-velop-micro-6-mesh-ln1301/)
+## [MX4300 (LN1301)](https://routeriphub.com/routers/linksys-velop-micro-6-mesh-ln1301/)
 
-Default Gateway: [**192.168.1.1**](https://routeriphub.com/ip/192-168-1-1/) • Pass: `admin`
+Default Gateway: [**192.168.1.1**](https://routeriphub.com/ip/192-168-1-1/) • Pass: `See bottom label`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/linksys-velop-micro-6-mesh-ln1301/)
 

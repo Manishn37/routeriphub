@@ -4991,6 +4991,9 @@ def generate_router_model_pages():
         robots_directive = None if slug in INDEXED_ROUTER_SLUGS else "noindex, follow"
         full_html = get_header(title, desc, canonical, active_nav="routers", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, faq_schema], robots=robots_directive) + content + get_footer()
         with open(os.path.join(model_dir, "index.html"), "w", encoding="utf-8") as f:
+            if slug == "linksys-velop-micro-6-mesh-ln1301":
+                from linksys_ln1301_editorial import render
+                full_html = render(full_html)
             f.write(full_html)
 
 # ==============================================================================

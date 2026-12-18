@@ -201,7 +201,7 @@ def create_models_catalog():
     # 4. LINKSYS (20 Models)
     # --------------------------------------------------------------------------
     linksys_specs = [
-        ("linksys-velop-micro-6-mesh-ln1301", "Velop Micro 6 Mesh (LN1301)", "Dual-Band Wi-Fi 6 Mesh", "192.168.1.1", "http://myrouter.local", "192.168.0.1", "admin", "admin", True, "LinksysXXXXX", "Wi-Fi 6 (AX3000)", 10, "Compact plug-and-play mesh router distributed through major broadband providers."),
+        ("linksys-velop-micro-6-mesh-ln1301", "MX4300 (LN1301)", "Tri-Band Wi-Fi 6 Router", "192.168.1.1", "https://192.168.1.1", "", "Not requested", "See bottom label", True, "See bottom label", "Wi-Fi 6 (AX4200)", 15, "Standalone tri-band router with local browser setup; no Linksys app or Velop mesh."),
         ("linksys-velop-pro-6e-mx6200", "Velop Pro 6E (MX6200)", "Cognitive Mesh Wi-Fi 6E", "192.168.1.1", "http://myrouter.local", "192.168.0.1", "admin", "admin", True, "LinksysXXXXX", "Wi-Fi 6E (AXE5400 Tri-Band)", 10, "Cognitive Mesh technology with clean teardrop chassis design."),
         ("linksys-velop-pro-7-mbe7000", "Velop Pro 7 (MBE7000)", "Cognitive Mesh Wi-Fi 7", "192.168.1.1", "http://myrouter.local", "192.168.0.1", "admin", "admin", True, "LinksysXXXXX", "Wi-Fi 7 (BE11000 Tri-Band)", 10, "Features 2.5G WAN and 4x 2.5G LAN ports with Cognitive Mesh optimization."),
         ("linksys-atlas-pro-6-mx5500", "Atlas Pro 6 (MX5500)", "Dual-Band Wi-Fi 6 Mesh", "192.168.1.1", "http://myrouter.local", "192.168.0.1", "admin", "admin", True, "LinksysXXXXX", "Wi-Fi 6 (AX5400)", 10, "Qualcomm Immersive Home 216 platform with 160MHz channels."),
@@ -250,6 +250,14 @@ def create_models_catalog():
             "official_manual_url": f"https://www.linksys.com/support-product?sku={slug.split('-')[-1].upper()}",
             "notes": note
         })
+        if slug == "linksys-velop-micro-6-mesh-ln1301":
+            models[-1].update(
+                reset_instructions="Hold Reset about 15 seconds until the top light turns red, fades and flashes bright red again. Release and wait for solid purple.",
+                led_indicators=[{"name": "Top status indicator", "normal": "Solid blue (connected) / solid purple (ready for setup)", "error": "Solid red (no Internet connection)", "desc": "Blinking blue: starting. Blinking white: Plug-and-Play setup."}],
+                mobile_app="", companion_app_store_url="",
+                official_manual_url="https://support.linksys.com/kb/article/1012-en/",
+            )
+
 
     # --------------------------------------------------------------------------
     # 5. UBIQUITI / UNIFI (18 Models)
