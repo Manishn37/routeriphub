@@ -5,47 +5,54 @@ Canonical HTML: https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/
 Resets & ISP Bridge 5 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-Optical fiber connections (AT&T Fiber, Verizon Fios, Google Fiber, CenturyLink Quantum) terminate at an **Optical Network Terminal (ONT)** or combo gateway. Using your own ASUS, Netgear, Ubiquiti, or TP-Link router behind a carrier box requires enabling IP Passthrough or Bridge Mode so your personal router gets the public IP directly.
+**Quick answer:** If you only need better Wi-Fi, keep the ISP gateway routing and use your own router in access-point mode. If your router needs to manage the connection itself, check which mode your provider supports. AT&T IP Passthrough, a separate Fios ONT, and a cable gateway’s Bridge Mode work differently.
 
-| Fiber / ISP Provider | Common Hardware | Console IP | Recommended Bypass Method |
-| --- | --- | --- | --- |
-| [AT&T Fiber](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/) | BGW320-500 / BGW210 | [`192.168.1.254`](https://routeriphub.com/ip/192-168-1-254/) | **IP Passthrough (DHCPS-fixed):** Passes public IPv4 cleanly to your router’s WAN MAC address. |
-| [Verizon Fios](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/) | CR1000A / G3100 | [`192.168.1.1`](https://routeriphub.com/ip/192-168-1-1/) | **Direct ONT Ethernet:** Internet-only plans can plug Ethernet straight from the Nokia/Calix ONT into your own router. |
-| [CenturyLink / Quantum](https://routeriphub.com/isp/centurylink-modem-login-admin-access/) | C4000XG / C5500XK | [`192.168.0.1`](https://routeriphub.com/ip/192-168-0-1/) | **Transparent Bridging + VLAN 201:** Requires setting 802.1Q VLAN ID `201` on your personal router’s WAN interface. |
-| [Xfinity xFi](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/) | XB6 / XB7 / XB8 | [`10.0.0.1`](https://routeriphub.com/ip/10-0-0-1/) | **Gateway Bridge Mode:** Toggle under *Gateway › At a Glance › Bridge Mode* (after enabling Admin Tool in Xfinity App). |
+An optical network terminal (ONT) converts the fiber connection to a form your network equipment can use. It can be a separate box or part of a gateway. Bridge Mode typically turns off routing in the provider’s gateway; IP Passthrough hands the connection’s IPv4 address to one router while the provider gateway stays in the setup. Neither setting promises a public IP, and the ISP’s equipment and service rules still apply.
+
+| Provider | Equipment or address to check | What to confirm |
+| --- | --- | --- |
+| [AT&T Fiber](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/) | BGW320 or BGW210; [192.168.1.254](https://routeriphub.com/ip/192-168-1-254/) on an unchanged gateway | Use IP Passthrough if supported. The BGW remains connected to the line. |
+| [Verizon Fios](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/) | Separate ONT and Fios router; the router commonly uses [192.168.1.1](https://routeriphub.com/ip/192-168-1-1/) | Confirm whether ONT Ethernet is active and whether your service configuration supports a personal router. Ask about TV equipment and other bundled services before changing cables. |
+| [CenturyLink / Quantum Fiber](https://routeriphub.com/isp/centurylink-modem-login-admin-access/) | Look up the gateway or SmartNID model; use its documented local address | Confirm whether transparent bridging is supported and where the provider expects any VLAN tagging. [CenturyLink’s WAN guide](https://www.centurylink.com/home/help/internet/modems-and-routers/advanced-setup/wan-settings.html) directs users to support for the transport setting in their area. Don’t assume a single VLAN works for all lines. |
+| [Xfinity xFi](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/) | Cable gateway in this example; [10.0.0.1](https://routeriphub.com/ip/10-0-0-1/) is a common local address | [Xfinity documents Bridge Mode](https://www.xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode) separately. It turns off gateway routing and the private Wi-Fi network. Check service and equipment limitations before changing modes. |
+
+Before you start, record the working cable layout and gateway settings. Check that you have the required equipment and that you know how to restore the old configuration. If the provider manages the box or the necessary option isn’t visible, contact the provider rather than changing unrelated settings. Leave the optical connection alone.
 
 ## How to Configure AT&T Fiber BGW320 IP Passthrough
 
-1. Open [`http://192.168.1.254`](https://routeriphub.com/ip/192-168-1-254/) and navigate to **Firewall › IP Passthrough**.
-2. Enter the Device Access Code printed on the rear/side label of the BGW320.
-3. Set *Allocation Mode* to **Passthrough** and *Passthrough Mode* to **DHCPS-fixed**.
-4. Choose your personal router’s MAC address from the Passthrough Fixed MAC Address dropdown and click **Save**.
-5. Navigate to **Home Network › Wi-Fi** and turn off the BGW320 2.4 GHz and 5 GHz radios so they do not compete with your personal router.
-6. Reboot your personal router; its WAN port should now lease your live public IPv4 address directly.
+Use this section for an AT&T gateway you’re authorized to manage. If you only want your new router to broadcast Wi-Fi, [set it up as an access point](https://routeriphub.com/howto/two-routers-access-point-mode/) instead.
+
+1. Keep the BGW connected as it is. Run Ethernet from a BGW **LAN** port to the **WAN** port of your own router. Confirm the Ethernet link before making a setting change.
+2. Open the BGW’s local admin page from its network and check that the screen is the expected gateway. Open **Firewall → IP Passthrough** and use the gateway’s Device Access Code if prompted.
+3. For a gateway with those options, choose **Passthrough** and **DHCPS-fixed**. [AT&T’s IP Passthrough instructions](https://www.att.com/support/smallbusiness/article-modal/internet/KM1188700/) describe selecting the one device that should receive the IPv4 lease. Match the entry to your router’s **WAN** MAC address shown on its status page. Don’t select a laptop, switch, or the router’s Wi-Fi interface.
+4. Save the setting and let your router obtain or renew its automatic WAN lease. If needed, follow the provider’s restart guidance. Check the WAN status page, then confirm that a phone or computer connected **to your router** can browse.
+5. Leave the gateway’s Wi-Fi alone for that first test. After both access and service work, you can decide whether to keep it for a device that still depends on it or turn it off to avoid broadcasting an extra network. Don’t disable packet filters or turn off your own router’s firewall for this setup.
+
+If your router receives a private address from the AT&T gateway, first check that you selected the correct WAN interface and that the lease has updated. If it still doesn’t look right, ask AT&T to confirm the expected address for your line rather than changing firewall rules or assuming all plans behave the same. If internet access is lost, revert the setting you changed using the gateway’s documented steps and return to the known-working cable layout. Avoid a factory reset just to undo a single change.
 
 ## FAQs
 
 ### What happens if I don't enable Bridge Mode when plugging in my own router?
 
-Both routers perform Network Address Translation (Double NAT), which commonly breaks console multiplayer, self-hosted VPNs, and remote access while causing Wi-Fi channel interference if the ISP Wi-Fi stays enabled.
+If both devices are acting as routers, your home can have two layers of NAT. Normal browsing may still work, but some games and incoming connections might not. If your main goal is Wi-Fi coverage, use access-point mode on your own device and leave the existing gateway in charge of routing.
 
 ### Should I turn off Wi-Fi on the ISP gateway after enabling IP Passthrough?
 
-Yes. Disabling the ISP box's built-in 2.4 GHz and 5 GHz radios prevents overlapping wireless interference and ensures devices only connect through your personal router.
+It’s optional with AT&T IP Passthrough. First verify your own router’s Wi-Fi and internet access, and check whether anything still uses the ISP gateway network. A different mode can behave differently: Xfinity Bridge Mode disables the gateway’s private Wi-Fi as part of the switch.
 
 ## The Bottom Line
 
-To use your own router cleanly behind ISP fiber or cable hardware, enable IP Passthrough or Bridge Mode inside the carrier gateway console and turn off the carrier box's Wi-Fi radios.
+Keep the provider’s working setup if all you need is better coverage. If your own router needs to take over routing, confirm your exact equipment and the provider-supported mode, make one change at a time, and verify a wired or wireless client on your router can browse before removing the old network.
 
 VB
 
-Written & Tested by [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
+SourcesAT&T, Verizon, CenturyLink, Quantum Fiber and Xfinity documentation
 
-Updated Nov 11, 2026
+Updated Dec 18, 2026
 
 ### Default Gateway Directories & Subnets
 
@@ -94,4 +101,4 @@ VB
 
 [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) Network Support Engineer • 12+ Yrs
 
-Verified against physical gateway hardware in the **RouterIPHub Engineering Lab**.
+Based on manufacturer and provider documentation.
