@@ -1,270 +1,163 @@
-# myrepeater.net — Wireless-N Repeater Setup & 192.168.1.254 Login
+# myrepeater.net: Wireless-N Repeater Login and Setup
 
 Canonical HTML: https://routeriphub.com/extenders/myrepeater-net/
 
-Technical Guide
+**Quick answer:** If your repeater’s setup card lists `myrepeater.net`, join the Wi-Fi network named on that card and type the address into your browser. The backup IP varies by model. Dartwood’s Wireless-N guide lists `192.168.11.1`. Use `192.168.1.254` only if your own instructions specify it.
 
-
-If you searched `myrepeater.net` expecting to open your Wireless-N repeater, you are in the right place—but the page will only load when your phone or computer is connected directly to the repeater. `myrepeater.net` is a local setup address used by many generic Wireless-N repeaters cataloged in our [Wi-Fi extenders directory](https://routeriphub.com/extenders/), while `192.168.1.254` is the default management IP address for these devices.
-
-Quick Answer
-
-`myrepeater.net` is the local setup portal for many Wireless-N Wi-Fi repeaters, and `192.168.1.254` is the default IP address used to access the repeater’s admin page.
-
-Connect your phone or computer directly to the repeater’s Wi-Fi network or Ethernet port, then enter one of these addresses in your browser:
-
-| Access Method | Address | When to Use It |
-| --- | --- | --- |
-| **Repeater setup domain** | `http://myrepeater.net` | First choice for most Wireless-N 300Mbps repeaters |
-| **Default fallback IP** | `http://192.168.1.254` | Use when the domain does not load or no DHCP server is detected |
-
-Default Login Credentials:
-
-- **Username:** `admin`
-- **Password:** `admin` (or leave blank / `password` on some generic revisions)
-
-Some models may use a blank password, `password`, or credentials printed on the repeater label. If the repeater was configured before, use the admin password you created during setup.
-
-[Open http://myrepeater.net →](http://myrepeater.net)   [Open http://192.168.1.254](http://192.168.1.254)   [All Wi-Fi Extenders](https://routeriphub.com/extenders/)
-
-[Image: Three-step Wireless-N repeater setup diagram: connect to Wireless-N Wi-Fi, visit myrepeater.net or 192.168.1.254, and log in with admin/admin]
-
-Standard Wireless-N repeater login steps using http://myrepeater.net or fallback gateway 192.168.1.254.
+A repeater’s setup page usually works before internet access does. A phone telling you the setup network has no internet is not, on its own, a reason to leave it. Check that the phone is still connected to the repeater before changing any settings.
 
 ## Which Repeaters Use myrepeater.net?
 
-`myrepeater.net` is commonly used by unbranded, generic, and older Wireless-N repeaters rather than one single manufacturer. These devices are often sold under different brand names but share similar internal setup interfaces.
+A label that says “Wireless-N” describes a wireless standard. It doesn’t identify the manufacturer, setup address, or login. Look for an exact model and any revision next to the serial number or on the setup card. Use that information to choose a manual.
 
-| Repeater Type | Common Models / Labels | Default IP | Setup URL |
-| --- | --- | --- | --- |
-| **Generic Wireless-N repeater** | 300Mbps Wireless-N Repeater, Wi-Fi Range Extender | `192.168.1.254` | [http://myrepeater.net](http://myrepeater.net) |
-| **Wall-plug Wi-Fi extender** | WN518N2-style repeaters, generic 300Mbps extenders | `192.168.1.254` | [http://myrepeater.net](http://myrepeater.net) |
-| **Rebranded Wireless-N repeater** | Sold under multiple local or online-store brands | `192.168.1.254` | [http://myrepeater.net](http://myrepeater.net) |
-
-The default IP is mainly a **fallback address**. After the repeater connects to your router in Repeater or [Access Point (AP) mode](https://routeriphub.com/howto/two-routers-access-point-mode/), your router may assign it a new dynamic LAN IP through DHCP.
+| What you can verify | Address to enter | What not to assume |
+| --- | --- | --- |
+| Your setup card names `myrepeater.net` | Enter that hostname while connected to your own repeater as directed | A matching hostname doesn’t mean another model’s IP or reset steps apply |
+| You have the Wireless-N model shown in [Dartwood’s printed manual](https://device.report/m/99b582eaae761409cbde42cadcf63fd2854397548dfb41decb390c2a96e20c6a.pdf) | `myrepeater.net` or `192.168.11.1` for setup | Don’t substitute a different IP from another Wireless-N guide |
+| Your own label names a different setup IP | Enter the exact IP on the label or model guide | `192.168.1.254` isn’t universal and might belong to your main router |
+| No readable model, address, or instructions | Identify the model from the box or seller’s documentation first | Don’t enter a Wi-Fi password into a search result claiming to be the login |
 
 ## Network Role: Repeater vs. Router
 
-| Device | Typical Address | What It Controls |
-| --- | --- | --- |
-| **Main router / gateway** | Often `192.168.1.1` or `192.168.0.1` | Internet connection, DHCP, firewall, primary Wi-Fi |
-| **Wireless-N repeater before setup** | `192.168.1.254` | Repeater setup, Wi-Fi extension, local settings |
-| **Wireless-N repeater after pairing** | New DHCP-assigned IP | Extended Wi-Fi coverage and connected devices |
-| **Phone, laptop, or smart TV** | Assigned by router | Ordinary client device on your network |
+The home router connects the household to the internet. A repeater in wireless repeater mode links to the home network over Wi-Fi and extends coverage from there. The management page you need depends on which device you want to change.
 
-So, if `192.168.1.254` does not open your main router’s admin page, that is expected. This address is intended to reach the **Wireless-N repeater**, not the router itself.
+| Device or stage | What to look for | What the page controls |
+| --- | --- | --- |
+| Main router | Your device’s default gateway on home Wi-Fi | Main Wi-Fi, ISP connection, and attached devices |
+| Unconfigured repeater | Setup Wi-Fi and address in the matching instructions | First-time pairing and the extended network |
+| Repeater already in service | Confirmed management address in the router’s device list, if the repeater appears there | Repeater-specific settings |
+| Wired access point | Model instructions for [AP mode](https://routeriphub.com/extenders/ap-setup/), if supported | Wi-Fi from a wired uplink rather than a wireless hop |
 
 ## Diagnostic: What Are You Trying to Do?
 
-| Your Situation | What You Actually Need | What to Do |
+| What you see | First check | What to do next |
 | --- | --- | --- |
-| **You want to set up a new Wireless-N repeater** | Repeater setup wizard | Connect to the repeater and open `http://myrepeater.net` or `http://192.168.1.254` |
-| **You want to change repeater settings** | Wireless-N repeater admin page | Connect directly to the repeater and log in using the correct credentials |
-| **You want to log into your main router** | Router gateway address | Use [192.168.1.1](https://routeriphub.com/ip/192-168-1-1/), [192.168.0.1](https://routeriphub.com/ip/192-168-0-1/), or the address printed on your router |
-| **myrepeater.net will not load** | Direct repeater connection | Connect to the repeater’s Wi-Fi or Ethernet port, then retry |
-| **The repeater is already paired** | Its new DHCP-assigned IP | Check the main router’s Attached Devices or DHCP client list |
-| **You forgot the repeater password** | Factory reset | Hold the Reset button until the LED changes, then set it up again |
+| First setup, and the extender’s Wi-Fi is visible | Compare its name with the card | Join it and open the documented local address |
+| A public page or your ISP’s sign-in opens | Check the connected network and the address bar | Close the page without entering credentials; reconnect directly to the repeater |
+| The extended Wi-Fi works, but the setup address is dead | Check the router’s device list for a matching repeater | Use its verified LAN address if your model supports management from the home network |
+| Setup page loads but sign-in fails | Confirm whether your model asks for an admin login or a Wi-Fi network key | Use the previously set password or the model’s documented recovery |
+| The extended network is visible but has no internet | Test the main Wi-Fi separately | If the main Wi-Fi works, test the repeater beside the router before changing its settings |
 
 ## Why myrepeater.net May Not Load
 
-`myrepeater.net` is not a public website. It is a local address that works only when your device is connected directly to the Wireless-N repeater.
+The hostname is a local setup shortcut for units that document it. Typing it into web search reaches a search engine, not your repeater. Your browser can also get the wrong result if the phone reconnects to your usual Wi-Fi after seeing that the setup network has no internet.
 
-If you are connected to your main router’s Wi-Fi instead of the repeater, the browser cannot resolve `myrepeater.net`. Connect to the repeater’s setup Wi-Fi network or use an Ethernet cable, then try again.
-
-[Image: Network diagram showing myrepeater.net and 192.168.1.254 behavior before repeater pairing vs after connecting to the main router]
-
-Before vs. after pairing IP routing explaining why myrepeater.net requires direct repeater connection or router DHCP lookup.
+The factory address and the address in use after pairing can differ. If you’re trying to find the main router, use the [router settings guide](https://routeriphub.com/howto/access-my-router-settings-page/) instead. Don’t use whatever page happens to open as evidence that you reached the right device.
 
 ## Step-by-Step: Set Up a Wireless-N Repeater
 
-Step 1
-
 ### Plug in the repeater
 
-Place the Wireless-N repeater near your main router during the first-time setup. Wait for it to power on completely before connecting to it.
-
-Step 2
+Start near the home router. Wait for the startup indicator described in the manual. If the unit was used before and doesn’t show its setup network, try finding it on the home network before assuming it needs to be erased.
 
 ### Connect to the repeater
 
-On your phone or computer, open the Wi-Fi list and connect to the repeater’s default Wi-Fi network. The network name may look like **Wireless-N**, **Repeater**, **WiFi-Repeater**, or another name printed on the device label. If the repeater has an Ethernet port, you can also connect directly using an Ethernet cable.
-
-Step 3
+Find the setup name printed for your unit, then check the connected network in your device settings. Some models offer a direct wired setup from a computer. Use the port and connection described in the manual; disable the computer’s Wi-Fi briefly if it masks which connection you’re testing.
 
 ### Open the setup page
 
-In your browser address bar, enter one of the following:
- • `http://myrepeater.net`
- • `http://192.168.1.254`
- Do not type the address into a Google or Bing search box. Enter it directly into the browser address bar.
-
-Step 4
+Enter the documented hostname or backup IP in the address bar. Stop if the browser opens a public site, a payment page, or an unrelated device. Confirm it’s the repeater’s interface before entering a password. A browser window that happens to load a page isn’t enough.
 
 ### Log in
 
-For many Wireless-N repeaters, use:
- • **Username:** `admin`
- • **Password:** `admin`
- If that does not work, try a blank password, `password`, or credentials printed on the repeater label.
-
-Step 5
+Use the credentials documented for that exact device if it’s at factory settings. If it has already been set up, use the management password chosen for it. The home Wi-Fi password usually belongs in the next part, when the repeater joins the router; it is not a replacement for the management login.
 
 ### Choose your home Wi-Fi network
 
-The setup wizard will scan for nearby Wi-Fi networks. Select your main router’s network, enter its Wi-Fi password, and follow the prompts to complete the repeater setup.
-
-Step 6
+Select Repeater or the equivalent wireless extension mode shown by your manual. Select the home SSID you can positively identify and enter its Wi-Fi password there. If you can choose a different extended Wi-Fi name, keeping it distinct during setup makes the test easier. Save and let the device finish restarting.
 
 ### Move the repeater to its final location
 
-After setup, unplug the repeater and place it halfway between your router and the dead zone (refer to our [mesh and extender backhaul placement guide](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/)). Do not place it too far from the router, because a weak incoming signal will also create a weak extended signal.
+Join the newly extended Wi-Fi and load a page with mobile data off. Restore mobile data after the check. Move the repeater toward the room with weak coverage only when it works near the router. Try an intermediate outlet and retest in the room where you actually use it. The [backhaul placement guide](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/) explains why a strong signal from the repeater can still hide a weak connection back to the router.
 
 ## If myrepeater.net Will Not Load
 
-### 1. Connect directly to the repeater
-
-Disconnect from your main router’s Wi-Fi and connect to the Wireless-N repeater’s Wi-Fi network. Alternatively, connect a computer to the repeater using an Ethernet cable and disable Wi-Fi on that computer.
-
-### 2. Turn off mobile data and VPN
-
-On a phone, disable mobile data, VPNs, and proxy settings. The repeater’s setup network may not have internet access, and your phone may try to route the request through cellular data instead.
-
-### 3. Use the browser address bar
-
-Type `http://myrepeater.net` directly into the browser address bar. Do not search for it in Google, Bing, or another search engine.
-
-### 4. Try the fallback IP
-
-Enter `http://192.168.1.254` in the browser. This address works when the Wireless-N repeater is in factory condition or cannot detect a DHCP server.
-
-### 5. Check your device IP address (Set Temporary Static IP)
-
-If your device shows an IP address starting with `169.x.x.x` or `0.0.0.0`, the repeater may not have assigned a valid DHCP address. Set a temporary static IP in the `192.168.1.x` range, such as `192.168.1.100`, with subnet mask `255.255.255.0` and gateway `192.168.1.254`. After setup, switch your device back to automatic DHCP.
-
-### 6. Try another browser or private window
-
-Open an Incognito or InPrivate window, disable browser extensions, and try Chrome, Edge, Firefox, or Safari. This helps rule out cached DNS results, extensions, or browser-security warnings.
-
-### 7. Find the repeater’s new IP
-
-If the repeater is already paired, log into your main router and open the **Attached Devices**, **Connected Devices**, or **DHCP Client List** page. Find the Wireless-N repeater, copy its assigned IP address, and enter that IP into your browser.
+1. **Check the connected network again.** An extender broadcasting a network and your phone joining it are separate events. Select the extender’s setup Wi-Fi explicitly.
+2. **Keep the test local.** Temporarily turn off mobile data if your phone falls back to it. If a managed VPN blocks local access, use a trusted personal device instead of overriding work security.
+3. **Use the browser address bar.** Type the documented hostname without extra words or suffixes. Don’t follow an address that leads to a setup service on the public internet.
+4. **Use the model’s documented fallback.** On the Dartwood model above, it is `192.168.11.1`. Only use a different listed IP when it matches your own unit.
+5. **Check automatic addressing.** Leave the phone or laptop set to obtain its address automatically unless the manual supplies exact manual settings. A Windows `169.254.x.x` address indicates that the computer didn’t receive an IPv4 lease. Rejoin the setup Wi-Fi or try the documented wired method rather than setting a random static IP.
+6. **Try another trusted browser or device.** This can help separate a device-specific problem from an extender problem. It isn’t a way to bypass a security warning on an unexpected site.
+7. **Find the repeater’s address after pairing.** Open the main router’s attached-device or DHCP list and compare the repeater name and address with its label or settings. Confirm the identity of the page before signing in. If no matching entry appears, consult the model’s own management instructions before resetting it.
 
 ## Factory Reset a Wireless-N Repeater
 
-Reset the repeater only if you cannot log in, are moving it to a new router, or the setup page will not load after troubleshooting.
+A reset clears the pairing and can interrupt anything using the extended network. If the main Wi-Fi password changed and you can still sign in to the repeater, try updating its connection there first. Record the current settings and confirm you have the correct setup instructions before resetting.
 
-1. Keep the Wireless-N repeater powered on.
-2. Find the small **Reset** or **RST** button or pinhole on the side, bottom, or back panel.
-3. Press and hold it with a paperclip for about **8–10 seconds**.
-4. Release when the indicator lights blink or the repeater restarts.
-5. Wait for the repeater to reboot completely.
-6. Reconnect to the repeater’s Wi-Fi network and open `http://myrepeater.net` or `http://192.168.1.254`.
-
-Reset times can vary by model. If 8–10 seconds does not work, try holding the button for up to 15 seconds while watching the LED behavior.
+Use only the reset procedure for that exact model and revision. Don’t borrow a hold time from a similar-looking unit or press WPS in place of Reset. After the documented reset, check that the expected setup network reappears, then start again with the model’s setup address. If you don’t know how to complete setup from scratch, leave a working repeater alone.
 
 ## Wireless-N Repeater vs. Router Login
 
-| Login Type | Address | Default Credentials |
-| --- | --- | --- |
-| **Wireless-N repeater** | `http://myrepeater.net` or `192.168.1.254` | Often `admin` / `admin`; some models use a blank password |
-| **Main router** | Usually `192.168.1.1` or `192.168.0.1` | Router-specific credentials or password created during setup |
-
-Do not confuse the Wireless-N repeater login with the main router login. A repeater extends your existing Wi-Fi signal; it does not replace your router or manage your internet connection.
+The router and repeater can have different admin passwords, even when the two Wi-Fi networks use the same key. To manage the router, use the gateway shown on your home network. For example, [192.168.1.254](https://routeriphub.com/ip/192-168-1-254/) may be the main gateway on a particular network, while a different model may use that address for initial repeater setup. Check the device you reached; the digits alone don’t identify it.
 
 ## Common Mistakes
 
-- **Trying `myrepeater.net` while connected to the main router.** Connect directly to the repeater’s Wi-Fi network or Ethernet port first.
-- **Assuming `192.168.1.254` opens the main router.** It is the Wireless-N repeater’s factory management address, not a typical router gateway address.
-- **Using the wrong credentials.** Many repeaters use `admin` / `admin`, but some use a blank password, `password`, or label-printed credentials.
-- **Using mobile data during setup.** Turn off mobile data, VPNs, and proxies before opening the local setup page.
-- **Resetting before checking the DHCP list.** If the repeater is already paired, its new IP may be listed in your router’s client list.
+- Applying one manufacturer’s steps to every plug-in repeater called Wireless-N.
+- Turning a setup hiccup into an outage by resetting the main router.
+- Assuming two identical Wi-Fi names mean a phone chose the extender. Verify the connected access point if possible or use a distinct name while testing.
+- Reusing the default management password on a device that allows you to change it. Set a distinct one and save it securely.
 
 ## Common Typos to Watch Out For
 
-Misspelling the repeater domain or IP address is the most common reason the setup portal fails to load:
-
-myrepeater.net.com → http://myrepeater.net
-
-myrepeater.net login → http://myrepeater.net
-
-192.168.l.254 → http://192.168.1.254
-
-192.168.1.25O → http://192.168.1.254
-
-192.168.1.25 → http://192.168.1.254
+Type `myrepeater.net` exactly if your manual uses it. Don’t add `.com`, the word “login,” or a new prefix. An IP address uses digits, so check that `1` isn’t the letter `l` and `0` isn’t the letter `O`.
 
 ## Frequently Asked Questions
 
-Is myrepeater.net a real website?
+### Is myrepeater.net a real website?
 
-No. It is a local setup address used by many Wireless-N repeaters. It only works when your phone or computer is connected directly to the repeater’s Wi-Fi network or Ethernet port.
+On repeaters that document it, the name is used for local administration. A search result or a page over your normal internet connection is not evidence that it is your hardware. Verify the setup network before opening the documented local address.
 
-What is the default password for a Wireless-N repeater?
+### What is the default password for a Wireless-N repeater?
 
-Many Wireless-N repeaters use `admin` as both the username and password. Some models use a blank password, `password`, or credentials printed on the device label.
+There’s no universal password. Use the login stated for the exact model and revision or the password chosen when it was configured. A model that asks you to create one has no pre-existing password for you to guess.
 
-Why does myrepeater.net not work?
+### Why does myrepeater.net not work?
 
-The most common reason is that you are connected to your main router instead of the Wireless-N repeater. Other causes include mobile data, VPN interference, browser search behavior, or the repeater already receiving a new DHCP-assigned IP address.
+Check the active Wi-Fi network and then the address format. If the repeater has already been paired, look for its confirmed management IP or model-specific instruction for post-setup access. If the manual doesn’t list the hostname, don’t use it.
 
-How do I find my Wireless-N repeater after setup?
+### How do I find my Wireless-N repeater after setup?
 
-Log into your main router and open the connected-devices or DHCP client list. Find the Wireless-N repeater, copy its assigned IP address, and enter that address in your browser.
+On the home network, look in your router’s device list for a matching name or MAC address. Some devices or modes don’t appear by their retail names. If unsure, compare the list before and after powering only the repeater off and on, when doing so won’t interrupt anyone’s work.
 
-Can I use myrepeater.net on a phone?
+### Can I use myrepeater.net on a phone?
 
-Yes. Connect your phone to the repeater’s Wi-Fi network, turn off mobile data and VPN, then enter `http://myrepeater.net` or `http://192.168.1.254` in the browser address bar.
+Yes, if the repeater documents browser setup on a phone and you’re connected to its setup Wi-Fi. If the phone switches away because it sees no internet, reconnect and test with mobile data temporarily off. Restore it afterward.
 
 ### The Bottom Line
 
-**myrepeater.net almost always means you are trying to reach a Wireless-N Wi-Fi repeater, not your main router.** Connect directly to the repeater, enter `http://myrepeater.net` or `http://192.168.1.254` in the browser address bar, and use the correct credentials for your model. If the page will not load, check the repeater’s new DHCP-assigned IP in your router’s client list.
+Start with the label, stay on the repeater’s network, and confirm the page belongs to it before signing in. When an already-working extender stops answering at its setup address, check how the model supports management after pairing before considering a factory reset.
 
 VB
 
-Written & Tested by [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
+Site owner[Vikas Behl](https://routeriphub.com/authors/vikas-behl/)12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Reviewed by [RouterIPHub Technical Lab](https://routeriphub.com/about/) ✓ Hardware Verified
+**Sources:** Dartwood’s manufacturer instructions for the model example; [Microsoft’s automatic IPv4 addressing documentation](https://learn.microsoft.com/en-us/windows-server/troubleshoot/how-to-use-automatic-tcpip-addressing-without-a-dh) for interpreting `169.254` addresses. No physical testing is claimed.
 
-Last Updated December 2026
-
-### Extender Setup & Mesh Optimization Guides
-
-Detailed walk-throughs for Wi-Fi range extenders, access point configuration, and backhaul:
-
-[Mesh Backhaul & Node Placement →](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/)[Connect Two Routers (AP Mode) →](https://routeriphub.com/howto/two-routers-access-point-mode/)[How to Access Router Settings →](https://routeriphub.com/howto/access-my-router-settings-page/)[Hard Reset Procedure →](https://routeriphub.com/howto/30-second-hard-factory-reset/)[Change Wi-Fi Password →](https://routeriphub.com/howto/change-wifi-password/)
-
-### Related Extender & Router Gateway IPs
-
-[192.168.1.250 Extender IP →](https://routeriphub.com/ip/192-168-1-250/)[192.168.1.1 Main Router →](https://routeriphub.com/ip/192-168-1-1/)[192.168.0.1 Alt Gateway →](https://routeriphub.com/ip/192-168-0-1/)[All Gateway IPs →](https://routeriphub.com/ip/)
-
-### Peer Extender Setup Portals & Tools
-
-[NETGEAR mywifiext.net →](https://routeriphub.com/extenders/mywifiext-net/)[TP-Link Repeater Guide →](https://routeriphub.com/extenders/tplinkrepeater-net/)[Linksys Extender Setup →](https://routeriphub.com/extenders/extender-linksys-com/)[All Wi-Fi Extenders Hub →](https://routeriphub.com/extenders/)[Auto-Detect Gateway →](https://routeriphub.com/tools/detect-gateway/)
+Last UpdatedDec 18, 2026
 
 ### Table of Contents
 
-- [→ Which Repeaters Use myrepeater.net?](https://routeriphub.com/extenders/myrepeater-net/#which-repeaters-use-myrepeater-net)
-- [→ Network Role: Repeater vs. Router](https://routeriphub.com/extenders/myrepeater-net/#network-role-repeater-vs-router)
-- [→ Diagnostic: What Are You Trying to Do?](https://routeriphub.com/extenders/myrepeater-net/#diagnostic-what-are-you-trying-to-do)
-- [→ Why myrepeater.net May Not Load](https://routeriphub.com/extenders/myrepeater-net/#why-myrepeater-net-may-not-load)
-- [→ Step-by-Step: Set Up a Wireless-N Repeater](https://routeriphub.com/extenders/myrepeater-net/#step-by-step-set-up-a-wireless-n-repeater)
-- [→ If myrepeater.net Will Not Load](https://routeriphub.com/extenders/myrepeater-net/#if-myrepeater-net-will-not-load)
-- [→ Factory Reset a Wireless-N Repeater](https://routeriphub.com/extenders/myrepeater-net/#factory-reset-a-wireless-n-repeater)
-- [→ Wireless-N Repeater vs. Router Login](https://routeriphub.com/extenders/myrepeater-net/#wireless-n-repeater-vs-router-login)
-- [→ Common Mistakes](https://routeriphub.com/extenders/myrepeater-net/#common-mistakes)
-- [→ Common Typos to Watch Out For](https://routeriphub.com/extenders/myrepeater-net/#common-typos-to-watch-out-for)
-- [→ Frequently Asked Questions](https://routeriphub.com/extenders/myrepeater-net/#frequently-asked-questions)
+- [Which Repeaters Use myrepeater.net?](https://routeriphub.com/extenders/myrepeater-net/#which-repeaters-use-myrepeater-net)
+- [Network Role: Repeater vs. Router](https://routeriphub.com/extenders/myrepeater-net/#network-role-repeater-vs-router)
+- [Diagnostic: What Are You Trying to Do?](https://routeriphub.com/extenders/myrepeater-net/#diagnostic-what-are-you-trying-to-do)
+- [Why myrepeater.net May Not Load](https://routeriphub.com/extenders/myrepeater-net/#why-myrepeater-net-may-not-load)
+- [Step-by-Step: Set Up a Wireless-N Repeater](https://routeriphub.com/extenders/myrepeater-net/#step-by-step-set-up-a-wireless-n-repeater)
+- [If myrepeater.net Will Not Load](https://routeriphub.com/extenders/myrepeater-net/#if-myrepeater-net-will-not-load)
+- [Factory Reset a Wireless-N Repeater](https://routeriphub.com/extenders/myrepeater-net/#factory-reset-a-wireless-n-repeater)
+- [Wireless-N Repeater vs. Router Login](https://routeriphub.com/extenders/myrepeater-net/#wireless-n-repeater-vs-router-login)
+- [Common Mistakes](https://routeriphub.com/extenders/myrepeater-net/#common-mistakes)
+- [Common Typos to Watch Out For](https://routeriphub.com/extenders/myrepeater-net/#common-typos-to-watch-out-for)
+- [Frequently Asked Questions](https://routeriphub.com/extenders/myrepeater-net/#frequently-asked-questions)
 
-### Extender Specs
+### Extender login details
 
-- Brand::; Wireless-N
-- Local Domain::; myrepeater.net
-- Fallback IP::; 192.168.1.254
-- Default Admin::; admin
-- Default Password::; admin
-- Hardware Series::; Generic 300Mbps Wireless-
+**Setup address:** Use the matching device instructions
+
+**Dartwood example:** 192.168.11.1
+
+**After pairing:** Check the router device list
 
 ### Related Wireless-N Guides
 
@@ -274,7 +167,3 @@ Detailed walk-throughs for Wi-Fi range extenders, access point configuration, an
 - [→ Subnet Calculator](https://routeriphub.com/tools/subnet-calculator/)
 - [→ mywifiext.net Setup](https://routeriphub.com/extenders/mywifiext-net/)
 - [→ tplinkrepeater.net Setup](https://routeriphub.com/extenders/tplinkrepeater-net/)
-
-### Editorial Verification
-
-Verified and maintained by **Vikas Behl** and the RouterIPHub Technical Testing Lab. Tested on Wireless-N myrepeater.net hardware under controlled lab conditions.
