@@ -4,6 +4,10 @@ Canonical HTML: https://routeriphub.com/extenders/
 
 **Quick answer:** For a new or reset extender, join the setup Wi-Fi named on its label or in the manual, then use the address for that model. For an extender that’s already paired, look for its current IP in the main router’s connected-device list. If the login page belongs to the router, stop before entering a password.
 
+[Image: Home Wi-Fi router on a console and a plug-in range extender in the hallway]
+
+A home router and a plug-in extender serve different roles on the network.
+
 ## Major Extender Brands: Setup Domains & Fallback IPs
 
 Check the model number and hardware revision on the extender before choosing a guide. A setup address applies to a particular device and connection state. Three extenders that show the same number in a manual can still use different setup networks, admin prompts, or reset procedures.
