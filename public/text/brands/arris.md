@@ -1,60 +1,77 @@
-# Arris Router Login Directory
+# ARRIS Router Login: Find the Right IP for Your Model
 
 Canonical HTML: https://routeriphub.com/brands/arris/
 
 Brand Directory
 
 
-Dominant DOCSIS cable modem and gateway manufacturer behind the SURFboard SB8200 and G36 series.
+Check the model printed on your ARRIS device before opening a login page. Many SURFboard Wi-Fi gateways use `192.168.0.1`. The SB8200 cable modem uses `192.168.100.1` for its status page instead. AT&T gateways such as the NVG589 use `192.168.1.254`. If you have a separate Wi-Fi router, use that router to change Wi-Fi settings.
 
-Standard Arris Default Settings
+## Find your ARRIS login address by model
 
-Default IP: **192.168.0.1, 192.168.100.1** • Credentials: **admin / password**
+Look for **Model** on the underside or back of the unit. The Wi-Fi network name can be changed, so it’s not a reliable way to identify the hardware.
 
-Web Domains: N/A (Direct IP)
+| Model on the label | Where to start | What you should see |
+| --- | --- | --- |
+| SURFboard G34, G36, G54 | [192.168.0.1](https://routeriphub.com/ip/192-168-0-1/) | ARRIS Web Manager login or first-time setup wizard |
+| SURFboard SBG8300, SBG10, SBG7400AC2, SBG7600AC2, SBG6900-AC | `192.168.0.1` | ARRIS gateway settings. The login method depends on the model and how it was set up. |
+| SURFboard SB8200 | [192.168.100.1](https://routeriphub.com/ip/192-168-100-1/) | Cable modem Web Manager login or connection status, depending on firmware. No Wi-Fi settings. |
+| AT&T BGW210-700 or NVG589 | [192.168.1.254](https://routeriphub.com/ip/192-168-1-254/) | AT&T gateway page. Some changes prompt for the Device Access Code. |
 
-[Open Arris Admin (192.168.0.1) →](http://192.168.0.1)   [Get SURFboard Central App](https://apps.apple.com/app/surfboard-central/id1454519659)
+These are starting addresses, not promises. If a gateway’s LAN address was changed, use the current address from your device’s network settings. If your internet provider supplied the gateway, follow its instructions for the exact model.
 
-## Arris Hardware Models Database
+## Sign in to an ARRIS Wi-Fi gateway
 
-| Model Name | Default IP | Username | Password | Action |
-| --- | --- | --- | --- | --- |
-| [**Arris SURFboard G54**](https://routeriphub.com/routers/arris-surfboard-g54/) | 192.168.0.1 | admin | password | [Setup Sheet →](https://routeriphub.com/routers/arris-surfboard-g54/) |
-| [**Arris SURFboard G36**](https://routeriphub.com/routers/arris-surfboard-g36/) | 192.168.0.1 | admin | password | [Setup Sheet →](https://routeriphub.com/routers/arris-surfboard-g36/) |
-| [**Arris SURFboard G34**](https://routeriphub.com/routers/arris-surfboard-g34/) | 192.168.0.1 | admin | password | [Setup Sheet →](https://routeriphub.com/routers/arris-surfboard-g34/) |
-| [**Arris SURFboard SBG8300**](https://routeriphub.com/routers/arris-surfboard-sbg8300/) | 192.168.0.1 | admin | password | [Setup Sheet →](https://routeriphub.com/routers/arris-surfboard-sbg8300/) |
-| [**Arris SURFboard SBG7600AC2**](https://routeriphub.com/routers/arris-surfboard-sbg7600ac2/) | 192.168.0.1 | admin | password | [Setup Sheet →](https://routeriphub.com/routers/arris-surfboard-sbg7600ac2/) |
-| [**Arris SURFboard SBG7400AC2**](https://routeriphub.com/routers/arris-surfboard-sbg7400ac2/) | 192.168.0.1 | admin | password | [Setup Sheet →](https://routeriphub.com/routers/arris-surfboard-sbg7400ac2/) |
-| [**Arris SURFboard SBG6900-AC**](https://routeriphub.com/routers/arris-surfboard-sbg6900-ac/) | 192.168.0.1 | admin | password | [Setup Sheet →](https://routeriphub.com/routers/arris-surfboard-sbg6900-ac/) |
-| [**Arris SURFboard SBG10**](https://routeriphub.com/routers/arris-surfboard-sbg10/) | 192.168.0.1 | admin | password | [Setup Sheet →](https://routeriphub.com/routers/arris-surfboard-sbg10/) |
-| [**Arris NVG589**](https://routeriphub.com/routers/arris-nvg589/) | 192.168.1.254 | admin | Sticker password | [Setup Sheet →](https://routeriphub.com/routers/arris-nvg589/) |
-| [**Arris BGW210-700**](https://routeriphub.com/routers/arris-bgw210-700/) | 192.168.1.254 | admin | Sticker Access Code | [Setup Sheet →](https://routeriphub.com/routers/arris-bgw210-700/) |
+1. Connect to your gateway’s main Wi-Fi network or use an Ethernet cable. Start there even if the internet is down; you’re trying to reach a device on your own network.
+2. Enter the address for your model in the browser’s address bar. Confirm that the page identifies the device you expect before typing any credentials. If another brand appears, check whether you’re connected to a different router.
+3. Follow the screen you actually see:
 
-## Arris Login Workflow, Firmware Recovery & Subnet Notes
+| Screen | What to do |
+| --- | --- |
+| First-time setup wizard | Follow the wizard to create an admin password. ARRIS documents this setup for the [G34 and G36](https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/G34-G36-Web-Manager-First-Time-Login/). |
+| Username and password | Use the gateway admin credentials set during installation. The password you use to join Wi-Fi may be different. If nobody knows the original settings, check the manual for that model rather than guessing. |
+| Email and password on an SBG8300 after app setup | ARRIS documents using the email and password used in the [SBG8300 app setup](https://arris.my.salesforce-sites.com/consumers/articles/knowledge/SBG8300-Troubleshooting-Internet-Connection). Use this route if the screen asks for email. |
+| AT&T Device Access Code prompt | Use the configured access code. If it hasn’t been changed, check the label for the Device Access Code, not the Wi-Fi password. |
 
-### Local Web Portal vs. SURFboard Central App
+Once you’re in the right gateway, follow the [Wi-Fi password change guide](https://routeriphub.com/howto/change-wifi-password/) if that’s all you came to do. Expect connected devices to need the new password.
 
-While the **SURFboard Central App** handles quick Wi-Fi password updates and device blocking via cloud sync, direct access to `192.168.0.1, 192.168.100.1` or `N/A (Direct IP)` unlocks full LAN DHCP reservations, port forwarding, QoS, and offline emergency recovery when internet connectivity is down.
+## Check the status of an ARRIS cable modem
 
-### Reset & Firmware Recovery
+If coax goes into the SB8200 and an Ethernet cable runs from it to a separate Wi-Fi router, you have two devices with different jobs. The modem handles the cable connection; the router manages your Wi-Fi. Open `192.168.100.1` to check the modem, not to change the wireless password.
 
-DOCSIS SURFboard modems pull ISP configuration files automatically on coax boot; holding Reset for 15 seconds wipes local Wi-Fi/admin customizations while retaining carrier DOCSIS provisioning.
+[ARRIS’s SB8200 instructions](https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SB8200-Web-Manager-Access/) distinguish firmware that opens the connection page directly from firmware that shows a sign-in prompt. A connection page without a prompt can be normal. If the address won’t open through your router, consult the SB8200 instructions before disconnecting anything; moving the Ethernet cable interrupts the connection for other users.
 
-### Avoiding Arris IP Collisions Behind ISP Modems
+## ARRIS login page won’t open?
 
-If your ISP modem operates on the same `192.168.0.1` subnet, connecting a Arris router to the modem's LAN port triggers an IP collision or forces the router onto a secondary subnet (such as `192.168.0.1` or `10.0.0.1`). Resolve this permanently by setting your ISP gateway to **Bridge / [IP Passthrough](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/) Mode** or switching the Arris unit to **Access Point Mode** before wiring Ethernet.
+| What happens | What to check next |
+| --- | --- |
+| The address times out | Rejoin your main network. For a gateway in router mode, find the current **Router** or **Default Gateway** address using the [router settings guide](https://routeriphub.com/howto/access-my-router-settings-page/). That address identifies the router your device uses; it won’t necessarily identify a separate cable modem. |
+| Another router’s page opens | Look at which device your Wi-Fi connects to. If there’s an ISP gateway and an extra router or mesh system, find out which is routing and which is in [access point mode](https://routeriphub.com/howto/two-routers-access-point-mode/) before changing either. |
+| The correct page opens but won’t accept the password | Check whether the prompt says username, email, or Device Access Code. Match it to the table above. Finding the right IP won’t recover a changed admin password. |
+| The browser shows an unexpected security warning | Stop before entering credentials. Verify that you’re on your own network, check the address, and follow the instructions for your exact model. |
 
-## Arris First-Time Login & Password Checklist
+### When is a factory reset worth considering?
 
-1. **Verify Physical Network Path:** Connect directly to the Arris primary LAN port or SSID and temporarily pause VPN tunnels or custom private DNS profiles that intercept local LAN resolution (`N/A (Direct IP)`).
-2. **Enter Verified Gateway Credentials:** Open `http://192.168.0.1` in Chrome, Safari, or Firefox and sign in with factory preset `admin / password` unless a randomized password is printed on the chassis sticker.
-3. **Inspect Chassis & Port Status Before Resetting:** Confirm the Power, WAN/Internet, and Wi-Fi LEDs are steady. If custom admin credentials were lost, perform a timed hardware reset while powered on and wait 2–3 minutes for DHCP services on `192.168.0.1, 192.168.100.1` to reinitialize.
-4. **Use Wired Ethernet Fallback When Unreachable:** If Wi-Fi drops during password updates or gateway pages time out over wireless, plug a laptop directly into LAN Port 1 with a patch cable before browsing to `http://192.168.0.1`.
-5. **Harden Firmware & Management Access:** Immediately replace default factory passwords, disable remote WAN administration unless VPN-protected, and check for signed firmware patches inside the web UI or **SURFboard Central App**.
+A reboot can clear a temporary connection problem, but it won’t restore a forgotten password. A factory reset can erase local settings. Before you press Reset, confirm the recovery instructions for the exact model and check with your provider if it supplied the equipment. Keep your Wi-Fi settings and any custom network configuration where you can find them.
 
-### Reachability Check for Arris Subnets
+## ARRIS model setup sheets
 
-Test if your computer or smartphone is currently connected to Arris's primary gateway (192.168.0.1):
+| Model | Starting address | Sign-in method |
+| --- | --- | --- |
+| [Arris SURFboard G54](https://routeriphub.com/routers/arris-surfboard-g54/) | `192.168.0.1` | Follow the first-time wizard or use your configured sign-in |
+| [Arris SURFboard G36](https://routeriphub.com/routers/arris-surfboard-g36/) | `192.168.0.1` | Follow the first-time wizard or use your configured sign-in |
+| [Arris SURFboard G34](https://routeriphub.com/routers/arris-surfboard-g34/) | `192.168.0.1` | Follow the first-time wizard or use your configured sign-in |
+| [Arris SURFboard SBG8300](https://routeriphub.com/routers/arris-surfboard-sbg8300/) | `192.168.0.1` | Follow the first-time wizard or use your configured sign-in |
+| [Arris SURFboard SBG7600AC2](https://routeriphub.com/routers/arris-surfboard-sbg7600ac2/) | `192.168.0.1` | Use the admin sign-in for your exact model |
+| [Arris SURFboard SBG7400AC2](https://routeriphub.com/routers/arris-surfboard-sbg7400ac2/) | `192.168.0.1` | Use the admin sign-in for your exact model |
+| [Arris SURFboard SBG6900-AC](https://routeriphub.com/routers/arris-surfboard-sbg6900-ac/) | `192.168.0.1` | Use the admin sign-in for your exact model |
+| [Arris SURFboard SBG10](https://routeriphub.com/routers/arris-surfboard-sbg10/) | `192.168.0.1` | Use the admin sign-in for your exact model |
+| [Arris NVG589](https://routeriphub.com/routers/arris-nvg589/) | `192.168.1.254` | AT&T Device Access Code if prompted |
+| [Arris BGW210-700](https://routeriphub.com/routers/arris-bgw210-700/) | `192.168.1.254` | AT&T Device Access Code if prompted |
+
+### Reachability check for 192.168.0.1
+
+Use this check if your ARRIS Wi-Fi gateway is expected at 192.168.0.1. It does not test the SB8200 status address or an AT&T gateway.
 
 ### Arris Setup & Configuration Guides
 

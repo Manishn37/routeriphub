@@ -11140,6 +11140,12 @@ def generate_brand_pages():
     </div>
   </main>
 """
+        if slug == "arris":
+            from arris_brand_editorial import CONTENT, DESCRIPTION, TITLE
+
+            title, desc, content = TITLE, DESCRIPTION, CONTENT
+            brand_collection_schema.update(name=TITLE, description=DESCRIPTION)
+
         full_html = get_header(title, desc, canonical, active_nav="brands", breadcrumbs=breadcrumbs, schemas_json_ld=[brand_collection_schema]) + content + get_footer()
         with open(os.path.join(b_dir, "index.html"), "w", encoding="utf-8") as f:
             f.write(full_html)
