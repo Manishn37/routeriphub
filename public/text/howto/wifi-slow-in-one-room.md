@@ -11,7 +11,7 @@ If Wi-Fi is fast near the router but slow in one room, test both spots with the 
 
 ## Set up one fair comparison
 
-Use the phone or laptop that has the problem. On an iPhone, open **Settings → Wi-Fi** and look for the checkmark beside your home network. On another device, check the name of the currently connected network rather than assuming it joined the right one. Avoid the guest network and any similarly named network from a second router.
+Use the phone or laptop that has the problem. On an iPhone, open **Settings → Wi-Fi** and look for the checkmark beside your home network. [Apple’s Wi-Fi steps](https://support.apple.com/en-us/111107) show where to find it. On another device, check the name of the currently connected network rather than assuming it joined the right one. Avoid the guest network and any similarly named network from a second router.
 
 [Image: iPhone Wi-Fi settings with a checkmark next to Home Wi-Fi.]
 
@@ -27,22 +27,22 @@ On a phone, temporarily turn off cellular data while testing so a weak Wi-Fi con
 
 If your mesh system shows which node a device is connected to, record that too. One Wi-Fi name can cover several nodes, so seeing the same name in both rooms doesn't mean your device was talking to the same unit.
 
+If your router or mesh app shows the device’s connected band, record that in each spot. A device can use **5 GHz** near the router and switch to **2.4 GHz** farther away without changing the network name. That can explain a lower result without proving the router is faulty. Leave the band settings unchanged while you compare.
+
 ## What your results tell you
 
 | What you see | What to check next |
 | --- | --- |
 | Fast by the router both times; slow in the room on two devices | Focus on the path into the room. Move the router or nearest node into the open, then repeat from the same spot. |
 | Slow in that room on only one device | Compare with a second device on the same network and in the same spot. If the second device works, troubleshoot the first device or its node connection before spending on new gear. |
-| Slow near the router and in the room | Test a computer over Ethernet at the main router if you can. A slow wired result on a known-good link is a reason to check the router’s internet connection or contact your provider. |
+| Slow near the router and in the room | Test a computer over Ethernet at the main router if you can. [Check the Ethernet link speed](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/) before treating the wired test as your baseline. A slow wired result on a known-good link is a reason to check the router’s internet connection or contact your provider. |
 | Full Wi-Fi bars near a mesh node, but speed still drops | Check the link between that node and the main unit. Full bars on the phone say little about that second link. See our [mesh backhaul and node placement guide](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/). |
 
 ## Try one change before buying an extender
 
-First try moving the router above furniture and out of a cabinet. If you already have a wireless mesh node or extender, try an outlet closer to the main unit instead of pushing the node farther into the dead zone. Check its link in the app or on the model’s signal light and rerun the two-spot test.
+First try moving the router above furniture and out of a cabinet. Walls and other obstructions can affect the signal; [Google’s Wi-Fi placement guidance](https://support.google.com/googlehome/answer/7578264?hl=en) explains what to look for. If you already have a wireless mesh node or extender, try an outlet closer to the main unit instead of pushing the node farther into the dead zone. Check its link in the app or on the model’s signal light and rerun the two-spot test.
 
 If that helps but the room still drops out, see how to [place a Wi-Fi extender](https://routeriphub.com/howto/install-wifi-extender/). If Ethernet already reaches the room, consider a [wired access point](https://routeriphub.com/howto/two-routers-access-point-mode/) instead of adding another wireless relay. If a speed test is fine but calls still break up, make one call from each spot under similar conditions before declaring the problem fixed.
-
-**Sources:** [Apple’s Wi-Fi settings guide](https://support.apple.com/en-us/111107) and [Google’s Wi-Fi performance and placement guidance](https://support.google.com/googlehome/answer/7578264/test-wi-fi-speed-to-devices-on-your-network).
 
 VB
 
