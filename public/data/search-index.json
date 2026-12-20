@@ -2902,5 +2902,13 @@
     "url": "/howto/wifi-slow-in-one-room/",
     "snippet": "If Wi-Fi is fast near the router but slow in one room, test both spots with the same device on the same home network. Then return to the router and test once more. A repeatable drop in that room points to the Wi-Fi path or the mesh node serving it, not necessarily a slow internet plan.",
     "keywords": "wi-fi slow in one room? try this two-spot test wifi slow in one room wi-fi signal coverage speed test"
+  },
+  {
+    "title": "TP-Link Deco Slow Upstairs? Check Ethernet Backhaul",
+    "category": "Setup Guide",
+    "badge": "Deco Troubleshooting",
+    "url": "/howto/tp-link-deco-ethernet-backhaul/",
+    "snippet": "If Wi-Fi works downstairs but crawls upstairs, open the Deco app’s network map, tap the upstairs unit, and check whether it connects by Ethernet or Wi-Fi. If you’ve already plugged in a cable but the app still shows Wi-Fi, test the wired path before changing settings or resetting anything.",
+    "keywords": "tp-link deco slow upstairs? check ethernet backhaul tp link deco ethernet backhaul tp-link deco mesh wi-fi ethernet backhaul"
   }
 ]

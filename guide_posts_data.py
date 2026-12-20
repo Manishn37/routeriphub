@@ -414,6 +414,127 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'tp-link-deco-ethernet-backhaul',
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'TP-Link Deco support documentation',
+ 'show_hero': True,
+ 'body_only': True,
+ 'url': '/howto/tp-link-deco-ethernet-backhaul/',
+ 'anchor_id': 'tp-link-deco-ethernet-backhaul',
+ 'featured': False,
+ 'badge': 'Deco Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'TP-Link Deco Slow Upstairs? Check Ethernet Backhaul',
+ 'meta_desc': 'Check whether your upstairs TP-Link Deco uses Ethernet or Wi-Fi backhaul, fix the wiring if '
+              'needed, and test what is slowing down that part of your home.',
+ 'headline': 'TP-Link Deco Slow Upstairs? Check Ethernet Backhaul',
+ 'short_title': 'Deco Ethernet Backhaul',
+ 'excerpt': 'If Wi-Fi works downstairs but crawls upstairs, open the Deco app’s network map, tap the upstairs '
+            'unit, and check whether it connects by Ethernet or Wi-Fi. If you’ve already plugged in a cable but '
+            'the app still shows Wi-Fi, test the wired path before changing settings or resetting anything.',
+ 'date_published': '2026-12-21',
+ 'date_modified': '2026-12-21',
+ 'publish_timestamp': '2026-12-20T20:18:36.799606Z',
+ 'read_time': '4 min read',
+ 'tags': ['TP-Link Deco', 'Mesh Wi-Fi', 'Ethernet Backhaul'],
+ 'image': '/images/howto/tp-link-deco-ethernet-backhaul.webp',
+ 'image_alt': 'A white mesh Wi-Fi node connected to a wall Ethernet jack.',
+ 'image_caption': 'Port position varies by mesh model.',
+ 'body_html': '<p>If Wi-Fi works downstairs but crawls upstairs, open the Deco app’s network map, tap the '
+              'upstairs unit, and check whether it connects by Ethernet or Wi-Fi. If you’ve already plugged in a '
+              'cable but the app still shows Wi-Fi, test the wired path before changing settings or resetting '
+              'anything.</p>\n'
+              '<h2 id="check-the-upstairs-deco-in-the-app">Check the upstairs Deco in the app</h2>\n'
+              '<p>Open the Deco app and select your network. Open its network map, then tap the satellite unit '
+              'upstairs, not the main Deco. Look for the connection to the rest of the mesh. The exact label and '
+              'layout may vary with your model and app version.</p>\n'
+              '<p>This link between mesh units is called <strong>backhaul</strong>. Your phone can be connected '
+              'to the upstairs Deco over Wi-Fi while the upstairs Deco itself connects back over Ethernet. The '
+              'Wi-Fi icon on your phone doesn’t tell you how that second link works.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What the Deco app shows</th>\n'
+              '<th>What to do next</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Ethernet</td>\n'
+              '<td>Test near the upstairs node and compare with the same device near the main Deco.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Wi-Fi and there’s no cable</td>\n'
+              '<td>Move the satellite closer to a working Deco and retest. An upstairs landing may get a better '
+              'signal than the far corner of a bedroom.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Wi-Fi even though the cable is plugged in</td>\n'
+              '<td>Check where the cable leads, then try a known-good cable directly between the units.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Offline or a red light</td>\n'
+              '<td>Use the <a href="/howto/tp-link-deco-red-light/">Deco red-light checks</a> first. This test '
+              'needs the upstairs node to be online.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<h2 id="if-its-wired-but-still-shows-wi-fi">If it’s wired but still shows Wi-Fi</h2>\n'
+              '<p>First check how the system is configured. In the Deco app, go to <strong>More → Advanced → '
+              'Operation Mode</strong> and note the current mode. You don’t need to switch modes for this test. '
+              '<a href="https://www.tp-link.com/us/support/faq/1842/" rel="nofollow noopener" '
+              'target="_blank">TP-Link’s Operation Mode guide</a> shows an example screen.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Current mode</th>\n'
+              '<th>Where the upstairs cable should lead</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Router mode</td>\n'
+              '<td>To a LAN port on the main Deco, or to a switch connected to that LAN port. Don’t wire the '
+              'satellite to the ISP router or switch in front of the main Deco.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Access Point mode</td>\n'
+              '<td>To another Deco or to the main router’s LAN. The main Deco still needs a wired connection to '
+              'the existing network.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If that wiring looks right, temporarily bring the upstairs unit near the main Deco and connect '
+              'the two with a short, known-good Ethernet cable. Keep the main Deco’s internet cable in place. '
+              'Reopen the network map and confirm whether the satellite now shows <strong>Ethernet</strong>. For '
+              'supported units already added to the mesh, the wired link comes up automatically. <a '
+              'href="https://www.tp-link.com/us/support/faq/1794/" rel="nofollow noopener" '
+              'target="_blank">TP-Link’s backhaul guide</a> covers this check.</p>\n'
+              '<p>If Ethernet appears on the short cable, reconnect one part of the original path at a time: the '
+              'wall run, then the switch, as applicable. Check the app after each change. If the short cable '
+              'still shows Wi-Fi, try another available LAN port. A port assigned to IPTV can’t be used for Deco '
+              'backhaul. Check your exact model and hardware revision before changing a setting.</p>\n'
+              '<h2 id="if-it-already-shows-ethernet-but-upstairs-is-still-slow">If it already shows Ethernet but '
+              'upstairs is still slow</h2>\n'
+              '<p>Run the same speed test on the same device beside the main Deco and beside the upstairs unit. '
+              'Use the same test server if you can. If the app shows which node your test device is connected to, '
+              'verify that it has switched upstairs before comparing results.</p>\n'
+              '<p>If upstairs Wi-Fi is still slower and you have a laptop with Ethernet plus a free port on the '
+              'satellite, run one more test by cable. Turn the laptop’s Wi-Fi off briefly to confirm it’s using '
+              'the cable. If the wired test is faster, focus on the wireless link to your device. If the wired '
+              'test is slow too, compare the wired result at the main Deco before blaming upstairs coverage.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="do-all-my-decos-need-ethernet">Do all my Decos need Ethernet?</h3>\n'
+              '<p>No. A wired upstairs unit can share a mesh with unwired units. Check each satellite separately '
+              'in the app.</p>\n'
+              '<h3 id="does-ethernet-backhaul-turn-off-the-upstairs-wi-fi">Does Ethernet backhaul turn off the '
+              'upstairs Wi-Fi?</h3>\n'
+              '<p>No. It changes the connection between the Deco units. Phones and other wireless devices can '
+              'still join the upstairs Deco over Wi-Fi.</p>\n',
+ 'faqs': [],
+ 'bottom_line': ''},
     {'slug': 'wifi-slow-in-one-room',
  'reference_only': True,
  'owner_credit': True,
