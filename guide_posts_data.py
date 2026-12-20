@@ -414,6 +414,118 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'wifi-slow-in-one-room',
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Apple Support and Google Nest Help',
+ 'show_hero': True,
+ 'body_only': True,
+ 'url': '/howto/wifi-slow-in-one-room/',
+ 'anchor_id': 'wifi-slow-in-one-room',
+ 'featured': False,
+ 'badge': 'Wi-Fi Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'Wi-Fi Slow in One Room? Try This Two-Spot Test',
+ 'meta_desc': 'Wi-Fi fast near the router but slow in one room? Test both spots on one device and see whether to '
+              'move your router, mesh node, or check your connection.',
+ 'headline': 'Wi-Fi Slow in One Room? Try This Two-Spot Test',
+ 'short_title': 'Wi-Fi Slow in One Room',
+ 'excerpt': 'If Wi-Fi is fast near the router but slow in one room, test both spots with the same device on the '
+            'same home network. Then return to the router and test once more. A repeatable drop in that room '
+            'points to the Wi-Fi path or the mesh node serving it, not necessarily a slow internet plan.',
+ 'date_published': '2026-12-21',
+ 'date_modified': '2026-12-21',
+ 'publish_timestamp': '2026-12-20T20:18:25.995594Z',
+ 'read_time': '4 min read',
+ 'tags': ['Wi-Fi', 'Signal Coverage', 'Speed Test'],
+ 'image': '/images/howto/wifi-speed-test-slow-room.webp',
+ 'image_alt': 'A Wi-Fi router on a shelf with a person using a phone farther down a hallway.',
+ 'image_caption': '',
+ 'body_html': '<p>If Wi-Fi is fast near the router but slow in one room, test both spots with the same device on '
+              'the same home network. Then return to the router and test once more. A repeatable drop in that '
+              'room points to the Wi-Fi path or the mesh node serving it, not necessarily a slow internet '
+              'plan.</p>\n'
+              '<h2 id="set-up-one-fair-comparison">Set up one fair comparison</h2>\n'
+              '<p>Use the phone or laptop that has the problem. On an iPhone, open <strong>Settings → '
+              'Wi-Fi</strong> and look for the checkmark beside your home network. On another device, check the '
+              'name of the currently connected network rather than assuming it joined the right one. Avoid the '
+              'guest network and any similarly named network from a second router.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/iphone-connected-wifi-network-example.webp" '
+              'alt="iPhone Wi-Fi settings with a checkmark next to Home Wi-Fi." width="288" height="275" '
+              'loading="lazy" decoding="async" '
+              'style="display:block;width:100%;max-width:288px;height:auto"><figcaption>Look for the checkmark '
+              'beside your home Wi-Fi network.</figcaption></figure>\n'
+              '\n'
+              '<p>On a phone, temporarily turn off cellular data while testing so a weak Wi-Fi connection can’t '
+              'fall back to mobile data. Turn it back on when you’re done. Pause large downloads or backups you '
+              'control. Use the same speed-test app and server in both spots if the app lets you select a '
+              'server.</p>\n'
+              '<h2 id="test-by-the-router-then-in-the-slow-room">Test by the router, then in the slow room</h2>\n'
+              '<ol type="1">\n'
+              '<li><strong>Start near the main router.</strong> Run the test twice a few feet away and write down '
+              'both download results. If the issue is choppy calls, record upload speed and latency too, if your '
+              'test shows them.</li>\n'
+              '<li><strong>Go where the problem happens.</strong> Test from the desk, sofa or bed where you '
+              'normally use the device, with the door in its usual position. Wait for the Wi-Fi connection to '
+              'settle, confirm the home network is still selected, then run the same two tests.</li>\n'
+              '<li><strong>Return to the router.</strong> Run one more test. If the near-router result also fell, '
+              'you can’t separate a location problem from a temporary change in internet speed or network load '
+              'yet. Repeat later before buying or moving anything.</li>\n'
+              '</ol>\n'
+              '<p>If your mesh system shows which node a device is connected to, record that too. One Wi-Fi name '
+              "can cover several nodes, so seeing the same name in both rooms doesn't mean your device was "
+              'talking to the same unit.</p>\n'
+              '<h2 id="what-your-results-tell-you">What your results tell you</h2>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you see</th>\n'
+              '<th>What to check next</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Fast by the router both times; slow in the room on two devices</td>\n'
+              '<td>Focus on the path into the room. Move the router or nearest node into the open, then repeat '
+              'from the same spot.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Slow in that room on only one device</td>\n'
+              '<td>Compare with a second device on the same network and in the same spot. If the second device '
+              'works, troubleshoot the first device or its node connection before spending on new gear.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Slow near the router and in the room</td>\n'
+              '<td>Test a computer over Ethernet at the main router if you can. A slow wired result on a '
+              'known-good link is a reason to check the router’s internet connection or contact your '
+              'provider.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Full Wi-Fi bars near a mesh node, but speed still drops</td>\n'
+              '<td>Check the link between that node and the main unit. Full bars on the phone say little about '
+              'that second link. See our <a href="/howto/mesh-wifi-backhaul-optimization/">mesh backhaul and node '
+              'placement guide</a>.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<h2 id="try-one-change-before-buying-an-extender">Try one change before buying an extender</h2>\n'
+              '<p>First try moving the router above furniture and out of a cabinet. If you already have a '
+              'wireless mesh node or extender, try an outlet closer to the main unit instead of pushing the node '
+              'farther into the dead zone. Check its link in the app or on the model’s signal light and rerun the '
+              'two-spot test.</p>\n'
+              '<p>If that helps but the room still drops out, see how to <a '
+              'href="/howto/install-wifi-extender/">place a Wi-Fi extender</a>. If Ethernet already reaches the '
+              'room, consider a <a href="/howto/two-routers-access-point-mode/">wired access point</a> instead of '
+              'adding another wireless relay. If a speed test is fine but calls still break up, make one call '
+              'from each spot under similar conditions before declaring the problem fixed.</p>\n'
+              '<p><strong>Sources:</strong> <a href="https://support.apple.com/en-us/111107" rel="nofollow '
+              'noopener" target="_blank">Apple’s Wi-Fi settings guide</a> and <a '
+              'href="https://support.google.com/googlehome/answer/7578264/test-wi-fi-speed-to-devices-on-your-network" '
+              'rel="nofollow noopener" target="_blank">Google’s Wi-Fi performance and placement '
+              'guidance</a>.</p>\n',
+ 'faqs': [],
+ 'bottom_line': ''},
     {'slug': 'ethernet-stuck-at-100-mbps',
  'reference_only': True,
  'owner_credit': True,

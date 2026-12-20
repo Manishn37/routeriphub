@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/wifi-slow-in-one-room/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/wifi-slow-in-one-room.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/ethernet-stuck-at-100-mbps/",
       "has": [
         {
@@ -2497,6 +2509,28 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/wifi-slow-in-one-room/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/wifi-slow-in-one-room.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/wifi-slow-in-one-room/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/ethernet-stuck-at-100-mbps/",
       "headers": [
