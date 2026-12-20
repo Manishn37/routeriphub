@@ -35,13 +35,21 @@ First check how the system is configured. In the Deco app, go to **More → Adva
 
 If that wiring looks right, temporarily bring the upstairs unit near the main Deco and connect the two with a short, known-good Ethernet cable. Keep the main Deco’s internet cable in place. Reopen the network map and confirm whether the satellite now shows **Ethernet**. For supported units already added to the mesh, the wired link comes up automatically. [TP-Link’s backhaul guide](https://www.tp-link.com/us/support/faq/1794/) covers this check.
 
+[Image: Two mesh nodes linked directly by a blue Ethernet cable, with the main node’s separate uplink cable still connected.]
+
+Keep the main unit’s internet cable connected and link the two nodes directly for this test.
+
 If Ethernet appears on the short cable, reconnect one part of the original path at a time: the wall run, then the switch, as applicable. Check the app after each change. If the short cable still shows Wi-Fi, try another available LAN port. A port assigned to IPTV can’t be used for Deco backhaul. Check your exact model and hardware revision before changing a setting.
+
+If the satellite stays on Ethernet with the short cable but drops back to Wi-Fi only when the switch is back in the path, try a different switch port or a known-compatible switch. TP-Link notes that some switches block the port during the changeover because of loop detection, or fail to pass the traffic Deco needs for backhaul. Check the switch vendor’s guidance before changing protections.
 
 ## If it already shows Ethernet but upstairs is still slow
 
 Run the same speed test on the same device beside the main Deco and beside the upstairs unit. Use the same test server if you can. If the app shows which node your test device is connected to, verify that it has switched upstairs before comparing results.
 
 If upstairs Wi-Fi is still slower and you have a laptop with Ethernet plus a free port on the satellite, run one more test by cable. Turn the laptop’s Wi-Fi off briefly to confirm it’s using the cable. If the wired test is faster, focus on the wireless link to your device. If the wired test is slow too, compare the wired result at the main Deco before blaming upstairs coverage.
+
+Check the port speeds on both Deco models and any switch between them. Different Deco models can share a mesh, but a unit with 100 Mbps Ethernet ports, such as a Deco E4, can still limit the wired path. If your laptop link or speed test is consistently near that ceiling, use the [Ethernet link-speed checks](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/) to narrow it down.
 
 ## Frequently asked questions
 
