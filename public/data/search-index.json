@@ -2886,5 +2886,13 @@
     "url": "/howto/tp-link-powerline-adapters-not-pairing/",
     "snippet": "Test two TP-Link Powerline adapters in the same room, then use the Powerline light to narrow down an outlet or Ethernet problem.",
     "keywords": "tp-link powerline adapters not pairing? try this test tp link powerline adapters not pairing tp-link powerline ethernet"
+  },
+  {
+    "title": "Ethernet Stuck at 100 Mbps? Check Your Link Speed",
+    "category": "Setup Guide",
+    "badge": "Ethernet Troubleshooting",
+    "url": "/howto/ethernet-stuck-at-100-mbps/",
+    "snippet": "If your computer keeps testing around 95 Mbps on a 500 Mbps plan, check its Ethernet link speed before calling your internet provider. A reading of 100 Mbps points to a limit on that local wired connection. A reading of 1 Gbps rules out that particular link, so check the rest of the path next.",
+    "keywords": "ethernet stuck at 100 mbps? check your link speed ethernet stuck at 100 mbps ethernet windows 11 internet speed"
   }
 ]

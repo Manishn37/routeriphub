@@ -5,6 +5,7 @@ Date: 2026-12-12
 Website: https://routeriphub.com
 
 ## 1. Gateway IP Directory
+- [Ethernet Stuck at 100 Mbps? Check Your Link Speed](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/): If your computer keeps testing around 95 Mbps on a 500 Mbps plan, check its Ethernet link speed before calling your internet provider. A reading of 100 Mbps points to a limit on that local wired connection. A reading of 1 Gbps rules out that particular link, so check the rest of the path next.
 - [192.168.1.1 Guide](https://routeriphub.com/ip/192-168-1-1/): Subnet 255.255.255.0 (/24). Brands: Netgear, ASUS, Linksys, Cisco, Verizon Fios, Ubiquiti. Default credentials: admin / admin or admin / password.
 - [192.168.0.1 Guide](https://routeriphub.com/ip/192-168-0-1/): Subnet 255.255.255.0 (/24). Brands: TP-Link, D-Link, Arris, Sky Broadband, Virgin Media. Default credentials: admin / admin (or created on first boot).
 - [10.0.0.1 Guide](https://routeriphub.com/ip/10-0-0-1/): Verify your gateway address. On supported Xfinity models, enable Admin Tool access and set its password in the Xfinity app.

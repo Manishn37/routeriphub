@@ -414,6 +414,119 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'ethernet-stuck-at-100-mbps',
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Microsoft Support and TP-Link documentation',
+ 'show_hero': True,
+ 'body_only': True,
+ 'url': '/howto/ethernet-stuck-at-100-mbps/',
+ 'anchor_id': 'ethernet-stuck-at-100-mbps',
+ 'featured': False,
+ 'badge': 'Ethernet Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'Ethernet Stuck at 100 Mbps? Check Your Link Speed',
+ 'meta_desc': 'Getting around 95 Mbps on a faster plan? Check your Windows Ethernet link speed, test a cable and '
+              'port, and see when to call your internet provider.',
+ 'headline': 'Ethernet Stuck at 100 Mbps? Check Your Link Speed',
+ 'short_title': 'Ethernet Link Speed',
+ 'excerpt': 'If your computer keeps testing around 95 Mbps on a 500 Mbps plan, check its Ethernet link speed '
+            'before calling your internet provider. A reading of 100 Mbps points to a limit on that local wired '
+            'connection. A reading of 1 Gbps rules out that particular link, so check the rest of the path next.',
+ 'date_published': '2026-12-21',
+ 'date_modified': '2026-12-21',
+ 'publish_timestamp': '2026-12-20T20:16:59.981144Z',
+ 'read_time': '4 min read',
+ 'tags': ['Ethernet', 'Windows 11', 'Internet Speed'],
+ 'image': '/images/howto/ethernet-stuck-at-100-mbps.webp',
+ 'image_alt': 'A blue Ethernet cable plugged into a router LAN port.',
+ 'image_caption': '',
+ 'body_html': '<p>If your computer keeps testing around 95 Mbps on a 500 Mbps plan, check its Ethernet link speed '
+              'before calling your internet provider. A reading of 100 Mbps points to a limit on that local wired '
+              'connection. A reading of 1 Gbps rules out that particular link, so check the rest of the path '
+              'next.</p>\n'
+              '<h2 id="first-make-sure-the-test-is-using-ethernet">First, make sure the test is using '
+              'Ethernet</h2>\n'
+              '<p>Plug the computer into a LAN port on the main router. A short, known-good Cat 5e or Cat 6 cable '
+              'is useful here because you can temporarily leave out any wall jack, powerline adapter or switch. '
+              'Leave the router’s internet cable connected. Turn off Wi-Fi on the computer for this test and '
+              'check that it can still reach the internet. If it can’t, fix the wired connection before comparing '
+              'download speeds.</p>\n'
+              '<p>Use the same speed-test server for both runs if you have a choice, and pause big downloads you '
+              'control. Restore Wi-Fi when finished.</p>\n'
+              '<h2 id="find-the-link-speed-in-windows-11">Find the link speed in Windows 11</h2>\n'
+              '<p>Open <strong>Settings → Network &amp; internet → Ethernet</strong>. On newer Windows 11 builds, '
+              'look for <strong>Link speed (Receive/Transmit)</strong> in the Ethernet details. If you can’t find '
+              'it there, press <strong>Windows + R</strong>, enter <code>ncpa.cpl</code>, press Enter, and '
+              'double-click the connected <strong>Ethernet</strong> adapter. Look for <strong>Speed</strong> in '
+              'the status window. If you see multiple Ethernet adapters, disconnect and reconnect the test cable '
+              'to identify the active one.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/windows-11-ethernet-link-speed-example.webp" '
+              'alt="Windows Ethernet settings showing 100 Mbps receive and transmit link speed." '
+              'width="1200" height="472" loading="lazy" decoding="async" '
+              'style="display:block;width:100%;max-width:640px;height:auto"><figcaption>Example screen: the link '
+              'speed is 100 Mbps in each direction.</figcaption></figure>\n'
+              '\n'
+              '<p>A number such as <strong>100 Mbps</strong> or <strong>1.0 Gbps</strong> tells you what the '
+              'computer negotiated with the device on the other end of the cable. It’s not the speed you bought '
+              'from your internet provider. The speed test is usually below the link rate because some capacity '
+              'goes to carrying the traffic itself. That’s why a result around 95 Mbps is a useful clue, not '
+              'proof on its own.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Link speed and result</th>\n'
+              '<th>What to check next</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>100 Mbps, with tests around 95 Mbps</td>\n'
+              '<td>Replace the cable, then try another gigabit-capable LAN port. Check the link speed after each '
+              'change.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>1 Gbps or more, but tests still near 95 Mbps</td>\n'
+              '<td>The computer’s wired link is not capped at 100 Mbps. Check the router’s internet-facing link '
+              'and any equipment between the router and the provider.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Direct connection is fast, but your usual path is slow</td>\n'
+              '<td>Reconnect the wall jack, switch or adapter one at a time. The first change that brings back '
+              'the slow result narrows the search.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<h2 id="change-one-thing-at-a-time">Change one thing at a time</h2>\n'
+              '<ol type="1">\n'
+              '<li><strong>Try a cable you know has reached gigabit speeds before.</strong> Keep the same router '
+              'port. If the reading rises to <strong>1.0 Gbps</strong>, repeat the speed test. The original cable '
+              'or its connection was a likely cause.</li>\n'
+              '<li><strong>Try another LAN port.</strong> Check the specs for both the router port and the '
+              'computer’s Ethernet or USB adapter. Some equipment supports only 100 Mbps. A new cable can’t turn '
+              'a 100 Mbps port into a gigabit one. Leave the adapter’s speed negotiation on its usual automatic '
+              'setting.</li>\n'
+              '<li><strong>If the computer shows 1 Gbps but the test is still slow, check upstream.</strong> If '
+              'your router shows the negotiated WAN speed, check that it’s faster than 100 Mbps. A gigabit link '
+              'from the computer to the router doesn’t prove the router has a gigabit link to your modem or fiber '
+              'box.</li>\n'
+              '</ol>\n'
+              '<h2 id="when-to-contact-your-internet-provider">When to contact your internet provider</h2>\n'
+              '<p>If the computer and router’s relevant links are faster than 100 Mbps, run a second wired test '
+              'at a different time or on another device if available. Tell the provider your plan speed, the '
+              'download test results, when you tested and whether you were wired directly to the main router. '
+              'Don’t factory-reset a working router just to diagnose a speed ceiling.</p>\n'
+              '<p>If wired speeds are normal but wireless speeds are low, use the <a href="/howto/">Wi-Fi '
+              'troubleshooting guides</a> to isolate the wireless side. If you need to find your router’s '
+              'settings first, start with the <a href="/ip/">router IP directory</a>.</p>\n'
+              '<p><strong>Sources:</strong> <a '
+              'href="https://support.microsoft.com/en-au/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows" '
+              'rel="nofollow noopener" target="_blank">Microsoft’s Ethernet troubleshooting</a> and <a '
+              'href="https://www.tp-link.com/us/support/faq/2435/" rel="nofollow noopener" '
+              'target="_blank">TP-Link’s guide to router port and link speeds</a>.</p>\n',
+ 'faqs': [],
+ 'bottom_line': ''},
     {'slug': 'gl-inet-beryl-ax-192-168-8-1-hotel-wifi',
  'reference_only': True,
  'url': '/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/',

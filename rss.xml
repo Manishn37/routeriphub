@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:49:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:18:23 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Ethernet Stuck at 100 Mbps? Check Your Link Speed</title>
+      <link>https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/</guid>
+      <description>If your computer keeps testing around 95 Mbps on a 500 Mbps plan, check its Ethernet link speed before calling your internet provider. A reading of 100 Mbps points to a limit on that local wired connection. A reading of 1 Gbps rules out that particular link, so check the rest of the path next.</description>
+      <pubDate>Sun, 20 Dec 2026 20:18:23 GMT</pubDate>
+    </item>
     <item>
       <title>GL.iNet Beryl AX: 192.168.8.1 Won’t Open on Hotel Wi‑Fi</title>
       <link>https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/</link>

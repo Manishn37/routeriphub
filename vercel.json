@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/ethernet-stuck-at-100-mbps/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/ethernet-stuck-at-100-mbps.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/",
       "has": [
         {
@@ -2485,6 +2497,28 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/ethernet-stuck-at-100-mbps/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/ethernet-stuck-at-100-mbps.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/",
       "headers": [
