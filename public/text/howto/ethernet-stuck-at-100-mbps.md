@@ -31,10 +31,17 @@ A number such as **100 Mbps** or **1.0 Gbps** tells you what the computer negoti
 | 1 Gbps or more, but tests still near 95 Mbps | The computer’s wired link is not capped at 100 Mbps. Check the router’s internet-facing link and any equipment between the router and the provider. |
 | Direct connection is fast, but your usual path is slow | Reconnect the wall jack, switch or adapter one at a time. The first change that brings back the slow result narrows the search. |
 
+## Check link speed on macOS or Linux
+
+- **macOS:** With Wi-Fi off for the test, run `route -n get default` in Terminal. Note the `interface:` value, then run `ifconfig en0`, replacing `en0` with that value. On an active wired interface, the `media:` line can show `100baseTX` (100 Mbps) or `1000baseT` (1 Gbps).
+- **Linux:** With Wi-Fi off, run `ip route show default` and note the interface after `dev`. If it’s your physical Ethernet interface, run `ethtool enp3s0`, replacing `enp3s0` with that interface. Look for `Speed: 100Mb/s` or `Speed: 1000Mb/s`. You may need to install `ethtool` first.
+
+The gateway value identifies the router, not the link speed. If the default route points to a VPN or virtual interface, identify the physical wired adapter instead. If the adapter doesn’t report a rate, check the port status on the device at the other end of the cable, if it has that option.
+
 ## Change one thing at a time
 
-1. **Try a cable you know has reached gigabit speeds before.** Keep the same router port. If the reading rises to **1.0 Gbps**, repeat the speed test. The original cable or its connection was a likely cause.
-2. **Try another LAN port.** Check the specs for both the router port and the computer’s Ethernet or USB adapter. Some equipment supports only 100 Mbps. A new cable can’t turn a 100 Mbps port into a gigabit one. Leave the adapter’s speed negotiation on its usual automatic setting.
+1. **Try a cable you know has reached gigabit speeds before.** Keep the same router port. If the reading rises to **1.0 Gbps**, repeat the speed test. The original cable or its connection was a likely cause. Take a look at both plugs and the wall jack if there is one. A loose plug or damaged contact can prevent a gigabit link from coming up. If it works with a short cable directly to the router but drops to 100 Mbps at the wall jack, focus on the jack or the cable run through the wall.
+2. **Try another LAN port.** Check the specs for both the router port and the computer’s Ethernet or USB adapter. Some equipment supports only 100 Mbps. A new cable can’t turn a 100 Mbps port into a gigabit one. Leave **Speed & Duplex** on **Auto Negotiation** if your adapter exposes that setting. The two ports need to agree on a rate. Forcing gigabit won’t fix a damaged cable or a port limited to 100 Mbps, and it can leave you without a link.
 3. **If the computer shows 1 Gbps but the test is still slow, check upstream.** If your router shows the negotiated WAN speed, check that it’s faster than 100 Mbps. A gigabit link from the computer to the router doesn’t prove the router has a gigabit link to your modem or fiber box.
 
 ## When to contact your internet provider
@@ -75,6 +82,7 @@ Browse factory default credentials, setup guides, and model databases by brand:
 
 - [First, make sure the test is using&hellip;](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/#first-make-sure-the-test-is-using-ethernet)
 - [Find the link speed in Windows 11](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/#find-the-link-speed-in-windows-11)
+- [Check link speed on macOS or Linux](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/#check-link-speed-on-macos-or-linux)
 - [Change one thing at a time](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/#change-one-thing-at-a-time)
 - [When to contact your internet prov&hellip;](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/#when-to-contact-your-internet-provider)
 

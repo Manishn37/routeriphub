@@ -419,10 +419,16 @@
 </tr>
 </tbody>
 </table></div>
+<h2 id="check-link-speed-on-macos-or-linux">Check link speed on macOS or Linux</h2>
+<ul>
+<li><strong>macOS:</strong> With Wi-Fi off for the test, run <code>route -n get default</code> in Terminal. Note the <code>interface:</code> value, then run <code>ifconfig en0</code>, replacing <code>en0</code> with that value. On an active wired interface, the <code>media:</code> line can show <code>100baseTX</code> (100 Mbps) or <code>1000baseT</code> (1 Gbps).</li>
+<li><strong>Linux:</strong> With Wi-Fi off, run <code>ip route show default</code> and note the interface after <code>dev</code>. If it’s your physical Ethernet interface, run <code>ethtool enp3s0</code>, replacing <code>enp3s0</code> with that interface. Look for <code>Speed: 100Mb/s</code> or <code>Speed: 1000Mb/s</code>. You may need to install <code>ethtool</code> first.</li>
+</ul>
+<p>The gateway value identifies the router, not the link speed. If the default route points to a VPN or virtual interface, identify the physical wired adapter instead. If the adapter doesn’t report a rate, check the port status on the device at the other end of the cable, if it has that option.</p>
 <h2  id="change-one-thing-at-a-time">Change one thing at a time</h2>
 <ol type="1">
-<li><strong>Try a cable you know has reached gigabit speeds before.</strong> Keep the same router port. If the reading rises to <strong>1.0 Gbps</strong>, repeat the speed test. The original cable or its connection was a likely cause.</li>
-<li><strong>Try another LAN port.</strong> Check the specs for both the router port and the computer’s Ethernet or USB adapter. Some equipment supports only 100 Mbps. A new cable can’t turn a 100 Mbps port into a gigabit one. Leave the adapter’s speed negotiation on its usual automatic setting.</li>
+<li><strong>Try a cable you know has reached gigabit speeds before.</strong> Keep the same router port. If the reading rises to <strong>1.0 Gbps</strong>, repeat the speed test. The original cable or its connection was a likely cause. Take a look at both plugs and the wall jack if there is one. A loose plug or damaged contact can prevent a gigabit link from coming up. If it works with a short cable directly to the router but drops to 100 Mbps at the wall jack, focus on the jack or the cable run through the wall.</li>
+<li><strong>Try another LAN port.</strong> Check the specs for both the router port and the computer’s Ethernet or USB adapter. Some equipment supports only 100 Mbps. A new cable can’t turn a 100 Mbps port into a gigabit one. Leave <strong>Speed &amp; Duplex</strong> on <strong>Auto Negotiation</strong> if your adapter exposes that setting. The two ports need to agree on a rate. Forcing gigabit won’t fix a damaged cable or a port limited to 100 Mbps, and it can leave you without a link.</li>
 <li><strong>If the computer shows 1 Gbps but the test is still slow, check upstream.</strong> If your router shows the negotiated WAN speed, check that it’s faster than 100 Mbps. A gigabit link from the computer to the router doesn’t prove the router has a gigabit link to your modem or fiber box.</li>
 </ol>
 <h2  id="when-to-contact-your-internet-provider">When to contact your internet provider</h2>
@@ -511,7 +517,7 @@
             Table of Contents
           </h3>
           <ul class="sidebar-toc-list">
-            <li><a href="#first-make-sure-the-test-is-using-ethernet">First, make sure the test is using&amp;hellip;</a></li><li><a href="#find-the-link-speed-in-windows-11">Find the link speed in Windows 11</a></li><li><a href="#change-one-thing-at-a-time">Change one thing at a time</a></li><li><a href="#when-to-contact-your-internet-provider">When to contact your internet prov&amp;hellip;</a></li>
+            <li><a href="#first-make-sure-the-test-is-using-ethernet">First, make sure the test is using&amp;hellip;</a></li><li><a href="#find-the-link-speed-in-windows-11">Find the link speed in Windows 11</a></li><li><a href="#check-link-speed-on-macos-or-linux">Check link speed on macOS or Linux</a></li><li><a href="#change-one-thing-at-a-time">Change one thing at a time</a></li><li><a href="#when-to-contact-your-internet-provider">When to contact your internet prov&amp;hellip;</a></li>
           </ul>
         </div>
 
