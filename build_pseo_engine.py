@@ -12558,9 +12558,8 @@ def generate_custom_10_0_0_1_page():
         "description": desc,
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
-        "dateModified": "2026-12-13",
+        "dateModified": "2026-12-20",
         "author": AUTHOR_VIKAS,
-        "reviewedBy": REVIEWER_LAB,
         "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"},
         "image": "https://routeriphub.com/images/ip/10-0-0-1-router-admin-login-setup.webp"
     }
@@ -12649,7 +12648,24 @@ def generate_custom_10_0_0_1_page():
         ]
     }
 
-    byline_html = get_byline_html("December 13, 2026")
+    byline_html = """
+      <div class="byline-meta-card">
+        <div class="byline-author-group">
+          <div class="byline-avatar">VB</div>
+          <div class="byline-text">
+            <div class="byline-line-1">
+              <span class="byline-role">Site Owner</span>
+              <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
+            </div>
+            <div class="byline-line-2">Based on Xfinity support documentation</div>
+          </div>
+        </div>
+        <div class="byline-divider"></div>
+        <div class="byline-date-group">
+          <span class="byline-role">Last Updated</span>
+          <time datetime="2026-12-20" class="byline-date">December 20, 2026</time>
+        </div>
+      </div>"""
 
     content = f"""
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
@@ -12659,18 +12675,14 @@ def generate_custom_10_0_0_1_page():
         <header class="post-header">
           <div class="post-meta-top" style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
             <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">ISP &amp; Gateway IP</span>
-            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified {CURRENT_MONTH_YEAR}</span>
           </div>
           <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">10.0.0.1: Xfinity Admin Tool Login and Bridge Mode</h1>
           {byline_html}
         </header>
 
         <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <h2 style="margin: 0 0 0.5rem;">Xfinity app or Admin Tool?</h2>
-          <ul style="margin: 0 0 0.65rem 1.25rem;">
-            <li><strong>Change Wi-Fi or enable Admin Tool access:</strong> Start in the <a href="https://www.xfinity.com/support/articles/admin-tool-access">Xfinity app on supported gateways</a>.</li>
-            <li><strong>Open the local Admin Tool:</strong> Connect to your home network and type <code>10.0.0.1</code> in your browser’s address bar after enabling access, if your model requires it. Use your Admin Tool password, not your Wi-Fi password.</li>
-          </ul>
+          <h2 style="margin: 0 0 0.5rem;">How to open the Xfinity Admin Tool</h2>
+          <p style="margin: 0 0 0.65rem;">On your Xfinity home network, enter <code>http://10.0.0.1</code> in your browser’s address bar. If the page sends you to the Xfinity app, open <strong>WiFi &rarr; View WiFi equipment &rarr; Advanced settings</strong>, turn on <strong>Admin Tool online access</strong>, and save. If prompted, create an Admin Tool password. Go back to <code>10.0.0.1</code> and sign in as <code>admin</code> with that password. <a href="https://www.xfinity.com/support/articles/admin-tool-access" rel="nofollow noopener" target="_blank">Xfinity instructions</a>.</p>
           <p style="margin: 0;">Using a different brand? <a href="#check-gateway-ip">Confirm your gateway address</a> and use the login instructions for that model.</p>
         </aside>
 
@@ -12718,7 +12730,7 @@ def generate_custom_10_0_0_1_page():
         <section id="what-is-10-0-0-1" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">What 10.0.0.1 Actually Is</h2>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
-            <code>10.0.0.1</code> is a private IPv4 host address inside the <code>10.0.0.0/8</code> Class A block (<code>10.0.0.0/24</code> on home LANs) reserved under RFC 1918. Cable providers pick <code>10.0.0.1</code> deliberately so their gateway stays out of the crowded <code>192.168.0.x</code> and <code>192.168.1.x</code> subnets used by personal routers. Like all private IPs, it works offline too, so the local Admin Tool still opens when your coax or fiber signal drops out.
+            <code>10.0.0.1</code> is a private IPv4 address in the <code>10.0.0.0/8</code> range reserved by RFC 1918. A gateway can use this address with a <code>/24</code> subnet or another subnet mask. Check your connection’s network details for the actual mask. A local Admin Tool can work without internet access if it is already enabled and your device can reach the gateway.
           </p>
           <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
             <table class="data-table" style="width: 100%; border-collapse: collapse;">
@@ -12731,11 +12743,11 @@ def generate_custom_10_0_0_1_page():
               <tbody>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Login Address</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://10.0.0.1</code> <span style="font-size: 0.8rem; color: var(--text-muted);">(local <code>10.0.0.x</code> LAN only)</span></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://10.0.0.1</code> <span style="font-size: 0.8rem; color: var(--text-muted);">(from a network that can reach your gateway)</span></td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Subnet Mask</td>
-                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>255.255.255.0</code> (<code>/24</code>)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Check your connection details; <code>255.255.255.0</code> (<code>/24</code>) is one example.</td>
                 </tr>
                 <tr>
                   <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Common Hardware</td>
@@ -12962,7 +12974,7 @@ def generate_custom_10_0_0_1_page():
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
           <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
-            Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested on Xfinity XB6/XB7/XB8, Arris, and Cisco gateways under lab conditions.
+            The Xfinity login and Bridge Mode steps are based on Xfinity’s support documentation. Models and firmware can differ; follow the instructions for your gateway.
           </p>
         </div>
       </aside>
