@@ -414,6 +414,140 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'tp-link-extender-not-working',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'TP-Link support and the RE305 V4 manual',
+ 'show_hero': True,
+ 'body_only': True,
+ 'faqs': [],
+ 'url': '/howto/tp-link-extender-not-working/',
+ 'anchor_id': 'tp-link-extender-not-working',
+ 'featured': False,
+ 'badge': 'Extender Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'TP-Link Extender Not Working? When to Use 192.168.0.254',
+ 'meta_desc': 'TP-Link extender not working? Check the link to your router, reconnect after a Wi-Fi change, '
+              'and learn when to use 192.168.0.254 or find its current IP.',
+ 'headline': 'TP-Link Extender Not Working? When to Use 192.168.0.254',
+ 'short_title': 'TP-Link Extender Not Working',
+ 'excerpt': 'If your TP-Link extender stopped working, connect your phone to the main router and open a '
+            'webpage. If that works, check whether the extender still connects to the router. Use the '
+            'extender’s current address if it’s paired; try 192.168.0.254 only when your model documents it as '
+            'a setup address and you’re connected as directed.',
+ 'date_published': '2026-12-21',
+ 'date_modified': '2026-12-21',
+ 'publish_timestamp': '2026-12-21T09:50:27Z',
+ 'read_time': '5 min read',
+ 'tags': ['TP-Link Extender', '192.168.0.254', 'Wi-Fi Troubleshooting'],
+ 'image': '/images/howto/tp-link-extender-no-internet-access.webp',
+ 'image_alt': 'TP-Link extender beside a phone showing No internet access on the extended Wi-Fi.',
+ 'image_caption': '',
+ 'body_html': '<p>If your TP-Link extender stopped working, connect your phone to the main router and open a '
+              'webpage. If that works, check whether the extender still connects to the router. Use the '
+              'extender’s current address if it’s paired; try <code>192.168.0.254</code> only when your model '
+              'documents it as a setup address and you’re connected as directed.</p>\n'
+              '<h2 id="find-the-point-where-the-connection-fails">Find the point where the connection '
+              'fails</h2>\n'
+              '<p>A phone can show full Wi-Fi bars next to the extender even if the extender has lost its link '
+              'to the router. The bars tell you about the phone’s connection. They don’t tell you whether the '
+              'extender can reach the internet.</p>\n'
+              '<div class="table-wrap"><table>\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you see</th>\n'
+              '<th>What to try first</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Internet fails beside the main router, too</td>\n'
+              '<td>Fix the main connection before changing the extender.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Main Wi-Fi works; extender reports no router connection</td>\n'
+              '<td>Move the extender closer, then check what changed on the router.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Extender shows a router connection, but your phone has no internet</td>\n'
+              '<td>Try a second device through the extender. Check the phone if only that phone fails; check '
+              'the extender path if both fail.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Extended Wi-Fi works; only the settings page fails</td>\n'
+              '<td>Look up the extender’s current address. Leave the working connection alone.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If the router and extender share a Wi-Fi name, that name alone won’t tell you which one your '
+              'phone joined. To test the main router, briefly unplug the extender, reconnect beside the '
+              'router, and load a page. Warn anyone using the extender first. Plug it back in before testing '
+              'the extended connection.</p>\n'
+              '<h2 id="did-the-wi-fi-password-change-or-did-the-extender-get-moved">Did the Wi-Fi password '
+              'change, or did the extender get moved?</h2>\n'
+              '<p>If you moved the extender, take it back to an outlet nearer the router. Wait for it to '
+              'start, then check the router connection in Tether on a supported model, or look up the signal '
+              'light for your exact hardware version. If the link comes back there, try an outlet between that '
+              'spot and the problem room before changing settings.</p>\n'
+              '<p>If you changed the router’s Wi-Fi name or password, a standalone extender may still be '
+              'trying to join with the old details. If you can reach its settings, select the current home '
+              'network and enter the new Wi-Fi password when asked for the router’s password. That’s separate '
+              'from the password that opens the extender’s settings. If the router and extender are managed '
+              'together in a mesh, check the router’s mesh device list first. Settings can sync on supported '
+              'setups.</p>\n'
+              '<p>If you replaced the router entirely, follow <a '
+              'href="https://www.tp-link.com/us/support/faq/3585/" rel="nofollow noopener" '
+              'target="_blank">TP-Link’s recovery steps for a replacement router</a>. For the models covered '
+              'there, TP-Link directs you to reset and set up the extender again. Use the reset instructions '
+              'for your own hardware revision. Don’t reset the main router.</p>\n'
+              '<h2 id="1921680254-wont-open-which-address-should-you-use">192.168.0.254 won’t open: which '
+              'address should you use?</h2>\n'
+              '<p>On a paired extender, open your main router’s connected-device list from your regular home '
+              'network. Look for an active extender entry. Match the model or the identifier shown in Tether '
+              'when you can, then type that entry’s IP into the browser address bar. If a router or another '
+              'product’s login opens, stop before entering credentials. Your phone’s “Router” or “Default '
+              'Gateway” value usually points to the main router, not the extender.</p>\n'
+              '<p>A new or reset extender is different. TP-Link lists <code>192.168.0.254</code> as a default '
+              'for models such as the RE305 V4. Join the setup network named in the model’s instructions '
+              'before trying the address. If your phone says “No internet access,” make sure it stayed on the '
+              'setup Wi-Fi. If it keeps using cellular instead, briefly turn off mobile data, rejoin the setup '
+              'Wi-Fi and try again. Turn mobile data back on when you’re done. The local page can open before '
+              'the extender has internet access.</p>\n'
+              '<figure><img src="/images/howto/192-168-0-254-tp-link-extender-login.webp" alt="Example TP-Link '
+              'extender sign-in page with 192.168.0.254 in the browser address bar." width="1200" height="675" '
+              'loading="lazy" decoding="async" '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"></figure>\n'
+              '<p>Use the <a href="https://routeriphub.com/extenders/tplinkrepeater-net/">TP-Link extender '
+              'login guide</a> for the setup steps. A new unit may ask you to create a password rather than '
+              'sign in, depending on the model and firmware.</p>\n'
+              '<p>If the extender no longer appears as active in the router’s list, an old entry doesn’t prove '
+              'the link is working. Try the local connection documented for your model. If you still can’t '
+              'reach management or restore the link after moving closer to the router, follow the model’s '
+              'recovery steps. A factory reset clears the extender’s settings, so have your current Wi-Fi '
+              'credentials ready.</p>\n'
+              '<h2 id="check-that-the-fix-holds-in-the-room-that-needs-it">Check that the fix holds in the '
+              'room that needs it</h2>\n'
+              '<p>Before moving the extender back, confirm its status shows a connection to the main router '
+              'and open a page through the extended network. Repeat at the outlet where you plan to leave it. '
+              'If it works close to the router but drops at that outlet, try a closer socket and use the <a '
+              'href="https://routeriphub.com/howto/wifi-slow-in-one-room/">two-spot Wi-Fi test</a> to check '
+              'whether the room still has a coverage problem.</p>\n'
+              '<h3 id="why-can-i-connect-to-the-extender-but-still-have-no-internet">Why can I connect to the '
+              'extender but still have no internet?</h3>\n'
+              '<p>Your phone can join the extender even when the extender can’t reach the main router. Compare '
+              'with the main router first. If the extender reports it is linked, but two devices still fail '
+              'through it, follow <a href="https://www.tp-link.com/us/support/faq/2965/" rel="nofollow '
+              'noopener" target="_blank">TP-Link’s connected-but-no-internet checks</a> rather than assuming '
+              'the password is wrong.</p>\n'
+              '<h3 id="should-i-reset-if-only-the-settings-page-wont-load">Should I reset if only the settings '
+              'page won’t load?</h3>\n'
+              '<p>No. If the extended Wi-Fi still works, check the extender’s current address or try Tether if '
+              'your model supports it. Resetting removes a working configuration and makes you pair the '
+              'extender again.</p>\n',
+ 'related_links': [{'title': 'TP-Link Extender Login', 'url': '/extenders/tplinkrepeater-net/'},
+                   {'title': 'Wi-Fi Slow in One Room', 'url': '/howto/wifi-slow-in-one-room/'}]},
     {'slug': 'internet-lags-when-uploading',
  'reference_only': True,
  'owner_credit': True,

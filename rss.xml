@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:03:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:50:35 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>TP-Link Extender Not Working? When to Use 192.168.0.254</title>
+      <link>https://routeriphub.com/howto/tp-link-extender-not-working/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/tp-link-extender-not-working/</guid>
+      <description>If your TP-Link extender stopped working, connect your phone to the main router and open a webpage. If that works, check whether the extender still connects to the router. Use the extender’s current address if it’s paired; try 192.168.0.254 only when your model documents it as a setup address and you’re connected as directed.</description>
+      <pubDate>Mon, 21 Dec 2026 09:50:35 GMT</pubDate>
+    </item>
     <item>
       <title>Why Does My Internet Lag When I Upload?</title>
       <link>https://routeriphub.com/howto/internet-lags-when-uploading/</link>

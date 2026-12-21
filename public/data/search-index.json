@@ -2904,6 +2904,14 @@
     "keywords": "wi-fi slow in one room? try this two-spot test wifi slow in one room wi-fi signal coverage speed test"
   },
   {
+    "title": "TP-Link Extender Not Working? When to Use 192.168.0.254",
+    "category": "Setup Guide",
+    "badge": "Extender Troubleshooting",
+    "url": "/howto/tp-link-extender-not-working/",
+    "snippet": "If your TP-Link extender stopped working, connect your phone to the main router and open a webpage. If that works, check whether the extender still connects to the router. Use the extender\u2019s current address if it\u2019s paired; try 192.168.0.254 only when your model documents it as a setup address and you\u2019re connected as directed.",
+    "keywords": "tp-link extender not working? when to use 192.168.0.254 tp link extender not working tp-link extender 192.168.0.254 wi-fi troubleshooting"
+  },
+  {
     "title": "Why Does My Internet Lag When I Upload?",
     "category": "Setup Guide",
     "badge": "Internet Troubleshooting",

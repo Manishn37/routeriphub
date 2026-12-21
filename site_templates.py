@@ -1264,7 +1264,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
         toc_links_html = []
         for t in toc_items:
             short_t = t["title"]
-            if len(short_t) > 36:
+            if len(short_t) > 36 and not p.get("full_toc_labels"):
                 short_t = short_t[:34].rstrip() + "&hellip;"
             toc_links_html.append(f'<li><a href="#{escape(t["id"])}">{escape(short_t)}</a></li>')
         if not p.get('body_only'):

@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [TP-Link Extender Not Working? When to Use 192.168.0.254](https://routeriphub.com/text/howto/tp-link-extender-not-working.md) ([HTML](https://routeriphub.com/howto/tp-link-extender-not-working/))
 - [Why Does My Internet Lag When I Upload?](https://routeriphub.com/text/howto/internet-lags-when-uploading.md) ([HTML](https://routeriphub.com/howto/internet-lags-when-uploading/))
 - [TP-Link Deco Slow Upstairs? Check Ethernet Backhaul](https://routeriphub.com/text/howto/tp-link-deco-ethernet-backhaul.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-ethernet-backhaul/))
 - [Wi-Fi Slow in One Room? Try This Two-Spot Test](https://routeriphub.com/text/howto/wifi-slow-in-one-room.md) ([HTML](https://routeriphub.com/howto/wifi-slow-in-one-room/))

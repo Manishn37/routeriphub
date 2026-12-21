@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/tp-link-extender-not-working/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/tp-link-extender-not-working.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/internet-lags-when-uploading/",
       "has": [
         {
@@ -2534,11 +2546,33 @@
   ],
   "headers": [
     {
+      "source": "/howto/tp-link-extender-not-working/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/internet-lags-when-uploading/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/tp-link-extender-not-working.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/tp-link-extender-not-working/>; rel=\"canonical\""
         }
       ]
     },
