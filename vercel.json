@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/windows-11-wifi-disconnects-after-sleep/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/windows-11-wifi-disconnects-after-sleep.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/why-is-my-internet-slow-at-night/",
       "has": [
         {
@@ -2558,6 +2570,15 @@
   ],
   "headers": [
     {
+      "source": "/howto/windows-11-wifi-disconnects-after-sleep/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/why-is-my-internet-slow-at-night/",
       "headers": [
         {
@@ -2581,6 +2602,19 @@
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/windows-11-wifi-disconnects-after-sleep.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/windows-11-wifi-disconnects-after-sleep/>; rel=\"canonical\""
         }
       ]
     },

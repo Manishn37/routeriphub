@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:22:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:44:08 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Windows 11 Wi-Fi Disconnects After Sleep?</title>
+      <link>https://routeriphub.com/howto/windows-11-wifi-disconnects-after-sleep/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/windows-11-wifi-disconnects-after-sleep/</guid>
+      <description>When Wi-Fi drops after your Windows 11 laptop wakes, press **Windows + A** before you restart. If the Wi-Fi controls are there and your network is listed, try reconnecting. If the Wi-Fi toggle has vanished, check whether Windows can still see the wireless adapter in Device Manager. Those two symptoms need different fixes.</description>
+      <pubDate>Mon, 21 Dec 2026 10:44:08 GMT</pubDate>
+    </item>
     <item>
       <title>Why Is My Internet Slow at Night?</title>
       <link>https://routeriphub.com/howto/why-is-my-internet-slow-at-night/</link>

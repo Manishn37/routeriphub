@@ -2904,6 +2904,14 @@
     "keywords": "wi-fi slow in one room? try this two-spot test wifi slow in one room wi-fi signal coverage speed test"
   },
   {
+    "title": "Windows 11 Wi-Fi Disconnects After Sleep?",
+    "category": "Setup Guide",
+    "badge": "Internet Troubleshooting",
+    "url": "/howto/windows-11-wifi-disconnects-after-sleep/",
+    "snippet": "When Wi-Fi drops after your Windows 11 laptop wakes, press **Windows + A** before you restart. If the Wi-Fi controls are there and your network is listed, try reconnecting. If the Wi-Fi toggle has vanished, check whether Windows can still see the wireless adapter in Device Manager. Those two symptoms need different fixes.",
+    "keywords": "windows 11 wi-fi disconnects after sleep? windows 11 wifi disconnects after sleep windows 11 wi-fi disconnects sleep"
+  },
+  {
     "title": "Why Is My Internet Slow at Night?",
     "category": "Setup Guide",
     "badge": "Internet Troubleshooting",

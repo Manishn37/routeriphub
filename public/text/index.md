@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [Windows 11 Wi-Fi Disconnects After Sleep?](https://routeriphub.com/text/howto/windows-11-wifi-disconnects-after-sleep.md) ([HTML](https://routeriphub.com/howto/windows-11-wifi-disconnects-after-sleep/))
 - [Why Is My Internet Slow at Night?](https://routeriphub.com/text/howto/why-is-my-internet-slow-at-night.md) ([HTML](https://routeriphub.com/howto/why-is-my-internet-slow-at-night/))
 - [TP-Link Extender Not Working? When to Use 192.168.0.254](https://routeriphub.com/text/howto/tp-link-extender-not-working.md) ([HTML](https://routeriphub.com/howto/tp-link-extender-not-working/))
 - [Why Does My Internet Lag When I Upload?](https://routeriphub.com/text/howto/internet-lags-when-uploading.md) ([HTML](https://routeriphub.com/howto/internet-lags-when-uploading/))

@@ -414,6 +414,105 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'windows-11-wifi-disconnects-after-sleep',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Microsoft Support and Microsoft Learn',
+ 'show_hero': True,
+ 'body_only': True,
+ 'faqs': [],
+ 'url': '/howto/windows-11-wifi-disconnects-after-sleep/',
+ 'anchor_id': 'windows-11-wifi-disconnects-after-sleep',
+ 'featured': False,
+ 'badge': 'Internet Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'Windows 11 Wi-Fi Disconnects After Sleep?',
+ 'meta_desc': 'Windows 11 Wi-Fi disconnects after sleep? Check whether the adapter vanished or the network '
+              'won’t reconnect, then try the Windows fix that fits your laptop.',
+ 'headline': 'Windows 11 Wi-Fi Disconnects After Sleep?',
+ 'short_title': 'Windows 11 Wi-Fi After Sleep',
+ 'excerpt': 'When Wi-Fi drops after your Windows 11 laptop wakes, press **Windows + A** before you restart. If '
+            'the Wi-Fi controls are there and your network is listed, try reconnecting. If the Wi-Fi toggle '
+            'has vanished, check whether Windows can still see the wireless adapter in Device Manager. Those '
+            'two symptoms need different fixes.',
+ 'date_published': '2026-12-21',
+ 'date_modified': '2026-12-21',
+ 'publish_timestamp': '2026-12-21T10:44:00Z',
+ 'read_time': '4 min read',
+ 'tags': ['Windows 11', 'Wi-Fi Disconnects', 'Sleep'],
+ 'image': '/images/howto/windows-11-wifi-not-connected-after-sleep.webp',
+ 'image_alt': 'Windows 11 network settings with Wi-Fi status Not connected highlighted.',
+ 'image_caption': '',
+ 'body_html': '<p>When Wi-Fi drops after your Windows 11 laptop wakes, press <strong>Windows + A</strong> '
+              'before you restart. If the Wi-Fi controls are there and your network is listed, try '
+              'reconnecting. If the Wi-Fi toggle has vanished, check whether Windows can still see the '
+              'wireless adapter in Device Manager. Those two symptoms need different fixes.</p>\n'
+              '<h2 id="leave-it-broken-long-enough-to-read-one-screen">Leave it broken long enough to read one '
+              'screen</h2>\n'
+              '<p>Compare your laptop and phone on the same Wi-Fi. If the phone loads a page and the laptop '
+              'doesn’t, leave the router alone for now. If both lose internet, check the shared connection '
+              'first. And if Windows already says Connected but a site won’t load, use the <a '
+              'href="https://routeriphub.com/howto/wifi-connected-no-internet-windows/">Windows 11 '
+              'connected-with-no-internet guide</a> instead of treating it as a missing adapter.</p>\n'
+              '<h3 id="the-network-name-is-there-but-windows-wont-rejoin">The network name is there, but '
+              'Windows won’t rejoin</h3>\n'
+              '<p>Press <strong>Windows + A</strong>, open the network list next to the Wi-Fi button and '
+              'select your home network. If the network offers <strong>Connect automatically</strong>, select '
+              'it before connecting. Make sure a website loads, then put the laptop to sleep again and see '
+              'whether it reconnects on its own.</p>\n'
+              '<p>If the network is listed but repeatedly fails to connect, have the Wi-Fi password ready. '
+              'Open <strong>Settings → Network &amp; internet → Wi-Fi → Manage known networks</strong>, forget '
+              'only the affected network, then rejoin it. Don’t forget a managed work or school network '
+              'without checking how to set it back up. If it only happens farther from the router, <a '
+              'href="https://routeriphub.com/howto/wifi-slow-in-one-room/">test Wi-Fi in two locations</a> '
+              'before changing drivers.</p>\n'
+              '<h3 id="the-wi-fi-toggle-is-gone">The Wi-Fi toggle is gone</h3>\n'
+              '<p>Search Start for <strong>Device Manager</strong> and expand <strong>Network '
+              'adapters</strong>. Look for the wireless adapter itself, often identified by Wi-Fi or Wireless '
+              'in the name. Don’t change an Ethernet, Bluetooth or VPN entry. If it’s disabled, enable it. If '
+              'there’s a warning, open <strong>Properties → General</strong> and note the message under '
+              '<strong>Device status</strong>. If it’s missing entirely, restart once and see if it comes '
+              'back. A visible entry after reboot doesn’t prove it’ll survive the next wake.</p>\n'
+              '<p>Check Windows Update for a relevant driver. If Windows Update doesn’t have one, use the '
+              'laptop manufacturer’s support page for your exact model and Windows version. If this started '
+              'right after a driver update, <a '
+              'href="https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows" '
+              'rel="nofollow noopener" target="_blank">Microsoft’s driver rollback steps</a> are worth trying '
+              'if <strong>Roll Back Driver</strong> is available. Record the adapter name and driver version '
+              'before changing anything.</p>\n'
+              '<h2 id="try-one-power-setting-only-if-your-adapter-exposes-it">Try one power setting only if '
+              'your adapter exposes it</h2>\n'
+              '<p>In Device Manager, open the wireless adapter’s <strong>Properties</strong>. If there’s a '
+              '<strong>Power Management</strong> tab with <strong>Allow the computer to turn off this device '
+              'to save power</strong>, Microsoft lists clearing that box as a troubleshooting step. Note the '
+              'old setting, change it, then repeat the same sleep-and-wake test. If nothing improves, restore '
+              'it. Disabling power saving can affect battery life.</p>\n'
+              '<p>No Power Management tab? Skip this step. The setting isn’t exposed on every laptop or '
+              'driver. You don’t need to edit the registry or disable Modern Standby to continue diagnosing a '
+              'reconnection problem.</p>\n'
+              '<h2 id="test-the-wake-that-usually-fails">Test the wake that usually fails</h2>\n'
+              '<p>If it happens after closing the lid on battery, test with the lid and on battery again, not '
+              'just while plugged in. Repeat once more with the same setup. The fix is useful only if Wi-Fi '
+              'comes back on its own and a webpage opens after wake. If both runs fail, save the adapter '
+              'model, driver version, Device status message if any, and whether the problem also happens on '
+              'another Wi-Fi network. That gives laptop support more to work with than “the internet '
+              'drops.”</p>\n'
+              '<h3 id="is-it-normal-to-lose-internet-while-a-laptop-is-asleep">Is it normal to lose internet '
+              'while a laptop is asleep?</h3>\n'
+              '<p>Some laptops let Windows limit network activity during sleep, especially on battery. The '
+              'distinction is what happens after wake: if the laptop repeatedly fails to reconnect or the '
+              'Wi-Fi controls vanish, troubleshoot that behavior rather than expecting the laptop to stay '
+              'online the whole time it sleeps.</p>\n'
+              '<h3 id="should-i-reset-the-network">Should I reset the network?</h3>\n'
+              '<p>Use <a '
+              'href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows" '
+              'rel="nofollow noopener" target="_blank">Microsoft’s Network reset instructions</a> only after '
+              'narrower checks. Network reset removes network adapters and their settings, then reinstalls the '
+              'adapters with defaults after a restart. You may need to reconnect to Wi-Fi and set up VPN '
+              'software or virtual switches again. It won’t tell you why an adapter disappeared after '
+              'waking.</p>\n'},
     {'slug': 'why-is-my-internet-slow-at-night',
  'full_toc_labels': True,
  'reference_only': True,
