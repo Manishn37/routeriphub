@@ -439,8 +439,8 @@ GUIDE_POSTS = [
  'publish_timestamp': '2026-12-21T09:03:25.291325Z',
  'read_time': '5 min read',
  'tags': ['Bufferbloat', 'Upload Latency', 'Internet Speed'],
- 'image': '/images/howto/internet-lag-when-uploading-ethernet-test.webp',
- 'image_alt': 'Blue Ethernet cable connecting a laptop to a home router.',
+ 'image': '/images/howto/bufferbloat-speed-test-upload-ping.webp',
+ 'image_alt': 'Example speed test showing 20 ms idle ping and 240 ms ping during upload.',
  'image_caption': '',
  'body_html': '<p>If your internet lags when you upload files, run a bufferbloat test and compare idle ping with '
               'ping during an upload. Bufferbloat is extra delay caused by packets piling up in a queue. If ping '
