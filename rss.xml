@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:18:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:03:33 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Why Does My Internet Lag When I Upload?</title>
+      <link>https://routeriphub.com/howto/internet-lags-when-uploading/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/internet-lags-when-uploading/</guid>
+      <description>If your internet lags when you upload files, run a bufferbloat test and compare idle ping with ping during an upload. Bufferbloat is extra delay caused by packets piling up in a queue. If ping spikes on Ethernet and drops when the upload stops, try limiting the app’s upload rate first.</description>
+      <pubDate>Mon, 21 Dec 2026 09:03:33 GMT</pubDate>
+    </item>
     <item>
       <title>TP-Link Deco Slow Upstairs? Check Ethernet Backhaul</title>
       <link>https://routeriphub.com/howto/tp-link-deco-ethernet-backhaul/</link>

@@ -414,6 +414,150 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'internet-lags-when-uploading',
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Waveform and the Bufferbloat Project',
+ 'show_hero': True,
+ 'body_only': True,
+ 'url': '/howto/internet-lags-when-uploading/',
+ 'anchor_id': 'internet-lags-when-uploading',
+ 'featured': False,
+ 'badge': 'Internet Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'Why Does My Internet Lag When I Upload?',
+ 'meta_desc': 'Does your internet lag when you upload files? Run a bufferbloat test, compare idle and loaded '
+              'ping, and try fixes for backup speeds or router queues.',
+ 'headline': 'Why Does My Internet Lag When I Upload?',
+ 'short_title': 'Internet Lags When Uploading',
+ 'excerpt': 'If your internet lags when you upload files, run a bufferbloat test and compare idle ping with ping '
+            'during an upload. Bufferbloat is extra delay caused by packets piling up in a queue. If ping spikes '
+            'on Ethernet and drops when the upload stops, try limiting the app’s upload rate first.',
+ 'date_published': '2026-12-21',
+ 'date_modified': '2026-12-21',
+ 'publish_timestamp': '2026-12-21T09:03:25.291325Z',
+ 'read_time': '5 min read',
+ 'tags': ['Bufferbloat', 'Upload Latency', 'Internet Speed'],
+ 'image': '/images/howto/internet-lag-when-uploading-ethernet-test.webp',
+ 'image_alt': 'Blue Ethernet cable connecting a laptop to a home router.',
+ 'image_caption': '',
+ 'body_html': '<p>If your internet lags when you upload files, run a bufferbloat test and compare idle ping with '
+              'ping during an upload. Bufferbloat is extra delay caused by packets piling up in a queue. If ping '
+              'spikes on Ethernet and drops when the upload stops, try limiting the app’s upload rate first.</p>\n'
+              '<h2 id="how-to-run-a-bufferbloat-test-and-read-the-results">How to Run a Bufferbloat Test and Read '
+              'the Results</h2>\n'
+              '<ol type="1">\n'
+              '<li><strong>Pause other big transfers.</strong> Stop backups, game updates and file transfers '
+              'where you can. Let anyone using the connection know: the test can briefly interrupt calls or '
+              'games. If you’re on a metered plan, remember that it transfers data both ways.</li>\n'
+              '<li><strong>Connect to the main router.</strong> Plug a laptop into a LAN port on the main router '
+              'rather than into a mesh satellite or extender. Turn off Wi-Fi on the laptop briefly so it uses the '
+              'cable. If your wired speed unexpectedly tops out near 95 Mbps on a faster plan, <a '
+              'href="/howto/ethernet-stuck-at-100-mbps/">check the Ethernet link speed</a> before using that run '
+              'to set a router speed limit. If you only have Wi-Fi, start close to the main router and note that '
+              'the result is wireless.</li>\n'
+              '<li><strong>Record all three latency numbers.</strong> Run the <a '
+              'href="https://www.waveform.com/tools/bufferbloat" rel="nofollow noopener" target="_blank">Waveform '
+              'bufferbloat test</a>. Keep its tab in front and close any heavy tabs. Note unloaded latency, the '
+              'extra delay during download and upload, and the measured download and upload rates. Keep the '
+              'numbers even if the tool gives you a letter grade. A plus sign means added delay, not the '
+              'total.</li>\n'
+              '<li><strong>See if the pattern repeats.</strong> Run the same test again. Then compare with your '
+              'normal setup, changing one thing at a time. One spike can be noise; look for a jump that '
+              'repeatedly lines up with a busy connection.</li>\n'
+              '</ol>\n'
+              '<h2 id="read-the-upload-and-download-results-separately">Read the upload and download results '
+              'separately</h2>\n'
+              '<p>Say your idle latency is 23 ms and the tool shows <strong>+117 ms during upload</strong>. '
+              'That’s about 140 ms while uploading. If download adds only 5 ms, the extra delay is mostly on '
+              'upload. These are sample numbers to show how to read the report, not a pass/fail threshold.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you see</th>\n'
+              '<th>What to test next</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Idle is steady; upload adds delay over Ethernet</td>\n'
+              '<td>Pause the backup that triggers the problem, or cap its upload rate. Retest before buying '
+              'gear.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Download adds delay, but upload doesn’t</td>\n'
+              '<td>Check big downloads and game updates first. If you try router traffic shaping, tune the '
+              'download side.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Only Wi-Fi shows the spike</td>\n'
+              '<td>Repeat near the main router. If it improves there, check the signal, interference or the mesh '
+              'connection before changing internet settings.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Idle latency stays high or unstable over Ethernet with transfers paused</td>\n'
+              '<td>Try another nearby test endpoint. If it persists across endpoints and devices, record the time '
+              'and ask your ISP to investigate.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>A large increase under load is consistent with packets waiting in a queue somewhere along the '
+              'path. The test can’t tell you whether that queue is in your router, the modem or the provider’s '
+              'equipment. A good download speed doesn’t rule it out. Megabits per second measure how much data '
+              'moves; milliseconds measure how long a response takes.</p>\n'
+              '<h2 id="one-upload-gives-you-a-cheaper-experiment">One upload gives you a cheaper experiment</h2>\n'
+              '<p>If a backup or sync app reliably triggers the lag, start there. Pause the transfer and see '
+              'whether the call or game recovers. Resume with an upload cap if the app supports it, or schedule '
+              'the job outside calls.</p>\n'
+              '<p>Check the units. A backup app may ask for megabytes per second (MB/s), while the test reports '
+              'megabits per second (Mbps). On a connection that repeatedly measures around <strong>16 Mbps '
+              'upload</strong>, an app limit of <strong>1 MB/s</strong> caps that app at about <strong>8 '
+              'Mbps</strong>. That’s a conservative example, not a setting every household should use.</p>\n'
+              '<p>The backup will finish later, but other devices have more room. A better result with the backup '
+              'paused is expected. To see whether the cap helped, repeat the original call or game while the '
+              'capped upload is still running.</p>\n'
+              '<h2 id="try-smart-queue-management-if-several-devices-cause-it">Try Smart Queue Management if '
+              'several devices cause it</h2>\n'
+              '<p>On a router you manage, look for Smart Queue Management (SQM) or a documented bandwidth-shaping '
+              'feature. If you don’t know how to sign in, <a href="/howto/access-my-router-settings-page/">find '
+              'your router settings page</a> before looking for the control. Some products put it under QoS, but '
+              'a device-priority toggle alone doesn’t tell you whether it can control queues. CAKE and FQ-CoDel '
+              'are names you may see on firmware that supports SQM.</p>\n'
+              '<p>Write down your old settings. If your router asks for upload and download rates, use speeds '
+              'your connection can sustain, not the numbers on the plan. Following the router’s instructions, '
+              'start the affected direction a little below the repeatable measured rate. This lets the router '
+              'manage a queue at a rate slightly below the link’s capacity. For a connection whose speed varies, '
+              'measure when the problem usually happens rather than tuning against the fastest result. The <a '
+              'href="https://www.bufferbloat.net/projects/bloat/wiki/What_can_I_do_about_Bufferbloat/" '
+              'rel="nofollow noopener" target="_blank">Bufferbloat Project’s SQM guide</a> explains the setup '
+              'trade-off.</p>\n'
+              '<p>Run the same wired test again. Look for less added delay without losing more throughput than '
+              'you can live with. If speed drops sharply and latency barely changes, restore the old settings. '
+              'Check whether your model can shape traffic at your link speed, and whether any other devices '
+              'connect straight to the ISP gateway and bypass the router doing the shaping. If your ISP locks '
+              'those settings, stick with app limits first. There’s no need to factory reset the gateway or '
+              'change its operating mode to run this test.</p>\n'
+              '<h2 id="what-if-the-test-looks-fine-but-the-call-still-freezes">What if the test looks fine, but '
+              'the call still freezes?</h2>\n'
+              '<p>Run it at the time the problem usually happens and on the device that drops the call. If the '
+              'wired result stays stable but your laptop struggles upstairs, <a '
+              'href="/howto/wifi-slow-in-one-room/">compare Wi-Fi in two locations</a>. If only one call or game '
+              'service misbehaves, try another service on the same connection before changing the whole '
+              'network.</p>\n'
+              '<p>If you contact your ISP, give them the idle and loaded latency, upload and download rates, time '
+              'of day, and whether the test ran over Ethernet. “Every upload adds delay on two wired devices” '
+              'gives them a clearer starting point than “my internet is slow.”</p>\n'
+              '<h3 id="can-changing-dns-fix-bufferbloat">Can changing DNS fix bufferbloat?</h3>\n'
+              '<p>It won’t shorten the packet queue that builds during an upload. A different DNS service may '
+              'change how quickly a site name is looked up, but it won’t fix a repeatable jump between idle '
+              'latency and latency under load.</p>\n'
+              '<h3 id="do-i-need-a-faster-internet-plan">Do I need a faster internet plan?</h3>\n'
+              '<p>Try capping the upload or shaping the connection first. A plan with more upload capacity may '
+              'help if the household regularly needs more bandwidth at the same time, but traffic can still queue '
+              'whenever a connection is full.</p>\n',
+ 'faqs': [],
+ 'bottom_line': ''},
     {'slug': 'tp-link-deco-ethernet-backhaul',
  'reference_only': True,
  'owner_credit': True,

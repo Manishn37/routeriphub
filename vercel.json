@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/internet-lags-when-uploading/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/internet-lags-when-uploading.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/tp-link-deco-ethernet-backhaul/",
       "has": [
         {
@@ -2521,6 +2533,28 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/internet-lags-when-uploading/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/internet-lags-when-uploading.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/internet-lags-when-uploading/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/tp-link-deco-ethernet-backhaul/",
       "headers": [

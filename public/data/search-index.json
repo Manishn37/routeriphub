@@ -2904,6 +2904,14 @@
     "keywords": "wi-fi slow in one room? try this two-spot test wifi slow in one room wi-fi signal coverage speed test"
   },
   {
+    "title": "Why Does My Internet Lag When I Upload?",
+    "category": "Setup Guide",
+    "badge": "Internet Troubleshooting",
+    "url": "/howto/internet-lags-when-uploading/",
+    "snippet": "If your internet lags when you upload files, run a bufferbloat test and compare idle ping with ping during an upload. Bufferbloat is extra delay caused by packets piling up in a queue. If ping spikes on Ethernet and drops when the upload stops, try limiting the app’s upload rate first.",
+    "keywords": "why does my internet lag when i upload? internet lags when uploading bufferbloat upload latency internet speed"
+  },
+  {
     "title": "TP-Link Deco Slow Upstairs? Check Ethernet Backhaul",
     "category": "Setup Guide",
     "badge": "Deco Troubleshooting",
