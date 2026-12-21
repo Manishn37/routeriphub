@@ -414,6 +414,116 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'why-is-my-internet-slow-at-night',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Xfinity speed testing documentation',
+ 'show_hero': True,
+ 'body_only': True,
+ 'faqs': [],
+ 'url': '/howto/why-is-my-internet-slow-at-night/',
+ 'anchor_id': 'why-is-my-internet-slow-at-night',
+ 'featured': False,
+ 'badge': 'Internet Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'Why Is My Internet Slow at Night?',
+ 'meta_desc': 'Is your internet slow at night? Compare daytime and evening speed tests on Ethernet to separate '
+              'home Wi-Fi problems from slowdowns to report to your ISP.',
+ 'headline': 'Why Is My Internet Slow at Night?',
+ 'short_title': 'Internet Slow at Night',
+ 'excerpt': 'If your internet slows down most evenings, compare a daytime and nighttime speed test on the same '
+            'computer, wired to your main router. If Ethernet holds steady while Wi-Fi slows, start inside '
+            'your home. If Ethernet also slows on multiple evenings with big transfers paused, keep the '
+            'results and ask your internet provider to investigate.',
+ 'date_published': '2026-12-21',
+ 'date_modified': '2026-12-21',
+ 'publish_timestamp': '2026-12-21T10:22:22Z',
+ 'read_time': '4 min read',
+ 'tags': ['Evening Slowdowns', 'Internet Speed', 'Ethernet'],
+ 'image': '/images/howto/internet-slow-at-night-speed-test.webp',
+ 'image_alt': 'Speedtest-style evening example showing 84 Mbps download, 21 Mbps upload and 43 ms ping.',
+ 'image_caption': 'Example evening speed test, not measurements from an actual connection.',
+ 'body_html': '<p>If your internet slows down most evenings, compare a daytime and nighttime speed test on the '
+              'same computer, wired to your main router. If Ethernet holds steady while Wi-Fi slows, start '
+              'inside your home. If Ethernet also slows on multiple evenings with big transfers paused, keep '
+              'the results and ask your internet provider to investigate.</p>\n'
+              '<p>A slow evening doesn’t tell you much by itself. The TV may be streaming while a console '
+              'installs an update. Nearby Wi-Fi networks may be busier. Your provider’s network may be under '
+              'more load. The useful question is what changes at night when your test setup stays the '
+              'same.</p>\n'
+              '<h2 id="make-one-afternoon-result-worth-keeping">Make one afternoon result worth keeping</h2>\n'
+              '<p>Plug a laptop into a LAN port on the main router or ISP gateway. Turn Wi-Fi off on the '
+              'laptop so it doesn’t keep using the wireless connection. Pause big downloads, backups and '
+              'streams if you can. Pick a speed-test service, note the server if it lets you pick one, and '
+              'save the download speed, upload speed and ping with the time.</p>\n'
+              '<figure><img src="/images/howto/ethernet-lan-port-wired-speed-test.webp" alt="Ethernet cable in '
+              'a home router LAN port for a wired speed test." width="1200" height="675" loading="lazy" '
+              'decoding="async" style="width:100%;height:auto;border-radius:var(--radius-md)"></figure>\n'
+              '<p>If the wired test already tops out near 95 Mbps in daylight and your plan is much faster, <a '
+              'href="https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/">check the Ethernet link '
+              'speed</a> before relying on that baseline. A cable, adapter or port negotiating at 100 Mbps can '
+              'limit the test regardless of the time of day.</p>\n'
+              '<h2 id="when-it-slows-tonight-run-the-same-test-twice">When it slows tonight, run the same test '
+              'twice</h2>\n'
+              '<p>First test while things feel slow, leaving the household’s activity as it is. Write down '
+              'what’s running if you know. Pause the biggest transfers you control and run the test again on '
+              'Ethernet, using the same laptop and test server. Let the first speed test finish before you '
+              'start the second.</p>\n'
+              '<p>Here’s what a useful note looks like. These are example numbers, not measurements or '
+              'cutoffs:</p>\n'
+              '<blockquote>\n'
+              '<p><strong>3:15 p.m.</strong> Ethernet, transfers paused: 310 Mbps down, 22 Mbps up, 18 ms '
+              'ping.<br />\n'
+              '<strong>8:20 p.m.</strong> Same setup and server, transfers paused: 84 Mbps down, 21 Mbps up, '
+              '43 ms ping.</p>\n'
+              '</blockquote>\n'
+              '<p>If the second run looks odd, repeat it once. Compare daytime and evening again on another '
+              'day before treating the slowdown as a pattern. Turn Wi-Fi back on when you’re done with the '
+              'wired tests.</p>\n'
+              '<p>If you can’t use Ethernet, test on the same device close to the main router. Keep the device '
+              'and position the same, use the same Wi-Fi band if you can confirm it, and label these results '
+              'as Wi-Fi. They can show a pattern, but a wireless-only test can’t isolate the provider '
+              'connection.</p>\n'
+              '<h2 id="let-the-results-decide-what-you-try-tomorrow">Let the results decide what you try '
+              'tomorrow</h2>\n'
+              '<p><strong>It improves as soon as you pause a backup or update.</strong> Reschedule the '
+              'transfer or cap it in the app. If downloads still look fast but calls freeze or games lag '
+              'during uploads, <a href="https://routeriphub.com/howto/internet-lags-when-uploading/">compare '
+              'idle ping with ping under upload load</a>. A faster download result doesn’t rule out delay '
+              'caused by a busy upload.</p>\n'
+              '<p><strong>Ethernet stays fast, but the room with the TV slows down.</strong> Use the <a '
+              'href="https://routeriphub.com/howto/wifi-slow-in-one-room/">same-device two-spot Wi-Fi test</a> '
+              'beside the main router and in the problem room during the same evening. If the speed drops only '
+              'in that room, start with coverage, which band the device joined, or the mesh node’s connection '
+              'back to the router. If Wi-Fi is slow even beside the router while Ethernet is fine, repeat on a '
+              'second wireless device before blaming coverage.</p>\n'
+              '<p><strong>Wired speed drops on more than one evening, even after pausing transfers.</strong> '
+              'Check for a reported outage. If there isn’t one, try one other nearby test server during the '
+              'slowdown and record it separately. Keep your main day-versus-night comparison on the original '
+              'server. If only one test server or streaming service is slow, the issue may be limited to that '
+              'route or service. If both wired tests slow down repeatedly, it’s reasonable to contact your '
+              'provider. The timing is a clue, not proof of neighborhood congestion or deliberate '
+              'throttling.</p>\n'
+              '<h2 id="give-your-provider-something-they-can-check">Give your provider something they can '
+              'check</h2>\n'
+              '<p>Share two dated daytime and evening results, the time zone, the servers used, your plan '
+              'speed and whether the computer was wired directly to the gateway or main router. Note whether '
+              'other transfers were paused. Ask the provider to check for service errors or congestion during '
+              'those times. If your provider offers a separate gateway-speed test, such as <a '
+              'href="https://www.xfinity.com/learn/internet-service/speed-test" rel="nofollow noopener" '
+              'target="_blank">Xfinity’s test on supported equipment</a>, include that result too. It measures '
+              'a different part of the connection from a test on your laptop.</p>\n'
+              '<h3 id="will-a-new-router-fix-slow-internet-at-night">Will a new router fix slow internet at '
+              'night?</h3>\n'
+              '<p>It might help if you’ve isolated the problem to Wi-Fi or your router’s handling of traffic. '
+              'Don’t buy one based on the time of day alone. If the slowdown also affects a wired connection, '
+              'do the repeat tests and share the results before replacing equipment.</p>\n'
+              '<h3 id="is-my-provider-throttling-me-at-night">Is my provider throttling me at night?</h3>\n'
+              '<p>Evening slowdowns don’t establish throttling. Shared network load, a line problem or a slow '
+              'route can produce similar results. If your wired tests repeatedly drop, ask your provider to '
+              'investigate the dated results instead of trying to diagnose the cause from the clock.</p>\n'},
     {'slug': 'tp-link-extender-not-working',
  'full_toc_labels': True,
  'reference_only': True,

@@ -2904,6 +2904,14 @@
     "keywords": "wi-fi slow in one room? try this two-spot test wifi slow in one room wi-fi signal coverage speed test"
   },
   {
+    "title": "Why Is My Internet Slow at Night?",
+    "category": "Setup Guide",
+    "badge": "Internet Troubleshooting",
+    "url": "/howto/why-is-my-internet-slow-at-night/",
+    "snippet": "If your internet slows down most evenings, compare a daytime and nighttime speed test on the same computer, wired to your main router. If Ethernet holds steady while Wi-Fi slows, start inside your home. If Ethernet also slows on multiple evenings with big transfers paused, keep the results and ask your internet provider to investigate.",
+    "keywords": "why is my internet slow at night? why is my internet slow at night evening slowdowns internet speed ethernet"
+  },
+  {
     "title": "TP-Link Extender Not Working? When to Use 192.168.0.254",
     "category": "Setup Guide",
     "badge": "Extender Troubleshooting",

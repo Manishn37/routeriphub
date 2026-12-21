@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:50:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:22:33 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Why Is My Internet Slow at Night?</title>
+      <link>https://routeriphub.com/howto/why-is-my-internet-slow-at-night/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/why-is-my-internet-slow-at-night/</guid>
+      <description>If your internet slows down most evenings, compare a daytime and nighttime speed test on the same computer, wired to your main router. If Ethernet holds steady while Wi-Fi slows, start inside your home. If Ethernet also slows on multiple evenings with big transfers paused, keep the results and ask your internet provider to investigate.</description>
+      <pubDate>Mon, 21 Dec 2026 10:22:33 GMT</pubDate>
+    </item>
     <item>
       <title>TP-Link Extender Not Working? When to Use 192.168.0.254</title>
       <link>https://routeriphub.com/howto/tp-link-extender-not-working/</link>

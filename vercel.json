@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/why-is-my-internet-slow-at-night/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/why-is-my-internet-slow-at-night.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/tp-link-extender-not-working/",
       "has": [
         {
@@ -2546,6 +2558,15 @@
   ],
   "headers": [
     {
+      "source": "/howto/why-is-my-internet-slow-at-night/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/tp-link-extender-not-working/",
       "headers": [
         {
@@ -2560,6 +2581,19 @@
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/why-is-my-internet-slow-at-night.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/why-is-my-internet-slow-at-night/>; rel=\"canonical\""
         }
       ]
     },
