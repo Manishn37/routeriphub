@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/asus-router-speedtest-not-working/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/asus-router-speedtest-not-working.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/windows-11-wifi-disconnects-after-sleep/",
       "has": [
         {
@@ -2569,6 +2581,28 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/asus-router-speedtest-not-working/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/asus-router-speedtest-not-working.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/asus-router-speedtest-not-working/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/windows-11-wifi-disconnects-after-sleep/",
       "headers": [
