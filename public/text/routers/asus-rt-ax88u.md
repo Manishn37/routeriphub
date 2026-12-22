@@ -11,7 +11,7 @@ ASUS RT-AX88U AX6000 dual-band Wi-Fi 6 router hardware setup with four gold-acce
 ### Quick Setup Snapshot (USA Deployment)
 
 - **Default Gateway Address:** [192.168.50.1](https://routeriphub.com/ip/192-168-50-1/) or [router.asus.com](http://router.asus.com) (Older firmware may respond on [192.168.1.1](https://routeriphub.com/ip/192-168-1-1/)).
-- **Factory Credentials:** Username `admin` / Password `admin` (QIS wizard forces an immediate secure replacement).
+- **Factory credentials:** The [ASUS RT-AX88U manual](https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AX88U/E14778_RT-AX88U_UM_web.pdf#page=14) documents `admin` / `admin` in the factory state. If Quick Internet Setup opens, follow it. Use the admin login you created on an already configured router.
 - **Default Wi-Fi SSIDs:** `ASUS_XX` (2.4GHz) and `ASUS_XX_5G` (5GHz) broadcast unencrypted out-of-the-box until initial pairing.
 - **Broadband Compatibility:** Supports all major US ISPs including Comcast Xfinity, Charter Spectrum, Cox, AT&T Fiber ([IP Passthrough](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/)), Verizon Fios, and CenturyLink PPPoE with VLAN 201 tagging.
 

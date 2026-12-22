@@ -169,6 +169,10 @@ def create_models_catalog():
 
     for item in asus_specs:
         slug, name, hw_type, def_ip, web, fallback, user, pwd, sticker, ssid, standard, reset_sec, note = item
+        from asus_login_evidence import fields, lookup
+        user, pwd = fields(slug)
+        mode, _ = lookup(slug)
+        sticker = None if mode != "factory" else False
         models.append({
             "slug": slug,
             "brand": "ASUS",

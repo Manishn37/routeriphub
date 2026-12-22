@@ -232,7 +232,7 @@ BRAND_PROFILES = [
         "name": "ASUS",
         "hq": "Taipei, Taiwan",
         "default_ips": ["192.168.1.1", "192.168.50.1"],
-        "default_creds": "admin / admin",
+        "default_creds": "Varies by model and setup",
         "web_domains": ["router.asus.com", "asusrouter.com"],
         "app_name": "ASUS Router App",
         "app_url": "https://apps.apple.com/app/asus-router/id1033764074",

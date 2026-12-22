@@ -182,12 +182,12 @@
   {
     "ip": "192.168.50.1",
     "slug": "192-168-50-1",
-    "class_type": "Class C Private (192.168.0.0/16)",
-    "brands": "ASUS, ASUS ROG, TUF Gaming",
-    "default_creds": "admin / admin (or set in AsusWRT)",
+    "class_type": "RFC 1918 Private IPv4 (192.168.0.0/16)",
+    "brands": "Selected ASUS routers",
+    "default_creds": "Use the login set in ASUS Quick Internet Setup, or check the exact model label and manual",
     "subnet_mask": "255.255.255.0 (/24)",
     "usable_range": "192.168.50.2 - 192.168.50.254",
-    "summary": "192.168.50.1 is the dedicated default gateway IP address for ASUS ROG and TUF Gaming routers, hosting the AsusWRT / ROG Gaming Center web dashboard."
+    "summary": "ASUS lists 192.168.50.1 as an example local management address. Check the current address on your network."
   },
   {
     "ip": "192.168.4.1",

@@ -484,7 +484,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rt-ax86u/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX5700 Gaming).",
+    "snippet": "Default IP 192.168.50.1, username 'Use setup username', password 'Use setup password', Wi-Fi 6 (AX5700 Gaming).",
     "keywords": "asus rt-ax86u (ax5700) 192.168.50.1 asus-rt-ax86u password reset dual-band wi-fi 6 gaming"
   },
   {
@@ -492,7 +492,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rt-ax86u-pro/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX5700 2.0GHz Quad-Core).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6 (AX5700 2.0GHz Quad-Core).",
     "keywords": "asus rt-ax86u pro (ax5700) 192.168.50.1 asus-rt-ax86u-pro password reset dual-band wi-fi 6 gaming"
   },
   {
@@ -500,7 +500,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rt-ax88u-pro/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (Dual 2.5G AX6000).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6 (Dual 2.5G AX6000).",
     "keywords": "asus rt-ax88u pro (ax6000) 192.168.50.1 asus-rt-ax88u-pro password reset dual-band wi-fi 6 router"
   },
   {
@@ -508,7 +508,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rt-ax58u/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX3000 AiMesh).",
+    "snippet": "Default IP 192.168.50.1, username 'admin (original model)', password 'admin (original model)', Wi-Fi 6 (AX3000 AiMesh).",
     "keywords": "asus rt-ax58u (ax3000) 192.168.50.1 asus-rt-ax58u password reset dual-band wi-fi 6 router"
   },
   {
@@ -540,7 +540,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rt-ax82u/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX5400 Aura RGB).",
+    "snippet": "Default IP 192.168.50.1, username 'Use setup username', password 'Use setup password', Wi-Fi 6 (AX5400 Aura RGB).",
     "keywords": "asus rt-ax82u (ax5400) 192.168.50.1 asus-rt-ax82u password reset dual-band wi-fi 6 gaming"
   },
   {
@@ -564,7 +564,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rog-rapture-gt-ax11000/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX11000 Tri-Band).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6 (AX11000 Tri-Band).",
     "keywords": "asus rog rapture gt-ax11000 192.168.50.1 asus-rog-rapture-gt-ax11000 password reset tri-band gaming router"
   },
   {
@@ -572,7 +572,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rog-rapture-gt-ax11000-pro/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX11000 10G Gaming).",
+    "snippet": "Default IP 192.168.50.1, username 'Use setup username', password 'Use setup password', Wi-Fi 6 (AX11000 10G Gaming).",
     "keywords": "asus rog rapture gt-ax11000 pro 192.168.50.1 asus-rog-rapture-gt-ax11000-pro password reset tri-band gaming flagship"
   },
   {
@@ -580,7 +580,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rog-rapture-gt-ax6000/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (Dual 2.5G Gaming).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6 (Dual 2.5G Gaming).",
     "keywords": "asus rog rapture gt-ax6000 192.168.50.1 asus-rog-rapture-gt-ax6000 password reset dual-band wi-fi 6 gaming"
   },
   {
@@ -588,7 +588,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rog-rapture-gt-axe11000/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6E (AXE11000 6GHz).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6E (AXE11000 6GHz).",
     "keywords": "asus rog rapture gt-axe11000 192.168.50.1 asus-rog-rapture-gt-axe11000 password reset tri-band wi-fi 6e gaming"
   },
   {
@@ -596,7 +596,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rog-rapture-gt-axe16000/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6E (Quad-Band Dual 10G).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6E (Quad-Band Dual 10G).",
     "keywords": "asus rog rapture gt-axe16000 192.168.50.1 asus-rog-rapture-gt-axe16000 password reset quad-band wi-fi 6e gaming"
   },
   {
@@ -604,7 +604,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rog-rapture-gt-be98/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 7 (BE25000 Quad-Band).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 7 (BE25000 Quad-Band).",
     "keywords": "asus rog rapture gt-be98 192.168.50.1 asus-rog-rapture-gt-be98 password reset quad-band wi-fi 7 gaming"
   },
   {
@@ -612,7 +612,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rog-rapture-gt6/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX10000 Mesh).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6 (AX10000 Mesh).",
     "keywords": "asus rog rapture gt6 192.168.50.1 asus-rog-rapture-gt6 password reset tri-band mesh gaming system"
   },
   {
@@ -620,7 +620,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-tuf-gaming-ax3000/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX3000 Gaming).",
+    "snippet": "Default IP 192.168.50.1, username 'admin (original model)', password 'admin (original model)', Wi-Fi 6 (AX3000 Gaming).",
     "keywords": "asus tuf gaming ax3000 192.168.50.1 asus-tuf-gaming-ax3000 password reset dual-band wi-fi 6 gaming"
   },
   {
@@ -628,7 +628,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-tuf-gaming-ax4200/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX4200 2.5G).",
+    "snippet": "Default IP 192.168.50.1, username 'Use setup username', password 'Use setup password', Wi-Fi 6 (AX4200 2.5G).",
     "keywords": "asus tuf gaming ax4200 192.168.50.1 asus-tuf-gaming-ax4200 password reset dual-band wi-fi 6 gaming"
   },
   {
@@ -636,7 +636,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-tuf-gaming-ax5400/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX5400 Gaming).",
+    "snippet": "Default IP 192.168.50.1, username 'Use setup username', password 'Use setup password', Wi-Fi 6 (AX5400 Gaming).",
     "keywords": "asus tuf gaming ax5400 192.168.50.1 asus-tuf-gaming-ax5400 password reset dual-band wi-fi 6 gaming"
   },
   {
@@ -644,7 +644,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-zenwifi-xt8/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX6600 Tri-Band Mesh).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6 (AX6600 Tri-Band Mesh).",
     "keywords": "asus zenwifi xt8 (ax6600) 192.168.50.1 asus-zenwifi-xt8 password reset tri-band whole-home mesh"
   },
   {
@@ -652,7 +652,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-zenwifi-xt9/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX7800 160MHz).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6 (AX7800 160MHz).",
     "keywords": "asus zenwifi xt9 (ax7800) 192.168.50.1 asus-zenwifi-xt9 password reset tri-band whole-home mesh"
   },
   {
@@ -660,7 +660,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-zenwifi-pro-xt12/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6 (AX11000 Dual 2.5G).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6 (AX11000 Dual 2.5G).",
     "keywords": "asus zenwifi pro xt12 192.168.50.1 asus-zenwifi-pro-xt12 password reset tri-band flagship mesh"
   },
   {
@@ -668,7 +668,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-zenwifi-pro-et12/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 6E (AXE11000 Dual 2.5G).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 6E (AXE11000 Dual 2.5G).",
     "keywords": "asus zenwifi pro et12 192.168.50.1 asus-zenwifi-pro-et12 password reset tri-band wi-fi 6e mesh"
   },
   {
@@ -676,7 +676,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-zenwifi-bq16/",
-    "snippet": "Default IP 192.168.50.1, username 'admin', password 'admin', Wi-Fi 7 (BE30000 Quad-Band).",
+    "snippet": "Default IP 192.168.50.1, username 'Set during setup', password 'Set during setup', Wi-Fi 7 (BE30000 Quad-Band).",
     "keywords": "asus zenwifi bq16 192.168.50.1 asus-zenwifi-bq16 password reset quad-band wi-fi 7 mesh"
   },
   {
@@ -684,7 +684,7 @@
     "category": "Router Model",
     "badge": "ASUS",
     "url": "/routers/asus-rt-ac68u/",
-    "snippet": "Default IP 192.168.1.1, username 'admin', password 'admin', Wi-Fi 5 (AC1900 AiMesh).",
+    "snippet": "Default IP 192.168.1.1, username 'admin (V3 manual)', password 'admin (V3 manual)', Wi-Fi 5 (AC1900 AiMesh).",
     "keywords": "asus rt-ac68u (ac1900) 192.168.1.1 asus-rt-ac68u password reset classic dual-band router"
   },
   {
@@ -1352,7 +1352,7 @@
     "keywords": "cisco c921-4p 192.168.1.1 cisco-c921-4p password reset gigabit security router"
   },
   {
-    "title": "Synology RT6600ax — Setup, Login, Wi-Fi Settings & Troubleshooting Guide",
+    "title": "Synology RT6600ax \u2014 Setup, Login, Wi-Fi Settings & Troubleshooting Guide",
     "category": "Router Model",
     "badge": "Synology",
     "url": "/routers/synology-rt6600ax/",
@@ -1360,7 +1360,7 @@
     "keywords": "synology rt6600ax setup login wifi srm dsm 192.168.1.1 router.synology.com troubleshooting vlan dual wan"
   },
   {
-    "title": "Synology RT2600ac — Setup, Login, Wi-Fi Settings & Troubleshooting Guide",
+    "title": "Synology RT2600ac \u2014 Setup, Login, Wi-Fi Settings & Troubleshooting Guide",
     "category": "Router Model",
     "badge": "Synology",
     "url": "/routers/synology-rt2600ac/",
@@ -2048,7 +2048,7 @@
     "keywords": "pldt default router login (home wifi & fiber) 192.168.1.1 pldt password reset home wi-fi & fiber gateway"
   },
   {
-    "title": "Xfinity (Comcast) Gateway Login — 10.0.0.1 Admin Access",
+    "title": "Xfinity (Comcast) Gateway Login \u2014 10.0.0.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Xfinity",
     "url": "/isp/xfinity-gateway-login-admin-access/",
@@ -2056,7 +2056,7 @@
     "keywords": "xfinity comcast xfi 10.0.0.1 gateway admin tool bridge mode wifi xb6 xb7 xb8 login password admin access"
   },
   {
-    "title": "AT&T Fiber Gateway Login — 192.168.1.254 Admin Access",
+    "title": "AT&T Fiber Gateway Login \u2014 192.168.1.254 Admin Access",
     "category": "ISP Gateway",
     "badge": "AT&T Fiber",
     "url": "/isp/att-fiber-gateway-login-admin-access/",
@@ -2064,7 +2064,7 @@
     "keywords": "att at&t fiber bgw320 bgw210 192.168.1.254 device access code ip passthrough gateway admin login"
   },
   {
-    "title": "Verizon Fios Gateway Login — 192.168.1.1 Admin Access",
+    "title": "Verizon Fios Gateway Login \u2014 192.168.1.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Verizon Fios",
     "url": "/isp/verizon-fios-gateway-login-admin-access/",
@@ -2072,7 +2072,7 @@
     "keywords": "verizon fios cr1000a g3100 g1100 192.168.1.1 myfiosgateway router admin login password"
   },
   {
-    "title": "Spectrum (Charter) Gateway Login — 192.168.1.1 Admin Access",
+    "title": "Spectrum (Charter) Gateway Login \u2014 192.168.1.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Spectrum (Charter)",
     "url": "/isp/spectrum-router-login-admin-access/",
@@ -2080,7 +2080,7 @@
     "keywords": "spectrum (charter) spectrum-router-login-admin-access 192.168.1.1 gateway admin login password bridge mode"
   },
   {
-    "title": "T-Mobile Home Internet Gateway Login — 192.168.12.1 Admin Access",
+    "title": "T-Mobile Home Internet Gateway Login \u2014 192.168.12.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "T-Mobile Home Internet",
     "url": "/isp/t-mobile-5g-gateway-login-admin-access/",
@@ -2088,7 +2088,7 @@
     "keywords": "t-mobile home internet t-mobile-5g-gateway-login-admin-access 192.168.12.1 gateway admin login password bridge mode"
   },
   {
-    "title": "CenturyLink / Quantum Fiber Gateway Login — 192.168.0.1 Admin Access",
+    "title": "CenturyLink / Quantum Fiber Gateway Login \u2014 192.168.0.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "CenturyLink / Quantum Fiber",
     "url": "/isp/centurylink-modem-login-admin-access/",
@@ -2096,7 +2096,7 @@
     "keywords": "centurylink / quantum fiber centurylink-modem-login-admin-access 192.168.0.1 gateway admin login password bridge mode"
   },
   {
-    "title": "BT (British Telecom) Gateway Login — 192.168.1.254 Admin Access",
+    "title": "BT (British Telecom) Gateway Login \u2014 192.168.1.254 Admin Access",
     "category": "ISP Gateway",
     "badge": "BT (British Telecom)",
     "url": "/isp/bt-smart-hub-manager-login-admin-access/",
@@ -2104,7 +2104,7 @@
     "keywords": "bt (british telecom) bt-smart-hub-manager-login-admin-access 192.168.1.254 gateway admin login password bridge mode"
   },
   {
-    "title": "Virgin Media (UK) Gateway Login — 192.168.0.1 Admin Access",
+    "title": "Virgin Media (UK) Gateway Login \u2014 192.168.0.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Virgin Media (UK)",
     "url": "/isp/virgin-media-hub-login-admin-access/",
@@ -2112,7 +2112,7 @@
     "keywords": "virgin media (uk) virgin-media-hub-login-admin-access 192.168.0.1 gateway admin login password bridge mode"
   },
   {
-    "title": "Sky Broadband (UK) Gateway Login — 192.168.0.1 Admin Access",
+    "title": "Sky Broadband (UK) Gateway Login \u2014 192.168.0.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Sky Broadband (UK)",
     "url": "/isp/sky-broadband-hub-login-admin-access/",
@@ -2120,7 +2120,7 @@
     "keywords": "sky broadband (uk) sky-broadband-hub-login-admin-access 192.168.0.1 gateway admin login password bridge mode"
   },
   {
-    "title": "Telstra (Australia) Gateway Login — 192.168.0.1 Admin Access",
+    "title": "Telstra (Australia) Gateway Login \u2014 192.168.0.1 Admin Access",
     "category": "ISP Gateway",
     "badge": "Telstra (Australia)",
     "url": "/isp/telstra-smart-modem-login-admin-access/",
@@ -2152,7 +2152,7 @@
     "keywords": "extenders repeaters wifi boosters mywifiext tplinkrepeater fallback ip pairing"
   },
   {
-    "title": "Router Brands — Find Your Router Login & Setup Guide",
+    "title": "Router Brands \u2014 Find Your Router Login & Setup Guide",
     "category": "Brand Directory",
     "badge": "Brands",
     "url": "/brands/",
@@ -2428,7 +2428,7 @@
     "category": "Gateway IP",
     "badge": "10.0.1.1",
     "url": "/ip/10-0-1-1/",
-    "snippet": "Use AirPort Utility when 10.0.1.1 is your Apple AirPort’s gateway address. Find your base station, update Wi-Fi settings, and check why it does not appear.",
+    "snippet": "Use AirPort Utility when 10.0.1.1 is your Apple AirPort\u2019s gateway address. Find your base station, update Wi-Fi settings, and check why it does not appear.",
     "keywords": "10.0.1.1 10-0-1-1 apple airport extreme, airport time capsule, cisco app login wifi settings"
   },
   {
@@ -2460,7 +2460,7 @@
     "category": "Gateway IP",
     "badge": "192.168.50.1",
     "url": "/ip/192-168-50-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on ASUS, ASUS ROG, TUF Gaming.",
+    "snippet": "RFC 1918 Private IPv4 (192.168.0.0/16) - Used on Selected ASUS routers.",
     "keywords": "192.168.50.1 192-168-50-1 login admin gateway asus, asus rog, tuf gaming"
   },
   {
@@ -2512,11 +2512,11 @@
     "keywords": "192.168.212.1 192-168-212-1 login admin gateway zyxel multy (multy m1, multy x, multy plus)"
   },
   {
-    "title": "10.10.10.1 Login Admin — Router & Gateway Setup Guide",
+    "title": "10.10.10.1 Login Admin \u2014 Router & Gateway Setup Guide",
     "category": "Gateway IP",
     "badge": "10.10.10.1",
     "url": "/ip/10-10-10-1/",
-    "snippet": "Can’t open 10.10.10.1? Learn how to log in to your router or gateway, fix 10.10.10.1 not loading, find default credentials, update Wi-Fi, and reset.",
+    "snippet": "Can\u2019t open 10.10.10.1? Learn how to log in to your router or gateway, fix 10.10.10.1 not loading, find default credentials, update Wi-Fi, and reset.",
     "keywords": "10.10.10.1 10-10-10-1 login admin gateway router modem setup troubleshooting"
   },
   {
@@ -2632,12 +2632,12 @@
     "keywords": "mtu / mss calculator mtu-mss-calculator tool utility networking"
   },
   {
-    "title": "fritz.repeater Not Working? Find Your FRITZ!Repeater’s IP",
+    "title": "fritz.repeater Not Working? Find Your FRITZ!Repeater\u2019s IP",
     "category": "Setup Guide",
     "badge": "Extender Login",
     "url": "/extenders/fritz-repeater-not-working/",
-    "snippet": "Open your FRITZ!Repeater settings from the FRITZ!Box Mesh Overview or find the repeater’s current IP on another router.",
-    "keywords": "fritz.repeater not working? find your fritz!repeater’s ip fritz repeater not working fritz!repeater wi-fi extender troubleshooting"
+    "snippet": "Open your FRITZ!Repeater settings from the FRITZ!Box Mesh Overview or find the repeater\u2019s current IP on another router.",
+    "keywords": "fritz.repeater not working? find your fritz!repeater\u2019s ip fritz repeater not working fritz!repeater wi-fi extender troubleshooting"
   },
   {
     "title": "tplinkmodem.net Not Working? Fix the TP-Link Modem Login",
@@ -2648,12 +2648,12 @@
     "keywords": "tplinkmodem.net not working? fix the tp-link modem login tplinkmodem net not working tp-link modem login troubleshooting"
   },
   {
-    "title": "jiofi.local.html Login: What to Do if It Won’t Open",
+    "title": "jiofi.local.html Login: What to Do if It Won\u2019t Open",
     "category": "Setup Guide",
     "badge": "Hotspot Login",
     "url": "/howto/jiofi-local-html-login/",
     "snippet": "Open the JioFi local settings, find its current router address if the page fails, and change the Wi-Fi password without resetting.",
-    "keywords": "jiofi.local.html login: what to do if it won’t open jiofi local html login jiofi hotspot login jiofi wi-fi"
+    "keywords": "jiofi.local.html login: what to do if it won\u2019t open jiofi local html login jiofi hotspot login jiofi wi-fi"
   },
   {
     "title": "ATTWiFiManager Login: Open Your AT&T Hotspot Settings",
@@ -2684,11 +2684,11 @@
     "category": "Setup Guide",
     "badge": "Wi-Fi Extenders",
     "url": "/howto/install-wifi-extender/",
-    "snippet": "Pair your extender near the router, follow your model’s WPS order or setup wizard, then move it to an outlet where it still gets a good router signal.",
+    "snippet": "Pair your extender near the router, follow your model\u2019s WPS order or setup wizard, then move it to an outlet where it still gets a good router signal.",
     "keywords": "how to install a wifi extender: a step-by-step guide install wifi extender wi-fi extender wps setup ap mode dead zones"
   },
   {
-    "title": "How Do I Access My Router Settings Page? — Login & Fixes",
+    "title": "How Do I Access My Router Settings Page? \u2014 Login & Fixes",
     "category": "Setup Guide",
     "badge": "Featured Guide",
     "url": "/howto/access-my-router-settings-page/",
@@ -2696,7 +2696,7 @@
     "keywords": "how do i access my router settings page? access my router settings page 192.168.1.1 192.168.0.1 admin panel login fixes"
   },
   {
-    "title": "Why Is 192.168.1.1 Not Working? — Browser Fixes",
+    "title": "Why Is 192.168.1.1 Not Working? \u2014 Browser Fixes",
     "category": "Setup Guide",
     "badge": "Troubleshooting",
     "url": "/howto/why-is-192-168-1-1-not-working/",
@@ -2704,19 +2704,19 @@
     "keywords": "why is 192.168.1.1 not working in my browser? why is 192 168 1 1 not working 192.168.1.1 browser fixes vpn / proxy gateway"
   },
   {
-    "title": "Why Can’t I Access BT Hub Manager? — Fixes for 192.168.1.254",
+    "title": "Why Can\u2019t I Access BT Hub Manager? \u2014 Fixes for 192.168.1.254",
     "category": "Setup Guide",
     "badge": "ISP Hub Fixes",
     "url": "/howto/why-cant-i-access-my-bt-hub-manager/",
     "snippet": "Can't open BT Hub Manager at 192.168.1.254 or bthomehub.home? Resolve HTTPS certificate warnings, VPN/proxy blocks, and settings card admin password errors.",
-    "keywords": "why can’t i access my bt hub manager? why cant i access my bt hub manager 192.168.1.254 bt hub manager bthomehub.home https"
+    "keywords": "why can\u2019t i access my bt hub manager? why cant i access my bt hub manager 192.168.1.254 bt hub manager bthomehub.home https"
   },
   {
-    "title": "Change Tenda WiFi Password — Reset Without Old Password",
+    "title": "Change Tenda WiFi Password \u2014 Reset Without Old Password",
     "category": "Setup Guide",
     "badge": "Tenda Recovery",
     "url": "/howto/change-tenda-wifi-password-without-previous-password/",
-    "snippet": "Find a saved Wi-Fi password, change it with router admin access, or check your exact Tenda model’s recovery options before resetting.",
+    "snippet": "Find a saved Wi-Fi password, change it with router admin access, or check your exact Tenda model\u2019s recovery options before resetting.",
     "keywords": "how to change password of tenda wifi without entering the previous password change tenda wifi password without previous password tenda wi-fi password 192.168.0.1 factory reset"
   },
   {
@@ -2732,7 +2732,7 @@
     "category": "Setup Guide",
     "badge": "Recovery",
     "url": "/howto/30-second-hard-factory-reset/",
-    "snippet": "Try recovery first. If a factory reset is necessary, follow your exact model’s instructions and check what you’ll need to reconnect.",
+    "snippet": "Try recovery first. If a factory reset is necessary, follow your exact model\u2019s instructions and check what you\u2019ll need to reconnect.",
     "keywords": "how to perform a clean router hard factory reset 30 second hard factory reset factory reset lost password pinhole reset"
   },
   {
@@ -2856,20 +2856,20 @@
     "keywords": "tools utilities subnet qr code password generator webrtc probe"
   },
   {
-    "title": "Smart Plug Won’t Connect to 2.4 GHz Wi-Fi? Try These Checks",
+    "title": "Smart Plug Won\u2019t Connect to 2.4 GHz Wi-Fi? Try These Checks",
     "category": "Setup Guide",
     "badge": "Smart Home Wi-Fi",
     "url": "/howto/smart-plug-wont-connect-2-4-ghz-wifi/",
-    "snippet": "Check setup mode if the app can’t find your smart plug, or verify the 2.4 GHz network and password if the plug is found but won’t join.",
-    "keywords": "smart plug won’t connect to 2.4 ghz wi-fi? try these checks smart plug wont connect 2 4 ghz wifi smart plug 2.4 ghz wi-fi troubleshooting"
+    "snippet": "Check setup mode if the app can\u2019t find your smart plug, or verify the 2.4 GHz network and password if the plug is found but won\u2019t join.",
+    "keywords": "smart plug won\u2019t connect to 2.4 ghz wi-fi? try these checks smart plug wont connect 2 4 ghz wifi smart plug 2.4 ghz wi-fi troubleshooting"
   },
   {
-    "title": "GL.iNet Beryl AX: 192.168.8.1 Won’t Open on Hotel Wi‑Fi",
+    "title": "GL.iNet Beryl AX: 192.168.8.1 Won\u2019t Open on Hotel Wi\u2011Fi",
     "category": "Setup Guide",
     "badge": "Travel Router Troubleshooting",
     "url": "/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/",
-    "snippet": "Open the Beryl AX admin page on your own network first, then troubleshoot the hotel’s sign-in separately.",
-    "keywords": "gl.inet beryl ax: 192.168.8.1 won’t open on hotel wi‑fi gl inet beryl ax 192 168 8 1 hotel wifi gl.inet beryl ax 192.168.8.1 hotel wi-fi"
+    "snippet": "Open the Beryl AX admin page on your own network first, then troubleshoot the hotel\u2019s sign-in separately.",
+    "keywords": "gl.inet beryl ax: 192.168.8.1 won\u2019t open on hotel wi\u2011fi gl inet beryl ax 192 168 8 1 hotel wifi gl.inet beryl ax 192.168.8.1 hotel wi-fi"
   },
   {
     "title": "TP-Link Deco Red Light: What to Check on Each Unit",
@@ -2932,7 +2932,7 @@
     "category": "Setup Guide",
     "badge": "Internet Troubleshooting",
     "url": "/howto/internet-lags-when-uploading/",
-    "snippet": "If your internet lags when you upload files, run a bufferbloat test and compare idle ping with ping during an upload. Bufferbloat is extra delay caused by packets piling up in a queue. If ping spikes on Ethernet and drops when the upload stops, try limiting the app’s upload rate first.",
+    "snippet": "If your internet lags when you upload files, run a bufferbloat test and compare idle ping with ping during an upload. Bufferbloat is extra delay caused by packets piling up in a queue. If ping spikes on Ethernet and drops when the upload stops, try limiting the app\u2019s upload rate first.",
     "keywords": "why does my internet lag when i upload? internet lags when uploading bufferbloat upload latency internet speed"
   },
   {
@@ -2940,7 +2940,7 @@
     "category": "Setup Guide",
     "badge": "Deco Troubleshooting",
     "url": "/howto/tp-link-deco-ethernet-backhaul/",
-    "snippet": "If Wi-Fi works downstairs but crawls upstairs, open the Deco app’s network map, tap the upstairs unit, and check whether it connects by Ethernet or Wi-Fi. If you’ve already plugged in a cable but the app still shows Wi-Fi, test the wired path before changing settings or resetting anything.",
+    "snippet": "If Wi-Fi works downstairs but crawls upstairs, open the Deco app\u2019s network map, tap the upstairs unit, and check whether it connects by Ethernet or Wi-Fi. If you\u2019ve already plugged in a cable but the app still shows Wi-Fi, test the wired path before changing settings or resetting anything.",
     "keywords": "tp-link deco slow upstairs? check ethernet backhaul tp link deco ethernet backhaul tp-link deco mesh wi-fi ethernet backhaul"
   }
 ]

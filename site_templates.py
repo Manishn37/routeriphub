@@ -323,7 +323,14 @@ def generate_router_rich_sections(m, clean_name, escape_fn):
             f"otherwise lock channels 36&ndash;48 or 149&ndash;161 to prevent periodic DFS dropouts."
         )
 
-    if sticker:
+    if m.get("brand_slug") == "asus":
+        from asus_login_evidence import guidance, lookup
+        _, source = lookup(m["slug"])
+        cred_guidance = (
+            escape_fn(guidance(m["slug"]))
+            + f' <a href="{escape_fn(source)}" rel="nofollow noopener">ASUS login documentation</a>.'
+        )
+    elif sticker:
         cred_guidance = (
             f"Unlike legacy units shipped with blank or generic credentials, the {escape_fn(clean_name)} assigns an individualized passphrase or requires sticker verification "
             f"(<code>{escape_fn(pwd)}</code>). Inspect the underside or rear barcode label for the <strong>Admin Password / Access Key</strong> before performing a pinhole reset, and note "
@@ -481,6 +488,20 @@ def generate_brand_rich_sections(b, brand_models, escape_fn):
       </div>
         """
 
+    if b.get("slug") == "asus":
+        login_step = (
+            'Open your router’s current gateway. If Quick Internet Setup opens, choose an admin login. '
+            'Otherwise use the login you created, or follow the exact model sheet above if the router is still in its factory state. '
+            'Use a label credential only if it is marked for router administration, not Wi-Fi.'
+        )
+        reset_step = (
+            'Check the exact model and revision before resetting. Reset only if you cannot recover access '
+            'and are ready to set up the network again; a factory reset erases custom settings.'
+        )
+    else:
+        login_step = f"Open <code>http://{escape_fn(primary_ip)}</code> in Chrome, Safari, or Firefox and sign in with factory preset <code>{escape_fn(b['default_creds'])}</code> unless a randomized password is printed on the chassis sticker."
+        reset_step = f"Confirm the Power, WAN/Internet, and Wi-Fi LEDs are steady. If custom admin credentials were lost, perform a timed hardware reset while powered on and wait 2&ndash;3 minutes for DHCP services on <code>{escape_fn(ips_str)}</code> to reinitialize."
+
     return f"""
       {xfinity_extra}
       <!-- Brand Firmware, App & Subnet Workflow -->
@@ -515,8 +536,8 @@ def generate_brand_rich_sections(b, brand_models, escape_fn):
       <div class="card" style="padding: 1.25rem 1.4rem; border: 1px solid var(--border-color); background: var(--bg-card); border-radius: var(--radius-md); margin-bottom: 2rem;">
         <ol style="margin: 0; padding-left: 1.25rem; color: var(--text-secondary); line-height: 1.75;">
           <li><strong>Verify Physical Network Path:</strong> Connect directly to the {escape_fn(name)} primary LAN port or SSID and temporarily pause VPN tunnels or custom private DNS profiles that intercept local LAN resolution (<code>{escape_fn(', '.join(b['web_domains']))}</code>).</li>
-          <li><strong>Enter Verified Gateway Credentials:</strong> Open <code>http://{escape_fn(primary_ip)}</code> in Chrome, Safari, or Firefox and sign in with factory preset <code>{escape_fn(b['default_creds'])}</code> unless a randomized password is printed on the chassis sticker.</li>
-          <li><strong>Inspect Chassis &amp; Port Status Before Resetting:</strong> Confirm the Power, WAN/Internet, and Wi-Fi LEDs are steady. If custom admin credentials were lost, perform a timed hardware reset while powered on and wait 2&ndash;3 minutes for DHCP services on <code>{escape_fn(ips_str)}</code> to reinitialize.</li>
+          <li><strong>Enter Verified Gateway Credentials:</strong> {login_step}</li>
+          <li><strong>Inspect Chassis &amp; Port Status Before Resetting:</strong> {reset_step}</li>
           <li><strong>Use Wired Ethernet Fallback When Unreachable:</strong> If Wi-Fi drops during password updates or gateway pages time out over wireless, plug a laptop directly into LAN Port 1 with a patch cable before browsing to <code>http://{escape_fn(primary_ip)}</code>.</li>
           <li><strong>Harden Firmware &amp; Management Access:</strong> Immediately replace default factory passwords, disable remote WAN administration unless VPN-protected, and check for signed firmware patches inside the web UI or <strong>{escape_fn(b['app_name'])}</strong>.</li>
         </ol>

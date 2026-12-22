@@ -4381,7 +4381,7 @@ def generate_custom_asus_rt_ax88u_page(m):
           <h3 style="font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem 0; color: var(--text-primary);">Quick Setup Snapshot (USA Deployment)</h3>
           <ul style="margin: 0; padding-left: 1.25rem; line-height: 1.8; color: var(--text-secondary); font-size: 0.95rem;">
             <li><strong>Default Gateway Address:</strong> <a href="/ip/192-168-50-1/" style="color: var(--accent); font-weight: 600;">192.168.50.1</a> or <a href="http://router.asus.com" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 600;">router.asus.com</a> (Older firmware may respond on <a href="/ip/192-168-1-1/" style="color: var(--accent); font-weight: 600;">192.168.1.1</a>).</li>
-            <li><strong>Factory Credentials:</strong> Username <code>admin</code> / Password <code>admin</code> (QIS wizard forces an immediate secure replacement).</li>
+            <li><strong>Factory credentials:</strong> The <a href="https://dlcdnets.asus.com/pub/ASUS/wireless/RT-AX88U/E14778_RT-AX88U_UM_web.pdf#page=14" rel="nofollow noopener">ASUS RT-AX88U manual</a> documents <code>admin</code> / <code>admin</code> in the factory state. If Quick Internet Setup opens, follow it. Use the admin login you created on an already configured router.</li>
             <li><strong>Default Wi-Fi SSIDs:</strong> <code>ASUS_XX</code> (2.4GHz) and <code>ASUS_XX_5G</code> (5GHz) broadcast unencrypted out-of-the-box until initial pairing.</li>
             <li><strong>Broadband Compatibility:</strong> Supports all major US ISPs including Comcast Xfinity, Charter Spectrum, Cox, AT&amp;T Fiber (IP Passthrough), Verizon Fios, and CenturyLink PPPoE with VLAN 201 tagging.</li>
           </ul>
@@ -4768,6 +4768,20 @@ def generate_router_model_pages():
         title = build_router_title(m['brand'], m['model_name'])
         desc = build_router_meta_desc(m, clean_name)
 
+        is_asus = m["brand_slug"] == "asus"
+        login_title = "Admin login" if is_asus else "Default Password"
+        login_user = "Admin Username" if is_asus else "Default Username"
+        login_answer = f"The default username is '{m['default_username']}' and password is '{m['default_password']}'."
+        copy_password = f"""<button class="btn btn-secondary copy-btn" data-copy="{escape(m['default_password'])}">Copy Password</button>"""
+        sticker_advice = 'Yes (Check Base Label)' if m['password_on_sticker'] else 'No (Standard Preset)'
+        if is_asus:
+            from asus_login_evidence import guidance, lookup
+            login_answer = guidance(slug)
+            copy_password = ""
+            sticker_advice = "Use label only if it explicitly lists router admin credentials"
+            if lookup(slug)[0] == "factory":
+                login_user, login_title = "Documented Factory Username", "Documented Factory Password"
+
         # Structured Schemas (No deprecated HowTo; PNG Organization.logo via ORG_PUBLISHER)
         tech_schema = {
             "@type": "TechArticle",
@@ -4797,7 +4811,7 @@ def generate_router_model_pages():
                     "name": f"What is the default username and password for {clean_name}?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": f"The default username is '{m['default_username']}' and password is '{m['default_password']}'."
+                        "text": login_answer
                     }
                 },
                 {
@@ -4850,7 +4864,7 @@ def generate_router_model_pages():
           Default IP: <strong>{escape(m['default_ip'])}</strong> &bull; Web: <strong>{escape(m['web_domain'])}</strong> &bull; User: <strong>{escape(m['default_username'])}</strong> &bull; Pass: <strong>{escape(m['default_password'])}</strong>
         </div>
         <div class="answer-box-sub">
-          To log into the <strong>{escape(clean_name)}</strong>, connect to your router via Wi-Fi or Ethernet and open <a href="http://{escape(m['default_ip'])}" target="_blank" rel="noopener">http://{escape(m['default_ip'])}</a> in your browser.
+          {'Use your saved admin login on an already configured router. For first-time access, follow the model guidance below. ' if is_asus else ''}To log into the <strong>{escape(clean_name)}</strong>, connect to your router via Wi-Fi or Ethernet and open <a href="http://{escape(m['default_ip'])}" target="_blank" rel="noopener">http://{escape(m['default_ip'])}</a> in your browser.
         </div>
       </div>
 
@@ -4862,9 +4876,7 @@ def generate_router_model_pages():
         <button class="btn btn-secondary copy-btn" data-copy="{escape(m['default_ip'])}">
           Copy IP ({escape(m['default_ip'])})
         </button>
-        <button class="btn btn-secondary copy-btn" data-copy="{escape(m['default_password'])}">
-          Copy Password
-        </button>
+{copy_password}
       </div>
 
       <!-- Hardware Specs Grid -->
@@ -4893,16 +4905,16 @@ def generate_router_model_pages():
           <span class="spec-item-val">{escape(m['fallback_ip'])}</span>
         </div>
         <div class="spec-item">
-          <span class="spec-item-label">Default Username</span>
+          <span class="spec-item-label">{login_user}</span>
           <span class="spec-item-val">{escape(m['default_username'])}</span>
         </div>
         <div class="spec-item">
-          <span class="spec-item-label">Default Password</span>
+          <span class="spec-item-label">{login_title}</span>
           <span class="spec-item-val">{escape(m['default_password'])}</span>
         </div>
         <div class="spec-item">
           <span class="spec-item-label">Password on Sticker</span>
-          <span class="spec-item-val">{'Yes (Check Base Label)' if m['password_on_sticker'] else 'No (Standard Preset)'}</span>
+          <span class="spec-item-val">{sticker_advice}</span>
         </div>
         <div class="spec-item">
           <span class="spec-item-label">Default SSID Pattern</span>
@@ -11001,14 +11013,14 @@ def generate_brand_pages():
 
         brand_featured_callout = ""
         if slug == "asus":
-            title = "ASUS Router IP Address, Default Login & Passwords (2026)"
-            desc = "Find your ASUS router IP address (192.168.1.1 or 192.168.50.1), default admin credentials (admin/admin), router.asus.com access guide, and reset steps."
+            title = "ASUS Router Login: IP Addresses and Passwords"
+            desc = "Find the ASUS router login for your model, check its documented factory credentials or setup password, and get back into the local admin page safely."
             brand_featured_callout = """
       <!-- ASUS Quick Gateway Telemetry -->
       <div style="background: linear-gradient(135deg, rgba(2, 132, 199, 0.08) 0%, rgba(15, 23, 42, 0.6) 100%); border: 1px solid rgba(2, 132, 199, 0.25); border-radius: 12px; padding: 1.4rem; margin-bottom: 2rem;">
         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
           <span style="font-size: 0.75rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #38bdf8; background: rgba(56, 189, 248, 0.15); border: 1px solid rgba(56, 189, 248, 0.3); padding: 0.2rem 0.6rem; border-radius: 9999px;">ASUS Default IP &amp; Login Quick Reference</span>
-          <span style="font-size: 0.8rem; color: var(--text-muted);">Matches all RT-AX, ROG Rapture, ZenWiFi, &amp; RT-AC series</span>
+          <span style="font-size: 0.8rem; color: var(--text-muted);">Check the exact model and hardware revision</span>
         </div>
         <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
           Most ASUS Wi-Fi routers use <strong><a href="/ip/192-168-1-1/" style="color: #38bdf8; text-decoration: underline;">192.168.1.1</a></strong> or local hostname <strong><a href="http://router.asus.com" target="_blank" rel="noopener noreferrer" style="color: #38bdf8; text-decoration: underline;">router.asus.com</a></strong>. Newer Wi-Fi 6/7 and ROG Rapture models (such as the GT-AX11000 and GT-BE98) use <strong><a href="/ip/192-168-50-1/" style="color: #38bdf8; text-decoration: underline;">192.168.50.1</a></strong> as their primary gateway subnet.
@@ -11026,8 +11038,8 @@ def generate_brand_pages():
           </div>
           <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 0.75rem;">
             <div style="font-size: 0.72rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.25rem;">Default Login</div>
-            <div style="font-weight: 700; color: #38bdf8; font-size: 1.05rem;">admin / admin</div>
-            <div style="font-size: 0.78rem; color: var(--text-secondary); margin-top: 0.25rem;">Or initial setup wizard prompt</div>
+            <div style="font-weight: 700; color: #38bdf8; font-size: 1.05rem;">Check your model</div>
+            <div style="font-size: 0.78rem; color: var(--text-secondary); margin-top: 0.25rem;">Use your saved login, or follow setup or the documented factory instructions</div>
           </div>
         </div>
       </div>
@@ -11068,7 +11080,7 @@ def generate_brand_pages():
     <div class="content-container">
       <div class="silo-badge silo-badge-router">Brand Directory</div>
       <h1 style="font-size: 2.15rem; font-weight: 700; margin-bottom: 0.75rem; letter-spacing: -0.02em;">
-        {escape(b['name'])} Router Login Directory
+        {escape(title) if slug == "asus" else escape(b['name']) + " Router Login Directory"}
       </h1>
       <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
         {escape(b['description'])}
@@ -23288,7 +23300,7 @@ def export_datasets():
         "web_domain", "default_username", "default_password", "wifi_standard"
     ]
     with open(csv_file, "w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
+        writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
         for m in ROUTER_MODELS:
             writer.writerow(m)

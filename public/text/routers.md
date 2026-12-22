@@ -467,7 +467,7 @@ ASUS Dual-Band
 
 ## [RT-AX86U (AX5700)](https://routeriphub.com/routers/asus-rt-ax86u/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Use setup password`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-rt-ax86u/)
 
@@ -475,7 +475,7 @@ ASUS Dual-Band
 
 ## [RT-AX86U Pro (AX5700)](https://routeriphub.com/routers/asus-rt-ax86u-pro/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-rt-ax86u-pro/)
 
@@ -483,7 +483,7 @@ ASUS Dual-Band
 
 ## [RT-AX88U Pro (AX6000)](https://routeriphub.com/routers/asus-rt-ax88u-pro/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-rt-ax88u-pro/)
 
@@ -491,7 +491,7 @@ ASUS Dual-Band
 
 ## [RT-AX58U (AX3000)](https://routeriphub.com/routers/asus-rt-ax58u/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin (original model)`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-rt-ax58u/)
 
@@ -523,7 +523,7 @@ ASUS Dual-Band
 
 ## [RT-AX82U (AX5400)](https://routeriphub.com/routers/asus-rt-ax82u/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Use setup password`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-rt-ax82u/)
 
@@ -547,7 +547,7 @@ ASUS Tri-Band
 
 ## [ROG Rapture GT-AX11000](https://routeriphub.com/routers/asus-rog-rapture-gt-ax11000/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-rog-rapture-gt-ax11000/)
 
@@ -555,7 +555,7 @@ ASUS Tri-Band
 
 ## [ROG Rapture GT-AX11000 Pro](https://routeriphub.com/routers/asus-rog-rapture-gt-ax11000-pro/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Use setup password`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-rog-rapture-gt-ax11000-pro/)
 
@@ -563,7 +563,7 @@ ASUS Dual-Band
 
 ## [ROG Rapture GT-AX6000](https://routeriphub.com/routers/asus-rog-rapture-gt-ax6000/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-rog-rapture-gt-ax6000/)
 
@@ -571,7 +571,7 @@ ASUS Tri-Band
 
 ## [ROG Rapture GT-AXE11000](https://routeriphub.com/routers/asus-rog-rapture-gt-axe11000/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6E  [View Sheet →](https://routeriphub.com/routers/asus-rog-rapture-gt-axe11000/)
 
@@ -579,7 +579,7 @@ ASUS Quad-Band
 
 ## [ROG Rapture GT-AXE16000](https://routeriphub.com/routers/asus-rog-rapture-gt-axe16000/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6E  [View Sheet →](https://routeriphub.com/routers/asus-rog-rapture-gt-axe16000/)
 
@@ -587,7 +587,7 @@ ASUS Quad-Band
 
 ## [ROG Rapture GT-BE98](https://routeriphub.com/routers/asus-rog-rapture-gt-be98/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 7  [View Sheet →](https://routeriphub.com/routers/asus-rog-rapture-gt-be98/)
 
@@ -595,7 +595,7 @@ ASUS Tri-Band
 
 ## [ROG Rapture GT6](https://routeriphub.com/routers/asus-rog-rapture-gt6/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-rog-rapture-gt6/)
 
@@ -603,7 +603,7 @@ ASUS Dual-Band
 
 ## [TUF Gaming AX3000](https://routeriphub.com/routers/asus-tuf-gaming-ax3000/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin (original model)`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-tuf-gaming-ax3000/)
 
@@ -611,7 +611,7 @@ ASUS Dual-Band
 
 ## [TUF Gaming AX4200](https://routeriphub.com/routers/asus-tuf-gaming-ax4200/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Use setup password`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-tuf-gaming-ax4200/)
 
@@ -619,7 +619,7 @@ ASUS Dual-Band
 
 ## [TUF Gaming AX5400](https://routeriphub.com/routers/asus-tuf-gaming-ax5400/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Use setup password`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-tuf-gaming-ax5400/)
 
@@ -627,7 +627,7 @@ ASUS Tri-Band
 
 ## [ZenWiFi XT8 (AX6600)](https://routeriphub.com/routers/asus-zenwifi-xt8/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-zenwifi-xt8/)
 
@@ -635,7 +635,7 @@ ASUS Tri-Band
 
 ## [ZenWiFi XT9 (AX7800)](https://routeriphub.com/routers/asus-zenwifi-xt9/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-zenwifi-xt9/)
 
@@ -643,7 +643,7 @@ ASUS Tri-Band
 
 ## [ZenWiFi Pro XT12](https://routeriphub.com/routers/asus-zenwifi-pro-xt12/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-zenwifi-pro-xt12/)
 
@@ -651,7 +651,7 @@ ASUS Tri-Band
 
 ## [ZenWiFi Pro ET12](https://routeriphub.com/routers/asus-zenwifi-pro-et12/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 6E  [View Sheet →](https://routeriphub.com/routers/asus-zenwifi-pro-et12/)
 
@@ -659,7 +659,7 @@ ASUS Quad-Band
 
 ## [ZenWiFi BQ16](https://routeriphub.com/routers/asus-zenwifi-bq16/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `Set during setup`
 
 Wi-Fi 7  [View Sheet →](https://routeriphub.com/routers/asus-zenwifi-bq16/)
 
@@ -667,7 +667,7 @@ ASUS Classic
 
 ## [RT-AC68U (AC1900)](https://routeriphub.com/routers/asus-rt-ac68u/)
 
-Default Gateway: [**192.168.1.1**](https://routeriphub.com/ip/192-168-1-1/) • Pass: `admin`
+Default Gateway: [**192.168.1.1**](https://routeriphub.com/ip/192-168-1-1/) • Pass: `admin (V3 manual)`
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/asus-rt-ac68u/)
 
@@ -679,7 +679,7 @@ Default Gateway: [**192.168.1.1**](https://routeriphub.com/ip/192-168-1-1/) • 
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/asus-rt-ac86u/)
 
-Linksys Dual-Band
+Linksys Tri-Band
 
 ## [MX4300 (LN1301)](https://routeriphub.com/routers/linksys-velop-micro-6-mesh-ln1301/)
 
