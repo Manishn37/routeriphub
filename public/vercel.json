@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/router-keeps-restarting/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/router-keeps-restarting.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/asus-router-app-not-working/",
       "has": [
         {
@@ -2594,11 +2606,33 @@
   ],
   "headers": [
     {
+      "source": "/howto/router-keeps-restarting/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/asus-router-app-not-working/",
       "headers": [
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/router-keeps-restarting.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/router-keeps-restarting/>; rel=\"canonical\""
         }
       ]
     },

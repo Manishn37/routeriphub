@@ -1,5 +1,13 @@
 [
   {
+    "title": "Why Does My Router Keep Restarting? Check Uptime First",
+    "category": "Setup Guide",
+    "badge": "Internet Troubleshooting",
+    "url": "/howto/router-keeps-restarting/",
+    "snippet": "Check system uptime after the next dropout to tell a router reboot from a Wi-Fi or internet interruption. Then check schedules, power, and firmware.",
+    "keywords": "why does my router keep restarting? check uptime first router keeps restarting router restart system uptime internet troubleshooting"
+  },
+  {
     "title": "ASUS Router App Not Working? When to Try 192.168.50.1",
     "category": "Setup Guide",
     "badge": "Router App Troubleshooting",

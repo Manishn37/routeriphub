@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:44:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:01:33 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Why Does My Router Keep Restarting? Check Uptime First</title>
+      <link>https://routeriphub.com/howto/router-keeps-restarting/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/router-keeps-restarting/</guid>
+      <description>Check system uptime after the next dropout to tell a router reboot from a Wi-Fi or internet interruption. Then check schedules, power, and firmware.</description>
+      <pubDate>Tue, 22 Dec 2026 21:01:33 GMT</pubDate>
+    </item>
     <item>
       <title>ASUS Router App Not Working? When to Try 192.168.50.1</title>
       <link>https://routeriphub.com/howto/asus-router-app-not-working/</link>
