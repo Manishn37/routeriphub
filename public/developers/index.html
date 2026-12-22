@@ -397,7 +397,7 @@
           <span class="dataset-format-badge">.JSON</span>
         </div>
         <p style="font-size: 0.875rem; color: var(--text-secondary); flex: 1; margin-bottom: 1rem;">
-          Standard JSON array containing 62+ router models, manufacturer names, default gateway IPs, local web portals, default usernames, passwords, and technical notes.
+          Standard JSON array containing router model names, manufacturer names, default gateway IPs, local web portals, default usernames, passwords, and technical notes.
         </p>
         <div style="display: flex; gap: 0.5rem;">
           <a href="/data/routers.json" download class="btn-primary" style="flex: 1; justify-content: center; font-size: 0.85rem; padding: 0.65rem;">
@@ -477,29 +477,30 @@
     <div style="margin: 1.5rem 0;">
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
         <span style="font-weight: 600; font-size: 0.9rem;">Python 3 (Fetch & Filter by Brand)</span>
-        <button class="btn-secondary copy-btn" data-copy="import urllib.request&#10;import json&#10;&#10;url = 'https://routeriphub.com/data/routers.json'&#10;with urllib.request.urlopen(url) as res:&#10;    routers = json.loads(res.read().decode())&#10;&#10;asus_routers = [r for r in routers if 'asus' in r['brand'].lower()]&#10;for r in asus_routers:&#10;    print(f&quot;{r['model']} -> IP: {r['ip']} | Default Pass: {r['password']}&quot;)" style="padding: 0.35rem 0.65rem; font-size: 0.75rem;">Copy Code</button>
+        <button class="btn-secondary copy-btn" data-copy="import json&#10;import urllib.request&#10;&#10;url = &quot;https://routeriphub.com/data/routers.json&quot;&#10;with urllib.request.urlopen(url, timeout=15) as response:&#10;    routers = json.load(response)&#10;&#10;for router in routers:&#10;    if router.get(&quot;brand&quot;, &quot;&quot;).lower() == &quot;asus&quot;:&#10;        print(router[&quot;brand&quot;], router[&quot;model_name&quot;], router[&quot;hardware_type&quot;], sep=&quot; | &quot;)" style="padding: 0.35rem 0.65rem; font-size: 0.75rem;">Copy Code</button>
       </div>
-      <pre class="code-preview-box"><code>import urllib.request
-import json
+      <pre class="code-preview-box"><code>import json
+import urllib.request
 
-url = 'https://routeriphub.com/data/routers.json'
-with urllib.request.urlopen(url) as res:
-    routers = json.loads(res.read().decode())
+url = "https://routeriphub.com/data/routers.json"
+with urllib.request.urlopen(url, timeout=15) as response:
+    routers = json.load(response)
 
-# Filter for ASUS models
-asus_routers = [r for r in routers if 'asus' in r['brand'].lower()]
-for r in asus_routers:
-    print(f"{r['model']} -> IP: {r['ip']} | Default Pass: {r['password']}")</code></pre>
+for router in routers:
+    if router.get("brand", "").lower() == "asus":
+        print(router["brand"], router["model_name"], router["hardware_type"], sep=" | ")</code></pre>
     </div>
 
     <!-- cURL / Bash Example -->
     <div style="margin: 1.5rem 0;">
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
         <span style="font-weight: 600; font-size: 0.9rem;">cURL / JQ Terminal Pipe</span>
-        <button class="btn-secondary copy-btn" data-copy="curl -s https://routeriphub.com/data/routers.json | jq '.[] | select(.brand == &quot;Netgear&quot;) | {model, ip, password}'" style="padding: 0.35rem 0.65rem; font-size: 0.75rem;">Copy Code</button>
+        <button class="btn-secondary copy-btn" data-copy="curl -fsSL https://routeriphub.com/data/routers.json | jq -e &#x27;&#10;  .[] | select((.brand // &quot;&quot; | ascii_downcase) == &quot;asus&quot;)&#10;  | {brand, model_name, hardware_type}&#10;&#x27;" style="padding: 0.35rem 0.65rem; font-size: 0.75rem;">Copy Code</button>
       </div>
-      <pre class="code-preview-box"><code># Fetch all Netgear credentials via terminal:
-curl -s https://routeriphub.com/data/routers.json | jq '.[] | select(.brand == "Netgear") | {model, ip, password}'</code></pre>
+      <pre class="code-preview-box"><code>curl -fsSL https://routeriphub.com/data/routers.json | jq -e '
+  .[] | select((.brand // "" | ascii_downcase) == "asus")
+  | {brand, model_name, hardware_type}
+'</code></pre>
     </div>
 
     <!-- AI / LLM Integration -->

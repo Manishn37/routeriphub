@@ -25,7 +25,7 @@ Fork, clone, or star the official open-source repository containing verified rou
 
  .JSON
 
-Standard JSON array containing 62+ router models, manufacturer names, default gateway IPs, local web portals, default usernames, passwords, and technical notes.
+Standard JSON array containing router model names, manufacturer names, default gateway IPs, local web portals, default usernames, passwords, and technical notes.
 
 [Download JSON](https://routeriphub.com/data/routers.json)   [Inspect API](https://routeriphub.com/data/routers.json)
 
@@ -60,24 +60,25 @@ Incorporate RouterIPHub's live datasets directly into your network engineering s
 Python 3 (Fetch & Filter by Brand)
 
 ```
-import urllib.request
 import json
+import urllib.request
 
-url = 'https://routeriphub.com/data/routers.json'
-with urllib.request.urlopen(url) as res:
-    routers = json.loads(res.read().decode())
+url = "https://routeriphub.com/data/routers.json"
+with urllib.request.urlopen(url, timeout=15) as response:
+    routers = json.load(response)
 
-# Filter for ASUS models
-asus_routers = [r for r in routers if 'asus' in r['brand'].lower()]
-for r in asus_routers:
-    print(f"{r['model']} -> IP: {r['ip']} | Default Pass: {r['password']}")
+for router in routers:
+    if router.get("brand", "").lower() == "asus":
+        print(router["brand"], router["model_name"], router["hardware_type"], sep=" | ")
 ```
 
 cURL / JQ Terminal Pipe
 
 ```
-# Fetch all Netgear credentials via terminal:
-curl -s https://routeriphub.com/data/routers.json | jq '.[] | select(.brand == "Netgear") | {model, ip, password}'
+curl -fsSL https://routeriphub.com/data/routers.json | jq -e '
+  .[] | select((.brand // "" | ascii_downcase) == "asus")
+  | {brand, model_name, hardware_type}
+'
 ```
 
 ## Machine-Readable AI Context Files (llms.txt)
