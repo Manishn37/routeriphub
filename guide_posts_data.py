@@ -414,6 +414,185 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'asus-router-app-not-working',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'ASUS Support, Apple Support and Android Help',
+ 'show_hero': True,
+ 'body_only': True,
+ 'faqs': [],
+ 'url': '/howto/asus-router-app-not-working/',
+ 'anchor_id': 'asus-router-app-not-working',
+ 'featured': False,
+ 'badge': 'Router App Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'ASUS Router App Not Working? When to Try 192.168.50.1',
+ 'meta_desc': 'ASUS Router app not working? Check local access at 192.168.50.1, fix iPhone or Android '
+              'permissions, and find your ASUS access point without a factory reset.',
+ 'headline': 'ASUS Router App Not Working? When to Try 192.168.50.1',
+ 'short_title': 'ASUS Router App Not Working',
+ 'excerpt': 'If the ASUS Router app can’t find your router, check its current address from the same phone. '
+            'Then separate app permissions and sign-in problems from a router you can’t reach.',
+ 'date_published': '2026-12-22',
+ 'date_modified': '2026-12-22',
+ 'publish_timestamp': '2026-12-22T03:57:28Z',
+ 'read_time': '5 min read',
+ 'tags': ['ASUS Router App', '192.168.50.1', 'Router Login'],
+ 'image': '/images/howto/asus-router-app-offline.webp',
+ 'image_alt': 'Phone showing Router offline beside a home Wi-Fi router.',
+ 'image_caption': 'If the app shows the router as offline, test the router’s current address from the same '
+                  'phone.',
+ 'body_html': '<p>When the ASUS Router app says your router is offline, check Router or Gateway in your '
+              'phone’s Wi-Fi settings. If the ASUS is your main router and that field shows <a '
+              'href="/ip/192-168-50-1/">192.168.50.1</a>, open it in the same phone’s browser. Seeing the '
+              'expected ASUS sign-in screen confirms the phone can reach the router. If you can also sign in, '
+              'check app permissions next.</p>\n'
+              '<h2 id="which-address-should-you-type">Which address should you type?</h2>\n'
+              '<p>Connect to your main home Wi-Fi. A guest network can let you browse the internet while '
+              'blocking access to the router. If you just changed your Wi-Fi name in the app, join the new '
+              'network before trying again.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Phone</th>\n'
+              '<th>Where to find the router address</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td><strong>iPhone or iPad</strong></td>\n'
+              '<td>Open Settings → Wi-Fi. Tap the ⓘ beside the connected network. Under IPv4 Address, read '
+              'Router.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td><strong>Android</strong></td>\n'
+              '<td>Open Settings → Wi-Fi or Network &amp; internet → Internet. Tap the gear beside the '
+              'connected network. Look for Gateway under network details or Advanced.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If IP Address says 192.168.50.23 and Router says 192.168.50.1, the address ending in 23 '
+              'belongs to your phone. Use the one beside Router. Copy the gateway exactly, even if it doesn’t '
+              'end in 1.</p>\n'
+              '<p>If Android hides the gateway, <a href="/howto/access-my-router-settings-page/">find the '
+              'router address on another device</a> connected to the same Wi-Fi. Leave the phone’s IP settings '
+              'alone.</p>\n'
+              '<h2 id="what-happens-when-you-open-192168501">What happens when you open 192.168.50.1?</h2>\n'
+              '<p>On the same phone, type <code>192.168.50.1</code> into the browser’s address bar, '
+              'substituting your gateway if it differs. Check that the page belongs to your router before '
+              'entering a password. A “Not secure” badge on a plain HTTP page means the connection is '
+              'unencrypted. An unexpected full-page privacy or certificate warning is different: stop and '
+              'verify that you reached your ASUS router before entering any password.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What opens</th>\n'
+              '<th>What to do next</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td><strong>The ASUS dashboard after you sign in</strong></td>\n'
+              '<td>Your phone can reach the router. Sign out and check the app permissions below.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td><strong>An ASUS sign-in page that rejects the password</strong></td>\n'
+              '<td>Check the router administrator login saved during setup. The Wi-Fi password may be '
+              'different.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td><strong>Your internet provider’s settings page</strong></td>\n'
+              '<td>Don’t enter your ASUS password there. Check whether the ASUS is an access point.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td><strong>Nothing loads</strong></td>\n'
+              '<td>Try another device on the same Wi-Fi, then a laptop connected to a LAN port by Ethernet if '
+              'available.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If another device gets in, check the phone’s Wi-Fi name again. A personal VPN can block '
+              'local connections. On trusted home Wi-Fi, pause it briefly, retry the page and turn it back '
+              'on.</p>\n'
+              '<p>If no device reaches the page, confirm the ASUS is the main router. If it is and no firmware '
+              'update is running, restart it once. Wait until Wi-Fi returns, then recheck the gateway. Leave '
+              'the Reset button alone.</p>\n'
+              '<h2 id="the-browser-works-how-do-i-reconnect-the-asus-router-app">The browser works. How do I '
+              'reconnect the ASUS Router app?</h2>\n'
+              '<p>Safari can open the router page even when the ASUS Router app lacks permission to find '
+              'devices on your network.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Phone</th>\n'
+              '<th>Permission to check</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td><strong>iPhone or iPad</strong></td>\n'
+              '<td>Go to Settings → Privacy &amp; Security → Local Network. Turn on ASUS Router. If it’s '
+              'missing, reopen the app and try to add the router again. Watch for a permission prompt.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td><strong>Android</strong></td>\n'
+              '<td>Open Settings → Apps → ASUS Router → Permissions. If Nearby devices appears and is denied, '
+              'allow it and retry. If the option is absent, skip this check; permissions vary by Android and '
+              'app version.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<ol type="1">\n'
+              '<li>Reopen the app. If you’ve managed more than one ASUS router, open the side menu and select '
+              'the one you’re connected to.</li>\n'
+              '<li>If the router is missing, tap + and choose <a '
+              'href="https://www.asus.com/support/faq/1042433/" rel="nofollow noopener" target="_blank">Manage '
+              'a connected router</a> if available. Skip new-router setup on an existing network.</li>\n'
+              '<li>Enter the router administrator username and password you used in the browser. Confirm the '
+              'app shows the expected model and your current Wi-Fi name.</li>\n'
+              '</ol>\n'
+              '<p>If it still won’t connect, update the app and restart the phone. In the browser, look for '
+              'Administration → Firmware Upgrade to check for a router update.</p>\n'
+              '<h2 id="why-does-the-gateway-open-my-providers-router">Why does the gateway open my provider’s '
+              'router?</h2>\n'
+              '<p>In <a href="/howto/two-routers-access-point-mode/">access point mode</a>, the ASUS unit '
+              'provides Wi-Fi while your provider’s box routes traffic. That’s why the phone’s gateway can '
+              'open the provider’s page even when the Wi-Fi name says ASUS.</p>\n'
+              '<p>Open the main router’s connected-device list. Find the ASUS unit by model or device name and '
+              'type its assigned address into your browser. If the ASUS sign-in page appears, you’ve found the '
+              'access point. Check that list again if its address changes.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="i-forgot-the-four-digit-app-passcode-do-i-need-to-reset-the-router">I forgot the '
+              'four-digit app passcode. Do I need to reset the router?</h3>\n'
+              '<p>No. The four-digit code unlocks the app on your phone. First confirm you can sign in through '
+              'the browser with the router administrator password. For a forgotten app code, ASUS recommends '
+              '<a href="https://www.asus.com/support/faq/1046102/" rel="nofollow noopener" '
+              'target="_blank">removing and reinstalling the app</a>. You may need to add your router again '
+              'afterward.</p>\n'
+              '<h3 id="why-does-the-app-work-on-home-wi-fi-but-fail-on-mobile-data">Why does the app work on '
+              'home Wi-Fi but fail on mobile data?</h3>\n'
+              '<p>The address 192.168.50.1 is local to your network. Typing it over mobile data won’t normally '
+              'reach your home router. If you previously used remote access, check the app’s Remote Connection '
+              'setting when you’re home and confirm your home internet is working.</p>\n'
+              '<h3 id="what-if-the-asus-router-app-closes-as-soon-as-i-open-it">What if the ASUS Router app '
+              'closes as soon as I open it?</h3>\n'
+              '<p>Close and reopen the app, restart the phone and check the app store for updates. If the '
+              'browser still opens your dashboard, use it for any settings you need now. Save the app version '
+              'and phone model in case you need to report the crash.</p>\n'
+              '<h3 id="why-does-my-wi-fi-password-work-on-the-phone-but-fail-on-the-asus-login-page">Why does '
+              'my Wi-Fi password work on the phone but fail on the ASUS login page?</h3>\n'
+              '<p>Joining Wi-Fi and signing in to the router are separate steps. Check your password manager '
+              'for the router administrator login you saved during setup. If you can’t recover it, <a '
+              'href="/howto/reset-router/">check what you’ll need before a factory reset</a>. A reset erases '
+              'internet settings your provider may require to reconnect.</p>\n'
+              '<p><em>This guide draws on ASUS, Apple and Android support documentation. It includes no '
+              'hands-on device test results.</em></p>\n',
+ 'related_links': [{'title': '192.168.50.1 ASUS Router Login', 'url': '/ip/192-168-50-1/'},
+                   {'title': 'ASUS Router Login Directory', 'url': '/brands/asus/'},
+                   {'title': 'ASUS Router Speedtest Troubleshooting',
+                    'url': '/howto/asus-router-speedtest-not-working/'}]},
     {'slug': 'asus-router-speedtest-not-working',
  'full_toc_labels': True,
  'reference_only': True,

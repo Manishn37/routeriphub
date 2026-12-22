@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/asus-router-app-not-working/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/asus-router-app-not-working.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/asus-router-speedtest-not-working/",
       "has": [
         {
@@ -2581,6 +2593,28 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/asus-router-app-not-working/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/asus-router-app-not-working.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/asus-router-app-not-working/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/asus-router-speedtest-not-working/",
       "headers": [
