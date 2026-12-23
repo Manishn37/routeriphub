@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/android-auto-works-usb-not-wireless/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/android-auto-works-usb-not-wireless.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/hp-printer-offline-after-router-change/",
       "has": [
         {
@@ -2678,6 +2690,15 @@
   ],
   "headers": [
     {
+      "source": "/howto/android-auto-works-usb-not-wireless/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/hp-printer-offline-after-router-change/",
       "headers": [
         {
@@ -2746,6 +2767,19 @@
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/android-auto-works-usb-not-wireless.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/android-auto-works-usb-not-wireless/>; rel=\"canonical\""
         }
       ]
     },

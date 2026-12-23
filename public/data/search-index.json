@@ -1,5 +1,13 @@
 [
   {
+    "title": "Android Auto Works With USB but Not Wirelessly",
+    "category": "Setup Guide",
+    "badge": "Connected Devices",
+    "url": "/howto/android-auto-works-usb-not-wireless/",
+    "snippet": "Check wireless projection support, Bluetooth pairing and Wi-Fi before rebuilding the connection.",
+    "keywords": "android auto works with usb but not wirelessly android auto works usb not wireless connected devices wi-fi troubleshooting"
+  },
+  {
     "title": "HP Printer Offline After a Router Change? Check This First",
     "category": "Setup Guide",
     "badge": "Printer Troubleshooting",
