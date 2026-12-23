@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/iptv-keeps-buffering/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/iptv-keeps-buffering.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/tp-link-archer-ax12-security-update/",
       "has": [
         {
@@ -2654,6 +2666,15 @@
   ],
   "headers": [
     {
+      "source": "/howto/iptv-keeps-buffering/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/tp-link-archer-ax12-security-update/",
       "headers": [
         {
@@ -2704,6 +2725,19 @@
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/iptv-keeps-buffering.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/iptv-keeps-buffering/>; rel=\"canonical\""
         }
       ]
     },

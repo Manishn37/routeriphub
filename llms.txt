@@ -7,6 +7,7 @@ Website: https://routeriphub.com
 RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 carrier-grade ISP gateways, 9 extender setup portals, and 26 private gateway subnets. Designed for human network administrators and autonomous AI agents requiring deterministic default configurations and troubleshooting matrices.
 
 ## Core Reference Directories
+- [IPTV Keeps Buffering? Check Your Router First](https://routeriphub.com/howto/iptv-keeps-buffering/): Compare the same live TV channel over Ethernet and Wi-Fi, then check the provider box port.
 - [TP-Link Archer AX12 Security Update: Check Your Firmware](https://routeriphub.com/howto/tp-link-archer-ax12-security-update/): Check the Archer AX12 hardware and regional firmware line before installing the security fix.
 - [How to Update GL.iNet Beryl AX Firmware Safely](https://routeriphub.com/howto/update-gl-inet-beryl-ax-firmware/): Choose the correct GL-MT3000 stable firmware and verify the connection after updating.
 - [Why Your Router Has No Default Admin Password](https://routeriphub.com/howto/no-default-router-admin-password/): Read the login prompt and distinguish the Wi-Fi key from the administrator password before resetting.

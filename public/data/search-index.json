@@ -1,5 +1,13 @@
 [
   {
+    "title": "IPTV Keeps Buffering? Check Your Router First",
+    "category": "Setup Guide",
+    "badge": "Internet Troubleshooting",
+    "url": "/howto/iptv-keeps-buffering/",
+    "snippet": "Compare the same live TV channel over Ethernet and Wi-Fi, then check the provider box port.",
+    "keywords": "iptv keeps buffering? check your router first iptv keeps buffering internet troubleshooting wi-fi & mesh"
+  },
+  {
     "title": "TP-Link Archer AX12 Security Update: Check Your Firmware",
     "category": "Setup Guide",
     "badge": "Firmware Updates",
