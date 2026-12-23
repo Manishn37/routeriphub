@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Update GL.iNet Beryl AX Firmware Safely",
+    "category": "Setup Guide",
+    "badge": "Firmware Updates",
+    "url": "/howto/update-gl-inet-beryl-ax-firmware/",
+    "snippet": "Choose the correct GL-MT3000 stable firmware and verify the connection after updating.",
+    "keywords": "how to update gl.inet beryl ax firmware safely update gl inet beryl ax firmware firmware updates router security"
+  },
+  {
     "title": "Why Your Router Has No Default Admin Password",
     "category": "Setup Guide",
     "badge": "Router Password Recovery",

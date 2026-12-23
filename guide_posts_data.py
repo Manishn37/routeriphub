@@ -414,6 +414,191 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'update-gl-inet-beryl-ax-firmware',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'GL.iNet Beryl AX firmware listings and support documentation',
+ 'show_hero': False,
+ 'body_only': True,
+ 'faqs': [],
+ 'url': '/howto/update-gl-inet-beryl-ax-firmware/',
+ 'anchor_id': 'update-gl-inet-beryl-ax-firmware',
+ 'featured': False,
+ 'badge': 'Firmware Updates',
+ 'category': 'Router Security',
+ 'category_key': 'security',
+ 'meta_title': 'How to Update GL.iNet Beryl AX Firmware Safely',
+ 'meta_desc': 'Update GL.iNet Beryl AX firmware through the admin panel. Choose the right GL-MT3000 file, keep '
+              'your settings and check that hotel Wi-Fi works afterward.',
+ 'headline': 'How to Update GL.iNet Beryl AX Firmware Safely',
+ 'short_title': 'How to Update GL.iNet Beryl AX Firmware Safely',
+ 'excerpt': 'Choose the correct GL-MT3000 stable firmware and verify the connection after updating.',
+ 'date_published': '2026-12-23',
+ 'date_modified': '2026-12-23',
+ 'publish_timestamp': '2026-12-23T07:04:22Z',
+ 'read_time': '6 min read',
+ 'tags': ['Firmware Updates', 'Router Security'],
+ 'image': '/images/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi.webp',
+ 'image_alt': 'Travel router beside a laptop.',
+ 'body_html': '\n'
+              '<p>Connect to your Beryl AX, open <a href="/ip/192-168-8-1/">192.168.8.1</a> and go to '
+              '<strong>System → Upgrade</strong>. Check that the model is <strong>GL-MT3000</strong>, then '
+              'install the latest stable firmware. Keep the router plugged in through the reboot. Once it’s '
+              'back, check the installed version and test the connection you’ll use on your trip.</p>\n'
+              '\n'
+              '<p>Your laptop may switch back to the hotel Wi-Fi when the Beryl AX restarts. A website can '
+              'load even while the travel router is still offline. Check the network name before you sign in '
+              'again.</p>\n'
+              '<h2 id="before-you-start-check-the-label-and-the-power-supply">Before you start, check the '
+              'label and the power supply</h2>\n'
+              '<p>Look for <strong>GL-MT3000</strong> on the Beryl AX. The similar <strong>GL-MT1300</strong> '
+              'code belongs to the original Beryl. If the code on the bottom of your router differs, stop here '
+              'and look up the matching model in the <a href="/brands/gl-inet/">GL.iNet router guide</a>.</p>\n'
+              '<p>Use the supplied power adapter if you have it. GL.iNet specifies <a '
+              'href="https://www.gl-inet.com/en-us/products/gl-mt3000/" rel="nofollow">5 V, 3 A over USB-C</a> '
+              'for the Beryl AX. If the router is running from a laptop you’re about to pack away, move it to '
+              'a reliable power source before you start.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th scope="col">Your situation</th>\n'
+              '<th scope="col">Best way to update</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Websites load when you connect through the Beryl AX.</td>\n'
+              '<td>Use Online Upgrade. The router downloads its own file.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>You can open the admin page, but the hotel sign-in keeps expiring.</td>\n'
+              '<td>Download the official GL-MT3000 file over a reliable connection. Rejoin the Beryl AX and '
+              'use Local Upgrade.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>You can’t open the admin page.</td>\n'
+              '<td>Fix local access first. Both methods need a working local connection.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If you changed the LAN address, use the current gateway shown on your device while connected '
+              'to the Beryl AX. If the hotel sign-in page opens instead, follow the <a '
+              'href="/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/">Beryl AX hotel Wi-Fi login '
+              'checks</a>.</p>\n'
+              '<h3 id="when-to-save-your-settings">When to save your settings</h3>\n'
+              '<p>If you’ve spent time configuring a VPN or custom network, back it up before a routine '
+              'update. GL.iNet’s <a '
+              'href="https://docs.gl-inet.com/router/en/4/tutorials/how_to_upgrade_downgrade_router/" '
+              'rel="nofollow">backup instructions</a> take you through <strong>System → Advanced Settings → Go '
+              'To LuCI</strong>, then <strong>System → Backup / Flash Firmware → Generate archive</strong>. '
+              'Keep the archive private and use it only with the firmware version that created it.</p>\n'
+              '<p>If you suspect unauthorized access, pause before updating. GL.iNet’s <a '
+              'href="https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20" '
+              'rel="nofollow">recovery guidance</a> covers preserving evidence and reinstalling with '
+              '<strong>Keep Settings</strong> off. Restoring a suspect backup could bring unwanted changes '
+              'back.</p>\n'
+              '<h2 id="how-to-update-through-the-beryl-ax-admin-panel">How to update through the Beryl AX '
+              'admin panel</h2>\n'
+              '<ol type="1">\n'
+              '<li>Join the Beryl AX’s own Wi-Fi or plug a computer into its <strong>LAN</strong> port. Sign '
+              'in with the router admin password.</li>\n'
+              '<li>Open <strong>System → Upgrade → Online Upgrade</strong>. Write down the installed firmware '
+              'version so you can compare it after the reboot.</li>\n'
+              '<li>Review the version offered. Leave <strong>Accept Preview Plan</strong> off for a routine '
+              'update. If you see a <strong>Keep Settings</strong> option, leave it on for a normal upgrade '
+              'unless the release instructions say otherwise.</li>\n'
+              '<li>Start the upgrade. The admin page may stop responding and the Wi-Fi network may disappear. '
+              'Leave the power connected while the router installs the firmware and restarts.</li>\n'
+              '<li>Rejoin the Beryl AX and return to <strong>Online Upgrade</strong>. The installed version '
+              'should match the release you selected.</li>\n'
+              '</ol>\n'
+              '<h2 id="which-gl-mt3000-file-should-you-download">Which GL-MT3000 file should you '
+              'download?</h2>\n'
+              '<p>For a manual update, open the <a href="https://dl.gl-inet.com/?model=mt3000" '
+              'rel="nofollow">Beryl AX firmware downloads</a> and select <strong>Stable</strong>. A single '
+              'release can have two download buttons. The choice depends on how you plan to install it.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th scope="col">Download label</th>\n'
+              '<th scope="col">When to use it</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Download for Common Upgrade</td>\n'
+              '<td>Choose this file for Local Upgrade in the working admin panel.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Download for U-Boot</td>\n'
+              '<td>Reserve this file for a separate recovery procedure.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Common Upgrade and U-Boot</td>\n'
+              '<td>Some older releases use one file for both methods. Confirm the label includes Common '
+              'Upgrade.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>Save the file on your computer. Connect back to the Beryl AX, open <strong>System → Upgrade '
+              '→ Local Upgrade</strong> and select it. Check the version shown, review <strong>Keep '
+              'Settings</strong> and click <strong>Install</strong>. If the panel rejects the file, check the '
+              'model and download type again before retrying.</p>\n'
+              '<h2 id="the-update-finished-why-is-the-hotel-wi-fi-still-offline">The update finished. Why is '
+              'the hotel Wi-Fi still offline?</h2>\n'
+              '<p>Open the router’s <strong>Internet</strong> page and check <strong>Repeater</strong>. Your '
+              'laptop may have rejoined the Beryl AX while the router is still waiting for the hotel to assign '
+              'it an address. Test each connection separately.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th scope="col">What you see</th>\n'
+              '<th scope="col">What to check</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>You can reach the admin page, but Repeater is disconnected.</td>\n'
+              '<td>Select the hotel network again. Complete the hotel sign-in if prompted.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Websites load, but a work resource won’t open.</td>\n'
+              '<td>Check the VPN client status and confirm the expected profile is connected before you '
+              'work.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>A plug-in you installed is missing.</td>\n'
+              '<td>Once the router has internet access, open <strong>Applications → Plug-ins</strong> to '
+              'trigger reinstallation of supported packages.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>GL.iNet’s <a href="https://dl.gl-inet.com/release/router/release/mt3000/4.11.5" '
+              'rel="nofollow">4.11.5 release notes</a> describe a fix for reconnecting to the same upstream '
+              'Wi-Fi network and obtaining an IP address. The hotel can still require a new sign-in.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="why-does-online-upgrade-say-download-failed">Why does Online Upgrade say “Download '
+              'Failed”?</h3>\n'
+              '<p>First, make sure a device connected through the Beryl AX can open a website. If that works, '
+              'open <strong>System → Time Zone</strong>, sync the router clock with your browser and try '
+              'again. If the download still fails, use the manual method above.</p>\n'
+              '<h3 id="can-i-update-my-beryl-ax-without-internet-access">Can I update my Beryl AX without '
+              'internet access?</h3>\n'
+              '<p>Yes, if you already have the correct firmware file on your computer. Local Upgrade transfers '
+              'it over your connection to the Beryl AX. Keep that connection active during the upload. You’ll '
+              'need internet access later to check online services and reinstall extra packages.</p>\n'
+              '<h3 id="do-i-need-to-reset-the-beryl-ax-after-an-update">Do I need to reset the Beryl AX after '
+              'an update?</h3>\n'
+              '<p>A routine upgrade usually ends with an automatic reboot. Once you can sign in, check the '
+              'installed version, internet access and any VPN you rely on. If those checks pass, there’s no '
+              'reason to erase your configuration just because the firmware changed.</p>\n'
+              '<p><em>Checked against GL.iNet’s firmware listings and support documentation on December 23, '
+              '2026. No physical router was tested.</em></p>',
+ 'related_links': [{'title': 'How to Check for Router Security Updates',
+                    'url': '/howto/check-router-security-updates/'},
+                   {'title': 'Find Your Router Settings Page',
+                    'url': '/howto/access-my-router-settings-page/'}]},
     {'slug': 'no-default-router-admin-password',
  'full_toc_labels': True,
  'reference_only': True,

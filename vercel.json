@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/update-gl-inet-beryl-ax-firmware/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/update-gl-inet-beryl-ax-firmware.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/no-default-router-admin-password/",
       "has": [
         {
@@ -2630,6 +2642,15 @@
   ],
   "headers": [
     {
+      "source": "/howto/update-gl-inet-beryl-ax-firmware/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/no-default-router-admin-password/",
       "headers": [
         {
@@ -2662,6 +2683,19 @@
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/update-gl-inet-beryl-ax-firmware.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/update-gl-inet-beryl-ax-firmware/>; rel=\"canonical\""
         }
       ]
     },
