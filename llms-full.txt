@@ -5,6 +5,7 @@ Date: 2026-12-12
 Website: https://routeriphub.com
 
 ## 1. Gateway IP Directory
+- [Why Your Router Has No Default Admin Password](https://routeriphub.com/howto/no-default-router-admin-password/): Read the login prompt and distinguish the Wi-Fi key from the administrator password before resetting.
 - [GL.iNet Router Security Update: CVE-2026-156901](https://routeriphub.com/howto/gl-inet-router-security-update-cve-2026-156901/): Check the fixed firmware version for your GL.iNet router and learn when GoodCloud recovery calls for more than an update.
 - [Why Does My Router Keep Restarting? Check Uptime First](https://routeriphub.com/howto/router-keeps-restarting/): Check system uptime after the next dropout to tell a router reboot from a Wi-Fi or internet interruption. Then check schedules, power, and firmware.
 - [ASUS Router App Not Working? When to Try 192.168.50.1](https://routeriphub.com/howto/asus-router-app-not-working/): If the ASUS Router app can’t find your router, check its current address from the same phone. Then separate app permissions and sign-in problems from a router you can’t reach.

@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/no-default-router-admin-password/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/no-default-router-admin-password.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/gl-inet-router-security-update-cve-2026-156901/",
       "has": [
         {
@@ -2618,6 +2630,15 @@
   ],
   "headers": [
     {
+      "source": "/howto/no-default-router-admin-password/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/gl-inet-router-security-update-cve-2026-156901/",
       "headers": [
         {
@@ -2641,6 +2662,19 @@
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/no-default-router-admin-password.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/no-default-router-admin-password/>; rel=\"canonical\""
         }
       ]
     },

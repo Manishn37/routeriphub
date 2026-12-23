@@ -1,5 +1,13 @@
 [
   {
+    "title": "Why Your Router Has No Default Admin Password",
+    "category": "Setup Guide",
+    "badge": "Router Password Recovery",
+    "url": "/howto/no-default-router-admin-password/",
+    "snippet": "Read the login prompt and distinguish the Wi-Fi key from the administrator password before resetting.",
+    "keywords": "why your router has no default admin password no default router admin password router password recovery router login"
+  },
+  {
     "title": "GL.iNet Router Security Update: CVE-2026-156901",
     "category": "Setup Guide",
     "badge": "Router Security",
