@@ -419,7 +419,7 @@ GUIDE_POSTS = [
  'reference_only': True,
  'owner_credit': True,
  'owner_credit_sources': 'Google and TP-Link support documentation',
- 'show_hero': False,
+ 'show_hero': True,
  'body_only': True,
  'faqs': [],
  'url': '/howto/iptv-keeps-buffering/',
@@ -439,8 +439,8 @@ GUIDE_POSTS = [
  'publish_timestamp': '2026-12-23T07:04:24Z',
  'read_time': '6 min read',
  'tags': ['Internet Troubleshooting', 'Wi-Fi & Mesh'],
- 'image': '/images/howto/ethernet-lan-port-wired-speed-test.webp',
- 'image_alt': 'Ethernet cable connected for a wired network test.',
+ 'image': '/images/howto/iptv-buffering-live-sports-tv.webp',
+ 'image_alt': 'Living room television showing a live football match paused on a buffering spinner.',
  'body_html': '\n'
               '<p>If IPTV keeps buffering, try the same live channel on the same TV with an Ethernet cable '
               'running directly to your main router. If the picture clears, check the Wi-Fi connection at the '
@@ -486,6 +486,11 @@ GUIDE_POSTS = [
               '<p>Pick a channel that’s already freezing. If the player lets you choose picture quality, keep '
               'it the same during the comparison. Changing from automatic 4K playback to a lower resolution '
               'halfway through makes the result harder to interpret.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/router-lan-ethernet-to-iptv-box.webp" '
+              'alt="Blue Ethernet cable connecting a router LAN port directly to a streaming box." '
+              'width="1280" height="560" loading="lazy" decoding="async" '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>For the wired test, '
+              'connect the streaming device directly to the main router.</figcaption></figure>\n'
               '<ol type="1">\n'
               '<li>While the TV is on Wi-Fi, note the channel, the time and roughly how often the picture '
               'stops. Try another live channel in the same app.</li>\n'
@@ -537,6 +542,12 @@ GUIDE_POSTS = [
               '<p>A streaming stick behind a wall-mounted TV can have a weaker signal than a phone on the '
               'sofa. Try the <a href="/howto/wifi-slow-in-one-room/">two-spot Wi-Fi test</a> with one reading '
               'beside the TV and another near the router. Use the same device for both readings.</p>\n'
+              '<figure class="guide-figure"><img '
+              'src="/images/howto/streaming-stick-behind-wall-mounted-tv.webp" alt="Streaming stick plugged '
+              'into an HDMI port behind a wall-mounted television." width="1280" height="720" loading="lazy" '
+              'decoding="async" '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>Check Wi-Fi beside '
+              'the streaming device, not just where you sit.</figcaption></figure>\n'
               '<p>If you have separate network names, try 5 GHz when the router is nearby. Across several '
               'walls, compare it with 2.4 GHz. Keep the connection that plays the same channel consistently. '
               'Google’s <a href="https://support.google.com/googletv/answer/10070482?hl=en" '
@@ -620,7 +631,7 @@ GUIDE_POSTS = [
  'reference_only': True,
  'owner_credit': True,
  'owner_credit_sources': 'TP-Link security advisory and regional firmware listings',
- 'show_hero': False,
+ 'show_hero': True,
  'body_only': True,
  'faqs': [],
  'url': '/howto/tp-link-archer-ax12-security-update/',
@@ -640,8 +651,8 @@ GUIDE_POSTS = [
  'publish_timestamp': '2026-12-23T07:04:23Z',
  'read_time': '6 min read',
  'tags': ['Firmware Updates', 'Router Security'],
- 'image': '/images/howto/router-firmware-model-revision-example.webp',
- 'image_alt': 'Router model and firmware revision shown on a device label.',
+ 'image': '/images/howto/tp-link-archer-ax12-firmware-upgrade-cover.webp',
+ 'image_alt': 'TP-Link Archer router beside a laptop displaying the firmware upgrade panel.',
  'body_html': '\n'
               '<p>If you own a TP-Link Archer AX12, check the hardware version on its label before downloading '
               'firmware. TP-Link lists <strong>1.5.4 Build 20261118</strong> as the fix for <strong>Archer '
@@ -660,6 +671,12 @@ GUIDE_POSTS = [
               '<p>Turn the router over and look for <strong>Ver</strong> next to the model number. Copy the '
               'full hardware revision, including the digits after the decimal point. You’ll find the installed '
               'software version on a different screen.</p>\n'
+              '<figure class="guide-figure"><img '
+              'src="/images/howto/tp-link-archer-ax12-eu-hardware-version-label.webp" alt="Close-up of an '
+              'Archer AX12 EU label showing model and Ver 1.0." width="1280" height="720" loading="lazy" '
+              'decoding="async" style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>Read '
+              'the model, region and Ver fields on the router label before choosing '
+              'firmware.</figcaption></figure>\n'
               '<ol type="1">\n'
               '<li>Connect to the Archer AX12 by Ethernet or its main Wi-Fi network. Open '
               '<strong>tplinkwifi.net</strong> in the browser address bar.</li>\n'
@@ -743,6 +760,12 @@ GUIDE_POSTS = [
               '<p>If <strong>Online Upgrade</strong> offers a matching update, use that option first. Before '
               'starting, save a copy of your configuration. The AX12 manual puts <strong>Backup &amp; '
               'Restore</strong> under <strong>Advanced → System Tools</strong>. Keep the backup private.</p>\n'
+              '<figure class="guide-figure"><img '
+              'src="/images/howto/tp-link-archer-ax12-firmware-version-20261118.webp" alt="Laptop firmware '
+              'upgrade panel showing Archer AX12 v1.0 and firmware version 1.5.4 Build 20261118." width="1280" '
+              'height="720" loading="lazy" decoding="async" '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>For the named EU fix, '
+              'confirm both 1.5.4 and Build 20261118 after the reboot.</figcaption></figure>\n'
               '<ol type="1">\n'
               '<li>Connect your computer to a LAN port with an Ethernet cable if possible. Pause large '
               'transfers and leave the router plugged in.</li>\n'
@@ -819,7 +842,7 @@ GUIDE_POSTS = [
  'reference_only': True,
  'owner_credit': True,
  'owner_credit_sources': 'GL.iNet Beryl AX firmware listings and support documentation',
- 'show_hero': False,
+ 'show_hero': True,
  'body_only': True,
  'faqs': [],
  'url': '/howto/update-gl-inet-beryl-ax-firmware/',
@@ -839,8 +862,8 @@ GUIDE_POSTS = [
  'publish_timestamp': '2026-12-23T07:04:22Z',
  'read_time': '6 min read',
  'tags': ['Firmware Updates', 'Router Security'],
- 'image': '/images/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi.webp',
- 'image_alt': 'Travel router beside a laptop.',
+ 'image': '/images/howto/gl-inet-beryl-ax-travel-router-firmware.webp',
+ 'image_alt': 'Compact blue travel router connected to power beside a laptop and luggage on a hotel desk.',
  'body_html': '\n'
               '<p>Connect to your Beryl AX, open <a href="/ip/192-168-8-1/">192.168.8.1</a> and go to '
               '<strong>System → Upgrade</strong>. Check that the model is <strong>GL-MT3000</strong>, then '
@@ -855,6 +878,11 @@ GUIDE_POSTS = [
               '<p>Look for <strong>GL-MT3000</strong> on the Beryl AX. The similar <strong>GL-MT1300</strong> '
               'code belongs to the original Beryl. If the code on the bottom of your router differs, stop here '
               'and look up the matching model in the <a href="/brands/gl-inet/">GL.iNet router guide</a>.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/beryl-ax-usb-c-power-during-update.webp" '
+              'alt="USB-C power cable connected to a compact travel router beside its Ethernet ports." '
+              'width="1280" height="720" loading="lazy" decoding="async" '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>Leave the USB-C power '
+              'cable connected until the router finishes restarting.</figcaption></figure>\n'
               '<p>Use the supplied power adapter if you have it. GL.iNet specifies <a '
               'href="https://www.gl-inet.com/en-us/products/gl-mt3000/" rel="nofollow">5 V, 3 A over USB-C</a> '
               'for the Beryl AX. If the router is running from a laptop you’re about to pack away, move it to '
@@ -918,6 +946,12 @@ GUIDE_POSTS = [
               '<p>For a manual update, open the <a href="https://dl.gl-inet.com/?model=mt3000" '
               'rel="nofollow">Beryl AX firmware downloads</a> and select <strong>Stable</strong>. A single '
               'release can have two download buttons. The choice depends on how you plan to install it.</p>\n'
+              '<figure class="guide-figure"><img '
+              'src="/images/howto/beryl-ax-gl-mt3000-common-upgrade-download.webp" alt="Laptop showing '
+              'GL-MT3000, Stable, and Download for Common Upgrade beside a travel router." width="1280" '
+              'height="720" loading="lazy" decoding="async" '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>Choose the GL-MT3000 '
+              'Stable release marked Common Upgrade when using Local Upgrade.</figcaption></figure>\n'
               '<div class="table-responsive"><table class="data-table">\n'
               '<thead>\n'
               '<tr class="header">\n'
@@ -1004,7 +1038,7 @@ GUIDE_POSTS = [
  'reference_only': True,
  'owner_credit': True,
  'owner_credit_sources': 'GL.iNet, TP-Link and BT support documentation',
- 'show_hero': False,
+ 'show_hero': True,
  'body_only': True,
  'faqs': [],
  'url': '/howto/no-default-router-admin-password/',
@@ -1025,8 +1059,8 @@ GUIDE_POSTS = [
  'publish_timestamp': '2026-12-23T07:04:21Z',
  'read_time': '6 min read',
  'tags': ['Router Password Recovery', 'Router Login'],
- 'image': '/images/howto/router-bottom-label-admin-ip-password.webp',
- 'image_alt': 'Router label showing network and administrator details.',
+ 'image': '/images/howto/router-create-admin-password-setup.webp',
+ 'image_alt': 'Home router beside a laptop showing empty Create Password and Confirm Password fields.',
  'body_html': '\n'
               '<p>Your router may have no default admin password because it asks you to create one during '
               'setup. If the screen says <strong>Create Password</strong> and <strong>Confirm '
@@ -1114,6 +1148,11 @@ GUIDE_POSTS = [
               '<p>A sticker can have several strings of letters and numbers. Read the heading beside each one. '
               'Even a code that looks long enough to be a secure password might just be the device’s serial '
               'number.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/router-label-wifi-vs-admin-password.webp" '
+              'alt="Router label with separate SSID, Wi-Fi Password and Admin Password headings." width="1600" '
+              'height="900" loading="lazy" decoding="async" '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>On models that print '
+              'an admin password, look for a separate label from the Wi-Fi password.</figcaption></figure>\n'
               '<div class="table-responsive"><table class="data-table">\n'
               '<thead>\n'
               '<tr class="header">\n'
@@ -1154,6 +1193,11 @@ GUIDE_POSTS = [
               'for the router’s local address or the login name you used in the browser. Check that the saved '
               'entry belongs to this router, especially if you’ve replaced one that used the same '
               'address.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/find-router-admin-password-manager.webp" '
+              'alt="Laptop password manager search for the router’s local address with no password visible." '
+              'width="1280" height="720" loading="lazy" decoding="async" '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>Search your password '
+              'manager for your router’s actual local address.</figcaption></figure>\n'
               '<p>If someone else installed the router, ask whether they created a local login or linked the '
               'router to an account. For equipment supplied by your internet provider, check the provider’s '
               'app or ask support how owners manage that model.</p>\n'
@@ -1214,7 +1258,7 @@ GUIDE_POSTS = [
  'owner_credit': True,
  'owner_credit_sources': 'GL.iNet firmware documentation, the November 24 security advisory, and the CVE '
                          'record',
- 'show_hero': False,
+ 'show_hero': True,
  'body_only': True,
  'faqs': [],
  'url': '/howto/gl-inet-router-security-update-cve-2026-156901/',
@@ -1235,8 +1279,8 @@ GUIDE_POSTS = [
  'publish_timestamp': '2026-12-23T06:50:12Z',
  'read_time': '7 min read',
  'tags': ['GL.iNet', 'Firmware Updates', 'Router Security'],
- 'image': '/images/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi.webp',
- 'image_alt': 'A laptop beside a GL.iNet travel router',
+ 'image': '/images/howto/gl-inet-router-security-firmware-update.webp',
+ 'image_alt': 'Blue GL.iNet-style travel router beside a laptop displaying Online Upgrade.',
  'body_html': '\n'
               '<p>If your GL.iNet Beryl AX or Flint 2 still shows <strong>4.11.2</strong>, check for another '
               'update. GL.iNet lists <strong>4.11.4</strong> as the fixed release for both models. For a '
@@ -1261,6 +1305,11 @@ GUIDE_POSTS = [
               '<p>Check the full model number on the label. GL.iNet lists 4.3.31 for the original '
               '<strong>Beryl (GL-MT1300)</strong> and 4.11.4 for the <strong>Beryl AX (GL-MT3000)</strong>. '
               'Searching for “Beryl” alone could lead you to the wrong file.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/gl-inet-online-upgrade-settings.webp" '
+              'alt="Person using a laptop with an Online Upgrade page beside a compact travel router." '
+              'width="1280" height="720" loading="lazy" decoding="async" '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>Read the installed '
+              'firmware under System → Upgrade → Online Upgrade.</figcaption></figure>\n'
               '<p>Connect to your router’s own Wi-Fi or a LAN port. Open <a '
               'href="/ip/192-168-8-1/">192.168.8.1</a> if you still use the default address. Otherwise, use '
               'the router’s current LAN address. Sign in and read the firmware version under <strong>System → '
@@ -1501,6 +1550,13 @@ GUIDE_POSTS = [
               'href="mailto:support@gl-inet.com">support@gl-inet.com</a></strong> from a trusted device. If '
               'disconnecting would cut off your only way to manage a remote router, contact support '
               'first.</p>\n'
+              '<figure class="guide-figure"><img '
+              'src="/images/howto/gl-inet-disconnect-wan-ethernet-cable.webp" alt="Hand holding an unplugged '
+              'Ethernet cable next to the WAN port of a travel router with power still connected." '
+              'width="1280" height="720" loading="lazy" decoding="async" '
+              'style="width:100%;height:auto;border-radius:var(--radius-md)"><figcaption>For a wired upstream '
+              'connection, disconnect the WAN cable if safe to do so; leave power connected when evidence must '
+              'be preserved.</figcaption></figure>\n'
               '<p>Once you’ve preserved any evidence you need, install the official security firmware with '
               '<strong>Keep Settings</strong> turned <strong>off</strong>. Set up the router manually with new '
               'passwords and keys. Restoring an old backup could bring back changes someone else made.</p>\n'

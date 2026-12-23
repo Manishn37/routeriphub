@@ -5,7 +5,7 @@ Canonical HTML: https://routeriphub.com/howto/no-default-router-admin-password/
 Router Login 6 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-[Image: A man at a wooden desk rests his head in his hand while looking at a laptop with a connection error. A Wi-Fi router sits behind it.]
+[Image: Home router beside a laptop showing empty Create Password and Confirm Password fields.]
 
 Your router may have no default admin password because it asks you to create one during setup. If the screen says **Create Password** and **Confirm Password**, choose a new one. If it says **Log In**, someone may have set it already. The Wi-Fi password on the sticker usually serves a different purpose.
 
@@ -40,6 +40,10 @@ On a new GL.iNet Beryl AX, for example, the label helps you join Wi-Fi. When you
 
 ## What do the other codes on the label mean?
 
+[Image: Router label with separate SSID, Wi-Fi Password and Admin Password headings.]
+
+On models that print an admin password, look for a separate label from the Wi-Fi password.
+
 A sticker can have several strings of letters and numbers. Read the heading beside each one. Even a code that looks long enough to be a secure password might just be the device’s serial number.
 
 | Label | What it’s for |
@@ -53,6 +57,10 @@ A sticker can have several strings of letters and numbers. Read the heading besi
 If your phone connects automatically, it may only have the Wi-Fi password saved. Sharing the network’s QR code won’t recover a separate admin password.
 
 ## How to get back in without resetting the router
+
+[Image: Laptop password manager search for the router’s local address with no password visible.]
+
+Search your password manager for your router’s actual local address.
 
 Start on the phone or computer you used during setup. Open its password manager and search for the router’s local address or the login name you used in the browser. Check that the saved entry belongs to this router, especially if you’ve replaced one that used the same address.
 

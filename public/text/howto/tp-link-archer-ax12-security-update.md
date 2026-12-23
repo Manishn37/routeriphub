@@ -5,7 +5,7 @@ Canonical HTML: https://routeriphub.com/howto/tp-link-archer-ax12-security-updat
 Router Security 6 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-[Image: A man at a wooden desk rests his head in his hand while looking at a laptop with a connection error. A Wi-Fi router sits behind it.]
+[Image: TP-Link Archer router beside a laptop displaying the firmware upgrade panel.]
 
 If you own a TP-Link Archer AX12, check the hardware version on its label before downloading firmware. TP-Link lists **1.5.4 Build 20261118** as the fix for **Archer AX12 (EU) V1**. Use the support page for the country where you bought the router, especially if the region code differs.
 
@@ -16,6 +16,10 @@ TP-Link’s [December 21, 2026 security advisory](https://www.tp-link.com/us/sup
 Knowing the Wi-Fi password alone doesn’t meet those conditions. If you shared the router’s admin password with someone who no longer manages your network, change it as well as installing the update.
 
 ## How to check your Archer AX12 firmware
+
+[Image: Close-up of an Archer AX12 EU label showing model and Ver 1.0.]
+
+Read the model, region and Ver fields on the router label before choosing firmware.
 
 Turn the router over and look for **Ver** next to the model number. Copy the full hardware revision, including the digits after the decimal point. You’ll find the installed software version on a different screen.
 
@@ -48,6 +52,10 @@ TP-Link distributes different firmware files by market. An Archer AX12 bought in
 **What if you’re in the United States?** The advisory says TP-Link didn’t sell AX12 V1 in the US. If you imported one, check where it was originally sold. Your current location and the country shown in a search result can both point you to the wrong file.
 
 ## Install the update and verify the build
+
+[Image: Laptop firmware upgrade panel showing Archer AX12 v1.0 and firmware version 1.5.4 Build 20261118.]
+
+For the named EU fix, confirm both 1.5.4 and Build 20261118 after the reboot.
 
 If **Online Upgrade** offers a matching update, use that option first. Before starting, save a copy of your configuration. The AX12 manual puts **Backup & Restore** under **Advanced → System Tools**. Keep the backup private.
 

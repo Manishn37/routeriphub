@@ -5,13 +5,17 @@ Canonical HTML: https://routeriphub.com/howto/update-gl-inet-beryl-ax-firmware/
 Router Security 6 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-[Image: A man at a wooden desk rests his head in his hand while looking at a laptop with a connection error. A Wi-Fi router sits behind it.]
+[Image: Compact blue travel router connected to power beside a laptop and luggage on a hotel desk.]
 
 Connect to your Beryl AX, open [192.168.8.1](https://routeriphub.com/ip/192-168-8-1/) and go to **System → Upgrade**. Check that the model is **GL-MT3000**, then install the latest stable firmware. Keep the router plugged in through the reboot. Once it’s back, check the installed version and test the connection you’ll use on your trip.
 
 Your laptop may switch back to the hotel Wi-Fi when the Beryl AX restarts. A website can load even while the travel router is still offline. Check the network name before you sign in again.
 
 ## Before you start, check the label and the power supply
+
+[Image: USB-C power cable connected to a compact travel router beside its Ethernet ports.]
+
+Leave the USB-C power cable connected until the router finishes restarting.
 
 Look for **GL-MT3000** on the Beryl AX. The similar **GL-MT1300** code belongs to the original Beryl. If the code on the bottom of your router differs, stop here and look up the matching model in the [GL.iNet router guide](https://routeriphub.com/brands/gl-inet/).
 
@@ -40,6 +44,10 @@ If you suspect unauthorized access, pause before updating. GL.iNet’s [recovery
 5. Rejoin the Beryl AX and return to **Online Upgrade**. The installed version should match the release you selected.
 
 ## Which GL-MT3000 file should you download?
+
+[Image: Laptop showing GL-MT3000, Stable, and Download for Common Upgrade beside a travel router.]
+
+Choose the GL-MT3000 Stable release marked Common Upgrade when using Local Upgrade.
 
 For a manual update, open the [Beryl AX firmware downloads](https://dl.gl-inet.com/?model=mt3000) and select **Stable**. A single release can have two download buttons. The choice depends on how you plan to install it.
 

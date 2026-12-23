@@ -5,7 +5,7 @@ Canonical HTML: https://routeriphub.com/howto/iptv-keeps-buffering/
 Wi-Fi & Mesh 6 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-[Image: A man at a wooden desk rests his head in his hand while looking at a laptop with a connection error. A Wi-Fi router sits behind it.]
+[Image: Living room television showing a live football match paused on a buffering spinner.]
 
 If IPTV keeps buffering, try the same live channel on the same TV with an Ethernet cable running directly to your main router. If the picture clears, check the Wi-Fi connection at the TV. If your provider supplied a set-top box, first check which router port the box should use.
 
@@ -24,6 +24,10 @@ The **IPTV/VLAN** setting in your router is for services that require special ne
 If the trouble started when you replaced the router or moved a provider’s box, [check the assigned port first](https://routeriphub.com/howto/iptv-keeps-buffering/#check-the-port-on-a-provider-supplied-box).
 
 ## Test the same live channel over Ethernet
+
+[Image: Blue Ethernet cable connecting a router LAN port directly to a streaming box.]
+
+For the wired test, connect the streaming device directly to the main router.
 
 Pick a channel that’s already freezing. If the player lets you choose picture quality, keep it the same during the comparison. Changing from automatic 4K playback to a lower resolution halfway through makes the result harder to interpret.
 
@@ -46,6 +50,10 @@ A cable plugged into a wireless mesh unit still leaves a Wi-Fi connection betwee
 If your subscription allows only one stream, stop playback on the TV before opening the same channel on your phone. Keep the phone on home Wi-Fi for this comparison. Using mobile data changes two things at once.
 
 ## When the router is in another room
+
+[Image: Streaming stick plugged into an HDMI port behind a wall-mounted television.]
+
+Check Wi-Fi beside the streaming device, not just where you sit.
 
 A streaming stick behind a wall-mounted TV can have a weaker signal than a phone on the sofa. Try the [two-spot Wi-Fi test](https://routeriphub.com/howto/wifi-slow-in-one-room/) with one reading beside the TV and another near the router. Use the same device for both readings.
 
