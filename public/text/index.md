@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [Tapo Camera Works on Wi-Fi but Not on Mobile Data](https://routeriphub.com/text/howto/tapo-camera-wifi-not-mobile-data.md) ([HTML](https://routeriphub.com/howto/tapo-camera-wifi-not-mobile-data/))
 - [Android Auto Works With USB but Not Wirelessly](https://routeriphub.com/text/howto/android-auto-works-usb-not-wireless.md) ([HTML](https://routeriphub.com/howto/android-auto-works-usb-not-wireless/))
 - [HP Printer Offline After a Router Change? Check This First](https://routeriphub.com/text/howto/hp-printer-offline-after-router-change.md) ([HTML](https://routeriphub.com/howto/hp-printer-offline-after-router-change/))
 - [IPTV Keeps Buffering? Check Your Router First](https://routeriphub.com/text/howto/iptv-keeps-buffering.md) ([HTML](https://routeriphub.com/howto/iptv-keeps-buffering/))
