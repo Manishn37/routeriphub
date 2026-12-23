@@ -1,5 +1,13 @@
 [
   {
+    "title": "GL.iNet Router Security Update: CVE-2026-156901",
+    "category": "Setup Guide",
+    "badge": "Router Security",
+    "url": "/howto/gl-inet-router-security-update-cve-2026-156901/",
+    "snippet": "Check the fixed firmware version for your GL.iNet router and learn when GoodCloud recovery calls for more than an update.",
+    "keywords": "gl.inet router security update: cve-2026-156901 gl inet router security update cve 2026 156901 gl.inet firmware updates router security"
+  },
+  {
     "title": "Why Does My Router Keep Restarting? Check Uptime First",
     "category": "Setup Guide",
     "badge": "Internet Troubleshooting",

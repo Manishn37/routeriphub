@@ -5,6 +5,7 @@ Date: 2026-12-12
 Website: https://routeriphub.com
 
 ## 1. Gateway IP Directory
+- [GL.iNet Router Security Update: CVE-2026-156901](https://routeriphub.com/howto/gl-inet-router-security-update-cve-2026-156901/): Check the fixed firmware version for your GL.iNet router and learn when GoodCloud recovery calls for more than an update.
 - [Why Does My Router Keep Restarting? Check Uptime First](https://routeriphub.com/howto/router-keeps-restarting/): Check system uptime after the next dropout to tell a router reboot from a Wi-Fi or internet interruption. Then check schedules, power, and firmware.
 - [ASUS Router App Not Working? When to Try 192.168.50.1](https://routeriphub.com/howto/asus-router-app-not-working/): If the ASUS Router app can’t find your router, check its current address from the same phone. Then separate app permissions and sign-in problems from a router you can’t reach.
 - [ASUS Router Speedtest Not Working: Causes and Fixes](https://routeriphub.com/howto/asus-router-speedtest-not-working/): If your ASUS router’s Speedtest won’t start but websites load normally, check your model’s support status before resetting the router. Compare the app, web interface and a wired browser test to see what’s failing.

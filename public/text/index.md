@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [GL.iNet Router Security Update: CVE-2026-156901](https://routeriphub.com/text/howto/gl-inet-router-security-update-cve-2026-156901.md) ([HTML](https://routeriphub.com/howto/gl-inet-router-security-update-cve-2026-156901/))
 - [Why Does My Router Keep Restarting? Check Uptime First](https://routeriphub.com/text/howto/router-keeps-restarting.md) ([HTML](https://routeriphub.com/howto/router-keeps-restarting/))
 - [ASUS Router App Not Working? When to Try 192.168.50.1](https://routeriphub.com/text/howto/asus-router-app-not-working.md) ([HTML](https://routeriphub.com/howto/asus-router-app-not-working/))
 - [ASUS Router Speedtest Not Working: Causes and Fixes](https://routeriphub.com/text/howto/asus-router-speedtest-not-working.md) ([HTML](https://routeriphub.com/howto/asus-router-speedtest-not-working/))

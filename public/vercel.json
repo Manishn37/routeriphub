@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/gl-inet-router-security-update-cve-2026-156901/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/gl-inet-router-security-update-cve-2026-156901.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/router-keeps-restarting/",
       "has": [
         {
@@ -2606,6 +2618,15 @@
   ],
   "headers": [
     {
+      "source": "/howto/gl-inet-router-security-update-cve-2026-156901/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/router-keeps-restarting/",
       "headers": [
         {
@@ -2620,6 +2641,19 @@
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/gl-inet-router-security-update-cve-2026-156901.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/gl-inet-router-security-update-cve-2026-156901/>; rel=\"canonical\""
         }
       ]
     },
