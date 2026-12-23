@@ -1060,6 +1060,38 @@ def inject_heading_ids(body_html):
     return new_html, toc_items
 
 
+# Some earlier guides have dedicated article artwork but predate the image field.
+# Use those existing assets in the archive only; do not invent or reuse unrelated covers.
+GUIDE_ARCHIVE_THUMBNAILS = {
+    "lpb-piso-wifi-10-0-0-1": ("/images/howto/lpb-piso-wifi-10-0-0-1-admin-portal-settings.webp", "LPB Piso Wifi admin portal settings"),
+    "tenda-wifi-password-reset": ("/images/howto/change-tenda-wifi-password-without-previous-password.webp", "Tenda Wi-Fi password recovery"),
+    "192-168-1-1-not-working": ("/images/howto/access-router-settings-page-steps.webp", "Connect to the router and verify its browser login address"),
+    "att-gateway-router-port": ("/images/howto/att-gateway-router-port-connection.webp", "AT&T gateway Ethernet port connection"),
+    "enable-upnp-gaming": ("/images/howto/how-to-enable-upnp-router-gaming-consoles.webp", "Router UPnP settings for gaming consoles"),
+    "spectrum-router-blinking-red-light": ("/images/howto/spectrum-router-blinking-red-light.webp", "Troubleshooting a blinking red Spectrum router light"),
+}
+
+
+def render_guide_archive_thumbnail(post, public_dir, index):
+    """Render an existing guide cover, or an explicitly neutral guide card."""
+    image, alt = GUIDE_ARCHIVE_THUMBNAILS.get(
+        post["anchor_id"], (post.get("image"), post.get("image_alt"))
+    )
+    accessible_name = escape("Read: " + post["headline"], quote=True)
+    href = escape(post["url"], quote=True)
+    if image and image.startswith("/images/") and os.path.isfile(os.path.join(public_dir, image.lstrip("/"))):
+        alt = escape(alt or post["headline"], quote=True)
+        loading = 'fetchpriority="high"' if index == 1 else ('loading="eager"' if index <= 3 else 'loading="lazy"')
+        return (f'<a class="guide-post-thumbnail" href="{href}" aria-label="{accessible_name}">'
+                f'<img src="{escape(image, quote=True)}" alt="{alt}" width="640" height="360" {loading} decoding="async"></a>')
+    # A real fallback, with no claim that an unrelated stock photo is this guide's cover.
+    return (f'<a class="guide-post-thumbnail guide-post-thumbnail--fallback" href="{href}" aria-label="{accessible_name}">'
+            '<span aria-hidden="true" class="guide-thumbnail-placeholder">'
+            '<svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">'
+            '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>'
+            '<span>RouterIPHub</span><small>How-to guide</small></span></a>')
+
+
 def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_fn):
     """Regenerate /tools/, /howto/, /find-router-ip/, /developers/ with unified header/footer, clean schemas & accessibility."""
     tpl_dir = os.path.join(root_dir, "templates")
@@ -1143,6 +1175,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
         cards_html.append(f"""
         <article id="{escape(p['anchor_id'])}" class="guide-post-card{feat_cls}" data-category="{escape(p['category_key'])}">
           {extra_anchor}
+          {render_guide_archive_thumbnail(p, public_dir, idx)}
           <div class="guide-post-meta">
             <span class="guide-category-badge">{escape(p['badge'])}</span>
             <span>{escape(p['category'])}</span>
@@ -1177,7 +1210,7 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
 
     howto_body = f"""
   <main class="container" style="padding-top: 2.25rem; padding-bottom: 4rem;">
-    <div class="content-container">
+    <div class="content-container guide-hub-content">
       <div class="silo-badge silo-badge-ip" style="margin-bottom: 0.85rem;">Engineering Guides &amp; Tutorials</div>
       <h1 style="font-size: 2.15rem; font-weight: 800; margin-bottom: 0.6rem; letter-spacing: -0.025em;">
         Router &amp; Network Setup Guides

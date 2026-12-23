@@ -896,7 +896,7 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
           <li><a href="/tools/" class="{'active' if active_nav == 'tools' else ''}">Tools</a></li>
           <li><a href="/brands/" class="{'active' if active_nav == 'brands' else ''}">Brands</a></li>
           <li><a href="/ip/" class="{'active' if active_nav == 'ip' else ''}">IP Directory</a></li>
-          <li><a href="/howto/" class="{'active' if active_nav == 'howto' else ''}">Guides</a></li>
+          <li><a href="/howto/" class="{'active' if active_nav == 'howto' else ''}">How to Guide</a></li>
         </ul>
       </nav>
 
