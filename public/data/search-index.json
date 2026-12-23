@@ -1,5 +1,13 @@
 [
   {
+    "title": "TP-Link Archer AX12 Security Update: Check Your Firmware",
+    "category": "Setup Guide",
+    "badge": "Firmware Updates",
+    "url": "/howto/tp-link-archer-ax12-security-update/",
+    "snippet": "Check the Archer AX12 hardware and regional firmware line before installing the security fix.",
+    "keywords": "tp-link archer ax12 security update: check your firmware tp link archer ax12 security update firmware updates router security"
+  },
+  {
     "title": "How to Update GL.iNet Beryl AX Firmware Safely",
     "category": "Setup Guide",
     "badge": "Firmware Updates",

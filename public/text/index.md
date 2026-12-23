@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [TP-Link Archer AX12 Security Update: Check Your Firmware](https://routeriphub.com/text/howto/tp-link-archer-ax12-security-update.md) ([HTML](https://routeriphub.com/howto/tp-link-archer-ax12-security-update/))
 - [How to Update GL.iNet Beryl AX Firmware Safely](https://routeriphub.com/text/howto/update-gl-inet-beryl-ax-firmware.md) ([HTML](https://routeriphub.com/howto/update-gl-inet-beryl-ax-firmware/))
 - [Why Your Router Has No Default Admin Password](https://routeriphub.com/text/howto/no-default-router-admin-password.md) ([HTML](https://routeriphub.com/howto/no-default-router-admin-password/))
 - [GL.iNet Router Security Update: CVE-2026-156901](https://routeriphub.com/text/howto/gl-inet-router-security-update-cve-2026-156901.md) ([HTML](https://routeriphub.com/howto/gl-inet-router-security-update-cve-2026-156901/))

@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/tp-link-archer-ax12-security-update/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/tp-link-archer-ax12-security-update.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/update-gl-inet-beryl-ax-firmware/",
       "has": [
         {
@@ -2642,6 +2654,15 @@
   ],
   "headers": [
     {
+      "source": "/howto/tp-link-archer-ax12-security-update/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/update-gl-inet-beryl-ax-firmware/",
       "headers": [
         {
@@ -2683,6 +2704,19 @@
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/tp-link-archer-ax12-security-update.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/tp-link-archer-ax12-security-update/>; rel=\"canonical\""
         }
       ]
     },
