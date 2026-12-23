@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/hp-printer-offline-after-router-change/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/hp-printer-offline-after-router-change.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/iptv-keeps-buffering/",
       "has": [
         {
@@ -2666,6 +2678,15 @@
   ],
   "headers": [
     {
+      "source": "/howto/hp-printer-offline-after-router-change/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
       "source": "/howto/iptv-keeps-buffering/",
       "headers": [
         {
@@ -2725,6 +2746,19 @@
         {
           "key": "Vary",
           "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/hp-printer-offline-after-router-change.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/hp-printer-offline-after-router-change/>; rel=\"canonical\""
         }
       ]
     },
