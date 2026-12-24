@@ -21,7 +21,7 @@ Normal HTML pages remain available. Interactive tools are HTML-only.
 - [TP-Link Deco Slow Upstairs? Check Ethernet Backhaul](https://routeriphub.com/text/howto/tp-link-deco-ethernet-backhaul.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-ethernet-backhaul/))
 - [Wi-Fi Slow in One Room? Try This Two-Spot Test](https://routeriphub.com/text/howto/wifi-slow-in-one-room.md) ([HTML](https://routeriphub.com/howto/wifi-slow-in-one-room/))
 - [Ethernet Stuck at 100 Mbps? Check Your Link Speed](https://routeriphub.com/text/howto/ethernet-stuck-at-100-mbps.md) ([HTML](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/))
-- [Master Your Router & Network Settings](https://routeriphub.com/text/home.md) ([HTML](https://routeriphub.com/))
+- [Find Your Router IP Address and Login Page](https://routeriphub.com/text/home.md) ([HTML](https://routeriphub.com/))
 - [About RouterIPHub: Independent Hardware Reference & Diagnostics](https://routeriphub.com/text/about.md) ([HTML](https://routeriphub.com/about/))
 - [RouterIPHub Authors & Technical Contributors](https://routeriphub.com/text/authors.md) ([HTML](https://routeriphub.com/authors/))
 - [Vikas Behl](https://routeriphub.com/text/authors/vikas-behl.md) ([HTML](https://routeriphub.com/authors/vikas-behl/))

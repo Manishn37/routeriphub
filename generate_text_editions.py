@@ -140,6 +140,11 @@ def edition(public, path):
         return None
     main = next(nodes(doc,'main'),None)
     if not main: return None
+    if path == '/':
+        # Keep the visible homepage accordion question labels in the text edition.
+        for question in list(nodes(main, 'button')):
+            if 'faq-question' in question.attrs.get('class', '').split():
+                question.tag = 'h3'
     title = tidy(raw(next(nodes(main,'h1'),next(nodes(doc,'title'),Node('title')))))
     if not title: return None
     body = re.sub(r'\n(?:[ \t]*\n){2,}', '\n\n',render(main,canonical)).strip()
