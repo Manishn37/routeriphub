@@ -24121,6 +24121,8 @@ def main():
     generate_trust_and_legal_pages(PUBLIC_DIR, get_header, get_footer)
     generate_static_guide_pages(ROOT_DIR, PUBLIC_DIR, get_header, get_footer)
     sync_homepage()
+    from directory_editorial_updates import apply_releases as apply_directory_editorial_releases
+    apply_directory_editorial_releases(PUBLIC_DIR)
     apply_contextual_internal_links(PUBLIC_DIR)
     generate_sitemaps()
     generate_rss_feed()

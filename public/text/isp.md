@@ -1,13 +1,17 @@
-# ISP Router & Gateway Login Directory
+# ISP Router Login and Gateway Settings by Provider
 
 Canonical HTML: https://routeriphub.com/isp/
 
 Broadband Gateway Directory
 
 
-Carrier-verified default gateway IP addresses, printed sticker administrator credentials, [IP Passthrough](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/) / Bridge Mode setup guides, and companion apps for top fiber, cable, and 5G broadband service providers.
+Choose your internet provider and match the model on your equipment. For a local login, connect to the gateway’s own Wi-Fi or a LAN port. If the browser shows signal strength but no Wi-Fi settings, check whether your provider puts those controls in its app.
 
 Common ISP Subnets: [10.0.0.1 (Xfinity)](https://routeriphub.com/ip/10-0-0-1/) [192.168.1.254 (AT&T, BT)](https://routeriphub.com/ip/192-168-1-254/) [192.168.1.1 (Verizon, Spectrum)](https://routeriphub.com/ip/192-168-1-1/) [192.168.0.1 (Virgin, Sky, CenturyLink)](https://routeriphub.com/ip/192-168-0-1/) [192.168.12.1 (T-Mobile 5G)](https://routeriphub.com/ip/192-168-12-1/)
+
+## Find your provider
+
+The provider names below open RouterIPHub guides. Enter passwords only on your own gateway’s settings page or in the provider’s official app.
 
 Xfinity (Comcast)  US Cable & Fiber
 
@@ -15,15 +19,7 @@ Xfinity (Comcast)  US Cable & Fiber
 
 ## [Xfinity Gateway Login — 10.0.0.1 Admin Access](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/)
 
-xFi Advanced Gateway (XB6, XB7, XB8) • Gigabit Cable & Fiber
-
-Gateway IP  [**10.0.0.1**](https://routeriphub.com/ip/10-0-0-1/) http://10.0.0.1
-
-Default Password  `password` Default 'password' or via Xfinity App
-
-Bridge / Passthrough  **Bridge Mode Supported**
-
-Mobile Management  **Xfinity App** iOS & Android App
+For everyday Wi-Fi changes, start in the Xfinity app. On supported XB6, XB7, XB8 and XB10 gateways, if you need [10.0.0.1](https://routeriphub.com/ip/10-0-0-1/), check **WiFi → View WiFi equipment → Advanced settings → Admin Tool online access**. The app asks you to set a password the first time you enable it. Some older gateways, including XB3, lack this toggle. If you enabled access before February 2026, check the gateway label for its original admin password.
 
 [View Xfinity Login Guide →](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/)
 
@@ -35,15 +31,7 @@ AT&T Fiber  US Fiber & VDSL
 
 ## [AT&T Fiber Gateway Login — 192.168.1.254 Admin Access](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/)
 
-BGW320 & BGW210 Series • Optical Fiber SFP
-
-Gateway IP  [**192.168.1.254**](https://routeriphub.com/ip/192-168-1-254/) http://192.168.1.254
-
-Default Password  `Printed Device Access Code (DAC)` 10-Digit Device Access Code (DAC)
-
-Bridge / Passthrough  **IP Passthrough (DHCPS-fixed)**
-
-Mobile Management  **myAT&T / Smart Home Manager** iOS & Android App
+On a BGW320, open [192.168.1.254](https://routeriphub.com/ip/192-168-1-254/) from the home network. If the page asks for a **Device Access Code**, look for that wording on the gateway label. Use your saved code if you changed it.
 
 [View AT&T Fiber Login Guide →](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/)
 
@@ -55,15 +43,7 @@ Verizon Fios  US Fiber (10G Ready)
 
 ## [Verizon Fios Gateway Login — 192.168.1.1 Admin Access](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/)
 
-CR1000A & G3100 Gateway Series • Tri-Band Wi-Fi 6E
-
-Gateway IP  [**192.168.1.1**](https://routeriphub.com/ip/192-168-1-1/) http://192.168.1.1
-
-Default Password  `Printed on router base label` Unique password on base label
-
-Bridge / Passthrough  **Disable DHCP / AP Mode**
-
-Mobile Management  **My Fios / My Verizon** iOS & Android App
+For a Verizon Router using [192.168.1.1](https://routeriphub.com/ip/192-168-1-1/), look for the administrator password on the back. If you changed it, use the one you saved.
 
 [View Verizon Fios Login Guide →](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/)
 
@@ -75,15 +55,7 @@ Spectrum (Charter)  US Cable & Fiber
 
 ## [Spectrum Router Login — 192.168.1.1 Admin Access](https://routeriphub.com/isp/spectrum-router-login-admin-access/)
 
-Spectrum Wi-Fi 6 Router (SAC2V1K, SAX1V1K) • DOCSIS 3.1
-
-Gateway IP  [**192.168.1.1**](https://routeriphub.com/ip/192-168-1-1/) http://192.168.1.1
-
-Default Password  `admin (or managed via My Spectrum App)` admin (or My Spectrum App)
-
-Bridge / Passthrough  **Modem Bridge Mode**
-
-Mobile Management  **My Spectrum App** iOS & Android App
+Open **My Spectrum** and sign in to your Spectrum account. If the browser only shows a device information page, check the app for Wi-Fi controls.
 
 [View Spectrum Login Guide →](https://routeriphub.com/isp/spectrum-router-login-admin-access/)
 
@@ -95,15 +67,7 @@ T-Mobile Home Internet  US 5G Home Internet
 
 ## [T-Mobile 5G Gateway Login — 192.168.12.1 Admin Access](https://routeriphub.com/isp/t-mobile-5g-gateway-login-admin-access/)
 
-5G Home Internet (KVD21, Arcadyan, G4SE) • Ultra Capacity 5G
-
-Gateway IP  [**192.168.12.1**](https://routeriphub.com/ip/192-168-12-1/) http://192.168.12.1
-
-Default Password  `Admin password printed on bottom sticker` Unique key on bottom sticker
-
-Bridge / Passthrough  **Double-NAT / AP Mode**
-
-Mobile Management  **T-Life (formerly T-Mobile Internet)** iOS & Android App
+On the Arcadyan KVD21, [192.168.12.1](https://routeriphub.com/ip/192-168-12-1/) shows connection status. To change the Wi-Fi name or password, open **T-Life**.
 
 [View T-Mobile Login Guide →](https://routeriphub.com/isp/t-mobile-5g-gateway-login-admin-access/)
 
@@ -115,15 +79,7 @@ CenturyLink / Quantum Fiber  US Fiber & DSL
 
 ## [CenturyLink Modem Login — 192.168.0.1 Admin Access](https://routeriphub.com/isp/centurylink-modem-login-admin-access/)
 
-CenturyLink C4000LG, C4000XG & C3000Z • Quantum Fiber Wi-Fi 6
-
-Gateway IP  [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) http://192.168.0.1
-
-Default Password  `Admin / Configuration password on sticker` Admin password on sticker
-
-Bridge / Passthrough  **Transparent Bridge (VLAN 201)**
-
-Mobile Management  **CenturyLink App / Quantum Fiber App** iOS & Android App
+For a modem using [192.168.0.1](https://routeriphub.com/ip/192-168-0-1/), look for **Admin Username** and **Admin Password** on the sticker if you haven’t changed them. Check the model before applying these steps to Quantum Fiber equipment.
 
 [View CenturyLink Login Guide →](https://routeriphub.com/isp/centurylink-modem-login-admin-access/)
 
@@ -135,15 +91,7 @@ BT (British Telecom)  UK Fibre & FTTC
 
 ## [BT Smart Hub Manager Login — 192.168.1.254 Admin Access](https://routeriphub.com/isp/bt-smart-hub-manager-login-admin-access/)
 
-BT Smart Hub 2 & Home Hub 6 • UK Fibre & FTTC
-
-Gateway IP  [**192.168.1.254**](https://routeriphub.com/ip/192-168-1-254/) http://192.168.1.254
-
-Default Password  `Admin password on removable plastic card` Password on pull-out card
-
-Bridge / Passthrough  **DMZ / Double-NAT Only**
-
-Mobile Management  **My BT App** iOS & Android App
+Open Hub Manager at 192.168.1.254. You can view information before signing in. For changes, use your admin password or the original one on the hub if unchanged.
 
 [View BT Broadband Login Guide →](https://routeriphub.com/isp/bt-smart-hub-manager-login-admin-access/)
 
@@ -155,15 +103,7 @@ Virgin Media (UK)  UK Cable (DOCSIS 3.1)
 
 ## [Virgin Media Hub Login — 192.168.0.1 Admin Access](https://routeriphub.com/isp/virgin-media-hub-login-admin-access/)
 
-Hub 3, Hub 4 & Hub 5 Series • Gigabit Cable & Fibre
-
-Gateway IP  [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) http://192.168.0.1
-
-Default Password  `Settings password on bottom sticker` Settings key on bottom sticker
-
-Bridge / Passthrough  **Modem Mode ([192.168.100.1](https://routeriphub.com/ip/192-168-100-1/))**
-
-Mobile Management  **Virgin Media Connect App** iOS & Android App
+In router mode, start at 192.168.0.1 with the Hub’s **settings password**. If you already switched a supported Hub to modem mode, its settings move to [192.168.100.1](https://routeriphub.com/ip/192-168-100-1/).
 
 [View Virgin Media Login Guide →](https://routeriphub.com/isp/virgin-media-hub-login-admin-access/)
 
@@ -175,15 +115,7 @@ Sky Broadband (UK)  UK Fibre & Broadband
 
 ## [Sky Broadband Hub Login — 192.168.0.1 Admin Access](https://routeriphub.com/isp/sky-broadband-hub-login-admin-access/)
 
-Sky Broadband Hub (SR203) & Sky Q Hub • UK Fibre
-
-Gateway IP  [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) http://192.168.0.1
-
-Default Password  `sky (or Wi-Fi password in lowercase)` sky (or Wi-Fi password)
-
-Bridge / Passthrough  **DHCP Option 61 (MER)**
-
-Mobile Management  **My Sky App** iOS & Android App
+Match the hub first. For the Sky Broadband Hub, check 192.168.0.1. If you have a Sky Max or Gigafast+ Hub, start with the Wi-Fi controls in **My Sky**.
 
 [View Sky Broadband Login Guide →](https://routeriphub.com/isp/sky-broadband-hub-login-admin-access/)
 
@@ -195,15 +127,7 @@ Telstra (Australia)  Australia NBN
 
 ## [Telstra Smart Modem Login — 192.168.0.1 Admin Access](https://routeriphub.com/isp/telstra-smart-modem-login-admin-access/)
 
-Telstra Smart Modem Gen 2 & Gen 3 • NBN with 4G Backup
-
-Gateway IP  [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) http://192.168.0.1
-
-Default Password  `admin (or Telstra printed password)` admin (or printed on base)
-
-Bridge / Passthrough  **Bridge Mode Available**
-
-Mobile Management  **My Telstra App** iOS & Android App
+From a connected device, open `http://mymodem` or 192.168.0.1. Check the login instructions for your Smart Modem generation.
 
 [View Telstra Login Guide →](https://routeriphub.com/isp/telstra-smart-modem-login-admin-access/)
 
@@ -215,68 +139,31 @@ Our browser-based diagnostic tool detects your active default gateway address, s
 
  [Auto-Detect My Gateway →](https://routeriphub.com/tools/detect-gateway/)
 
-## Carrier Gateway Quick Reference Comparison
+## Why did the address open a different router?
 
-Summary comparison of default management addresses, factory sticker credentials, bridge mode availability, and companion administration apps.
+Suppose you installed a mesh system and joined its Wi-Fi. Your phone’s **Router** field may now point to the mesh router. If you want to change the mesh Wi-Fi password, that’s the right equipment to check.
 
-| Service Provider | Primary Gateway | Default IP | Password Type | Bridge Support | Mobile App | Action |
-| --- | --- | --- | --- | --- | --- | --- |
-| **[Xfinity (Comcast)](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/)** United States | [Xfinity Gateway Login — 10.0.0.1 Admin Access](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/) xFi Advanced Gateway (XB6, XB7, XB8) | [`10.0.0.1`](https://routeriphub.com/ip/10-0-0-1/) | `password` | Bridge Mode Supported | Xfinity App | [Guide →](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/) |
-| **[AT&T Fiber](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/)** United States | [AT&T Fiber Gateway Login — 192.168.1.254 Admin Access](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/) AT&T Fiber BGW320 / BGW210 Gateway | [`192.168.1.254`](https://routeriphub.com/ip/192-168-1-254/) | `Printed Device Access Code (DAC)` | IP Passthrough (DHCPS-fixed) | myAT&T / Smart Home Manager | [Guide →](https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/) |
-| **[Verizon Fios](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/)** United States | [Verizon Fios Gateway Login — 192.168.1.1 Admin Access](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/) Fios Router CR1000A / Fios Home Router G3100 | [`192.168.1.1`](https://routeriphub.com/ip/192-168-1-1/) | `Printed on router base label` | Disable DHCP / AP Mode | My Fios / My Verizon | [Guide →](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/) |
-| **[Spectrum (Charter)](https://routeriphub.com/isp/spectrum-router-login-admin-access/)** United States | [Spectrum Router Login — 192.168.1.1 Admin Access](https://routeriphub.com/isp/spectrum-router-login-admin-access/) Spectrum Wi-Fi 6 Router (SAC2V1K, SAX1V1K) | [`192.168.1.1`](https://routeriphub.com/ip/192-168-1-1/) | `admin (or managed via My Spectrum App)` | Modem Bridge Mode | My Spectrum App | [Guide →](https://routeriphub.com/isp/spectrum-router-login-admin-access/) |
-| **[T-Mobile Home Internet](https://routeriphub.com/isp/t-mobile-5g-gateway-login-admin-access/)** United States | [T-Mobile 5G Gateway Login — 192.168.12.1 Admin Access](https://routeriphub.com/isp/t-mobile-5g-gateway-login-admin-access/) T-Mobile 5G Gateway (KVD21, Arcadyan, G4SE) | [`192.168.12.1`](https://routeriphub.com/ip/192-168-12-1/) | `Admin password printed on bottom sticker` | Double-NAT / AP Mode | T-Life (formerly T-Mobile Internet) | [Guide →](https://routeriphub.com/isp/t-mobile-5g-gateway-login-admin-access/) |
-| **[CenturyLink / Quantum Fiber](https://routeriphub.com/isp/centurylink-modem-login-admin-access/)** United States | [CenturyLink Modem Login — 192.168.0.1 Admin Access](https://routeriphub.com/isp/centurylink-modem-login-admin-access/) CenturyLink C4000LG / C4000XG Wi-Fi 6 Router | [`192.168.0.1`](https://routeriphub.com/ip/192-168-0-1/) | `Admin / Configuration password on sticker` | Transparent Bridge (VLAN 201) | CenturyLink App / Quantum Fiber App | [Guide →](https://routeriphub.com/isp/centurylink-modem-login-admin-access/) |
-| **[BT (British Telecom)](https://routeriphub.com/isp/bt-smart-hub-manager-login-admin-access/)** United Kingdom | [BT Smart Hub Manager Login — 192.168.1.254 Admin Access](https://routeriphub.com/isp/bt-smart-hub-manager-login-admin-access/) BT Smart Hub 2 (Home Hub 6) | [`192.168.1.254`](https://routeriphub.com/ip/192-168-1-254/) | `Admin password on removable plastic card` | DMZ / Double-NAT Only | My BT App | [Guide →](https://routeriphub.com/isp/bt-smart-hub-manager-login-admin-access/) |
-| **[Virgin Media (UK)](https://routeriphub.com/isp/virgin-media-hub-login-admin-access/)** United Kingdom | [Virgin Media Hub Login — 192.168.0.1 Admin Access](https://routeriphub.com/isp/virgin-media-hub-login-admin-access/) Virgin Media Hub 3, Hub 4, Hub 5 | [`192.168.0.1`](https://routeriphub.com/ip/192-168-0-1/) | `Settings password on bottom sticker` | Modem Mode (192.168.100.1) | Virgin Media Connect App | [Guide →](https://routeriphub.com/isp/virgin-media-hub-login-admin-access/) |
-| **[Sky Broadband (UK)](https://routeriphub.com/isp/sky-broadband-hub-login-admin-access/)** United Kingdom | [Sky Broadband Hub Login — 192.168.0.1 Admin Access](https://routeriphub.com/isp/sky-broadband-hub-login-admin-access/) Sky Broadband Hub (SR203) | [`192.168.0.1`](https://routeriphub.com/ip/192-168-0-1/) | `sky (or Wi-Fi password in lowercase)` | DHCP Option 61 (MER) | My Sky App | [Guide →](https://routeriphub.com/isp/sky-broadband-hub-login-admin-access/) |
-| **[Telstra (Australia)](https://routeriphub.com/isp/telstra-smart-modem-login-admin-access/)** Australia | [Telstra Smart Modem Login — 192.168.0.1 Admin Access](https://routeriphub.com/isp/telstra-smart-modem-login-admin-access/) Telstra Smart Modem Gen 2 / Gen 3 (Technicolor/Arcadyan) | [`192.168.0.1`](https://routeriphub.com/ip/192-168-0-1/) | `admin (or Telstra printed password)` | Bridge Mode Available | My Telstra App | [Guide →](https://routeriphub.com/isp/telstra-smart-modem-login-admin-access/) |
+To reach the provider’s box, connect directly to its Wi-Fi if available, or use a LAN port if it’s still in router mode. [Check the gateway address again](https://routeriphub.com/find-router-ip/) and confirm the model on screen before signing in.
 
-## ISP Gateway Administration & Setup Best Practices
+## Which password is it asking for?
 
-Essential configuration rules for connecting third-party mesh routers, avoiding Double-NAT, and locating factory security credentials.
+| Where the prompt appears | What you need |
+| --- | --- |
+| Wi-Fi settings on a phone or TV | The current password for the network you selected. |
+| A gateway page asking for an admin password or access code | The code or password for that gateway. Use the printed value only if it’s still current. |
+| The provider’s app asks for an email or account ID | Your provider account. Use the app’s recovery option if you’ve forgotten the password. |
 
-01
+## Before you change gateway settings
 
-### Connecting to Local ISP Admin Portals
+### Do I need bridge mode to add another router?
 
-Always connect your laptop, smartphone, or tablet directly to the gateway Wi-Fi or via an Ethernet cable into an available LAN port. If configuring on a smartphone, **turn off cellular mobile data** so browser requests do not route over 4G/5G.
+First decide which device should manage your network. If you only want better coverage, [access point mode on the second router](https://routeriphub.com/howto/two-routers-access-point-mode/) may be enough. If you want the new router to handle routing, [check the options for your gateway](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/). T-Mobile’s home internet gateways don’t offer a bridge mode switch.
 
-02
+### Should I reset the gateway if I can’t sign in?
 
-### Locating Unique Sticker Passwords & DAC
+Check whether the password prompt belongs to the app or the gateway. A factory reset won’t recover an online account. For a forgotten local password, check the recovery instructions for the exact model. A reset can erase your Wi-Fi name, password and other settings.
 
-Modern carrier gateways no longer share generic passwords. AT&T requires a 10-digit **Device Access Code (DAC)** printed in bold on the unit's base. Verizon, CenturyLink, and Virgin Media print unique passwords on the serial barcode label.
-
-03
-
-### Bridge Mode vs. IP Passthrough (Avoid Double NAT)
-
-When connecting your own router (e.g. Netgear, Asus, Eero, Nest Wi-Fi), enable **Bridge Mode** (Xfinity, Virgin Media) or **IP Passthrough** (AT&T BGW320). This assigns your personal router the public WAN IP and prevents port-forwarding conflicts.
-
-04
-
-### Carrier App vs. Browser Administration
-
-ISPs increasingly push app-based control (Xfinity App, My Spectrum, AT&T Smart Home Manager). While everyday Wi-Fi names and passwords can be edited in the app, advanced features like **DNS overrides, static subnets, DMZ, and Bridge Mode** require the local web GUI.
-
-## Frequently Asked Questions About ISP Gateways
-
-### What is an ISP Gateway and how does it differ from a retail router?
-
-An ISP gateway is an all-in-one combo unit provided by your internet service provider that integrates a broadband modem (fiber ONT optical interface, DOCSIS cable modem, or 5G receiver) and a wireless Wi-Fi router into a single physical chassis. A retail router, by contrast, only handles local routing and Wi-Fi and requires an external modem or gateway to connect to the internet.
-
-### Why does 192.168.1.254 or 10.0.0.1 not open in my browser?
-
-Ensure your device is connected directly to your ISP gateway network rather than mobile data or a guest Wi-Fi. Enter `http://10.0.0.1` or `http://192.168.1.254` directly into the top address bar rather than a Google search. If using a VPN, disconnect it temporarily, as VPN tunnels route web traffic away from your local subnet.
-
-### Can I use my own Wi-Fi router with an AT&T Fiber or Xfinity gateway?
-
-Yes. For AT&T Fiber gateways (BGW320), navigate to Firewall &gt; IP Passthrough, choose DHCPS-fixed, and select your personal router's MAC address. For Xfinity xFi gateways, log into 10.0.0.1 and toggle Bridge Mode to 'Enable'. Then connect your router's WAN port to Ethernet port 1 on the gateway.
-
-### How do I factory reset my ISP gateway if I forgot the custom admin password?
-
-Locate the recessed Reset button on the rear or base of the gateway. While the unit is powered on, press and hold the button using a paperclip for 20 to 30 seconds until the status lights flash amber or green. Release the button and allow 3 to 5 minutes for the device to reboot to factory default credentials.
+Site owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) · Content updated December 24, 2026 · [Editorial policy](https://routeriphub.com/editorial-policy/) · [Report a correction](https://routeriphub.com/contact/)
 
 ### Related Gateway Setup Guides & Diagnostic Tools
 

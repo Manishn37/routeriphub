@@ -1,15 +1,437 @@
-# Router & Network Setup Guides
+# Router Setup, Wi-Fi and Internet Troubleshooting Guides
 
 Canonical HTML: https://routeriphub.com/howto/
 
 Engineering Guides & Tutorials
 
 
-Step-by-step troubleshooting articles for accessing router settings pages, discovering gateway IPs, updating Wi-Fi credentials, eliminating Double NAT, and configuring fiber ONT bridging.
+Can’t get online? Try the same website on a second device using your home Wi-Fi. If it loads there, start with the device that failed. If both devices struggle, check whether the problem follows you from room to room.
+
+## What are you trying to fix?
+
+| What’s happening | Start here |
+| --- | --- |
+| I want to change a Wi-Fi password. | [Open the Wi-Fi settings](https://routeriphub.com/howto/change-wifi-password/) and check which devices will need the new password. |
+| I’m stuck at the router login. | [Find the current gateway](https://routeriphub.com/find-router-ip/) if the page won’t open. If it opens but rejects your password, [check what the sign-in screen is asking for](https://routeriphub.com/howto/no-default-router-admin-password/). |
+| I have Wi-Fi but no internet. | Start with [Windows 11](https://routeriphub.com/howto/wifi-connected-no-internet-windows/) or [iPhone and Android](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/). On a phone, turn mobile data off for this test, then turn it back on. |
+| The connection drops throughout the house. | When service returns, [check system uptime](https://routeriphub.com/howto/router-keeps-restarting/) before restarting the router. |
+| Wi-Fi only drops upstairs. | [Compare two locations](https://routeriphub.com/howto/wifi-slow-in-one-room/) with the same device before buying an extender. |
 
 Filter guides by topic or keyword
 
-Showing 27 guide posts
+Showing 53 guide posts
+
+Browse guides by troubleshooting topic
+
+## Find a guide
+
+Try the words you see on the screen, such as **No internet**, or the model on the label, such as **Archer AX12**.
+
+### Login and passwords
+
+| Guide | What to check |
+| --- | --- |
+| [Find the router IP on your device](https://routeriphub.com/find-router-ip/) | Check the gateway on the connection you’re using now. |
+| [Open the router settings page](https://routeriphub.com/howto/access-my-router-settings-page/) | Choose the right browser address or app for the router you own. |
+| [192.168.1.1 won’t open](https://routeriphub.com/howto/why-is-192-168-1-1-not-working/) | Compare that address with your current gateway before trying another one. |
+| [There’s no admin password on the label](https://routeriphub.com/howto/no-default-router-admin-password/) | Read the prompt to tell a new password request from an existing login. |
+| [Change the Wi-Fi name or password](https://routeriphub.com/howto/change-wifi-password/) | Work out which devices will need to reconnect after you save. |
+| [Change a forgotten Tenda Wi-Fi password](https://routeriphub.com/howto/change-tenda-wifi-password-without-previous-password/) | Check a saved network or use your existing router admin access. |
+| [The ASUS Router app won’t connect](https://routeriphub.com/howto/asus-router-app-not-working/) | Check whether 192.168.50.1 is the address for your ASUS router. |
+| [tplinkmodem.net won’t load](https://routeriphub.com/howto/tplinkmodem-net-not-working/) | Find the TP-Link modem’s current address on your network. |
+| [BT Hub Manager won’t open](https://routeriphub.com/howto/why-cant-i-access-my-bt-hub-manager/) | Check which network you joined and when you need the hub’s admin password. |
+| [Open the JioFi settings page](https://routeriphub.com/howto/jiofi-local-html-login/) | Find the current hotspot address if jiofi.local.html stops working. |
+| [Open AT&T hotspot settings](https://routeriphub.com/howto/attwifimanager-login/) | Check the hotspot connection before opening ATTWiFiManager. |
+| [Beryl AX settings won’t open at a hotel](https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/) | Check whether your travel router and the hotel use the same address range. |
+| [LPB Piso WiFi won’t show the portal](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/) | Find the customer page for your session and check the pause option. |
+
+### Slow or dropped connections
+
+| Guide | What to check |
+| --- | --- |
+| [The router seems to restart](https://routeriphub.com/howto/router-keeps-restarting/) | Read system uptime after the next outage, before unplugging anything. |
+| [Internet slows down at night](https://routeriphub.com/howto/why-is-my-internet-slow-at-night/) | Repeat the same test at different times to spot a pattern. |
+| [Video calls freeze during uploads](https://routeriphub.com/howto/internet-lags-when-uploading/) | Pause a large upload and check whether the delay clears. |
+| [Wi-Fi is slow in one room](https://routeriphub.com/howto/wifi-slow-in-one-room/) | Try the same device beside the router and in the room that’s slow. |
+| [Ethernet stops at 100 Mbps](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/) | Read the link speed before changing your internet plan. |
+| [ASUS Speedtest results look wrong](https://routeriphub.com/howto/asus-router-speedtest-not-working/) | Compare a test run on the router with one run on a connected device. |
+
+### Phones, computers and connected devices
+
+| Guide | What to check |
+| --- | --- |
+| [iPhone or Android has Wi-Fi but no internet](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/) | Check a second device and make sure mobile data isn’t masking the problem. |
+| [Windows 11 says “No internet”](https://routeriphub.com/howto/wifi-connected-no-internet-windows/) | Find out whether the problem follows the PC or affects the whole network. |
+| [Wi-Fi drops when a Windows PC wakes up](https://routeriphub.com/howto/windows-11-wifi-disconnects-after-sleep/) | Check whether reconnecting fixes it until the next sleep cycle. |
+| [A smart plug won’t join 2.4 GHz Wi-Fi](https://routeriphub.com/howto/smart-plug-wont-connect-2-4-ghz-wifi/) | Check the network and setup mode before changing router settings. |
+| [IPTV keeps buffering](https://routeriphub.com/howto/iptv-keeps-buffering/) | Compare the same channel over a cable and Wi-Fi, if your player supports both. |
+| [HP printer offline after a router change](https://routeriphub.com/howto/hp-printer-offline-after-router-change/) | Check the printer’s current network and IP before changing printer settings. |
+| [Android Auto works with a cable but not wirelessly](https://routeriphub.com/howto/android-auto-works-usb-not-wireless/) | Check wireless compatibility and pairing with the vehicle parked. |
+| [Tapo camera works on Wi-Fi but not mobile data](https://routeriphub.com/howto/tapo-camera-wifi-not-mobile-data/) | Separate app permissions and remote connection problems. |
+
+### Wi-Fi, mesh and extenders
+
+| Guide | What to check |
+| --- | --- |
+| [Install a Wi-Fi extender](https://routeriphub.com/howto/install-wifi-extender/) | Pair it near the router, then check the signal at the outlet you want to use. |
+| [A TP-Link extender stopped working](https://routeriphub.com/howto/tp-link-extender-not-working/) | Check the current address before using the factory setup IP. |
+| [fritz.repeater won’t open](https://routeriphub.com/extenders/fritz-repeater-not-working/) | Locate the paired FRITZ!Repeater in your home network. |
+| [A TP-Link Deco has a red light](https://routeriphub.com/howto/tp-link-deco-red-light/) | Identify which unit is red and whether the main Deco still works. |
+| [Deco is slow upstairs](https://routeriphub.com/howto/tp-link-deco-ethernet-backhaul/) | Check whether the upstairs unit is actually using its Ethernet cable. |
+| [Powerline adapters won’t pair](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/) | Test the pair in the same room before troubleshooting another outlet. |
+| [Move a mesh Wi-Fi node](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/) | Check how the node connects back to the main router. |
+| [Create a guest Wi-Fi network](https://routeriphub.com/howto/guest-wifi-network-setup/) | Give visitors access and check which home devices they can reach. |
+| [Set up 6 GHz Wi-Fi](https://routeriphub.com/howto/wifi-7-6ghz-setup-guide/) | Check device compatibility before changing Wi-Fi 6E or Wi-Fi 7 settings. |
+
+### Firmware and security
+
+| Guide | What to check |
+| --- | --- |
+| [Does your router still get security fixes?](https://routeriphub.com/howto/check-router-security-updates/) | Check support for the exact model and hardware revision. |
+| [TP-Link Archer AX12 update](https://routeriphub.com/howto/tp-link-archer-ax12-security-update/) | Match the hardware version and sales region to the correct download. |
+| [GL.iNet security advisory](https://routeriphub.com/howto/gl-inet-router-security-update-cve-2026-156901/) | Check whether CVE-2026-156901 applies to your model and firmware. |
+| [Update a GL.iNet Beryl AX](https://routeriphub.com/howto/update-gl-inet-beryl-ax-firmware/) | Confirm the GL-MT3000 model number and check the version after updating. |
+| [Update a NETGEAR Nighthawk](https://routeriphub.com/howto/update-netgear-nighthawk-firmware/) | Find the update for your model and confirm it installed. |
+| [Plan an OpenWrt 24.10 upgrade](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/) | Check device support and backup options before selecting an image. |
+
+### Provider equipment and resets
+
+| Guide | What to check |
+| --- | --- |
+| [Jio AirFiber connects but pages won’t load](https://routeriphub.com/howto/jio-airfiber-connected-no-internet/) | Compare devices and check the service before resetting the equipment. |
+| [A Spectrum light blinks red](https://routeriphub.com/howto/spectrum-router-blinking-red-light/) | Identify the modem or router and its model before interpreting the light. |
+| [Connect a router to an AT&T gateway](https://routeriphub.com/howto/which-port-plug-router-att-gateway/) | Choose the Ethernet port for your gateway and router. |
+| [Add a second router as an access point](https://routeriphub.com/howto/two-routers-access-point-mode/) | Keep the first router in charge of the network while extending Wi-Fi. |
+| [Use a personal router with a fiber gateway](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/) | Check which handoff your provider supports before changing modes. |
+| [Prepare for a factory reset](https://routeriphub.com/howto/30-second-hard-factory-reset/) | Work out what to save and how to restore service afterward. |
+
+### DNS, IPv6 and gaming
+
+| Guide | What to check |
+| --- | --- |
+| [Change the DNS settings](https://routeriphub.com/howto/change-router-dns/) | Record the original values so you can undo the change. |
+| [Clear a device’s DNS cache](https://routeriphub.com/howto/how-to-flush-dns-cache/) | Choose the instructions for Windows, macOS or Chrome. |
+| [Find the IPv6 gateway](https://routeriphub.com/howto/ipv6-default-gateway-discovery/) | Understand why the address can begin with fe80. |
+| [Check port forwarding for a game or server](https://routeriphub.com/howto/port-forwarding-gaming-servers/) | Find out whether your connection supports the incoming traffic you need. |
+| [Check a console’s UPnP settings](https://routeriphub.com/howto/how-to-enable-upnp-router-gaming-consoles/) | Review the router setting and the console’s NAT result before making changes. |
+
+## Which device controls your Wi-Fi?
+
+If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Phone displaying Tapo camera controls beside a powered indoor Wi-Fi camera and router.]](https://routeriphub.com/howto/tapo-camera-wifi-not-mobile-data/)
+
+Smart Home Wi-Fi & Mesh • Dec 23, 2026 • 6 min read • RouterIPHub
+
+## [Tapo Camera Works on Wi-Fi but Not on Mobile Data](https://routeriphub.com/howto/tapo-camera-wifi-not-mobile-data/)
+
+Use the same camera and phone to separate home Wi-Fi, cellular access and remote viewing problems.
+
+Smart HomeWi-Fi Troubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/tapo-camera-wifi-not-mobile-data/)
+
+[[Image: Parked car dashboard with a phone and unplugged USB cable in the centre console]](https://routeriphub.com/howto/android-auto-works-usb-not-wireless/)
+
+Connected Devices Wi-Fi & Mesh • Dec 23, 2026 • 6 min read • RouterIPHub
+
+## [Android Auto Works With USB but Not Wirelessly](https://routeriphub.com/howto/android-auto-works-usb-not-wireless/)
+
+Check wireless projection support, Bluetooth pairing and Wi-Fi before rebuilding the connection.
+
+Connected DevicesWi-Fi Troubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/android-auto-works-usb-not-wireless/)
+
+[[Image: HP DeskJet printer beside a wireless router and Windows laptop]](https://routeriphub.com/howto/hp-printer-offline-after-router-change/)
+
+Printer Troubleshooting Wi-Fi & Mesh • Dec 23, 2026 • 6 min read • RouterIPHub
+
+## [HP Printer Offline After a Router Change? Check This First](https://routeriphub.com/howto/hp-printer-offline-after-router-change/)
+
+Reconnect the printer to the new router, then distinguish its network address from a stale print queue.
+
+Printer TroubleshootingWi-Fi Troubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/hp-printer-offline-after-router-change/)
+
+[[Image: Living room television showing a live football match paused on a buffering spinner.]](https://routeriphub.com/howto/iptv-keeps-buffering/)
+
+Internet Troubleshooting Wi-Fi & Mesh • Dec 23, 2026 • 6 min read • RouterIPHub
+
+## [IPTV Keeps Buffering? Check Your Router First](https://routeriphub.com/howto/iptv-keeps-buffering/)
+
+Compare the same live TV channel over Ethernet and Wi-Fi, then check the provider box port.
+
+Internet TroubleshootingWi-Fi & Mesh
+
+ [Read Full Guide →](https://routeriphub.com/howto/iptv-keeps-buffering/)
+
+[[Image: TP-Link Archer router beside a laptop displaying the firmware upgrade panel.]](https://routeriphub.com/howto/tp-link-archer-ax12-security-update/)
+
+Firmware Updates Router Security • Dec 23, 2026 • 6 min read • RouterIPHub
+
+## [TP-Link Archer AX12 Security Update: Check Your Firmware](https://routeriphub.com/howto/tp-link-archer-ax12-security-update/)
+
+Check the Archer AX12 hardware and regional firmware line before installing the security fix.
+
+Firmware UpdatesRouter Security
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-archer-ax12-security-update/)
+
+[[Image: Compact blue travel router connected to power beside a laptop and luggage on a hotel desk.]](https://routeriphub.com/howto/update-gl-inet-beryl-ax-firmware/)
+
+Firmware Updates Router Security • Dec 23, 2026 • 6 min read • RouterIPHub
+
+## [How to Update GL.iNet Beryl AX Firmware Safely](https://routeriphub.com/howto/update-gl-inet-beryl-ax-firmware/)
+
+Choose the correct GL-MT3000 stable firmware and verify the connection after updating.
+
+Firmware UpdatesRouter Security
+
+ [Read Full Guide →](https://routeriphub.com/howto/update-gl-inet-beryl-ax-firmware/)
+
+[[Image: Home router beside a laptop showing empty Create Password and Confirm Password fields.]](https://routeriphub.com/howto/no-default-router-admin-password/)
+
+Router Password Recovery Router Login • Dec 23, 2026 • 6 min read • RouterIPHub
+
+## [Why Your Router Has No Default Admin Password](https://routeriphub.com/howto/no-default-router-admin-password/)
+
+Read the login prompt and distinguish the Wi-Fi key from the administrator password before resetting.
+
+Router Password RecoveryRouter Login
+
+ [Read Full Guide →](https://routeriphub.com/howto/no-default-router-admin-password/)
+
+[[Image: Blue GL.iNet-style travel router beside a laptop displaying Online Upgrade.]](https://routeriphub.com/howto/gl-inet-router-security-update-cve-2026-156901/)
+
+Router Security Router Security • Dec 23, 2026 • 7 min read • RouterIPHub
+
+## [GL.iNet Router Security Update: CVE-2026-156901](https://routeriphub.com/howto/gl-inet-router-security-update-cve-2026-156901/)
+
+Check the fixed firmware version for your GL.iNet router and learn when GoodCloud recovery calls for more than an update.
+
+GL.iNetFirmware UpdatesRouter Security
+
+ [Read Full Guide →](https://routeriphub.com/howto/gl-inet-router-security-update-cve-2026-156901/)
+
+[[Image: A home Wi-Fi router beside a laptop displaying five minutes of system uptime.]](https://routeriphub.com/howto/router-keeps-restarting/)
+
+Internet Troubleshooting Wi-Fi & Mesh • Dec 22, 2026 • 6 min read • RouterIPHub
+
+## [Why Does My Router Keep Restarting? Check Uptime First](https://routeriphub.com/howto/router-keeps-restarting/)
+
+Check system uptime after the next dropout to tell a router reboot from a Wi-Fi or internet interruption. Then check schedules, power, and firmware.
+
+Router RestartSystem UptimeInternet Troubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/router-keeps-restarting/)
+
+[[Image: Phone showing Router offline beside a home Wi-Fi router.]](https://routeriphub.com/howto/asus-router-app-not-working/)
+
+Router App Troubleshooting Wi-Fi & Mesh • Dec 22, 2026 • 5 min read • RouterIPHub
+
+## [ASUS Router App Not Working? When to Try 192.168.50.1](https://routeriphub.com/howto/asus-router-app-not-working/)
+
+If the ASUS Router app can’t find your router, check its current address from the same phone. Then separate app permissions and sign-in problems from a router you can’t reach.
+
+ASUS Router App[192.168.50.1](https://routeriphub.com/ip/192-168-50-1/)Router Login
+
+ [Read Full Guide →](https://routeriphub.com/howto/asus-router-app-not-working/)
+
+[[Image: A router beside a laptop with an unavailable Internet Speed test on screen.]](https://routeriphub.com/howto/asus-router-speedtest-not-working/)
+
+Internet Troubleshooting Wi-Fi & Mesh • Dec 22, 2026 • 5 min read • RouterIPHub
+
+## [ASUS Router Speedtest Not Working: Causes and Fixes](https://routeriphub.com/howto/asus-router-speedtest-not-working/)
+
+If your ASUS router’s Speedtest won’t start but websites load normally, check your model’s support status before resetting the router. Compare the app, web interface and a wired browser test to see what’s failing.
+
+ASUSSpeedtestFirmware
+
+ [Read Full Guide →](https://routeriphub.com/howto/asus-router-speedtest-not-working/)
+
+[[Image: Windows 11 network settings with Wi-Fi status Not connected highlighted.]](https://routeriphub.com/howto/windows-11-wifi-disconnects-after-sleep/)
+
+Internet Troubleshooting Wi-Fi & Mesh • Dec 21, 2026 • 4 min read • RouterIPHub
+
+## [Windows 11 Wi-Fi Disconnects After Sleep?](https://routeriphub.com/howto/windows-11-wifi-disconnects-after-sleep/)
+
+When Wi-Fi drops after your Windows 11 laptop wakes, press \*\*Windows + A\*\* before you restart. If the Wi-Fi controls are there and your network is listed, try reconnecting. If the Wi-Fi toggle has vanished, check whether Windows can still see the wireless adapter in Device Manager. Those two symptoms need different fixes.
+
+Windows 11Wi-Fi DisconnectsSleep
+
+ [Read Full Guide →](https://routeriphub.com/howto/windows-11-wifi-disconnects-after-sleep/)
+
+[[Image: Speedtest-style evening example showing 84 Mbps download, 21 Mbps upload and 43 ms ping.]](https://routeriphub.com/howto/why-is-my-internet-slow-at-night/)
+
+Internet Troubleshooting Wi-Fi & Mesh • Dec 21, 2026 • 4 min read • RouterIPHub
+
+## [Why Is My Internet Slow at Night?](https://routeriphub.com/howto/why-is-my-internet-slow-at-night/)
+
+If your internet slows down most evenings, compare a daytime and nighttime speed test on the same computer, wired to your main router. If Ethernet holds steady while Wi-Fi slows, start inside your home. If Ethernet also slows on multiple evenings with big transfers paused, keep the results and ask your internet provider to investigate.
+
+Evening SlowdownsInternet SpeedEthernet
+
+ [Read Full Guide →](https://routeriphub.com/howto/why-is-my-internet-slow-at-night/)
+
+[[Image: TP-Link extender beside a phone showing No internet access on the extended Wi-Fi.]](https://routeriphub.com/howto/tp-link-extender-not-working/)
+
+Extender Troubleshooting Wi-Fi & Mesh • Dec 21, 2026 • 5 min read • RouterIPHub
+
+## [TP-Link Extender Not Working? When to Use 192.168.0.254](https://routeriphub.com/howto/tp-link-extender-not-working/)
+
+If your TP-Link extender stopped working, connect your phone to the main router and open a webpage. If that works, check whether the extender still connects to the router. Use the extender’s current address if it’s paired; try [192.168.0.254](https://routeriphub.com/extenders/tplinkrepeater-net/) only when your model documents it as a setup address and you’re connected as directed.
+
+TP-Link Extender192.168.0.254Wi-Fi Troubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-extender-not-working/)
+
+[[Image: Speedtest-style example showing 20 ms idle ping and 240 ms ping during upload.]](https://routeriphub.com/howto/internet-lags-when-uploading/)
+
+Internet Troubleshooting Wi-Fi & Mesh • Dec 21, 2026 • 5 min read • RouterIPHub
+
+## [Why Does My Internet Lag When I Upload?](https://routeriphub.com/howto/internet-lags-when-uploading/)
+
+If your internet lags when you upload files, run a bufferbloat test and compare idle ping with ping during an upload. Bufferbloat is extra delay caused by packets piling up in a queue. If ping spikes on Ethernet and drops when the upload stops, try limiting the app’s upload rate first.
+
+BufferbloatUpload LatencyInternet Speed
+
+ [Read Full Guide →](https://routeriphub.com/howto/internet-lags-when-uploading/)
+
+[[Image: A white mesh Wi-Fi node connected to a wall Ethernet jack.]](https://routeriphub.com/howto/tp-link-deco-ethernet-backhaul/)
+
+Deco Troubleshooting Wi-Fi & Mesh • Dec 21, 2026 • 4 min read • RouterIPHub
+
+## [TP-Link Deco Slow Upstairs? Check Ethernet Backhaul](https://routeriphub.com/howto/tp-link-deco-ethernet-backhaul/)
+
+If Wi-Fi works downstairs but crawls upstairs, open the Deco app’s network map, tap the upstairs unit, and check whether it connects by Ethernet or Wi-Fi. If you’ve already plugged in a cable but the app still shows Wi-Fi, test the wired path before changing settings or resetting anything.
+
+TP-Link DecoMesh Wi-FiEthernet Backhaul
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-deco-ethernet-backhaul/)
+
+[[Image: A Wi-Fi router on a shelf with a person using a phone farther down a hallway.]](https://routeriphub.com/howto/wifi-slow-in-one-room/)
+
+Wi-Fi Troubleshooting Wi-Fi & Mesh • Dec 21, 2026 • 4 min read • RouterIPHub
+
+## [Wi-Fi Slow in One Room? Try This Two-Spot Test](https://routeriphub.com/howto/wifi-slow-in-one-room/)
+
+If Wi-Fi is fast near the router but slow in one room, test both spots with the same device on the same home network. Then return to the router and test once more. A repeatable drop in that room points to the Wi-Fi path or the mesh node serving it, not necessarily a slow internet plan.
+
+Wi-FiSignal CoverageSpeed Test
+
+ [Read Full Guide →](https://routeriphub.com/howto/wifi-slow-in-one-room/)
+
+[[Image: A blue Ethernet cable plugged into a router LAN port.]](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/)
+
+Ethernet Troubleshooting Wi-Fi & Mesh • Dec 21, 2026 • 4 min read • RouterIPHub
+
+## [Ethernet Stuck at 100 Mbps? Check Your Link Speed](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/)
+
+If your computer keeps testing around 95 Mbps on a 500 Mbps plan, check its Ethernet link speed before calling your internet provider. A reading of 100 Mbps points to a limit on that local wired connection. A reading of 1 Gbps rules out that particular link, so check the rest of the path next.
+
+EthernetWindows 11Internet Speed
+
+ [Read Full Guide →](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/)
+
+[[Image: A compact blue travel router on a hotel desk.]](https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/)
+
+Travel Router Troubleshooting Wi-Fi & Mesh • Dec 16, 2026 • 4 min read • RouterIPHub
+
+## [GL.iNet Beryl AX: 192.168.8.1 Won’t Open on Hotel Wi‑Fi](https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/)
+
+Open the Beryl AX admin page on your own network first, then troubleshoot the hotel’s sign-in separately.
+
+GL.iNetBeryl AX[192.168.8.1](https://routeriphub.com/ip/192-168-8-1/)Hotel Wi-Fi
+
+ [Read Full Guide →](https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/)
+
+[[Image: A white mesh Wi-Fi unit with a red status light and a second unit farther down a hallway.]](https://routeriphub.com/howto/tp-link-deco-red-light/)
+
+Deco Troubleshooting Wi-Fi & Mesh • Dec 16, 2026 • 4 min read • RouterIPHub
+
+## [TP-Link Deco Red Light: What to Check on Each Unit](https://routeriphub.com/howto/tp-link-deco-red-light/)
+
+Find out whether a red Deco points to the internet feed or a satellite link, and what to check before you reset anything.
+
+TP-Link DecoMesh Wi-FiTroubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-deco-red-light/)
+
+[[Image: Two Powerline adapters plugged directly into wall outlets on opposite sides of a desk with a router.]](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/)
+
+Powerline Troubleshooting Troubleshooting • Dec 15, 2026 • 4 min read • RouterIPHub
+
+## [TP-Link Powerline Adapters Not Pairing? Try This Test](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/)
+
+Test two TP-Link Powerline adapters in the same room, then use the Powerline light to narrow down an outlet or Ethernet problem.
+
+TP-LinkPowerlineEthernet
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/)
+
+[[Image: A person holds a phone beside a smart plug in a wall outlet and a home Wi-Fi router.]](https://routeriphub.com/howto/smart-plug-wont-connect-2-4-ghz-wifi/)
+
+Smart Home Wi-Fi Wi-Fi & Mesh • Dec 15, 2026 • 3 min read • RouterIPHub
+
+## [Smart Plug Won’t Connect to 2.4 GHz Wi-Fi? Try These Checks](https://routeriphub.com/howto/smart-plug-wont-connect-2-4-ghz-wifi/)
+
+Check setup mode if the app can’t find your smart plug, or verify the 2.4 GHz network and password if the plug is found but won’t join.
+
+Smart Plug2.4 GHzWi-Fi Troubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/smart-plug-wont-connect-2-4-ghz-wifi/)
+
+[[Image: A phone showing a Wi-Fi icon next to an indoor gateway, beside the Jio AirFiber troubleshooting guide title.]](https://routeriphub.com/howto/jio-airfiber-connected-no-internet/)
+
+Internet Troubleshooting Troubleshooting • Dec 14, 2026 • 3 min read • RouterIPHub
+
+## [Jio AirFiber Connected but No Internet? What to Check](https://routeriphub.com/howto/jio-airfiber-connected-no-internet/)
+
+Test two devices near the AirFiber router, isolate a Wi-Fi problem, and use MyJio to check the connection and raise a service request.
+
+Jio AirFiberMyJioWi-Fi Troubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/jio-airfiber-connected-no-internet/)
+
+[[Image: A Wi-Fi router and blue Ethernet cable beside the title How to Update NETGEAR Nighthawk Router Firmware.]](https://routeriphub.com/howto/update-netgear-nighthawk-firmware/)
+
+Firmware & Security Security & DNS • Dec 14, 2026 • 4 min read • RouterIPHub
+
+## [How to Update NETGEAR Nighthawk Router Firmware](https://routeriphub.com/howto/update-netgear-nighthawk-firmware/)
+
+Find the correct firmware for your exact Nighthawk model, choose an update method, and check the installed version after reboot.
+
+NETGEARNighthawkRouter Firmware
+
+ [Read Full Guide →](https://routeriphub.com/howto/update-netgear-nighthawk-firmware/)
+
+[[Image: Home router connected by Ethernet beside the headline OpenWrt 24.10 End of Life: How to Upgrade Safely]](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/)
+
+Firmware & Security Security & DNS • Dec 14, 2026 • 4 min read • RouterIPHub
+
+## [OpenWrt 24.10 End of Life: How to Upgrade Safely](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/)
+
+Check your exact hardware revision, choose the correct OpenWrt upgrade image, and verify that your connection and settings work after reboot.
+
+OpenWrtRouter FirmwareRouter Security
+
+ [Read Full Guide →](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/)
+
+[[Image: Home Wi-Fi router beside a laptop, with the article title Is Your Router Still Getting Security Updates?]](https://routeriphub.com/howto/check-router-security-updates/)
+
+Firmware & Security Security & DNS • Dec 14, 2026 • 4 min read • RouterIPHub
+
+## [Is Your Router Still Getting Security Updates?](https://routeriphub.com/howto/check-router-security-updates/)
+
+Find your exact router model and firmware version, check official security support, and decide whether to update, contact your ISP, or replace it.
+
+Router FirmwareRouter SecurityOpenWrt
+
+ [Read Full Guide →](https://routeriphub.com/howto/check-router-security-updates/)
+
+[[Image: Two ways to open FRITZ!Repeater settings: select it in FRITZ!Box Mesh Overview, or find its current IP if using another router.]](https://routeriphub.com/extenders/fritz-repeater-not-working/)
 
 Extender Login Login & Access • Dec 11, 2026 • 5 min read • RouterIPHub
 
@@ -21,6 +443,8 @@ FRITZ!RepeaterWi-Fi ExtenderTroubleshooting
 
  [Read Full Guide →](https://routeriphub.com/extenders/fritz-repeater-not-working/)
 
+[[Image: Troubleshooting diagram for tplinkmodem.net: confirm the TP-Link modem router model and use its documented local address.]](https://routeriphub.com/howto/tplinkmodem-net-not-working/)
+
 Modem Login Login & Access • Dec 10, 2026 • 5 min read • RouterIPHub
 
 ## [tplinkmodem.net Not Working? Fix the TP-Link Modem Login](https://routeriphub.com/howto/tplinkmodem-net-not-working/)
@@ -30,6 +454,8 @@ Find the right TP-Link modem address, fix a login page that will not open, and t
 TP-LinkModem LoginTroubleshooting
 
  [Read Full Guide →](https://routeriphub.com/howto/tplinkmodem-net-not-working/)
+
+[[Image: JioFi hotspot beside a phone showing jiofi.local.html in the browser address bar.]](https://routeriphub.com/howto/jiofi-local-html-login/)
 
 Hotspot Login Login & Access • Dec 10, 2026 • 4 min read • RouterIPHub
 
@@ -41,6 +467,8 @@ JioFiHotspot LoginJioFi Wi-Fi
 
  [Read Full Guide →](https://routeriphub.com/howto/jiofi-local-html-login/)
 
+[[Image: Illustration of a portable Wi-Fi hotspot beside a laptop with attwifimanager in the browser address bar.]](https://routeriphub.com/howto/attwifimanager-login/)
+
 Hotspot Login Login & Access • Dec 10, 2026 • 3 min read • RouterIPHub
 
 ## [ATTWiFiManager Login: Open Your AT&T Hotspot Settings](https://routeriphub.com/howto/attwifimanager-login/)
@@ -50,6 +478,8 @@ Open the local settings page on a compatible AT&T Nighthawk hotspot, find the cu
 ATTWiFiManagerAT&TMobile Hotspot
 
  [Read Full Guide →](https://routeriphub.com/howto/attwifimanager-login/)
+
+[[Image: Wi-Fi Connected but No Internet: Windows 11 Fixes]](https://routeriphub.com/howto/wifi-connected-no-internet-windows/)
 
 Windows Troubleshooting Wi-Fi & Mesh • Dec 9, 2026 • 7 min read • RouterIPHub
 
@@ -61,6 +491,8 @@ Windows 11No InternetWi-Fi Troubleshooting
 
  [Read Full Guide →](https://routeriphub.com/howto/wifi-connected-no-internet-windows/)
 
+[[Image: LPB Piso Wifi admin portal settings]](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/)
+
 Piso Wifi Login & Access • Dec 9, 2026 • 6 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [LPB Piso Wifi 10.0.0.1: Admin Login, Pause Time & Portal Fix](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/)
@@ -70,6 +502,8 @@ Open LPB Piso Wifi at 10.0.0.1 for Insert Coin and Pause Time, or log into 10.0.
 10.0.0.1LPB Piso WifiPause TimeCaptive Portal
 
  [Read Full Guide →](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/)
+
+[[Image: How to Install a WiFi Extender: A Step-by-Step Guide]](https://routeriphub.com/howto/install-wifi-extender/)
 
 Wi-Fi Extenders Wi-Fi & Mesh • Dec 9, 2026 • 6 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
@@ -81,6 +515,8 @@ Wi-Fi ExtenderWPS SetupAP ModeDead Zones
 
  [Read Full Guide →](https://routeriphub.com/howto/install-wifi-extender/)
 
+[[Image: How Do I Access My Router Settings Page?]](https://routeriphub.com/howto/access-my-router-settings-page/)
+
 Featured Guide Login & Access • Nov 12, 2026 • 6 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [How Do I Access My Router Settings Page?](https://routeriphub.com/howto/access-my-router-settings-page/)
@@ -90,6 +526,8 @@ Connect to your home Wi-Fi or LAN, enter your router management IP (192.168.1.1,
 192.168.1.1192.168.0.1Admin PanelLogin Fixes
 
  [Read Full Guide →](https://routeriphub.com/howto/access-my-router-settings-page/)
+
+[[Image: Connect to the router and verify its browser login address]](https://routeriphub.com/howto/why-is-192-168-1-1-not-working/)
 
 Troubleshooting Login & Access • Nov 12, 2026 • 6 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
@@ -101,6 +539,8 @@ Resolve 192.168.1.1 timeouts and site-unreachable errors by checking your local 
 
  [Read Full Guide →](https://routeriphub.com/howto/why-is-192-168-1-1-not-working/)
 
+[[Image: Why Can’t I Access My BT Hub Manager?]](https://routeriphub.com/howto/why-cant-i-access-my-bt-hub-manager/)
+
 ISP Hub Fixes Login & Access • Nov 12, 2026 • 6 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [Why Can’t I Access My BT Hub Manager?](https://routeriphub.com/howto/why-cant-i-access-my-bt-hub-manager/)
@@ -111,7 +551,9 @@ Can't open BT Hub Manager at 192.168.1.254 or bthomehub.home? Resolve HTTPS cert
 
  [Read Full Guide →](https://routeriphub.com/howto/why-cant-i-access-my-bt-hub-manager/)
 
-Tenda Recovery Wi-Fi & Mesh • Nov 12, 2026 • 7 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
+[[Image: Tenda Wi-Fi password recovery]](https://routeriphub.com/howto/change-tenda-wifi-password-without-previous-password/)
+
+Tenda Recovery Wi-Fi & Mesh • Nov 12, 2026 • 4 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [Change a Tenda Wi-Fi Password Without the Old One](https://routeriphub.com/howto/change-tenda-wifi-password-without-previous-password/)
 
@@ -120,6 +562,8 @@ Find a saved Wi-Fi password, change it with router admin access, or check your e
 TendaWi-Fi Password192.168.0.1Factory Reset
 
  [Read Full Guide →](https://routeriphub.com/howto/change-tenda-wifi-password-without-previous-password/)
+
+[RouterIPHubHow-to guide](https://routeriphub.com/howto/change-wifi-password/)
 
 Wi-Fi Security Wi-Fi & Mesh • Nov 11, 2026 • 4 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
@@ -131,6 +575,8 @@ SSIDWPA3-PersonalWi-Fi Password
 
  [Read Full Guide →](https://routeriphub.com/howto/change-wifi-password/)
 
+[RouterIPHubHow-to guide](https://routeriphub.com/howto/30-second-hard-factory-reset/)
+
 Recovery Resets & Recovery • Nov 11, 2026 • 4 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [How to Factory Reset Your Router Safely](https://routeriphub.com/howto/30-second-hard-factory-reset/)
@@ -140,6 +586,8 @@ Try recovery first. If a factory reset is necessary, follow your exact model’s
 Factory ResetLost PasswordPinhole Reset
 
  [Read Full Guide →](https://routeriphub.com/howto/30-second-hard-factory-reset/)
+
+[RouterIPHubHow-to guide](https://routeriphub.com/howto/two-routers-access-point-mode/)
 
 Network Topology Wi-Fi & Mesh • Nov 11, 2026 • 5 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
@@ -151,6 +599,8 @@ Access PointDouble NATLAN-to-LAN
 
  [Read Full Guide →](https://routeriphub.com/howto/two-routers-access-point-mode/)
 
+[RouterIPHubHow-to guide](https://routeriphub.com/howto/port-forwarding-gaming-servers/)
+
 Gaming & NAT Security & DNS • Nov 11, 2026 • 5 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [How to Configure Port Forwarding for Gaming & Servers](https://routeriphub.com/howto/port-forwarding-gaming-servers/)
@@ -160,6 +610,8 @@ Reserve a static local IP via DHCP, map external TCP/UDP port ranges safely, and
 Port ForwardingDHCP ReservationGaming NAT
 
  [Read Full Guide →](https://routeriphub.com/howto/port-forwarding-gaming-servers/)
+
+[RouterIPHubHow-to guide](https://routeriphub.com/howto/change-router-dns/)
 
 DNS & Privacy Security & DNS • Nov 11, 2026 • 4 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
@@ -171,6 +623,8 @@ Configure Cloudflare 1.1.1.1, Quad9, or AdGuard DNS once at the router WAN/LAN l
 
  [Read Full Guide →](https://routeriphub.com/howto/change-router-dns/)
 
+[[Image: A hand holds a smartphone beside a home Wi-Fi router on a wooden table.]](https://routeriphub.com/howto/guest-wifi-network-setup/)
+
 Security Security & DNS • Nov 11, 2026 • 4 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [How to Set Up a Secure Guest Wi-Fi Network](https://routeriphub.com/howto/guest-wifi-network-setup/)
@@ -180,6 +634,8 @@ Segment visitors and untrusted IoT gadgets onto an isolated Guest SSID with loca
 Guest NetworkAP IsolationIoT Security
 
  [Read Full Guide →](https://routeriphub.com/howto/guest-wifi-network-setup/)
+
+[RouterIPHubHow-to guide](https://routeriphub.com/howto/wifi-7-6ghz-setup-guide/)
 
 Next-Gen Wireless Wi-Fi & Mesh • Nov 11, 2026 • 5 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
@@ -191,6 +647,8 @@ Wi-Fi 76 GHz320 MHzMLO
 
  [Read Full Guide →](https://routeriphub.com/howto/wifi-7-6ghz-setup-guide/)
 
+[RouterIPHubHow-to guide](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/)
+
 Mesh Networking Wi-Fi & Mesh • Nov 11, 2026 • 4 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [Mesh Wi-Fi Backhaul & Node Placement Optimization](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/)
@@ -200,6 +658,8 @@ Maximize real-world mesh throughput on Eero, Orbi, Deco, and Velop systems using
 Mesh Wi-FiWired BackhaulOrbi / Deco / Eero
 
  [Read Full Guide →](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/)
+
+[RouterIPHubHow-to guide](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/)
 
 ISP & Fiber Resets & ISP Bridge • Nov 11, 2026 • 5 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
@@ -211,6 +671,8 @@ IP PassthroughBridge ModeFiber ONTDouble NAT
 
  [Read Full Guide →](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/)
 
+[RouterIPHubHow-to guide](https://routeriphub.com/howto/ipv6-default-gateway-discovery/)
+
 IPv6 Networking Resets & ISP Bridge • Nov 11, 2026 • 4 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [IPv6 Default Gateway Discovery & Link-Local (fe80::1) Guide](https://routeriphub.com/howto/ipv6-default-gateway-discovery/)
@@ -220,6 +682,8 @@ Learn why IPv6 routers show link-local fe80:: addresses instead of 192.168.1.1, 
 IPv6fe80::1Link-LocalTerminal
 
  [Read Full Guide →](https://routeriphub.com/howto/ipv6-default-gateway-discovery/)
+
+[[Image: How to Flush DNS Cache on Windows, Mac, and Chrome]](https://routeriphub.com/howto/how-to-flush-dns-cache/)
 
 DNS & Network Troubleshooting Security & DNS • Nov 13, 2026 • 5 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
@@ -231,6 +695,8 @@ Flush DNSWindows 11macOSChromeDNS Troubleshooting
 
  [Read Full Guide →](https://routeriphub.com/howto/how-to-flush-dns-cache/)
 
+[[Image: AT&T gateway Ethernet port connection]](https://routeriphub.com/howto/which-port-plug-router-att-gateway/)
+
 AT&T Fiber Setup & Bridging Resets & ISP Bridge • Nov 13, 2026 • 5 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [Which Port Do I Plug My Router Into on an AT&T Gateway?](https://routeriphub.com/howto/which-port-plug-router-att-gateway/)
@@ -240,6 +706,8 @@ Step-by-step wiring guide for connecting a third-party router to an AT&T BGW320 
 AT&T GatewayBGW320Router SetupIP PassthroughDouble NAT
 
  [Read Full Guide →](https://routeriphub.com/howto/which-port-plug-router-att-gateway/)
+
+[[Image: Router UPnP settings for gaming consoles]](https://routeriphub.com/howto/how-to-enable-upnp-router-gaming-consoles/)
 
 Gaming & NAT Security & DNS • Nov 14, 2026 • 5 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
@@ -251,6 +719,8 @@ UPnPGaming NATPS5Xbox Series XNintendo Switch
 
  [Read Full Guide →](https://routeriphub.com/howto/how-to-enable-upnp-router-gaming-consoles/)
 
+[[Image: A hand holds a smartphone with a blank screen beside a home Wi-Fi router.]](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/)
+
 Mobile & Wi-Fi Troubleshooting Wi-Fi & Mesh • Mar 28, 2026 • 8 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [How to Fix Wi-Fi Connected but No Internet Access on Android / iPhone](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/)
@@ -261,15 +731,19 @@ Wi-FiAndroidiPhoneDNSTroubleshooting
 
  [Read Full Guide →](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/)
 
-Spectrum Diagnostics Resets & ISP Bridge • Mar 29, 2026 • 7 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
+[[Image: Troubleshooting a blinking red Spectrum router light]](https://routeriphub.com/howto/spectrum-router-blinking-red-light/)
+
+Spectrum Diagnostics Resets & ISP Bridge • Dec 18, 2026 • 7 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
 ## [What Does a Blinking Red Light Mean on a Spectrum Router or Modem?](https://routeriphub.com/howto/spectrum-router-blinking-red-light/)
 
-Understand what a blinking red light on a Spectrum router or modem means, how to fix loose cables, power cycle properly, and resolve connection errors.
+Match the red light to your Spectrum model, then check the modem, cables, or service status before restarting.
 
 SpectrumRouterModemRed LightTroubleshooting
 
  [Read Full Guide →](https://routeriphub.com/howto/spectrum-router-blinking-red-light/)
+
+[RouterIPHubHow-to guide](https://routeriphub.com/find-router-ip/)
 
 Diagnostics Login & Access • Feb 15, 2026 • 5 min read • By [Vikas Behl](https://routeriphub.com/authors/vikas-behl/)
 
@@ -300,3 +774,5 @@ Browse factory default credentials, setup guides, and model databases by brand:
 ### Related Diagnostic Guides & Resources
 
 Looking for additional configuration support? Explore our verified [Router Models Directory (252 Models)](https://routeriphub.com/routers/), [192.168.1.1 Gateway Setup](https://routeriphub.com/ip/192-168-1-1/), [192.168.0.1 Gateway Setup](https://routeriphub.com/ip/192-168-0-1/), [10.0.0.1 Admin Login](https://routeriphub.com/ip/10-0-0-1/).
+
+Site owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) · Content updated December 24, 2026 · [Editorial policy](https://routeriphub.com/editorial-policy/) · [Report a correction](https://routeriphub.com/contact/)
