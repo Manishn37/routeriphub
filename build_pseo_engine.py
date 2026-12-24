@@ -644,6 +644,38 @@ def _sanitize_schema_node(node):
     return node
 
 
+# Use one source for desktop navigation and the mobile drawer.
+NAV_ROUTER_BRANDS = (
+    ('/brands/eero/', 'Amazon Eero'),
+    ('/brands/arris/', 'Arris'),
+    ('/brands/asus/', 'ASUS'),
+    ('/brands/avm-fritzbox/', 'AVM FRITZ!Box'),
+    ('/brands/cisco/', 'Cisco'),
+    ('/brands/d-link/', 'D-Link'),
+    ('/brands/draytek/', 'DrayTek'),
+    ('/brands/gl-inet/', 'GL.iNet'),
+    ('/brands/google-nest/', 'Google Nest'),
+    ('/brands/huawei/', 'Huawei'),
+    ('/brands/linksys/', 'Linksys'),
+    ('/brands/mikrotik/', 'MikroTik'),
+    ('/brands/motorola/', 'Motorola'),
+    ('/brands/netgear/', 'Netgear'),
+    ('/routers/pldt/', 'PLDT'),
+    ('/brands/synology/', 'Synology'),
+    ('/brands/tp-link/', 'TP-Link'),
+    ('/brands/ubiquiti/', 'Ubiquiti'),
+    ('/brands/xfinity/', 'Xfinity'),
+    ('/brands/zyxel/', 'Zyxel'),
+)
+NAV_MAIN_LINKS = (
+    ('/isp/', 'isp', 'ISP Gateways'),
+    ('/extenders/', 'extenders', 'Extenders'),
+    ('/tools/', 'tools', 'Tools'),
+    ('/brands/', 'brands', 'Brands'),
+    ('/ip/', 'ip', 'IP Directory'),
+    ('/howto/', 'howto', 'How to Guide'),
+)
+
 # Common Header & Nav
 def get_header(title, description, canonical_url, active_nav="", breadcrumbs=None, schemas_json_ld=None, include_tools=False, og_image=None, og_image_alt=None, og_type="website", robots=None):
     normalized_b_items = []
@@ -708,6 +740,24 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
         else:
             bc_html_parts.append(f'<a href="{escape(b_url)}">{escape(b_name)}</a>')
     bc_html = ' <span class="sep">&rsaquo;</span> '.join(bc_html_parts)
+
+    desktop_brands_html = "\n".join(
+        f'                <a href="{href}" class="dropdown-brand-item">{escape(label)}</a>'
+        for href, label in NAV_ROUTER_BRANDS
+    )
+    desktop_main_links_html = "\n".join(
+        f'          <li><a href="{href}" class="{("active" if active_nav == key else "")}">{escape(label)}</a></li>'
+        for href, key, label in NAV_MAIN_LINKS
+    )
+    mobile_brands_html = "\n".join(
+        f'                <a href="{href}">{escape(label)}</a>'
+        for href, label in NAV_ROUTER_BRANDS
+    )
+    mobile_main_links_html = "\n".join(
+        f'          <li><a href="{href}" class="{("active" if active_nav == key else "")}"><span>{escape(label)}</span><span aria-hidden="true">&rarr;</span></a></li>'
+        for href, key, label in NAV_MAIN_LINKS
+    )
+    mobile_routers_active = "active" if active_nav == "routers" else ""
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -865,38 +915,14 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
                 <a href="/routers/" class="dropdown-all-link">All {len(ROUTER_MODELS)} Models &rarr;</a>
               </div>
               <div class="dropdown-brands-grid">
-                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
-                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
-                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
-                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
-                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
-                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
-                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
-                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
-                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
-                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
-                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
-                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
-                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
-                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
-                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
-                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
-                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
-                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
-                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
-                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+{desktop_brands_html}
               </div>
               <div class="dropdown-bottom-bar">
                 <a href="/brands/"><span>Explore all {len(BRAND_PROFILES)} Brand Directories</span> &rarr;</a>
               </div>
             </div>
           </li>
-          <li><a href="/isp/" class="{'active' if active_nav == 'isp' else ''}">ISP Gateways</a></li>
-          <li><a href="/extenders/" class="{'active' if active_nav == 'extenders' else ''}">Extenders</a></li>
-          <li><a href="/tools/" class="{'active' if active_nav == 'tools' else ''}">Tools</a></li>
-          <li><a href="/brands/" class="{'active' if active_nav == 'brands' else ''}">Brands</a></li>
-          <li><a href="/ip/" class="{'active' if active_nav == 'ip' else ''}">IP Directory</a></li>
-          <li><a href="/howto/" class="{'active' if active_nav == 'howto' else ''}">How to Guide</a></li>
+{desktop_main_links_html}
         </ul>
       </nav>
 
@@ -919,7 +945,7 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
         </button>
 
         <!-- Mobile Menu Toggle Button -->
-        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-controls="mobile-nav-drawer" aria-expanded="false">
           <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
           <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
@@ -927,7 +953,7 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Mobile Navigation" aria-hidden="true">
       <div class="container">
         <div style="margin-bottom: 0.75rem;">
           <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
@@ -939,35 +965,23 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
         <ul class="mobile-nav-list">
                     <li class="mobile-dropdown-wrapper">
             <div class="mobile-dropdown-row">
-              <a href="/routers/"><span>Router Models Directory</span></a>
-              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-expanded="false" aria-label="Toggle brand categories list">
+              <a href="/routers/" class="{mobile_routers_active}"><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Toggle brand categories list">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
               </button>
             </div>
             <div class="mobile-dropdown-sub" id="mobile-routers-sub">
-              <div class="mobile-brands-chips">
-                <a href="/brands/asus/">ASUS</a>
-                <a href="/brands/cisco/">Cisco</a>
-                <a href="/brands/d-link/">D-Link</a>
-                <a href="/brands/eero/">Eero</a>
-                <a href="/brands/google-nest/">Google Nest</a>
-                <a href="/brands/linksys/">Linksys</a>
-                <a href="/brands/mikrotik/">MikroTik</a>
-                <a href="/brands/netgear/">Netgear</a>
-                <a href="/routers/pldt/">PLDT</a>
-                <a href="/brands/synology/">Synology</a>
-                <a href="/brands/tp-link/">TP-Link</a>
-                <a href="/brands/ubiquiti/">Ubiquiti</a>
-                <a href="/brands/">+ All Brands &rarr;</a>
+              <div class="mobile-router-section-heading">
+                <span>Hardware Brand Categories</span>
+                <a class="mobile-router-all-link" href="/routers/">All {len(ROUTER_MODELS)} Models &rarr;</a>
               </div>
+              <div class="mobile-brands-chips">
+{mobile_brands_html}
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Explore all {len(BRAND_PROFILES)} Brand Directories &rarr;</a>
             </div>
           </li>
-          <li><a href="/isp/"><span>ISP Gateway Portals</span><span>&rarr;</span></a></li>
-          <li><a href="/extenders/"><span>Wi-Fi Extenders &amp; Repeaters</span><span>&rarr;</span></a></li>
-          <li><a href="/tools/"><span>Interactive Networking Tools</span><span>&rarr;</span></a></li>
-          <li><a href="/brands/"><span>Brand Directories</span><span>&rarr;</span></a></li>
-          <li><a href="/ip/"><span>Gateway IP Directory</span><span>&rarr;</span></a></li>
-          <li><a href="/howto/"><span>Setup &amp; Troubleshooting Guides</span><span>&rarr;</span></a></li>
+{mobile_main_links_html}
           <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
             <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
               <span>Switch Theme</span>

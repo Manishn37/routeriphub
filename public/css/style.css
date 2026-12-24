@@ -275,6 +275,53 @@ table.data-table code,table.table code{font-size:0.875rem;padding:0.18rem 0.45re
   border-color: var(--text-accent);
 }
 
+/* Mobile navigation parity: keep the complete brand list scrollable. */
+@media (max-width: 1024px) {
+  .mobile-nav-drawer {
+    max-height: calc(100vh - 3.75rem);
+    max-height: calc(100dvh - 3.75rem);
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+  }
+  .mobile-nav-drawer .search-trigger-btn {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 48px;
+    padding: 0.75rem 1rem !important;
+    justify-content: flex-start !important;
+  }
+}
+@media (min-width: 1025px) {
+  .mobile-nav-drawer.open { display: none; }
+}
+.mobile-dropdown-row a span:last-child {
+  color: inherit;
+  font-size: inherit;
+}
+.mobile-router-section-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.mobile-nav-list .mobile-router-all-link,
+.mobile-nav-list .mobile-all-brands-link {
+  color: var(--text-accent);
+  padding: 0.35rem 0;
+  font-size: 0.85rem;
+  min-height: 44px;
+}
+.mobile-nav-list .mobile-all-brands-link { margin-top: 0.35rem; }
+.mobile-nav-list .mobile-brands-chips a {
+  min-height: 44px;
+  padding: 0.4rem 0.65rem;
+  font-size: 0.85rem;
+}
+
 /* Brand Filter Pills for /routers/ directory */
 .brand-filter-pill {
   padding: 0.35rem 0.8rem;
