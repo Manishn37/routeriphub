@@ -414,6 +414,238 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'ps5-remote-play-works-home-not-away',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'PlayStation support documentation',
+ 'body_only': True,
+ 'faqs': [('Can Remote Play work over 5G?',
+           'Yes, on supported mobile devices and networks with mobile data enabled for the app. Carrier restrictions, '
+           'connection quality and NAT can affect the result. Try another trusted internet connection to narrow down '
+           'the failure.'),
+          ('Why can I connect only when my PS5 is turned on?',
+           'Check the PS5’s rest-mode network and remote wake settings. Start with the powered-on console until normal '
+           'remote access works, then test waking from rest mode. A fully shut-down console is not available for '
+           'Remote Play.'),
+          ("What if the app can't sign in to PlayStation?",
+           'Check PlayStation’s current service status, make sure the phone has internet access, and restart the app. '
+           'Use the same account you use on the console. An account or service outage may look like a network problem, '
+           "so don't start forwarding router ports to fix a sign-in error."),
+          ('Should I forward ports first?',
+           'No. Compare networks and check the NAT Type on both devices. If the results point to a network '
+           'restriction, consult the provider or manufacturer. Keep firewall protection in place.')],
+ 'url': '/howto/ps5-remote-play-works-home-not-away/',
+ 'anchor_id': 'ps5-remote-play-works-home-not-away',
+ 'featured': False,
+ 'badge': 'Gaming',
+ 'category': 'Gaming & Network',
+ 'category_key': 'security',
+ 'meta_title': 'PS5 Remote Play Works at Home but Not Away? Check NAT Type',
+ 'meta_desc': 'PS5 Remote Play works on home Wi-Fi but fails away? Compare networks, check mobile data permission, '
+              'rest mode settings and NAT Type before changing ports.',
+ 'headline': 'PS5 Remote Play Works at Home but Not Away? Check NAT Type',
+ 'short_title': 'PS5 Remote Play Works at Home but Not Away? Check NAT Type',
+ 'excerpt': 'PS5 Remote Play works on home Wi-Fi but fails away? Compare networks, check mobile data permission, rest '
+            'mode settings and NAT Type before changing ports.',
+ 'date_published': '2026-12-25',
+ 'date_modified': '2026-12-25',
+ 'publish_timestamp': '2026-12-25T18:23:44+00:00',
+ 'read_time': '6 min read',
+ 'tags': ['PS5', 'Remote Play', 'NAT Type'],
+ 'image': '/images/howto/ps5-remote-play-phone-console-cover.webp',
+ 'image_alt': 'PS5 and controller with a phone used for Remote Play.',
+ 'inline_hero': True,
+ 'image_width': 1600,
+ 'image_height': 900,
+ 'body_html': '<p>If PS Remote Play connects to your PS5 on home Wi-Fi but fails away\n'
+              'from home, try a second internet connection with the console still on.\n'
+              'Check the Remote Play app’s mobile data setting and NAT Type. Test\n'
+              'remote wake-up separately before making any router changes.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/ps5-remote-play-phone-console-cover.webp" alt="PS5 '
+              'and controller with a phone used for Remote Play." width="1600" height="900" decoding="async" '
+              'fetchpriority="high"></figure>\n'
+              '<h2 id="make-three-connection-tests">Make three connection tests</h2>\n'
+              '<p>Use the same paired phone or tablet, account and console for each\n'
+              'test. Start with the PS5 powered on and connected to the internet so\n'
+              'that a failed wake-up does not interfere.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Connection</th>\n'
+              '<th>What to record</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Phone on the PS5’s home Wi-Fi</td>\n'
+              '<td>Whether Remote Play launches normally</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Phone on mobile data, with Wi-Fi off</td>\n'
+              '<td>Whether the app connects or displays an error</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Phone on another trusted Wi-Fi</td>\n'
+              '<td>Whether the problem follows the mobile network</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Check that the phone can load a fresh webpage before each test. In\n'
+              'the Remote Play app, tap the settings icon and enable <strong>Mobile\n'
+              'Data → Use Mobile Data</strong> if you plan to use cellular service.\n'
+              'Turn Wi-Fi off for that test; Sony notes that the app keeps using Wi-Fi\n'
+              'when connected to it. Watch your data allowance, and restore Wi-Fi\n'
+              'afterwards.</p>\n'
+              '<p>If only mobile data fails, but another remote Wi-Fi connection works,\n'
+              'investigate the phone’s mobile data permissions and carrier before\n'
+              'changing anything on your home router. If both remote tests fail, you\n'
+              'still need to check the home console and connection.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/ps5-remote-play-mobile-data-wifi-off.webp" '
+              'alt="Phone with Wi-Fi switched off for a mobile-data Remote Play test." width="1600" height="900" '
+              'decoding="async" loading="lazy"></figure>\n'
+              '<h2 id="can-the-ps5-wake-up-when-you-are-away">Can the PS5 wake up when\n'
+              'you are away?</h2>\n'
+              "<p>Test this while you're still at home.</p>\n"
+              '<ol type="1">\n'
+              '<li>On PS5, open <strong>Settings → System → Remote Play</strong> and\n'
+              'check that <strong>Enable Remote Play</strong> is on for your user.</li>\n'
+              '<li>Go to <strong>Settings → System → Power Saving → Features Available\n'
+              'in Rest Mode</strong>.</li>\n'
+              '<li>Turn on <strong>Stay Connected to the Internet</strong> and\n'
+              '<strong>Enable Turning on PS5 from Network</strong> if you want remote\n'
+              'wake-up.</li>\n'
+              '<li>Put the console in rest mode, then connect from your phone.</li>\n'
+              '</ol>\n'
+              '<p>Sony’s <a '
+              'href="https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/" '
+              'rel="nofollow noopener" target="_blank">mobile\n'
+              'Remote Play setup guide</a> confirms that you need the same PlayStation\n'
+              'account on the console and app. The guide also recommends checking the\n'
+              'connection near your console before leaving home, particularly if you\n'
+              "haven't signed in for a while.</p>\n"
+              '<p>A console that is fully switched off cannot wake through Remote Play.\n'
+              "If your mobile connection works with the PS5 on but fails when it's in\n"
+              'rest mode, fix the network wake-up settings first. If possible, repeat\n'
+              'the rest-mode test on mobile data before leaving home.</p>\n'
+              '<h2 id="read-the-nat-type-in-the-remote-play-app">Read the NAT Type in\n'
+              'the Remote Play app</h2>\n'
+              '<p>In the phone app, go to <strong>Settings → NAT Type</strong>. Check\n'
+              'while connected to the home network, then while connected to each\n'
+              'network that has been causing problems.</p>\n'
+              '<p>NAT (Network Address Translation) allows devices on a network to\n'
+              'share a connection address, but network restrictions can interfere with\n'
+              'connections made from outside. Sony warns that NAT Type 3, or an\n'
+              'unavailable NAT reading, may prevent a Remote Play connection.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>NAT reading</th>\n'
+              '<th>How to use it</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Type 2 and local connection works</td>\n'
+              '<td>Check external connections and console reachability; Type 2 alone\n'
+              'does not guarantee Remote Play</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Type 3 on mobile data only</td>\n'
+              '<td>Ask the mobile carrier about restrictions affecting Remote Play</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Type 3 on multiple remote networks</td>\n'
+              "<td>Check the restricted networks and the PS5's home connection</td>\n"
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>No reading or test fails</td>\n'
+              '<td>Confirm internet access on the phone, restart the app and retry</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>A NAT reading belongs to the network or device where you measure it.\n'
+              'It does not identify every router involved or prove that a particular\n'
+              'port is blocked. There is no need to force the console to use NAT Type\n'
+              '1.</p>\n'
+              '<h3 id="check-the-ps5s-own-connection">Check the PS5’s own\n'
+              'connection</h3>\n'
+              '<p>On the PS5, open <strong>Settings → Network → Connection Status →\n'
+              'Test Internet Connection</strong>. Save the result, including the NAT\n'
+              'Type and estimated upload and download speeds. If the console has no\n'
+              'internet connection, resolve that before troubleshooting remote\n'
+              'access.</p>\n'
+              '<p>If you have an ISP gateway and a second personal router, check which\n'
+              'device routes traffic. Use our <a href="/find-router-ip/">router IP lookup</a> to\n'
+              'find the current gateway. Our <a href="/howto/two-routers-access-point-mode/">access\n'
+              'point mode guide</a> explains one way to extend Wi-Fi using a single\n'
+              'primary router. Keep existing settings until you know which device\n'
+              'handles your network.</p>\n'
+              '<p>Sony’s <a '
+              'href="https://www.playstation.com/en-in/support/games/ps4-remote-play-connection-troubleshooting/" '
+              'rel="nofollow noopener" target="_blank">Remote\n'
+              'Play troubleshooting guide</a> identifies UDP port 8572 as the\n'
+              'connection port. If the tests point to a network restriction, ask your\n'
+              'ISP, carrier or router manufacturer about the supported options. This is\n'
+              'not a reason to enable DMZ or forward unrelated ports. If your provider\n'
+              'uses shared address translation, local port changes may not resolve the\n'
+              'restriction.</p>\n'
+              '<h2 id="when-it-connects-but-the-picture-stutters">When it connects but\n'
+              'the picture stutters</h2>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Connection check</th>\n'
+              '<th>Sony’s guidance</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Upload and download</td>\n'
+              '<td>At least 5 Mbps in both directions</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Recommended performance</td>\n'
+              '<td>At least 15 Mbps in both directions</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>These figures are for Remote Play, not a guarantee that streaming\n'
+              'will be smooth on every connection. Latency and congestion can still\n'
+              'cause stuttering.</p>\n'
+              '<p>The PS5 sends video through your home internet connection, so upload\n'
+              'bandwidth at home is important. Try a wired connection between the\n'
+              'console and router. Pause large home uploads; if gameplay improves, run\n'
+              'our <a href="/howto/internet-lags-when-uploading/">upload\n'
+              'lag test</a> to investigate further.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="can-remote-play-work-over-5g">Can Remote Play work over 5G?</h3>\n'
+              '<p>Yes, on supported mobile devices and networks with mobile data\n'
+              'enabled for the app. Carrier restrictions, connection quality and NAT\n'
+              'can affect the result. Try another trusted internet connection to narrow\n'
+              'down the failure.</p>\n'
+              '<h3 id="why-can-i-connect-only-when-my-ps5-is-turned-on">Why can I\n'
+              'connect only when my PS5 is turned on?</h3>\n'
+              '<p>Check the PS5’s rest-mode network and remote wake settings. Start\n'
+              'with the powered-on console until normal remote access works, then test\n'
+              'waking from rest mode. A fully shut-down console is not available for\n'
+              'Remote Play.</p>\n'
+              '<h3 id="what-if-the-app-cant-sign-in-to-playstation">What if the app\n'
+              "can't sign in to PlayStation?</h3>\n"
+              '<p>Check PlayStation’s current service status, make sure the phone has\n'
+              'internet access, and restart the app. Use the same account you use on\n'
+              'the console. An account or service outage may look like a network\n'
+              "problem, so don't start forwarding router ports to fix a sign-in\n"
+              'error.</p>\n'
+              '<h3 id="should-i-forward-ports-first">Should I forward ports first?</h3>\n'
+              '<p>No. Compare networks and check the NAT Type on both devices. If the\n'
+              'results point to a network restriction, consult the provider or\n'
+              'manufacturer. Keep firewall protection in place.</p>\n'
+              '<p><em>Checked against official support documentation. Photos are generated visual guides for the '
+              'documented steps; no hands-on device tests or measured results are claimed.</em></p>'},
     {'slug': 'iphone-hotspot-not-showing-windows-11',
  'full_toc_labels': True,
  'reference_only': True,

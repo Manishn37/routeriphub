@@ -114,6 +114,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Find the IPv6 gateway](https://routeriphub.com/howto/ipv6-default-gateway-discovery/) | Understand why the address can begin with fe80. |
 | [Check port forwarding for a game or server](https://routeriphub.com/howto/port-forwarding-gaming-servers/) | Find out whether your connection supports the incoming traffic you need. |
 | [Check a console’s UPnP settings](https://routeriphub.com/howto/how-to-enable-upnp-router-gaming-consoles/) | Review the router setting and the console’s NAT result before making changes. |
+| [PS5 Remote Play fails away from home](https://routeriphub.com/howto/ps5-remote-play-works-home-not-away/) | Compare external networks and test rest-mode wake. |
 
 ## Which device controls your Wi-Fi?
 

@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [PS5 Remote Play Works at Home but Not Away? Check NAT Type](https://routeriphub.com/text/howto/ps5-remote-play-works-home-not-away.md) ([HTML](https://routeriphub.com/howto/ps5-remote-play-works-home-not-away/))
 - [iPhone Hotspot Not Showing on Windows 11? Try These Checks](https://routeriphub.com/text/howto/iphone-hotspot-not-showing-windows-11.md) ([HTML](https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/))
 - [Tapo Camera Works on Wi-Fi but Not on Mobile Data](https://routeriphub.com/text/howto/tapo-camera-wifi-not-mobile-data.md) ([HTML](https://routeriphub.com/howto/tapo-camera-wifi-not-mobile-data/))
 - [TP-Link Router Security Update: Check Your Firmware](https://routeriphub.com/text/howto/tp-link-router-security-update.md) ([HTML](https://routeriphub.com/howto/tp-link-router-security-update/))

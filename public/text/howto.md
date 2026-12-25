@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 55 guide posts
+Showing 56 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -115,10 +115,23 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Find the IPv6 gateway](https://routeriphub.com/howto/ipv6-default-gateway-discovery/) | Understand why the address can begin with fe80. |
 | [Check port forwarding for a game or server](https://routeriphub.com/howto/port-forwarding-gaming-servers/) | Find out whether your connection supports the incoming traffic you need. |
 | [Check a console’s UPnP settings](https://routeriphub.com/howto/how-to-enable-upnp-router-gaming-consoles/) | Review the router setting and the console’s NAT result before making changes. |
+| [PS5 Remote Play fails away from home](https://routeriphub.com/howto/ps5-remote-play-works-home-not-away/) | Compare external networks and test rest-mode wake. |
 
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: PS5 and controller with a phone used for Remote Play.]](https://routeriphub.com/howto/ps5-remote-play-works-home-not-away/)
+
+Gaming Gaming & Network • Dec 25, 2026 • 6 min read • RouterIPHub
+
+## [PS5 Remote Play Works at Home but Not Away? Check NAT Type](https://routeriphub.com/howto/ps5-remote-play-works-home-not-away/)
+
+PS5 Remote Play works on home Wi-Fi but fails away? Compare networks, check mobile data permission, rest mode settings and NAT Type before changing ports.
+
+PS5Remote PlayNAT Type
+
+ [Read Full Guide →](https://routeriphub.com/howto/ps5-remote-play-works-home-not-away/)
 
 [[Image: iPhone beside a Windows 11 laptop with the Wi-Fi network picker open]](https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/)
 
