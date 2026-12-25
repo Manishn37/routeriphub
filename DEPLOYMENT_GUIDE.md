@@ -89,4 +89,4 @@ Build locally without notifying search engines. Once Vercel production serves th
 python submit_indexnow.py --url https://routeriphub.com/howto/example-guide/
 ```
 
-Pass one `--url` per changed canonical page. A successful submission is not an indexing confirmation; check status in Bing Webmaster Tools.
+Pass one `--url` per changed canonical, indexable page listed in the current sitemap. The submitter rejects invalid explicit URLs and returns a nonzero exit code if the endpoint does not accept a batch. It does not submit from Vercel’s build step: use the post-deployment check above once production serves the verified release. A successful submission is not an indexing confirmation; check status in Bing Webmaster Tools.

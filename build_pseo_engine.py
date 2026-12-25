@@ -23117,15 +23117,18 @@ def generate_sitemaps():
     # 1. ips.xml: Only publish dates for verified editorial revisions.
     from ip_app_guides import GUIDES, EDITED
     ip_updated = {
-        "192-168-1-250": netgear_guides.UPDATED,
-        "10-0-0-1": "2026-12-13",
+        "192-168-1-250": "2026-12-25",
+        "10-0-0-1": "2026-12-25",
         **{ip.replace(".", "-"): EDITED for ip in GUIDES},
-        "192-168-100-1": "2026-12-13",
-        "192-168-1-1": "2026-12-13",
-        "192-168-0-1": "2026-12-13",
-        "192-168-1-254": "2026-12-13",
-        "192-168-1-2": "2026-12-13",
+        "192-168-100-1": "2026-12-25",
+        "192-168-1-1": "2026-12-25",
+        "192-168-50-1": "2026-12-25",
+        "192-168-0-1": "2026-12-25",
+        "192-168-1-254": "2026-12-25",
+        "192-168-1-2": "2026-12-25",
         "192-168-31-1": "2026-12-13",
+        "192-168-2-1": "2026-12-25",
+        "192-168-8-1": "2026-12-25",
     }
     ip_urls = [("https://routeriphub.com/ip/", "0.9", "weekly", "2026-12-13")]
     for ip_item in IP_GATEWAYS:
@@ -24124,6 +24127,8 @@ def main():
     from directory_editorial_updates import apply_releases as apply_directory_editorial_releases
     apply_directory_editorial_releases(PUBLIC_DIR)
     apply_contextual_internal_links(PUBLIC_DIR)
+    from ip_week1_quick_actions import apply_releases as apply_ip_week1_quick_actions
+    apply_ip_week1_quick_actions(PUBLIC_DIR)
     generate_sitemaps()
     generate_rss_feed()
     export_datasets()

@@ -108,7 +108,7 @@
       "description": "Find out which device owns 192.168.1.2 on your network, log in to secondary routers or access points, fix DHCP IP conflicts, and set up AP mode cleanly.",
       "mainEntityOfPage": "https://routeriphub.com/ip/192-168-1-2/",
       "datePublished": "2026-01-15T08:00:00+00:00",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-25",
       "author": {
         "@type": "Person",
         "name": "Vikas Behl",
@@ -118,17 +118,6 @@
           "https://routeriphub.com/authors/vikas-behl/"
         ],
         "description": "Senior Technical Support & Network Engineer with 12+ years of field experience configuring routers, Wi-Fi extenders, access points, network printers, gaming consoles, and multi-platform network stacks across Windows and macOS."
-      },
-      "reviewedBy": {
-        "@type": "Organization",
-        "name": "RouterIPHub Technical Lab",
-        "url": "https://routeriphub.com/about/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://routeriphub.com/android-chrome-512x512.png",
-          "width": 512,
-          "height": 512
-        }
       },
       "publisher": {
         "@type": "Organization",
@@ -470,7 +459,7 @@
         <header class="post-header">
           <div class="post-meta-top" style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
             <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">Secondary AP &amp; LAN IP</span>
-            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Hardware Verified December 2026</span>
+            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Reference guide</span>
           </div>
           <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.1.2: Secondary Router, AP Login &amp; Setup Guide</h1>
         <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="/text/ip/192-168-1-2.md">Text version</a></p>
@@ -480,7 +469,7 @@
           <div class="byline-avatar">VB</div>
           <div class="byline-text">
             <div class="byline-line-1">
-              <span class="byline-role">Written &amp; Tested by</span>
+              <span class="byline-role">Site Owner</span>
               <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
               <span class="byline-badge">12+ Yrs Exp</span>
             </div>
@@ -489,14 +478,13 @@
         </div>
         <div class="byline-divider"></div>
         <div class="byline-review-group">
-          <span class="byline-role">Reviewed by</span>
-          <a href="/about/" class="byline-name">RouterIPHub Technical Lab</a>
-          <span class="byline-status">&#10003; Hardware Verified</span>
+          <span class="byline-role">Guide type</span>
+          <span class="byline-status">Documentation reference</span>
         </div>
         <div class="byline-divider"></div>
         <div class="byline-date-group">
           <span class="byline-role">Last Updated</span>
-          <time datetime="2026-12-13" class="byline-date">December 13, 2026</time>
+          <time datetime="2026-12-25" class="byline-date">December 25, 2026</time>
         </div>
       </div>
 
@@ -505,6 +493,14 @@
         <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
           <h2 style="margin: 0 0 0.5rem;">Identify the device before you sign in</h2>
           <p style="margin: 0;">Open your router’s <strong>Connected Devices</strong> list and look for <code>192.168.1.2</code>. Match the name or hardware address to the device label. For example, if the list shows <strong>Office AP</strong> at <code>192.168.1.2</code>, verify its label before opening the address. The IP does not tell you which device it is or what password to use.</p>
+        <div data-ip-quick-actions="192.168.1.2" role="group" aria-label="Local IP actions" style="margin:1rem 0; padding:0.85rem; border:1px solid var(--border-color); border-radius:8px; background:var(--bg-card);">
+          <p style="margin:0 0 0.65rem; line-height:1.55;">This address is not a universal gateway. Open it only if you have confirmed that it belongs to your own secondary router, access point or other management device and HTTP access is documented.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
+            <a href="http://192.168.1.2/" class="btn-primary" rel="nofollow noopener noreferrer" target="_blank" aria-label="Open IP: assigned device 192.168.1.2 (opens a new tab)" style="max-width:100%;min-height:44px;white-space:normal;text-align:center;">Open IP: assigned device</a>
+            <button type="button" class="btn-secondary copy-btn" data-copy="192.168.1.2" aria-label="Copy IP 192.168.1.2" style="border:1px solid var(--border-color);padding:0.6rem 1rem;color:var(--text-primary);border-radius:var(--radius-md);min-height:44px;max-width:100%;font:inherit;font-weight:600;justify-content:center;">Copy IP</button>
+          </div>
+          <p style="margin:0.65rem 0 0; font-size:0.9rem; line-height:1.5;"><a href="/find-router-ip/">Find your main gateway</a></p>
+        </div>
         </aside>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
@@ -673,7 +669,7 @@
             <li><strong>A printer or camera opens instead of your AP:</strong> Stop before signing in. Use the main router’s device list to identify the access point’s current address and confirm its name or hardware address.</li>
             <li><strong>IP address conflict:</strong> Check which devices are using the address. Use a DHCP reservation if supported, or choose an unused static address outside the automatic pool according to your router’s manual.</li>
             <li><strong>Secondary extender unreachable:</strong> Check the exact model’s supported management method. Use a direct Ethernet connection or temporary manual address only if the manufacturer documents it.</li>
-            <li><strong>Typo check:</strong> Watch out for <code>192.168.l.2</code> (lowercase <code>L</code>), <code>192.168.1.2.1</code> (extra octet), <code>192.168.01.2</code> (leading zero), or <a href="/ip/192-168-2-1/"><code>192.168.2.1</code></a> (a completely separate subnet).</li>
+            <li><strong>Typo check:</strong> Watch out for <code>192.168.l.2</code> (lowercase <code>L</code>), <code>192.168.1.2.1</code> (extra octet), <code>192.168.01.2</code> (leading zero), or <a href="/ip/192-168-2-1/"><code>192.168.2.1</code></a> (a different address; check the actual subnet mask).</li>
           </ul>
         </section>
 
@@ -779,7 +775,7 @@
         <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
           <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Editorial Verification</h3>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
-            Verified and maintained by <strong>Vikas Behl</strong> and the RouterIPHub Technical Testing Lab. Tested with secondary access points, AP-mode routers, and DHCP-reserved LAN devices under lab conditions.
+            Maintained by <strong>Vikas Behl</strong>. This reference uses documented device-management guidance; no hands-on hardware test results are claimed.
           </p>
         </div>
       </aside>

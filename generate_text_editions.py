@@ -170,7 +170,7 @@ def add_text_version_links(public, paths):
     for section in ('howto', 'ip', 'routers', 'extenders', 'isp'):
         for f in sorted((public/section).rglob('index.html')):
             path = '/' + f.parent.relative_to(public).as_posix() + '/'
-            if not TEXT_GUIDE.fullmatch(path):
+            if path != '/ip/' and not TEXT_GUIDE.fullmatch(path):
                 continue
             before = f.read_bytes()
             text = before.decode('utf-8').replace('\r\n','\n')

@@ -12,6 +12,8 @@ import json
 import subprocess
 import urllib.request
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
+from urllib.parse import urlsplit
 
 HOST = "routeriphub.com"
 KEY = "8ca24a1b5a684ded9cbeb9910e7bf389"
@@ -81,40 +83,85 @@ def collect_all_urls():
     return urls
 
 
+class IndexabilityParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.canonicals = []
+        self.noindex = False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "link" and "canonical" in (attrs.get("rel") or "").lower().split():
+            self.canonicals.append(attrs.get("href"))
+        if tag == "meta" and (attrs.get("name") or "").lower() in {"robots", "bingbot", "googlebot"}:
+            directives = (attrs.get("content") or "").lower().replace(",", " ").split()
+            if "noindex" in directives or "none" in directives:
+                self.noindex = True
+
+
+def eligible_urls(urls):
+    """Select current, self-canonical, indexable HTML URLs already in the sitemaps."""
+    known = set(collect_all_urls())
+    eligible, skipped = [], []
+    for url in dict.fromkeys(urls):
+        parts = urlsplit(url)
+        if (url not in known or parts.scheme != "https" or parts.netloc != HOST
+                or parts.query or parts.fragment or not parts.path.endswith("/")):
+            skipped.append(url)
+            continue
+        filename = os.path.join(PUBLIC_DIR, parts.path.lstrip("/"), "index.html")
+        try:
+            parser = IndexabilityParser()
+            with open(filename, encoding="utf-8") as source:
+                parser.feed(source.read())
+            if parser.noindex or parser.canonicals != [url]:
+                skipped.append(url)
+            else:
+                eligible.append(url)
+        except (OSError, UnicodeError):
+            skipped.append(url)
+    return eligible, skipped
+
+
 def submit_to_indexnow(urls):
     if not urls:
         print("No changed URLs to submit to IndexNow. Quota saved!")
-        return
+        return True
 
     print(f"Submitting {len(urls)} changed URL(s) to IndexNow...")
-    # api.indexnow.org automatically shares submissions across Bing, Yandex, Naver, Seznam
+    # api.indexnow.org automatically shares submissions across Bing, Yandex, Naver, Seznam.
+    # Submit all requested URLs in bounded batches rather than truncating silently.
     endpoint = "https://api.indexnow.org/indexnow"
-
-    payload = {
-        "host": HOST,
-        "key": KEY,
-        "keyLocation": KEY_LOCATION,
-        "urlList": urls[:1000]
-    }
-    data = json.dumps(payload).encode("utf-8")
-
-    req = urllib.request.Request(
-        endpoint,
-        data=data,
-        headers={
-            "Content-Type": "application/json; charset=utf-8",
-            "User-Agent": "RouterIPHub-IndexNow/1.0"
-        },
-        method="POST"
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            status = resp.getcode()
-            print(f"  -> {endpoint}: HTTP {status} (Success / Accepted)")
-    except urllib.error.HTTPError as e:
-        print(f"  -> HTTP Error {e.code}: {e.read().decode('utf-8', errors='ignore')}")
-    except Exception as e:
-        print(f"  -> Connection error: {e}")
+    for start in range(0, len(urls), 1000):
+        payload = {
+            "host": HOST,
+            "key": KEY,
+            "keyLocation": KEY_LOCATION,
+            "urlList": urls[start:start + 1000]
+        }
+        req = urllib.request.Request(
+            endpoint,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json; charset=utf-8",
+                "User-Agent": "RouterIPHub-IndexNow/1.0"
+            },
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                status = resp.getcode()
+                if status not in (200, 202):
+                    print(f"  -> HTTP {status}: unexpected response; submission not confirmed.")
+                    return False
+                print(f"  -> {endpoint}: HTTP {status} (Success / Accepted)")
+        except urllib.error.HTTPError as e:
+            print(f"  -> HTTP Error {e.code}: {e.read().decode('utf-8', errors='ignore')}")
+            return False
+        except Exception as e:
+            print(f"  -> Connection error: {e}")
+            return False
+    return True
 
 
 if __name__ == "__main__":
@@ -123,9 +170,13 @@ if __name__ == "__main__":
     parser.add_argument("--all", action="store_true", help="Submit all sitemap URLs (use sparingly)")
     args = parser.parse_args()
 
-    if args.url:
-        submit_to_indexnow(args.url)
-    elif args.all:
-        submit_to_indexnow(collect_all_urls())
-    else:
-        submit_to_indexnow(collect_changed_urls())
+    candidates = args.url if args.url else collect_all_urls() if args.all else collect_changed_urls()
+    urls, skipped = eligible_urls(candidates)
+    if skipped:
+        print(f"Skipped {len(skipped)} non-sitemap, non-canonical, or non-indexable URL(s).")
+        if args.url:
+            for url in skipped:
+                print(f"  -> {url}")
+            # Fail an explicit request rather than reporting an incomplete submission as accepted.
+            raise SystemExit(2)
+    raise SystemExit(0 if submit_to_indexnow(urls) else 1)
