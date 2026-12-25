@@ -70,6 +70,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [iPhone hotspot missing in Windows](https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/) | Keep Personal Hotspot open and check compatibility. |
 | [Fire TV Stick won’t connect to Wi-Fi](https://routeriphub.com/howto/fire-tv-stick-wont-connect-to-wifi/) | Read the network and internet connection results before changing settings. |
 | [Synology QuickConnect fails remotely](https://routeriphub.com/howto/synology-quickconnect-not-working/) | Verify local access, service status and DSM permissions. |
+| [Kindle won’t connect to Wi-Fi](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/) | Check device generation, compatible bands and service support. |
 
 ### Wi-Fi, mesh and extenders
 

@@ -414,6 +414,214 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'kindle-wont-connect-to-wifi',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Amazon Kindle support documentation',
+ 'body_only': True,
+ 'faqs': [('Do I need to switch my whole router to 2.4 GHz?',
+           'Usually no. Keep newer devices on their current network and, if your router supports it, add a secured, '
+           'compatible connection for the reader. A separate network also gives you a way to test the Kindle without '
+           'disturbing other devices.'),
+          ('Can I connect my Kindle to a mesh system?',
+           'Yes, provided the reader and mesh network support compatible wireless settings. Test near the main router '
+           'or a mesh node first. If it only works close to a node, check Wi-Fi coverage where you normally read.'),
+          ('Should I factory reset my Kindle?',
+           'Do not factory reset or deregister a model released in 2012 or earlier. For supported models, try a '
+           'restart, another compatible connection and a software check first. A factory reset removes downloads, '
+           'personal data and unsynced content, and requires registering the reader again. Contact Amazon if the fault '
+           'persists.')],
+ 'url': '/howto/kindle-wont-connect-to-wifi/',
+ 'anchor_id': 'kindle-wont-connect-to-wifi',
+ 'featured': False,
+ 'badge': 'Wi-Fi Troubleshooting',
+ 'category': 'Wi-Fi & Devices',
+ 'category_key': 'wifi',
+ 'meta_title': 'Kindle Won’t Connect to Wi-Fi? Check These Settings',
+ 'meta_desc': 'Kindle won’t join Wi-Fi or find your network? Check Wi-Fi bands, passwords, security settings and '
+              'Kindle support before considering a factory reset.',
+ 'headline': 'Kindle Won’t Connect to Wi-Fi? Check These Settings',
+ 'short_title': 'Kindle Won’t Connect to Wi-Fi? Check These Settings',
+ 'excerpt': 'Kindle won’t join Wi-Fi or find your network? Check Wi-Fi bands, passwords, security settings and Kindle '
+            'support before considering a factory reset.',
+ 'date_published': '2026-12-25',
+ 'date_modified': '2026-12-25',
+ 'publish_timestamp': '2026-12-25T18:23:48+00:00',
+ 'read_time': '6 min read',
+ 'tags': ['Kindle', 'Wi-Fi', 'E-reader'],
+ 'image': '/images/howto/kindle-wifi-network-troubleshooting.webp',
+ 'image_alt': 'Kindle-style e-reader showing a Wi-Fi network list near a home router',
+ 'inline_hero': True,
+ 'image_width': 1600,
+ 'image_height': 900,
+ 'body_html': '<p>If your Kindle cannot see your Wi-Fi network, check its model and try\n'
+              'a secured 2.4 GHz connection. Amazon says older readers released before\n'
+              '2021 do not support 5 GHz or WPA3. If the Kindle joins Wi-Fi but books\n'
+              'still won’t download, check internet access and device support\n'
+              'separately.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/kindle-wifi-network-troubleshooting.webp" '
+              'alt="Kindle-style e-reader showing a Wi-Fi network list near a home router" width="1600" height="900" '
+              'decoding="async" fetchpriority="high"></figure>\n'
+              '<h2 id="does-your-home-network-appear-on-the-kindle">Does your home\n'
+              'network appear on the Kindle?</h2>\n'
+              '<p>Start close to the router. From the home screen, swipe down to Quick\n'
+              'Actions or open Menu, depending on the model. Go to Settings or All\n'
+              'Settings → Wi-Fi &amp; Bluetooth or Wireless → Wi-Fi Networks. Make sure\n'
+              'Airplane Mode is off.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you see</th>\n'
+              '<th>First check</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Home network missing</td>\n'
+              '<td>Supported Wi-Fi band and whether the network name is hidden</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              "<td>Network appears but won't connect</td>\n"
+              '<td>Correct Wi-Fi password and supported security mode</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              "<td>Connected to Wi-Fi, books won't download</td>\n"
+              '<td>Internet access, Kindle model and Amazon account</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Hotel Wi-Fi requests another sign-in</td>\n'
+              "<td>The hotel's welcome page</td>\n"
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Compare the Kindle’s list with Wi-Fi names visible on your phone\n'
+              'while standing in the same spot. If the router deliberately hides its\n'
+              'Wi-Fi name, select Other in the Kindle’s network list, if available.\n'
+              'Enter the exact network name and Wi-Fi key.</p>\n'
+              '<p>If the network is visible but the password keeps failing, check that\n'
+              "you are entering the wireless network password rather than your router's\n"
+              'administrator password. If the Kindle has a saved network with an old\n'
+              'password, forget that network and reconnect.</p>\n'
+              '<h2 id="check-your-kindle-model-before-changing-the-router">Check your\n'
+              'Kindle model before changing the router</h2>\n'
+              '<p>Amazon’s <a href="https://digprjsurvey.amazon.com/csad/help/node/G5HYWUVWRXFSCH7E" rel="nofollow '
+              'noopener" target="_blank">Kindle\n'
+              'Wi-Fi troubleshooting guide</a> describes these compatibility limits for\n'
+              'Kindle e-readers. Check your own model before changing your other\n'
+              "devices' settings.</p>\n"
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Wi-Fi setting</th>\n'
+              '<th>What to consider</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>2.4 GHz</td>\n'
+              '<td>A useful starting point for older Wi-Fi-capable Kindles</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>5 GHz</td>\n'
+              '<td>Amazon excludes models released before 2021; check your newer\n'
+              "model's support</td>\n"
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>6 GHz</td>\n'
+              '<td>Amazon says Kindle e-readers do not support this band</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>WPA3-only</td>\n'
+              '<td>Amazon excludes WPA3 on models released before 2021</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>If your router supports an extra compatible network, use it for the\n'
+              "Kindle and leave your main network's security unchanged. For a model\n"
+              'that supports it, WPA2-AES with a strong password is a reasonable\n'
+              'compatibility choice. Avoid WEP, open networks and disabling\n'
+              'encryption.</p>\n'
+              '<p>Use our <a href="/howto/access-my-router-settings-page/">router\n'
+              'settings guide</a> to find the wireless configuration. One network name\n'
+              'can cover more than one frequency band, so do not assume you are using\n'
+              '2.4 GHz just because it is the only name shown. If your router allows a\n'
+              'separate 2.4 GHz network, try it without replacing the main network.</p>\n'
+              '<h2 id="try-another-network-to-narrow-down-the-fault">Try another\n'
+              'network to narrow down the fault</h2>\n'
+              '<p>If your phone can provide a secured 2.4 GHz hotspot, turn it on\n'
+              'briefly with a strong password. Kindle downloads will consume mobile\n'
+              'data if the hotspot uses your cellular plan.</p>\n'
+              '<ol type="1">\n'
+              "<li>Find the hotspot's Wi-Fi name in the Kindle's network list.</li>\n"
+              '<li>Enter its password.</li>\n'
+              '<li>Verify that the reader says it is connected. On a model that still\n'
+              'supports Amazon services, try a sync.</li>\n'
+              '<li>Turn the hotspot off when finished.</li>\n'
+              '</ol>\n'
+              '<p>If the Kindle works there but fails on your home network, investigate\n'
+              'your home Wi-Fi settings. If it fails on two known-working compatible\n'
+              'networks, restart the reader and check its software.</p>\n'
+              '<p>You can compare the installed version with Amazon’s <a '
+              'href="https://digprjsurvey.amazon.com/csad/help/node/GKMQC26VQQMM8XSW" rel="nofollow noopener" '
+              'target="_blank">Kindle\n'
+              'software update list</a>. The page also links to manual update\n'
+              'instructions for the exact device if it cannot connect wirelessly. Do\n'
+              'not install firmware for a different generation.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/kindle-phone-hotspot-test.webp" alt="An e-reader '
+              'next to a smartphone\'s personal hotspot settings" width="1600" height="900" decoding="async" '
+              'loading="lazy"></figure>\n'
+              '<h2 id="what-if-the-kindle-joins-wi-fi-but-no-books-download">What if\n'
+              'the Kindle joins Wi-Fi, but no books download?</h2>\n'
+              '<p>Check a second device on the same network. Turn mobile data off\n'
+              'temporarily on your phone and try a new webpage. If that also fails,\n'
+              'follow our <a href="/howto/wifi-connected-no-internet-android-iphone/">Wi-Fi\n'
+              'connected but no internet guide</a>.</p>\n'
+              '<p>For very old Kindles, Amazon service support is a separate issue.\n'
+              'Amazon <a href="https://digprjsurvey.amazon.com/csad/help/node/TRXsYxKJr4WTdsVs2P" rel="nofollow '
+              'noopener" target="_blank">ended\n'
+              'support for Kindle e-readers released in 2012 or earlier</a> on May 20,\n'
+              '2026. Affected devices can no longer register with Amazon or download\n'
+              'new books even if they can join Wi-Fi. Keep an already registered reader\n'
+              'signed in: deregistering or resetting an affected device prevents\n'
+              're-registration.</p>\n'
+              '<p>If your model still supports Amazon services and the internet works,\n'
+              'check the registered account, sync the reader and remove any library\n'
+              'filters that could hide the missing book. A book that does not show up\n'
+              'after syncing could be a library or order issue rather than a Wi-Fi\n'
+              'fault.</p>\n'
+              '<h2 id="using-kindle-on-hotel-wi-fi">Using Kindle on hotel Wi-Fi</h2>\n'
+              '<p>Hotels, airports and cafés sometimes require a welcome-page sign-in\n'
+              'after you join the network. If the page does not pop up, Amazon\n'
+              'recommends opening a simple website in the Kindle browser on devices\n'
+              'that have one.</p>\n'
+              '<p>Verify that any sign-in page belongs to the venue. Ask staff for a\n'
+              'supported connection method if your reader cannot finish the login, and\n'
+              'avoid entering your Amazon password into a hotel Wi-Fi page.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="do-i-need-to-switch-my-whole-router-to-24-ghz">Do I need to\n'
+              'switch my whole router to 2.4 GHz?</h3>\n'
+              '<p>Usually no. Keep newer devices on their current network and, if your\n'
+              'router supports it, add a secured, compatible connection for the reader.\n'
+              'A separate network also gives you a way to test the Kindle without\n'
+              'disturbing other devices.</p>\n'
+              '<h3 id="can-i-connect-my-kindle-to-a-mesh-system">Can I connect my\n'
+              'Kindle to a mesh system?</h3>\n'
+              '<p>Yes, provided the reader and mesh network support compatible wireless\n'
+              'settings. Test near the main router or a mesh node first. If it only\n'
+              'works close to a node, check <a href="/howto/wifi-slow-in-one-room/">Wi-Fi\n'
+              'coverage</a> where you normally read.</p>\n'
+              '<h3 id="should-i-factory-reset-my-kindle">Should I factory reset my\n'
+              'Kindle?</h3>\n'
+              '<p>Do not factory reset or deregister a model released in 2012 or\n'
+              'earlier. For supported models, try a restart, another compatible\n'
+              'connection and a software check first. A factory reset removes\n'
+              'downloads, personal data and unsynced content, and requires registering\n'
+              'the reader again. Contact Amazon if the fault persists.</p>\n'
+              '<p><em>Checked against official support documentation. Photos are generated visual guides for the '
+              'documented steps; no hands-on device tests or measured results are claimed.</em></p>'},
     {'slug': 'synology-quickconnect-not-working',
  'full_toc_labels': True,
  'reference_only': True,

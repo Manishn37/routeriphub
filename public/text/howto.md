@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 58 guide posts
+Showing 59 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -71,6 +71,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [iPhone hotspot missing in Windows](https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/) | Keep Personal Hotspot open and check compatibility. |
 | [Fire TV Stick won’t connect to Wi-Fi](https://routeriphub.com/howto/fire-tv-stick-wont-connect-to-wifi/) | Read the network and internet connection results before changing settings. |
 | [Synology QuickConnect fails remotely](https://routeriphub.com/howto/synology-quickconnect-not-working/) | Verify local access, service status and DSM permissions. |
+| [Kindle won’t connect to Wi-Fi](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/) | Check device generation, compatible bands and service support. |
 
 ### Wi-Fi, mesh and extenders
 
@@ -122,6 +123,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Kindle-style e-reader showing a Wi-Fi network list near a home router]](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/)
+
+Wi-Fi Troubleshooting Wi-Fi & Devices • Dec 25, 2026 • 6 min read • RouterIPHub
+
+## [Kindle Won’t Connect to Wi-Fi? Check These Settings](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/)
+
+Kindle won’t join Wi-Fi or find your network? Check Wi-Fi bands, passwords, security settings and Kindle support before considering a factory reset.
+
+KindleWi-FiE-reader
+
+ [Read Full Guide →](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/)
 
 [[Image: Two-bay network storage device beside a home router, laptop and phone.]](https://routeriphub.com/howto/synology-quickconnect-not-working/)
 

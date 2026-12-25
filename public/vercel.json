@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/kindle-wont-connect-to-wifi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/kindle-wont-connect-to-wifi.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/synology-quickconnect-not-working/",
       "has": [
         {
@@ -6157,6 +6169,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/synology-quickconnect-not-working/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/kindle-wont-connect-to-wifi/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/kindle-wont-connect-to-wifi.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/kindle-wont-connect-to-wifi/>; rel=\"canonical\""
         }
       ]
     }
