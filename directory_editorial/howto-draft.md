@@ -68,6 +68,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Android Auto works with a cable but not wirelessly](https://routeriphub.com/howto/android-auto-works-usb-not-wireless/) | Check wireless compatibility and pairing with the vehicle parked. |
 | [Tapo camera works on Wi-Fi but not mobile data](https://routeriphub.com/howto/tapo-camera-wifi-not-mobile-data/) | Separate app permissions and remote connection problems. |
 | [iPhone hotspot missing in Windows](https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/) | Keep Personal Hotspot open and check compatibility. |
+| [Fire TV Stick won’t connect to Wi-Fi](https://routeriphub.com/howto/fire-tv-stick-wont-connect-to-wifi/) | Read the network and internet connection results before changing settings. |
 
 ### Wi-Fi, mesh and extenders
 

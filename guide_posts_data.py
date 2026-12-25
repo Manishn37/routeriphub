@@ -414,6 +414,203 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'fire-tv-stick-wont-connect-to-wifi',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Amazon Fire TV support documentation',
+ 'body_only': True,
+ 'faqs': [('Does my Fire TV Stick support 6 GHz Wi-Fi?',
+           'Check your exact model. Fire TV models with Wi-Fi 6E can connect to the 6 GHz band. Other Sticks need a '
+           'compatible network such as 2.4 GHz or 5 GHz. See our 6 GHz Wi-Fi setup guide before changing router '
+           'settings.'),
+          ('Can I reset just the Wi-Fi connection?',
+           'Yes. Use the Forget option under Network and join again with your current password. It is useful after a '
+           'password change and avoids removing apps or account settings. Confirm Network Status works afterward.'),
+          ('Should I factory reset the Fire TV Stick if all apps buffer?',
+           'Only consider a factory reset after checking Network Status, comparing playback on another device and '
+           'checking wireless coverage. A reset removes the device’s setup and account information. It does not '
+           'improve a weak Wi-Fi signal or fix a broadband outage.')],
+ 'url': '/howto/fire-tv-stick-wont-connect-to-wifi/',
+ 'anchor_id': 'fire-tv-stick-wont-connect-to-wifi',
+ 'featured': False,
+ 'badge': 'Streaming Devices',
+ 'category': 'Wi-Fi & Devices',
+ 'category_key': 'wifi',
+ 'meta_title': 'Fire TV Stick Won’t Connect to Wi-Fi? Use Network Status',
+ 'meta_desc': 'Fire TV Stick won’t connect to Wi-Fi or keeps buffering? Check Network Status, separate Wi-Fi from '
+              'internet problems, and reconnect without a full reset.',
+ 'headline': 'Fire TV Stick Won’t Connect to Wi-Fi? Use Network Status',
+ 'short_title': 'Fire TV Stick Won’t Connect to Wi-Fi? Use Network Status',
+ 'excerpt': 'Fire TV Stick won’t connect to Wi-Fi or keeps buffering? Check Network Status, separate Wi-Fi from '
+            'internet problems, and reconnect without a full reset.',
+ 'date_published': '2026-12-25',
+ 'date_modified': '2026-12-25',
+ 'publish_timestamp': '2026-12-25T18:23:46+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['Fire TV Stick', 'Wi-Fi', 'Streaming'],
+ 'image': '/images/howto/fire-tv-stick-wifi-connection-error.webp',
+ 'image_alt': 'Living room television displaying a Fire TV network connection warning',
+ 'inline_hero': True,
+ 'image_width': 1600,
+ 'image_height': 900,
+ 'body_html': '<p>If your Fire TV Stick won’t join Wi-Fi, open its Network Status tool\n'
+              'before restarting the router. Check whether the Stick can reach the\n'
+              'router and whether the internet connection works. That tells you which\n'
+              'part of the connection to investigate, even when the TV simply says\n'
+              '“Unable to Connect.”</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/fire-tv-stick-wifi-connection-error.webp" '
+              'alt="Living room television displaying a Fire TV network connection warning" width="1600" height="900" '
+              'decoding="async" fetchpriority="high"></figure>\n'
+              '<h2 id="read-the-fire-tv-network-test-first">Read the Fire TV network\n'
+              'test first</h2>\n'
+              '<p>If you see the Unable to Connect message, choose <strong>Network\n'
+              'Diagnostics</strong>. If you can reach the home screen, open\n'
+              '<strong>Settings → Network</strong> and press the Play/Pause button on\n'
+              'your Fire TV remote. Amazon’s <a href="https://digprjsurvey.amazon.com/csad/help/node/GYMDPRQTTLXQD7PL" '
+              'rel="nofollow noopener" target="_blank">Fire\n'
+              'TV connectivity guide</a> documents this shortcut.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Network result</th>\n'
+              '<th>Where to look next</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Fire TV cannot reach the router</td>\n'
+              '<td>Saved password, network name, Wi-Fi coverage</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Router connection works but internet fails</td>\n'
+              '<td>Broadband connection or device access rules</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Both connections work, one app fails</td>\n'
+              '<td>App or streaming service</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Both connections work, several apps buffer</td>\n'
+              '<td>Signal quality, available bandwidth or congestion</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Note the results before changing anything. Run the same check after\n'
+              'you try a fix. The names and extra diagnostic options vary with the Fire\n'
+              'TV model.</p>\n'
+              '<h2 id="the-fire-tv-cannot-reach-the-router">The Fire TV cannot reach\n'
+              'the router</h2>\n'
+              '<p>If you have just replaced your router or changed the Wi-Fi password,\n'
+              'the old network record may be the problem. Check the name shown under\n'
+              'Settings → Network. Join the network you currently use at home.</p>\n'
+              '<ol type="1">\n'
+              '<li>If the Stick is already set up, disconnect its power cable, wait ten\n'
+              'seconds and reconnect it. Wait for the home screen.</li>\n'
+              '<li>In the Network menu, switch Wi-Fi off and on again.</li>\n'
+              '<li>If it still cannot join, select the saved network, press Menu on the\n'
+              'remote and confirm the Forget action with Select/OK. Reconnect with the\n'
+              'current Wi-Fi password.</li>\n'
+              '<li>Return to Network Status. Check that both the router and internet\n'
+              'connections now work.</li>\n'
+              '</ol>\n'
+              '<p>If you are stuck during initial setup and cannot get to the home\n'
+              'screen, press Back on the Wi-Fi selection screen to refresh the network\n'
+              'list. Amazon’s setup instructions recommend disconnecting the Fire TV’s\n'
+              'power adapter for a minute before retrying the connection.</p>\n'
+              '<p>If the network is visible on your phone but not on the Fire TV, check\n'
+              'the model’s supported Wi-Fi bands. When a newer router broadcasts 6 GHz,\n'
+              'an older Stick may still need the router’s 2.4 GHz or 5 GHz network.</p>\n'
+              '<h3 id="is-the-stick-receiving-a-useful-wi-fi-signal-behind-the-tv">Is\n'
+              'the Stick receiving a useful Wi-Fi signal behind the TV?</h3>\n'
+              '<p>Try your phone on the same Wi-Fi beside the TV. Briefly turn off\n'
+              'mobile data, open a new website, then turn mobile data back on. If the\n'
+              'phone struggles there too, compare reception with our <a href="/howto/wifi-slow-in-one-room/">two-spot\n'
+              'Wi-Fi test</a>.</p>\n'
+              '<p>If your Stick came with a short HDMI extension cable, use it to\n'
+              'compare a less obstructed position where the cable and ports are not\n'
+              'under strain. Check that its power connection follows the setup\n'
+              'instructions for your exact model. Some newer Sticks support power from\n'
+              'a compatible TV USB port, while older models may need their included\n'
+              'wall adapter.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/fire-tv-hdmi-extender-position.webp" alt="Fire TV '
+              'Stick connected to a television through a short HDMI extension cable" width="1600" height="900" '
+              'decoding="async" loading="lazy"></figure>\n'
+              '<h2 id="the-router-connection-works-but-internet-fails">The router\n'
+              'connection works but internet fails</h2>\n'
+              '<p>Open a website on another device using the same home Wi-Fi. If that\n'
+              'fails too, investigate the broadband connection rather than changing\n'
+              'Fire TV settings. Our <a href="/howto/wifi-connected-no-internet-android-iphone/">Wi-Fi\n'
+              'connected but no internet guide</a> walks through that comparison.</p>\n'
+              '<p>If the phone works, check whether your Fire TV has joined the\n'
+              'intended network and whether its internet access is paused. Your <a '
+              'href="/howto/access-my-router-settings-page/">router\n'
+              'settings page</a> may show device access rules. Leave intentional\n'
+              'restrictions in place and ask whoever manages them if necessary.</p>\n'
+              '<p>Restarting the router briefly interrupts every device. If multiple\n'
+              'devices are having trouble and no update is running, restart your own\n'
+              'modem and router according to your provider’s instructions, then repeat\n'
+              'the Fire TV test.</p>\n'
+              '<h2 id="both-connections-work-but-movies-still-buffer">Both connections\n'
+              'work, but movies still buffer</h2>\n'
+              '<p>Compatible <a href="https://digprjsurvey.amazon.com/csad/help/node/GD3Q5CKJFYZLQEPF" rel="nofollow '
+              'noopener" target="_blank">Fire\n'
+              'TV Network Status tools</a> include a download speed test. Run it where\n'
+              'you normally watch, then try playback again. A normal connection check\n'
+              'cannot guarantee that a particular stream will play smoothly.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Comparison</th>\n'
+              '<th>What the result suggests</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Reception or playback improves closer to the router</td>\n'
+              '<td>A weak Wi-Fi path in the TV area</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Only one app struggles</td>\n'
+              '<td>Check that app or streaming provider</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Multiple apps stall while someone uploads</td>\n'
+              '<td>Test for <a href="/howto/internet-lags-when-uploading/">upload-related\n'
+              'lag</a></td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Playback is stable over supported Ethernet</td>\n'
+              '<td>Wi-Fi deserves closer investigation</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Some Fire TV models need a compatible Ethernet adapter. If your model\n'
+              'does not support one, do not buy an adapter just for this test. Use a\n'
+              'second device on the same network instead.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="does-my-fire-tv-stick-support-6-ghz-wi-fi">Does my Fire TV Stick\n'
+              'support 6 GHz Wi-Fi?</h3>\n'
+              '<p>Check your exact model. Fire TV models with Wi-Fi 6E can connect to\n'
+              'the 6 GHz band. Other Sticks need a compatible network such as 2.4 GHz\n'
+              'or 5 GHz. See our <a href="/howto/wifi-7-6ghz-setup-guide/">6 GHz\n'
+              'Wi-Fi setup guide</a> before changing router settings.</p>\n'
+              '<h3 id="can-i-reset-just-the-wi-fi-connection">Can I reset just the\n'
+              'Wi-Fi connection?</h3>\n'
+              '<p>Yes. Use the Forget option under Network and join again with your\n'
+              'current password. It is useful after a password change and avoids\n'
+              'removing apps or account settings. Confirm Network Status works\n'
+              'afterward.</p>\n'
+              '<h3 id="should-i-factory-reset-the-fire-tv-stick-if-all-apps-buffer">Should\n'
+              'I factory reset the Fire TV Stick if all apps buffer?</h3>\n'
+              '<p>Only consider a factory reset after checking Network Status,\n'
+              'comparing playback on another device and checking wireless coverage. A\n'
+              'reset removes the device’s setup and account information. It does not\n'
+              'improve a weak Wi-Fi signal or fix a broadband outage.</p>\n'
+              '<p><em>Checked against official support documentation. Photos are generated visual guides for the '
+              'documented steps; no hands-on device tests or measured results are claimed.</em></p>'},
     {'slug': 'ps5-remote-play-works-home-not-away',
  'full_toc_labels': True,
  'reference_only': True,
