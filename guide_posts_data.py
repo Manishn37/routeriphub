@@ -414,6 +414,237 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'synology-quickconnect-not-working',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Synology knowledge center documentation',
+ 'body_only': True,
+ 'faqs': [('Does QuickConnect require port forwarding?',
+           'QuickConnect is designed to work without manual port-forwarding rules. It can establish different '
+           'connection paths, including a relay when enabled. A failed QuickConnect connection alone does not justify '
+           'opening DSM management ports.'),
+          ('Can I use my private NAS IP away from home?',
+           'A private address used inside your home network normally cannot be reached directly from another network. '
+           'Use your approved remote-access method, such as QuickConnect or a properly configured VPN.'),
+          ('Why does Synology Drive fail when DSM works remotely?',
+           'Check the QuickConnect permission for Synology Drive in DSM. Make sure the correct QuickConnect ID is '
+           'entered and that your DSM account has the necessary access to the service. Check the Drive package as well '
+           'before changing router settings.'),
+          ('What should I tell Synology support?',
+           'Include the DSM and app versions, exact error, whether local DSM works, and your results from mobile data '
+           "and another trusted network. Don't include passwords or recovery codes. If you recently replaced a router "
+           'or changed the NAS’s network settings, mention that too.')],
+ 'url': '/howto/synology-quickconnect-not-working/',
+ 'anchor_id': 'synology-quickconnect-not-working',
+ 'featured': False,
+ 'badge': 'Network Storage',
+ 'category': 'Network Access',
+ 'category_key': 'login',
+ 'meta_title': 'Synology QuickConnect Not Working Outside Your Home Network',
+ 'meta_desc': "Can't reach your Synology NAS through QuickConnect? Compare local and remote access, check DSM settings "
+              'and find out whether the service is available.',
+ 'headline': 'Synology QuickConnect Not Working Outside Your Home Network',
+ 'short_title': 'Synology QuickConnect Not Working Outside Your Home Network',
+ 'excerpt': "Can't reach your Synology NAS through QuickConnect? Compare local and remote access, check DSM settings "
+            'and find out whether the service is available.',
+ 'date_published': '2026-12-25',
+ 'date_modified': '2026-12-25',
+ 'publish_timestamp': '2026-12-25T18:23:47+00:00',
+ 'read_time': '6 min read',
+ 'tags': ['Synology', 'QuickConnect', 'NAS'],
+ 'image': '/images/howto/synology-quickconnect-nas-router-cover.webp',
+ 'image_alt': 'Two-bay network storage device beside a home router, laptop and phone.',
+ 'inline_hero': True,
+ 'image_width': 1600,
+ 'image_height': 900,
+ 'body_html': '<p>If your Synology NAS opens using its local IP address but\n'
+              'QuickConnect fails away from home, check Synology’s service status. Then\n'
+              'verify that QuickConnect and the application you want to use are enabled\n'
+              'in DSM. You can run these checks without opening extra ports on your\n'
+              'router.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/synology-quickconnect-nas-router-cover.webp" '
+              'alt="Two-bay network storage device beside a home router, laptop and phone." width="1600" height="900" '
+              'decoding="async" fetchpriority="high"></figure>\n'
+              '<h2 id="test-from-inside-and-outside-your-home">Test from inside and\n'
+              'outside your home</h2>\n'
+              '<p>Start on your usual home Wi-Fi. Open DSM using the NAS address you\n'
+              'already know. If necessary, <a href="/howto/access-my-router-settings-page/">find\n'
+              'your router settings page</a> and look for the NAS in its connected\n'
+              'devices.</p>\n'
+              '<p>Next, use your phone to open the QuickConnect address you normally\n'
+              'use. Turn Wi-Fi off on the phone and repeat the test using mobile data.\n'
+              'Check that the phone can load another website first, and remember to\n'
+              'restore Wi-Fi after testing.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What happened</th>\n'
+              '<th>Where to investigate</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>DSM fails on the local IP too</td>\n'
+              '<td>NAS power, cable or local network</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Local DSM works but QuickConnect fails on both connections</td>\n'
+              '<td>QuickConnect status, account or NAS internet access</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>QuickConnect works at home but fails on mobile data</td>\n'
+              '<td>Remote access path or viewing device</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>DSM opens remotely but Synology Drive fails</td>\n'
+              '<td>Settings for the specific service</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Use the same QuickConnect ID in both attempts. A local IP bookmark\n'
+              'cannot establish whether QuickConnect is working, and a connection\n'
+              'through QuickConnect at home may use a local path.</p>\n'
+              '<h2 id="check-the-service-and-dsm-settings">Check the service and DSM\n'
+              'settings</h2>\n'
+              '<p>Visit <a href="https://status.synology.com/" rel="nofollow noopener" target="_blank">Synology '
+              'Service\n'
+              'Status</a> before changing anything. If QuickConnect reports a service\n'
+              'issue, keep your working local connection and retry when it\n'
+              'recovers.</p>\n'
+              '<p>Check your Synology Account for the QuickConnect registration status\n'
+              'as well. The Synology Account is distinct from the user account you use\n'
+              'to sign in to DSM.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>DSM version</th>\n'
+              '<th>QuickConnect settings</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>DSM 7</td>\n'
+              '<td>Control Panel → External Access → QuickConnect</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>DSM 6.2</td>\n'
+              '<td>Control Panel → QuickConnect</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Sign in locally with your usual DSM account and open the relevant\n'
+              'QuickConnect panel. Verify that QuickConnect is enabled and that the ID\n'
+              'matches the one in your mobile app or browser address.</p>\n'
+              '<p>For DSM 7, open <strong>Advanced Settings</strong> from that panel.\n'
+              'DSM 6.2 uses the <strong>Advanced</strong> tab. Look in the\n'
+              'applications/services list for the specific service you need. If a\n'
+              'browser can reach DSM but Synology Drive cannot connect, confirm that\n'
+              "Synology Drive is allowed; don't enable every service just to see what\n"
+              'happens.</p>\n'
+              '<p>Synology’s <a '
+              'href="https://kb.synology.com/en-global/DSM/help/DSM/AdminCenter/connection_quickconnect?version=7" '
+              'rel="nofollow noopener" target="_blank">QuickConnect\n'
+              'settings documentation</a> describes these options. Apply only your\n'
+              'intended changes and repeat the mobile-data test.</p>\n'
+              '<h3 id="check-internet-access-on-the-nas">Check internet access on the\n'
+              'NAS</h3>\n'
+              '<p>A NAS can respond to devices in your house even if it cannot contact\n'
+              'an online service. This can happen after changing routers, when a\n'
+              'manually configured NAS address is still locally reachable but its\n'
+              'gateway or DNS settings no longer work.</p>\n'
+              '<p>Open <strong>Control Panel → Network</strong> in DSM:</p>\n'
+              '<ul>\n'
+              '<li>In <strong>Network Interface</strong>, check that the interface\n'
+              'connected to your router is active.</li>\n'
+              '<li>In <strong>General</strong>, check the default gateway and DNS\n'
+              'settings against the current network. Our <a href="/find-router-ip/">gateway lookup guide</a>\n'
+              'shows where to read the active gateway on a computer.</li>\n'
+              '<li>Check whether a different device can reach the internet from the\n'
+              'same network connection, where practical. That helps distinguish a cable\n'
+              'or router port issue from the NAS’s own settings.</li>\n'
+              '</ul>\n'
+              '<p>If the NAS has a static IP, record its configuration before changing\n'
+              "it and check for an IP address conflict. Don't change its address while\n"
+              'connected remotely; you may lose the session. If your router provides a\n'
+              'DHCP reservation or you use managed network settings, check those before\n'
+              'switching to automatic addressing.</p>\n'
+              '<p>If the network details look correct but QuickConnect still fails,\n'
+              "check that the NAS's date and time are correct and that time\n"
+              "synchronization is working. Don't disable the NAS firewall as a general\n"
+              'troubleshooting step. Ask the network administrator whether an existing\n'
+              'outbound rule or DNS policy is preventing the service from\n'
+              'connecting.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/synology-nas-ethernet-cable.webp" alt="Ethernet '
+              'cable seated in a network storage device with a home router nearby." width="1600" height="900" '
+              'decoding="async" loading="lazy"></figure>\n'
+              '<h2 id="when-a-remote-connection-needs-a-relay">When a remote connection\n'
+              'needs a relay</h2>\n'
+              '<p>QuickConnect can use a Synology relay when a direct connection is\n'
+              'unavailable. If local access works but a remote connection fails, check\n'
+              'whether <strong>Enable QuickConnect relay service</strong> is available\n'
+              'and enabled in Advanced Settings. Enable it only if it meets your\n'
+              'remote-access requirements.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Result</th>\n'
+              '<th>Next check</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Remote page never loads</td>\n'
+              '<td>Registration, service status, permitted application and NAS internet\n'
+              'access</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Remote page loads but large transfers are slow</td>\n'
+              '<td>Home upload speed and whether the connection is relayed</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Another phone works remotely</td>\n'
+              '<td>App settings or network on the original phone</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>A relayed connection can be slower. That does not by itself mean your\n'
+              'NAS or router is faulty. If transfers slow down when someone uploads a\n'
+              'large file at home, try the <a href="/howto/internet-lags-when-uploading/">upload\n'
+              'lag test</a>.</p>\n'
+              '<p>Avoid exposing DSM directly to the internet as a quick fix, and\n'
+              'review automatic port-forwarding options before enabling them. Keep DSM\n'
+              'and its packages updated, use strong authentication and retain your\n'
+              'firewall rules.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="does-quickconnect-require-port-forwarding">Does QuickConnect\n'
+              'require port forwarding?</h3>\n'
+              '<p>QuickConnect is designed to work without manual port-forwarding\n'
+              'rules. It can establish different connection paths, including a relay\n'
+              'when enabled. A failed QuickConnect connection alone does not justify\n'
+              'opening DSM management ports.</p>\n'
+              '<h3 id="can-i-use-my-private-nas-ip-away-from-home">Can I use my private\n'
+              'NAS IP away from home?</h3>\n'
+              '<p>A private address used inside your home network normally cannot be\n'
+              'reached directly from another network. Use your approved remote-access\n'
+              'method, such as QuickConnect or a properly configured VPN.</p>\n'
+              '<h3 id="why-does-synology-drive-fail-when-dsm-works-remotely">Why does\n'
+              'Synology Drive fail when DSM works remotely?</h3>\n'
+              '<p>Check the QuickConnect permission for Synology Drive in DSM. Make\n'
+              'sure the correct QuickConnect ID is entered and that your DSM account\n'
+              'has the necessary access to the service. Check the Drive package as well\n'
+              'before changing router settings.</p>\n'
+              '<h3 id="what-should-i-tell-synology-support">What should I tell Synology\n'
+              'support?</h3>\n'
+              '<p>Include the DSM and app versions, exact error, whether local DSM\n'
+              'works, and your results from mobile data and another trusted network.\n'
+              "Don't include passwords or recovery codes. If you recently replaced a\n"
+              'router or changed the NAS’s network settings, mention that too.</p>\n'
+              '<p><em>Checked against official support documentation. Photos are generated visual guides for the '
+              'documented steps; no hands-on device tests or measured results are claimed.</em></p>'},
     {'slug': 'fire-tv-stick-wont-connect-to-wifi',
  'full_toc_labels': True,
  'reference_only': True,

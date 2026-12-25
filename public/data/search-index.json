@@ -1,5 +1,13 @@
 [
   {
+    "title": "Synology QuickConnect Not Working Outside Your Home Network",
+    "category": "Setup Guide",
+    "badge": "Network Storage",
+    "url": "/howto/synology-quickconnect-not-working/",
+    "snippet": "Can't reach your Synology NAS through QuickConnect? Compare local and remote access, check DSM settings and find out whether the service is available.",
+    "keywords": "synology quickconnect not working outside your home network synology quickconnect not working synology quickconnect nas"
+  },
+  {
     "title": "Fire TV Stick Won\u2019t Connect to Wi-Fi? Use Network Status",
     "category": "Setup Guide",
     "badge": "Streaming Devices",

@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 57 guide posts
+Showing 58 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -70,6 +70,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Tapo camera works on Wi-Fi but not mobile data](https://routeriphub.com/howto/tapo-camera-wifi-not-mobile-data/) | Separate app permissions and remote connection problems. |
 | [iPhone hotspot missing in Windows](https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/) | Keep Personal Hotspot open and check compatibility. |
 | [Fire TV Stick won’t connect to Wi-Fi](https://routeriphub.com/howto/fire-tv-stick-wont-connect-to-wifi/) | Read the network and internet connection results before changing settings. |
+| [Synology QuickConnect fails remotely](https://routeriphub.com/howto/synology-quickconnect-not-working/) | Verify local access, service status and DSM permissions. |
 
 ### Wi-Fi, mesh and extenders
 
@@ -121,6 +122,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Two-bay network storage device beside a home router, laptop and phone.]](https://routeriphub.com/howto/synology-quickconnect-not-working/)
+
+Network Storage Network Access • Dec 25, 2026 • 6 min read • RouterIPHub
+
+## [Synology QuickConnect Not Working Outside Your Home Network](https://routeriphub.com/howto/synology-quickconnect-not-working/)
+
+Can't reach your Synology NAS through QuickConnect? Compare local and remote access, check DSM settings and find out whether the service is available.
+
+SynologyQuickConnectNAS
+
+ [Read Full Guide →](https://routeriphub.com/howto/synology-quickconnect-not-working/)
 
 [[Image: Living room television displaying a Fire TV network connection warning]](https://routeriphub.com/howto/fire-tv-stick-wont-connect-to-wifi/)
 
