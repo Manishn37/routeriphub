@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 53 guide posts
+Showing 54 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -118,6 +118,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: TP-Link Archer-style router beside a laptop displaying the firmware upgrade panel]](https://routeriphub.com/howto/tp-link-router-security-update/)
+
+Firmware Updates Router Security • Dec 25, 2026 • 7 min read • RouterIPHub
+
+## [TP-Link Router Security Update: Check Your Firmware](https://routeriphub.com/howto/tp-link-router-security-update/)
+
+Check your TP-Link router’s model, hardware revision, region and firmware build before installing a security update.
+
+TP-LinkFirmware UpdatesRouter Security
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-router-security-update/)
 
 [[Image: Phone displaying Tapo camera controls beside a powered indoor Wi-Fi camera and router.]](https://routeriphub.com/howto/tapo-camera-wifi-not-mobile-data/)
 

@@ -59,6 +59,7 @@ While the **TP-Link Tether & Deco App** handles quick Wi-Fi password updates and
 ### Reset & Firmware Recovery
 
 Older Archer units enter TFTP recovery when powered on with WPS/Reset held (tftp server on `192.168.0.66`); modern Deco mesh units auto-recover dual partitions via the Deco App.
+[Check TP-Link firmware and security updates](https://routeriphub.com/howto/tp-link-router-security-update/) for your exact model and region.
 
 ### Avoiding TP-Link IP Collisions Behind ISP Modems
 

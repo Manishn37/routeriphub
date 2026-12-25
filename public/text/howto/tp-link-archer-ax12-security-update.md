@@ -9,6 +9,8 @@ Router Security 6 min read • [All Setup Guides](https://routeriphub.com/howto/
 
 If you own a TP-Link Archer AX12, check the hardware version on its label before downloading firmware. TP-Link lists **1.5.4 Build 20261118** as the fix for **Archer AX12 (EU) V1**. Use the support page for the country where you bought the router, especially if the region code differs.
 
+Using a different TP-Link router? See our [TP-Link router security update guide](https://routeriphub.com/howto/tp-link-router-security-update/) to check the correct model, region and firmware.
+
 ## What did TP-Link fix on the Archer AX12?
 
 TP-Link’s [December 21, 2026 security advisory](https://www.tp-link.com/us/support/faq/5442/) covers **CVE-2026-114172**, a flaw in the Archer AX12 V1 VPN controller. TP-Link rates it High. Someone on the local network who is already signed in as a router administrator could use the flaw to take full control of the device.
@@ -17,11 +19,11 @@ Knowing the Wi-Fi password alone doesn’t meet those conditions. If you shared 
 
 ## How to check your Archer AX12 firmware
 
+Turn the router over and look for **Ver** next to the model number. Copy the full hardware revision, including the digits after the decimal point. You’ll find the installed software version on a different screen.
+
 [Image: Close-up of an Archer AX12 EU label showing model and Ver 1.0.]
 
 Read the model, region and Ver fields on the router label before choosing firmware.
-
-Turn the router over and look for **Ver** next to the model number. Copy the full hardware revision, including the digits after the decimal point. You’ll find the installed software version on a different screen.
 
 1. Connect to the Archer AX12 by Ethernet or its main Wi-Fi network. Open **tplinkwifi.net** in the browser address bar.
 2. Sign in with the local admin password or the TP-Link ID linked to this router. If the page won’t open, [find the router’s current settings address](https://routeriphub.com/howto/access-my-router-settings-page/).
@@ -53,11 +55,11 @@ TP-Link distributes different firmware files by market. An Archer AX12 bought in
 
 ## Install the update and verify the build
 
+If **Online Upgrade** offers a matching update, use that option first. Before starting, save a copy of your configuration. The AX12 manual puts **Backup & Restore** under **Advanced → System Tools**. Keep the backup private.
+
 [Image: Laptop firmware upgrade panel showing Archer AX12 v1.0 and firmware version 1.5.4 Build 20261118.]
 
 For the named EU fix, confirm both 1.5.4 and Build 20261118 after the reboot.
-
-If **Online Upgrade** offers a matching update, use that option first. Before starting, save a copy of your configuration. The AX12 manual puts **Backup & Restore** under **Advanced → System Tools**. Keep the backup private.
 
 1. Connect your computer to a LAN port with an Ethernet cable if possible. Pause large transfers and leave the router plugged in.
 2. On the **Firmware Upgrade** page, select **Upgrade** under **Online Upgrade**. Let the router finish installing and restarting.

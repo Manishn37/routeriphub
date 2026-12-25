@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/tp-link-router-security-update/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/tp-link-router-security-update.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/tapo-camera-wifi-not-mobile-data/",
       "has": [
         {
@@ -5987,6 +5999,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/tp-link-router-security-update/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/tp-link-router-security-update.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/tp-link-router-security-update/>; rel=\"canonical\""
         }
       ]
     }

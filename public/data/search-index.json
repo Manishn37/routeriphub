@@ -1,5 +1,13 @@
 [
   {
+    "title": "TP-Link Router Security Update: Check Your Firmware",
+    "category": "Setup Guide",
+    "badge": "Firmware Updates",
+    "url": "/howto/tp-link-router-security-update/",
+    "snippet": "Check your TP-Link router\u2019s model, hardware revision, region and firmware build before installing a security update.",
+    "keywords": "tp-link router security update: check your firmware tp link router security update tp-link firmware updates router security"
+  },
+  {
     "title": "Tapo Camera Works on Wi-Fi but Not on Mobile Data",
     "category": "Setup Guide",
     "badge": "Smart Home",

@@ -519,6 +519,7 @@ def generate_brand_rich_sections(b, brand_models, escape_fn):
           <h3 style="font-size: 1.05rem; font-weight: 650; margin-bottom: 0.5rem;">Reset &amp; Firmware Recovery</h3>
           <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">
             {rec_html}
+            {('<br><a href="/howto/tp-link-router-security-update/">Check TP-Link firmware and security updates</a> for your exact model and region.' if b.get("slug") == "tp-link" else '')}
           </p>
         </div>
       </div>
@@ -1487,6 +1488,9 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
                 + '</figure>'
             )
 
+        if p.get("inline_hero"):
+            hero_html = ""
+
         article_end_blocks = "" if p.get("body_only") else f"""        <h2 id="faqs">FAQs</h2>
         <div style="margin-top: 1rem;">
           {"".join(faq_cards)}
@@ -1565,6 +1569,9 @@ def generate_static_guide_pages(root_dir, public_dir, get_header_fn, get_footer_
             + post_body
             + get_footer_fn()
         )
+        if p.get("image_width") and p.get("image_height"):
+            post_out = post_out.replace('property="og:image:width" content="1200"', f'property="og:image:width" content="{p["image_width"]}"')
+            post_out = post_out.replace('property="og:image:height" content="675"', f'property="og:image:height" content="{p["image_height"]}"')
         with open(os.path.join(post_dir, "index.html"), "w", encoding="utf-8") as f:
             f.write(post_out)
     print(f"  -> Generated /howto/ index + {len(GUIDE_POSTS)} guide post pages")
