@@ -414,6 +414,231 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'android-hotspot-connected-no-internet',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Google, Samsung and Microsoft support documentation',
+ 'body_only': True,
+ 'faqs': [('Why does the hotspot work on 4G but not 5G?',
+           "The hotspot can only share a working upstream connection. Compare the phone's browsing at the same "
+           'location in each connection mode if your device and carrier permit a choice. If only tethering fails on '
+           'one mode, ask the carrier about plan support. Restore the previous network preference after the test.'),
+          ('Do I need to change the hotspot password?',
+           'Only if the connecting device has the wrong saved password or you need to secure the hotspot. A successful '
+           'Wi-Fi connection followed by no internet usually needs another check. Keep password protection enabled.'),
+          ('Will changing the hotspot frequency fix no internet?',
+           'A different Wi-Fi band may help if the laptop cannot discover or reliably connect to the hotspot. If the '
+           "phone itself cannot open webpages over cellular data, changing the hotspot band won't restore cellular "
+           'service.'),
+          ("Is a Wi-Fi connection always shared through a phone's hotspot?",
+           'Some Android models, including supported Pixels and Galaxy devices, can share another Wi-Fi connection. '
+           'Menu availability varies. To check whether cellular tethering works on your phone, switch off its Wi-Fi '
+           "first as above. If you're trying to share an existing Wi-Fi connection instead, use the phone maker's "
+           'instructions for that specific mode.')],
+ 'url': '/howto/android-hotspot-connected-no-internet/',
+ 'anchor_id': 'android-hotspot-connected-no-internet',
+ 'featured': False,
+ 'badge': 'Wi-Fi Troubleshooting',
+ 'category': 'Wi-Fi & Devices',
+ 'category_key': 'wifi',
+ 'meta_title': 'Android Hotspot Connected but No Internet? Check Mobile Data',
+ 'meta_desc': 'Your laptop joins an Android hotspot but websites fail? Check mobile data on the phone, tethering '
+              'restrictions and the hotspot connection before a reset.',
+ 'headline': 'Android Hotspot Connected but No Internet? Check Mobile Data',
+ 'short_title': 'Android Hotspot Connected but No Internet? Check Mobile Data',
+ 'excerpt': 'Your laptop joins an Android hotspot but websites fail? Check mobile data on the phone, tethering '
+            'restrictions and the hotspot connection before a reset.',
+ 'date_published': '2026-12-25',
+ 'date_modified': '2026-12-25',
+ 'publish_timestamp': '2026-12-25T18:23:49+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['Android', 'Hotspot', 'Mobile Data'],
+ 'image': '/images/howto/android-hotspot-connected-no-internet.webp',
+ 'image_alt': 'Android phone beside a Windows 11 laptop with the wireless network list open',
+ 'inline_hero': True,
+ 'image_width': 1600,
+ 'image_height': 900,
+ 'body_html': '<p>If your laptop connects to an Android hotspot but cannot load\n'
+              'websites, turn off Wi-Fi on the Android phone and open a new webpage\n'
+              'using mobile data. If the phone cannot get online either, fix its\n'
+              'cellular connection first. If it can, investigate tethering.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/android-hotspot-connected-no-internet.webp" '
+              'alt="Android phone beside a Windows 11 laptop with the wireless network list open" width="1600" '
+              'height="900" decoding="async" fetchpriority="high"></figure>\n'
+              '<h2 id="check-the-phone-before-changing-the-laptop">Check the phone\n'
+              'before changing the laptop</h2>\n'
+              "<p>Keep mobile data on and turn off the phone's Wi-Fi. We're testing\n"
+              'cellular sharing, not the Wi-Fi sharing option available on some Android\n'
+              'models. If your phone is roaming, check that your plan permits data use\n'
+              'before continuing.</p>\n'
+              "<p>Open two unrelated websites you haven't recently visited. On a\n"
+              'dual-SIM phone, confirm which line is selected for mobile data. Check\n'
+              "your carrier's app for any remaining allowance or service issue. If the\n"
+              'phone struggles on other Wi-Fi networks too, compare its behavior using\n'
+              'our <a href="/howto/wifi-connected-no-internet-android-iphone/">mobile\n'
+              'connection checks</a>.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Test result</th>\n'
+              '<th>What to check next</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Phone and laptop both fail</td>\n'
+              '<td>Cellular service, selected SIM or mobile data</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Phone works, all hotspot clients fail</td>\n'
+              '<td>Hotspot settings and tethering plan</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Phone and another client work, laptop fails</td>\n'
+              '<td>Laptop connection settings</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Laptop cannot see the hotspot at all</td>\n'
+              '<td>Hotspot visibility and supported Wi-Fi band</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Avoid changing DNS or resetting Windows when the phone itself cannot\n'
+              "browse. Re-enable the phone's Wi-Fi when you finish testing cellular\n"
+              'service.</p>\n'
+              '<h2 id="check-whether-tethering-is-permitted">Check whether tethering is\n'
+              'permitted</h2>\n'
+              '<p>The hotspot controls vary by manufacturer. For two common Android\n'
+              'families, start here:</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Phone</th>\n'
+              '<th>Hotspot settings</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Google Pixel</td>\n'
+              '<td>Settings → Network &amp; internet → Hotspot &amp; tethering → Wi-Fi\n'
+              'hotspot</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Samsung Galaxy</td>\n'
+              '<td>Settings → Connections → Mobile Hotspot and Tethering → Mobile\n'
+              'Hotspot</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Google\'s <a href="https://support.google.com/pixelphone/answer/2812516?hl=en" rel="nofollow '
+              'noopener" target="_blank">Pixel\n'
+              'tethering instructions</a> require Data Saver to be off when using a\n'
+              "Wi-Fi hotspot. If you're testing on a Pixel with Data Saver enabled,\n"
+              "turn it off temporarily and restore it when you've finished\n"
+              'tethering.</p>\n'
+              '<p>Confirm that the hotspot is on after switching off Wi-Fi, with the\n'
+              'expected network name and a password. On the laptop, disconnect,\n'
+              'reconnect to that hotspot and try loading a new page. If your hotspot\n'
+              'turns itself off when idle, check its automatic shutoff setting where\n'
+              'available.</p>\n'
+              '<p>Mobile data and tethering allowances can differ. In fact, <a '
+              'href="https://www.samsung.com/us/support/troubleshoot/TSG10013009/" rel="nofollow noopener" '
+              'target="_blank">Samsung\'s\n'
+              'hotspot troubleshooting guide</a> notes that devices can still join the\n'
+              'hotspot after a tethering allowance is exhausted without gaining\n'
+              'internet access. Check the plan details with your carrier if every\n'
+              'connected device still fails, even when the phone can browse. Avoid\n'
+              'modifying APN settings or purchasing more data until you know what your\n'
+              'current plan covers.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/android-pixel-wifi-hotspot-settings.webp" '
+              'alt="Pixel phone displaying its Wi-Fi hotspot controls" width="1600" height="900" decoding="async" '
+              'loading="lazy"></figure>\n'
+              '<h2 id="compare-another-connection-to-the-same-phone">Compare another\n'
+              'connection to the same phone</h2>\n'
+              '<p>Try a second laptop or tablet if you have one. Disable mobile data on\n'
+              "that second device (if equipped) while testing so it can't fall back to\n"
+              'its own service. Restore the setting afterward.</p>\n'
+              '<p>If your phone and computer support USB tethering, test that\n'
+              'connection with a data-capable USB cable. On Pixel, connect the phone\n'
+              'and enable <strong>USB tethering</strong> under Hotspot &amp; tethering.\n'
+              "Google says Android USB tethering isn't supported on Mac computers.</p>\n"
+              '<p>On a compatible laptop, briefly disconnect other networks if needed\n'
+              "to make sure the USB connection is the one you're testing.</p>\n"
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Comparison</th>\n'
+              '<th>What it suggests</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>USB tethering works, Wi-Fi hotspot does not</td>\n'
+              '<td>Investigate Wi-Fi hotspot and client settings</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Neither tethering method works, phone browsing works</td>\n'
+              '<td>Check carrier policy and phone configuration</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Another laptop works over Wi-Fi</td>\n'
+              '<td>Focus on the original client</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<figure class="guide-figure"><img src="/images/howto/android-usb-tethering-laptop.webp" alt="Android '
+              'phone connected with a USB cable to a Windows laptop" width="1600" height="900" decoding="async" '
+              'loading="lazy"></figure>\n'
+              '<h2 id="when-only-the-windows-laptop-fails">When only the Windows laptop\n'
+              'fails</h2>\n'
+              '<p>In Windows 11, open <strong>Settings → Network &amp; internet → Wi-Fi\n'
+              '→ Manage known networks</strong>. Choose <strong>Forget</strong> for the\n'
+              'saved hotspot if you know its current password. Reconnect and test two\n'
+              'unrelated websites.</p>\n'
+              "<p>If Windows shows No internet but those websites are working, don't\n"
+              'treat the status icon alone as proof of an outage. If neither site\n'
+              'opens, use our <a href="/howto/wifi-connected-no-internet-windows/">Windows\n'
+              'Wi-Fi troubleshooting guide</a> to see whether the computer obtained a\n'
+              'usable network address. A workplace VPN or managed network policy may\n'
+              'also affect access. Consult your IT administrator before changing those\n'
+              'settings.</p>\n'
+              "<p>If all clients fail and the phone's mobile data works, note the\n"
+              'carrier, selected SIM, phone model, test times and whether USB tethering\n'
+              'worked before asking your carrier for help. This gives support more to\n'
+              'investigate than a hotspot icon.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="why-does-the-hotspot-work-on-4g-but-not-5g">Why does the hotspot\n'
+              'work on 4G but not 5G?</h3>\n'
+              '<p>The hotspot can only share a working upstream connection. Compare the\n'
+              "phone's browsing at the same location in each connection mode if your\n"
+              'device and carrier permit a choice. If only tethering fails on one mode,\n'
+              'ask the carrier about plan support. Restore the previous network\n'
+              'preference after the test.</p>\n'
+              '<h3 id="do-i-need-to-change-the-hotspot-password">Do I need to change\n'
+              'the hotspot password?</h3>\n'
+              '<p>Only if the connecting device has the wrong saved password or you\n'
+              'need to secure the hotspot. A successful Wi-Fi connection followed by no\n'
+              'internet usually needs another check. Keep password protection\n'
+              'enabled.</p>\n'
+              '<h3 id="will-changing-the-hotspot-frequency-fix-no-internet">Will\n'
+              'changing the hotspot frequency fix no internet?</h3>\n'
+              '<p>A different Wi-Fi band may help if the laptop cannot discover or\n'
+              'reliably connect to the hotspot. If the phone itself cannot open\n'
+              "webpages over cellular data, changing the hotspot band won't restore\n"
+              'cellular service.</p>\n'
+              '<h3 id="is-a-wi-fi-connection-always-shared-through-a-phones-hotspot">Is\n'
+              "a Wi-Fi connection always shared through a phone's hotspot?</h3>\n"
+              '<p>Some Android models, including supported Pixels and Galaxy devices,\n'
+              'can share another Wi-Fi connection. Menu availability varies. To check\n'
+              'whether cellular tethering works on your phone, switch off its Wi-Fi\n'
+              "first as above. If you're trying to share an existing Wi-Fi connection\n"
+              "instead, use the phone maker's instructions for that specific mode.</p>\n"
+              '<p><em>Checked against official support documentation. Photos are generated visual guides for the '
+              'documented steps; no hands-on device tests or measured results are claimed.</em></p>'},
     {'slug': 'kindle-wont-connect-to-wifi',
  'full_toc_labels': True,
  'reference_only': True,

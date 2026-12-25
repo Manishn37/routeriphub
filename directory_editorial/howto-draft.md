@@ -71,6 +71,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Fire TV Stick won’t connect to Wi-Fi](https://routeriphub.com/howto/fire-tv-stick-wont-connect-to-wifi/) | Read the network and internet connection results before changing settings. |
 | [Synology QuickConnect fails remotely](https://routeriphub.com/howto/synology-quickconnect-not-working/) | Verify local access, service status and DSM permissions. |
 | [Kindle won’t connect to Wi-Fi](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/) | Check device generation, compatible bands and service support. |
+| [Android hotspot connects but no internet](https://routeriphub.com/howto/android-hotspot-connected-no-internet/) | Test the phone’s mobile connection and tethering allowance first. |
 
 ### Wi-Fi, mesh and extenders
 
