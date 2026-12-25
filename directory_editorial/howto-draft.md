@@ -72,6 +72,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Synology QuickConnect fails remotely](https://routeriphub.com/howto/synology-quickconnect-not-working/) | Verify local access, service status and DSM permissions. |
 | [Kindle won’t connect to Wi-Fi](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/) | Check device generation, compatible bands and service support. |
 | [Android hotspot connects but no internet](https://routeriphub.com/howto/android-hotspot-connected-no-internet/) | Test the phone’s mobile connection and tethering allowance first. |
+| [Travel eSIM shows signal but no data](https://routeriphub.com/howto/travel-esim-connected-no-internet/) | Check the active data line and provider’s roaming requirements. |
 
 ### Wi-Fi, mesh and extenders
 

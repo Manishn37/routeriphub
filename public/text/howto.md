@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 60 guide posts
+Showing 61 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -73,6 +73,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Synology QuickConnect fails remotely](https://routeriphub.com/howto/synology-quickconnect-not-working/) | Verify local access, service status and DSM permissions. |
 | [Kindle won’t connect to Wi-Fi](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/) | Check device generation, compatible bands and service support. |
 | [Android hotspot connects but no internet](https://routeriphub.com/howto/android-hotspot-connected-no-internet/) | Test the phone’s mobile connection and tethering allowance first. |
+| [Travel eSIM shows signal but no data](https://routeriphub.com/howto/travel-esim-connected-no-internet/) | Check the active data line and provider’s roaming requirements. |
 
 ### Wi-Fi, mesh and extenders
 
@@ -124,6 +125,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Traveler checking a phone's mobile data line at an airport]](https://routeriphub.com/howto/travel-esim-connected-no-internet/)
+
+Mobile Connectivity Wi-Fi & Devices • Dec 25, 2026 • 6 min read • RouterIPHub
+
+## [Travel eSIM Connected but No Internet? Check Data Settings](https://routeriphub.com/howto/travel-esim-connected-no-internet/)
+
+Travel eSIM shows signal but pages won’t load? Check the active data SIM, roaming and plan settings on iPhone or Android without deleting your eSIM.
+
+Travel eSIMiPhoneAndroid
+
+ [Read Full Guide →](https://routeriphub.com/howto/travel-esim-connected-no-internet/)
 
 [[Image: Android phone beside a Windows 11 laptop with the wireless network list open]](https://routeriphub.com/howto/android-hotspot-connected-no-internet/)
 

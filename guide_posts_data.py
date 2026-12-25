@@ -414,6 +414,215 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'travel-esim-connected-no-internet',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Apple, Google, Samsung and eSIM provider documentation',
+ 'body_only': True,
+ 'faqs': [('Should I delete and reinstall my eSIM?',
+           'No, not as an ordinary troubleshooting step. Apple advises against erasing an eSIM unless directed by the '
+           'carrier. Keep the plan installed until the provider confirms how to reconnect or obtain a replacement. '
+           'Erasing it can leave you without access to your paid plan.'),
+          ('Why does my eSIM work on my phone but not on a laptop hotspot?',
+           'Tethering can be subject to specific plan restrictions. First establish that the phone can browse using '
+           'the travel eSIM. Then check whether tethering is included in your plan and follow your phone '
+           "manufacturer's hotspot instructions."),
+          ('Can I keep my regular number while using a travel eSIM?',
+           'Supported dual-SIM devices can keep your home SIM enabled alongside the travel plan. Set the travel plan '
+           "as the data line and check your home carrier's charges for calls, texts and roaming. If your home number "
+           'is not needed abroad, you can turn its line off temporarily instead of removing it.')],
+ 'url': '/howto/travel-esim-connected-no-internet/',
+ 'anchor_id': 'travel-esim-connected-no-internet',
+ 'featured': False,
+ 'badge': 'Mobile Connectivity',
+ 'category': 'Wi-Fi & Devices',
+ 'category_key': 'wifi',
+ 'meta_title': 'Travel eSIM Connected but No Internet? Check Data Settings',
+ 'meta_desc': 'Travel eSIM shows signal but pages won’t load? Check the active data SIM, roaming and plan settings on '
+              'iPhone or Android without deleting your eSIM.',
+ 'headline': 'Travel eSIM Connected but No Internet? Check Data Settings',
+ 'short_title': 'Travel eSIM Connected but No Internet? Check Data Settings',
+ 'excerpt': 'Travel eSIM shows signal but pages won’t load? Check the active data SIM, roaming and plan settings on '
+            'iPhone or Android without deleting your eSIM.',
+ 'date_published': '2026-12-25',
+ 'date_modified': '2026-12-25',
+ 'publish_timestamp': '2026-12-25T18:23:51+00:00',
+ 'read_time': '6 min read',
+ 'tags': ['Travel eSIM', 'iPhone', 'Android'],
+ 'image': '/images/howto/travel-esim-mobile-data-check.webp',
+ 'image_alt': "Traveler checking a phone's mobile data line at an airport",
+ 'inline_hero': True,
+ 'image_width': 1600,
+ 'image_height': 900,
+ 'body_html': '<p>If your travel eSIM shows a carrier name or signal bars but websites\n'
+              'won’t load, confirm the travel line is active and selected for mobile\n'
+              'data. Check its plan status, roaming requirements and network settings\n'
+              'using the provider’s instructions. Keep the eSIM installed while you\n'
+              'troubleshoot.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/travel-esim-mobile-data-check.webp" alt="Traveler '
+              'checking a phone\'s mobile data line at an airport" width="1600" height="900" decoding="async" '
+              'fetchpriority="high"></figure>\n'
+              '<h2 id="first-confirm-that-your-travel-plan-is-ready">First, confirm\n'
+              'that your travel plan is ready</h2>\n'
+              '<p>Find trusted Wi-Fi so you can open your eSIM provider’s app or\n'
+              'instructions. Check that your current country is covered, the plan is\n'
+              'active and its data allowance has not expired or been used up. Some\n'
+              'plans activate when they first connect to a supported network; others\n'
+              'have different start conditions.</p>\n'
+              '<p>Signal bars can indicate that a SIM has registered on a network. On a\n'
+              'dual-SIM phone, they may even belong to your home SIM. They do not tell\n'
+              'you which plan is supplying internet access.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you see</th>\n'
+              '<th>What to check</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Travel eSIM is enabled but data uses home SIM</td>\n'
+              '<td>The selected cellular data line and automatic SIM switching</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Travel line shows No Service</td>\n'
+              '<td>Coverage, activation and compatible partner network</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Travel line shows LTE or 5G but websites fail</td>\n'
+              '<td>Plan balance, roaming and provider settings</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Websites work but calls to home number fail</td>\n'
+              '<td>Voice support and home line settings</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>A data-only eSIM may not provide a local telephone number, ordinary\n'
+              'calls or SMS. If the travel eSIM never appeared in settings, check\n'
+              'installation and device compatibility with the provider first. On an\n'
+              'iPhone, Settings → General → About should show No SIM Restrictions next\n'
+              'to Carrier Lock if it is unlocked.</p>\n'
+              '<h2 id="select-your-travel-esim-for-mobile-data">Select your travel eSIM\n'
+              'for mobile data</h2>\n'
+              '<p>On an iPhone, open Settings → Cellular or Mobile Data, depending on\n'
+              'the region. Select the travel line, then check that <strong>Turn On This\n'
+              'Line</strong> is enabled. Go back to the cellular settings, open\n'
+              "Cellular Data or Mobile Data and choose your travel eSIM. Apple's <a "
+              'href="https://support.apple.com/en-in/118227" rel="nofollow noopener" target="_blank">travel eSIM '
+              'guide</a>\n'
+              'explains the line choices, including newer travel setup prompts.</p>\n'
+              '<p>Turn off Allow Cellular Data Switching if you do not want the phone\n'
+              'to automatically use the other line for data. Keeping the home SIM\n'
+              'active may still incur charges for calls, voicemail or texts, depending\n'
+              'on your carrier. Check its roaming rates.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Android device</th>\n'
+              '<th>Where to check the data line</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Google Pixel</td>\n'
+              '<td>Settings → Network &amp; internet → SIMs → Mobile data</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Samsung Galaxy</td>\n'
+              '<td>Settings → Connections → SIM manager → Mobile data (or preferred SIM\n'
+              'settings)</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>On Android, confirm the eSIM is enabled, mobile data is on, and the\n'
+              'travel line is selected for data. Turn off automatic data switching,\n'
+              'where available. On some Pixel models data can follow the line used for\n'
+              'a call, so make the connection test while you are not on a call. Menu\n'
+              'names and available controls depend on the device and carrier. <a '
+              'href="https://support.google.com/pixelphone/answer/9449293" rel="nofollow noopener" '
+              'target="_blank">Google’s\n'
+              'Pixel dual-SIM instructions</a> cover these options.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/travel-esim-select-mobile-data-line.webp" alt="Two '
+              'phones showing simplified home and travel mobile data line choices" width="1600" height="900" '
+              'decoding="async" loading="lazy"></figure>\n'
+              '<h2 id="check-roaming-and-apn-for-the-travel-line">Check roaming and APN\n'
+              'for the travel line</h2>\n'
+              '<p>Many international eSIM plans connect through a destination network\n'
+              'partner. Follow the instructions for your specific package about whether\n'
+              'Data Roaming should be enabled. Do not assume every travel eSIM needs\n'
+              'the same setting.</p>\n'
+              '<p>Keep data roaming off for the home line if you want to avoid using\n'
+              'its roaming data. Some Android devices have a single roaming control\n'
+              'rather than one per SIM. If yours does, consider temporarily disabling\n'
+              'the home SIM before enabling travel-plan roaming, provided you can\n'
+              'manage without incoming calls or verification texts on that number. Do\n'
+              'not delete either plan.</p>\n'
+              '<p>If your provider instructs you to set an APN (Access Point Name), use\n'
+              'its exact documented values for the travel eSIM. On supported iPhones,\n'
+              'the APN screen may be called Cellular Data Network or Mobile Data\n'
+              'Network; on Android, look for Access Point Names in the selected mobile\n'
+              "network's settings. If the fields are missing or locked, ask the\n"
+              'provider. Never copy APN values from an unrelated carrier.</p>\n'
+              '<h2 id="run-a-short-cellular-only-test">Run a short cellular-only\n'
+              'test</h2>\n'
+              '<ol type="1">\n'
+              '<li>Check that the travel plan is selected for mobile data and that your\n'
+              'home line is not being used for data.</li>\n'
+              '<li>Turn off Wi-Fi temporarily.</li>\n'
+              '<li>Open a new webpage in the phone’s browser. If one website fails,\n'
+              'check another.</li>\n'
+              '<li>Note whether the page loads and whether the travel line indicates\n'
+              'LTE, 4G or 5G.</li>\n'
+              '<li>Turn trusted Wi-Fi back on when you finish.</li>\n'
+              '</ol>\n'
+              '<p>If two unrelated websites load, the phone can reach the internet over\n'
+              "cellular. If only one app fails, investigate that app's connection\n"
+              'settings rather than resetting the eSIM.</p>\n'
+              '<h3 id="if-the-travel-line-still-has-no-service-or-data">If the travel\n'
+              'line still has no service or data</h3>\n'
+              '<p>Move to a spot where the provider says it has coverage. Try briefly\n'
+              'turning Airplane Mode on, then turning it off, or restarting the phone,\n'
+              'then repeat the cellular test. If automatic network selection fails,\n'
+              'choose a partner network manually only if your provider lists it, and\n'
+              'restore the recommended selection afterward.</p>\n'
+              '<p>On a dual-SIM phone, do not enable data roaming for the home line as\n'
+              'a way to solve the fault on the travel line. If you are relying on hotel\n'
+              'internet while you wait for help, our <a '
+              'href="/howto/wifi-connected-no-internet-android-iphone/">Wi-Fi\n'
+              'connected but no internet guide</a> covers faults with the Wi-Fi\n'
+              'connection itself.</p>\n'
+              '<p>If the package is active but the problem persists, record the phone\n'
+              'model, approximate location, travel plan, carrier name, signal indicator\n'
+              'and error message. Contact the eSIM provider over Wi-Fi and share the\n'
+              'details privately through its official support channel. Keep activation\n'
+              'QR codes, phone identifiers and account information out of public\n'
+              'posts.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="should-i-delete-and-reinstall-my-esim">Should I delete and\n'
+              'reinstall my eSIM?</h3>\n'
+              '<p>No, not as an ordinary troubleshooting step. Apple advises against\n'
+              'erasing an eSIM unless directed by the carrier. Keep the plan installed\n'
+              'until the provider confirms how to reconnect or obtain a replacement.\n'
+              'Erasing it can leave you without access to your paid plan.</p>\n'
+              '<h3 id="why-does-my-esim-work-on-my-phone-but-not-on-a-laptop-hotspot">Why\n'
+              'does my eSIM work on my phone but not on a laptop hotspot?</h3>\n'
+              '<p>Tethering can be subject to specific plan restrictions. First\n'
+              'establish that the phone can browse using the travel eSIM. Then check\n'
+              'whether tethering is included in your plan and follow your phone\n'
+              "manufacturer's hotspot instructions.</p>\n"
+              '<h3 id="can-i-keep-my-regular-number-while-using-a-travel-esim">Can I\n'
+              'keep my regular number while using a travel eSIM?</h3>\n'
+              '<p>Supported dual-SIM devices can keep your home SIM enabled alongside\n'
+              'the travel plan. Set the travel plan as the data line and check your\n'
+              "home carrier's charges for calls, texts and roaming. If your home number\n"
+              'is not needed abroad, you can turn its line off temporarily instead of\n'
+              'removing it.</p>\n'
+              '<p><em>Checked against official support documentation. Photos are generated visual guides for the '
+              'documented steps; no hands-on device tests or measured results are claimed.</em></p>'},
     {'slug': 'android-hotspot-connected-no-internet',
  'full_toc_labels': True,
  'reference_only': True,
