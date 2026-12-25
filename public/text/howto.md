@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 54 guide posts
+Showing 55 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -68,6 +68,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [HP printer offline after a router change](https://routeriphub.com/howto/hp-printer-offline-after-router-change/) | Check the printer’s current network and IP before changing printer settings. |
 | [Android Auto works with a cable but not wirelessly](https://routeriphub.com/howto/android-auto-works-usb-not-wireless/) | Check wireless compatibility and pairing with the vehicle parked. |
 | [Tapo camera works on Wi-Fi but not mobile data](https://routeriphub.com/howto/tapo-camera-wifi-not-mobile-data/) | Separate app permissions and remote connection problems. |
+| [iPhone hotspot missing in Windows](https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/) | Keep Personal Hotspot open and check compatibility. |
 
 ### Wi-Fi, mesh and extenders
 
@@ -118,6 +119,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: iPhone beside a Windows 11 laptop with the Wi-Fi network picker open]](https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/)
+
+Wi-Fi Troubleshooting Wi-Fi & Devices • Dec 25, 2026 • 5 min read • RouterIPHub
+
+## [iPhone Hotspot Not Showing on Windows 11? Try These Checks](https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/)
+
+iPhone hotspot not showing in Windows 11? Keep Personal Hotspot open, check compatibility and reconnect your laptop without resetting all network settings.
+
+iPhoneWindows 11Personal Hotspot
+
+ [Read Full Guide →](https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/)
 
 [[Image: TP-Link Archer-style router beside a laptop displaying the firmware upgrade panel]](https://routeriphub.com/howto/tp-link-router-security-update/)
 

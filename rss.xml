@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:34:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:23:43 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>iPhone Hotspot Not Showing on Windows 11? Try These Checks</title>
+      <link>https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/</guid>
+      <description>iPhone hotspot not showing in Windows 11? Keep Personal Hotspot open, check compatibility and reconnect your laptop without resetting all network settings.</description>
+      <pubDate>Fri, 25 Dec 2026 18:23:43 GMT</pubDate>
+    </item>
     <item>
       <title>TP-Link Router Security Update: Check Your Firmware</title>
       <link>https://routeriphub.com/howto/tp-link-router-security-update/</link>

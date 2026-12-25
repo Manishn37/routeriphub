@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/iphone-hotspot-not-showing-windows-11/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/iphone-hotspot-not-showing-windows-11.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/tp-link-router-security-update/",
       "has": [
         {
@@ -6021,6 +6033,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/tp-link-router-security-update/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/iphone-hotspot-not-showing-windows-11/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/iphone-hotspot-not-showing-windows-11.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/iphone-hotspot-not-showing-windows-11/>; rel=\"canonical\""
         }
       ]
     }

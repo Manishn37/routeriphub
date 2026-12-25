@@ -414,6 +414,215 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'iphone-hotspot-not-showing-windows-11',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Apple and Microsoft support documentation',
+ 'body_only': True,
+ 'faqs': [('Does Personal Hotspot need a Wi-Fi router?',
+           'No. The iPhone shares its mobile data connection over its own Wi-Fi network. Your laptop connects directly '
+           'to the phone, and the mobile carrier supplies internet access.'),
+          ('Why is my hotspot visible on a Mac but not Windows?',
+           'Apple devices can use Instant Hotspot for compatible account arrangements. For a Windows connection, '
+           "configure Allow Others to Join and look for the iPhone's Wi-Fi name. Compare the result with another "
+           'non-Apple device if possible.'),
+          ('Should I reset network settings on the iPhone?',
+           'Try the visibility and compatibility checks first. Restart both devices and check for available software '
+           "updates when you have a working connection. Apple's Reset Network Settings option may erase saved Wi-Fi "
+           'details and reset cellular, VPN and APN settings. Consult your administrator if the phone is managed. '
+           "Don't reset merely because your laptop can't see the hotspot.")],
+ 'url': '/howto/iphone-hotspot-not-showing-windows-11/',
+ 'anchor_id': 'iphone-hotspot-not-showing-windows-11',
+ 'featured': False,
+ 'badge': 'Wi-Fi Troubleshooting',
+ 'category': 'Wi-Fi & Devices',
+ 'category_key': 'wifi',
+ 'meta_title': 'iPhone Hotspot Not Showing on Windows 11? Try These Checks',
+ 'meta_desc': 'iPhone hotspot not showing in Windows 11? Keep Personal Hotspot open, check compatibility and reconnect '
+              'your laptop without resetting all network settings.',
+ 'headline': 'iPhone Hotspot Not Showing on Windows 11? Try These Checks',
+ 'short_title': 'iPhone Hotspot Not Showing on Windows 11? Try These Checks',
+ 'excerpt': 'iPhone hotspot not showing in Windows 11? Keep Personal Hotspot open, check compatibility and reconnect '
+            'your laptop without resetting all network settings.',
+ 'date_published': '2026-12-25',
+ 'date_modified': '2026-12-25',
+ 'publish_timestamp': '2026-12-25T18:23:43+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['iPhone', 'Windows 11', 'Personal Hotspot'],
+ 'image': '/images/howto/iphone-hotspot-not-showing-windows-11.webp',
+ 'image_alt': 'iPhone beside a Windows 11 laptop with the Wi-Fi network picker open',
+ 'inline_hero': True,
+ 'image_width': 1600,
+ 'image_height': 900,
+ 'body_html': '<p>If your iPhone hotspot is missing from the Windows 11 Wi-Fi list,\n'
+              'open Personal Hotspot on the iPhone, enable Allow Others to Join and\n'
+              "keep that screen open while Windows scans. If the network still doesn't\n"
+              'appear, check whether your iPhone has the Maximize Compatibility\n'
+              'option.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/iphone-hotspot-not-showing-windows-11.webp" '
+              'alt="iPhone beside a Windows 11 laptop with the Wi-Fi network picker open" width="1600" height="900" '
+              'decoding="async" fetchpriority="high"></figure>\n'
+              '<h2 id="make-the-iphone-hotspot-visible">Make the iPhone hotspot\n'
+              'visible</h2>\n'
+              '<p>First, confirm mobile data works on your iPhone. Briefly turn Wi-Fi\n'
+              'off and load a webpage over cellular data, if your plan permits. Turn\n'
+              'Wi-Fi back on before setting up the hotspot.</p>\n'
+              '<p>Keep the devices close together and make sure Airplane Mode is off.\n'
+              'Turn on Wi-Fi and Bluetooth on both devices.</p>\n'
+              '<ol type="1">\n'
+              '<li>On the iPhone, go to <strong>Settings → Personal Hotspot</strong>\n'
+              '(or <strong>Cellular → Personal Hotspot</strong>) and enable\n'
+              '<strong>Allow Others to Join</strong>.</li>\n'
+              '<li>Stay on that screen and note the device name and Wi-Fi password. The\n'
+              "network's name is normally the iPhone's name; you can confirm it in\n"
+              '<strong>Settings → General → About → Name</strong>.</li>\n'
+              '<li>On Windows 11, select the network, sound or battery icons in the\n'
+              'taskbar to open Quick Settings. Open the available Wi-Fi networks.</li>\n'
+              "<li>Select the iPhone's name and enter the hotspot password displayed on\n"
+              'the phone.</li>\n'
+              '</ol>\n'
+              '<p>Once the name appears, the discovery problem is solved. Windows\n'
+              'should show <strong>Connected</strong> after you join; open a fresh\n'
+              'webpage to verify internet access separately.</p>\n'
+              '<h2 id="what-if-the-iphones-name-is-still-missing">What if the iPhone\'s\n'
+              'name is still missing?</h2>\n'
+              "<p>Look for other networks in the Windows list. If your laptop can't see\n"
+              'any Wi-Fi networks, focus on its Wi-Fi adapter first.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What the Wi-Fi list shows</th>\n'
+              '<th>Next check</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Other networks appear, iPhone does not</td>\n'
+              '<td>Hotspot settings and compatibility</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>No networks appear</td>\n'
+              '<td>Windows Wi-Fi adapter and airplane mode</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>iPhone appears but connection is rejected</td>\n'
+              '<td>Correct hotspot password and saved profile</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Windows connects but websites fail</td>\n'
+              '<td>iPhone mobile data and carrier tethering allowance</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Apple\'s <a href="https://support.apple.com/en-us/119837" rel="nofollow noopener" '
+              'target="_blank">Personal\n'
+              'Hotspot troubleshooting guide</a> recommends enabling <strong>Maximize\n'
+              'Compatibility</strong> if available. On iPhone 12 and later, that mode\n'
+              'switches the hotspot to 2.4 GHz and WPA2-Personal security, which can\n'
+              'help a client that cannot use the normal hotspot settings.</p>\n'
+              '<p>Try it temporarily and scan again in Windows. If your laptop now sees\n'
+              'the phone, keep the compatibility setting only as long as needed; it can\n'
+              'affect speed and security. That result suggests a compatibility problem,\n'
+              "but doesn't tell you whether the frequency or security mode caused it.\n"
+              "Check the laptop maker's Wi-Fi driver updates before trying the normal\n"
+              'mode again.</p>\n'
+              '<figure class="guide-figure"><img '
+              'src="/images/howto/iphone-personal-hotspot-maximize-compatibility.webp" alt="iPhone Personal Hotspot '
+              'settings with Allow Others to Join and Maximize Compatibility enabled" width="1600" height="900" '
+              'decoding="async" loading="lazy"></figure>\n'
+              '<h2 id="try-the-hotspot-on-another-device">Try the hotspot on another\n'
+              'device</h2>\n'
+              '<p>If you have another phone or tablet, see whether it can discover and\n'
+              "join the iPhone's hotspot. Temporarily turn off mobile data on that\n"
+              "second device while testing websites so it can't use its own internet\n"
+              'connection. Restore it afterward.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Result</th>\n'
+              '<th>What it suggests</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Neither device sees the hotspot</td>\n'
+              '<td>iPhone settings or hotspot availability</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              "<td>Tablet sees it, Windows doesn't</td>\n"
+              '<td>Laptop discovery or compatibility</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Both devices join but cannot browse</td>\n'
+              '<td>Cellular connection or tethering</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>If Personal Hotspot is unavailable or missing from Settings, confirm\n'
+              'Cellular Data is enabled and ask whether your carrier permits tethering.\n'
+              'Some school or business phones may have management restrictions.</p>\n'
+              '<p>If only Windows fails to detect networks, try the Network and\n'
+              'Internet troubleshooter in the Windows <strong>Get Help</strong> app.\n'
+              'See also <a href="/howto/windows-11-wifi-disconnects-after-sleep/">what\n'
+              'to do if your Windows 11 Wi-Fi disconnects after sleep</a> if the\n'
+              'adapter disappears when the laptop wakes up.</p>\n'
+              '<h2 id="windows-sees-your-iphone-but-wont-join">Windows sees your iPhone\n'
+              "but won't join</h2>\n"
+              '<p>If the network is listed but Windows says the password is incorrect,\n'
+              'check the current iPhone hotspot password. If you choose to change it,\n'
+              'Apple requires at least eight ASCII characters; use a strong password\n'
+              'with ordinary English letters, numbers and supported punctuation. Any\n'
+              'connected clients will need the new password.</p>\n'
+              '<p>Open <strong>Settings → Network &amp; internet → Wi-Fi → Manage known\n'
+              "networks</strong> in Windows. If you're sure you know the current\n"
+              "password, choose <strong>Forget</strong> for the iPhone's saved network,\n"
+              'then reconnect to that hotspot. This removes the old connection profile\n'
+              'for just that network.</p>\n'
+              '<p>If the connection succeeds but websites still will not load, check\n'
+              "the phone's cellular connection again, then use our <a "
+              'href="/howto/wifi-connected-no-internet-windows/">Windows\n'
+              '11 connected-but-no-internet guide</a>.</p>\n'
+              '<h3 id="try-usb-when-you-need-to-get-online">Try USB when you need to\n'
+              'get online</h3>\n'
+              '<p>Apple\'s <a href="https://support.apple.com/en-us/111785" rel="nofollow noopener" '
+              'target="_blank">USB\n'
+              'tethering instructions</a> require current Apple Devices or iTunes for\n'
+              "Windows. You'll also need a data-capable USB cable.</p>\n"
+              '<p>Turn on Allow Others to Join and connect the iPhone to your Windows\n'
+              'PC. If a Trust This Computer prompt appears, accept it only on a\n'
+              'computer you trust. Check whether Windows gains internet access; if USB\n'
+              "works but Wi-Fi still doesn't, continue troubleshooting wireless\n"
+              'discovery.</p>\n'
+              "<p>Unplug the cable or turn off the hotspot when you're finished to\n"
+              'prevent unintended cellular data use.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/iphone-usb-tethering-windows.webp" alt="USB data '
+              'cable connecting an iPhone to a Windows laptop" width="1600" height="900" decoding="async" '
+              'loading="lazy"></figure>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="does-personal-hotspot-need-a-wi-fi-router">Does Personal Hotspot\n'
+              'need a Wi-Fi router?</h3>\n'
+              '<p>No. The iPhone shares its mobile data connection over its own Wi-Fi\n'
+              'network. Your laptop connects directly to the phone, and the mobile\n'
+              'carrier supplies internet access.</p>\n'
+              '<h3 id="why-is-my-hotspot-visible-on-a-mac-but-not-windows">Why is my\n'
+              'hotspot visible on a Mac but not Windows?</h3>\n'
+              '<p>Apple devices can use Instant Hotspot for compatible account\n'
+              'arrangements. For a Windows connection, configure Allow Others to Join\n'
+              "and look for the iPhone's Wi-Fi name. Compare the result with another\n"
+              'non-Apple device if possible.</p>\n'
+              '<h3 id="should-i-reset-network-settings-on-the-iphone">Should I reset\n'
+              'network settings on the iPhone?</h3>\n'
+              '<p>Try the visibility and compatibility checks first. Restart both\n'
+              'devices and check for available software updates when you have a working\n'
+              "connection. Apple's Reset Network Settings option may erase saved Wi-Fi\n"
+              'details and reset cellular, VPN and APN settings. Consult your\n'
+              "administrator if the phone is managed. Don't reset merely because your\n"
+              "laptop can't see the hotspot.</p>\n"
+              '<p><em>Checked against official support documentation. Photos are generated visual guides for the '
+              'documented steps; no hands-on device tests or measured results are claimed.</em></p>'},
     {'slug': 'tp-link-router-security-update',
  'full_toc_labels': True,
  'reference_only': True,
