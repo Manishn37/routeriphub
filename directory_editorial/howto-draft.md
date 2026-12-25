@@ -73,6 +73,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Kindle won’t connect to Wi-Fi](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/) | Check device generation, compatible bands and service support. |
 | [Android hotspot connects but no internet](https://routeriphub.com/howto/android-hotspot-connected-no-internet/) | Test the phone’s mobile connection and tethering allowance first. |
 | [Travel eSIM shows signal but no data](https://routeriphub.com/howto/travel-esim-connected-no-internet/) | Check the active data line and provider’s roaming requirements. |
+| [Roku won’t connect to hotel Wi-Fi](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/) | Complete Hotel & Dorm Connect and verify internet access. |
 
 ### Wi-Fi, mesh and extenders
 

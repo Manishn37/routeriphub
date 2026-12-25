@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [Roku Won’t Connect to Hotel Wi-Fi? How to Sign In](https://routeriphub.com/text/howto/roku-wont-connect-hotel-wifi.md) ([HTML](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/))
 - [Travel eSIM Connected but No Internet? Check Data Settings](https://routeriphub.com/text/howto/travel-esim-connected-no-internet.md) ([HTML](https://routeriphub.com/howto/travel-esim-connected-no-internet/))
 - [Android Hotspot Connected but No Internet? Check Mobile Data](https://routeriphub.com/text/howto/android-hotspot-connected-no-internet.md) ([HTML](https://routeriphub.com/howto/android-hotspot-connected-no-internet/))
 - [Kindle Won’t Connect to Wi-Fi? Check These Settings](https://routeriphub.com/text/howto/kindle-wont-connect-to-wifi.md) ([HTML](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/))

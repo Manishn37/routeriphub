@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 61 guide posts
+Showing 62 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -74,6 +74,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Kindle won’t connect to Wi-Fi](https://routeriphub.com/howto/kindle-wont-connect-to-wifi/) | Check device generation, compatible bands and service support. |
 | [Android hotspot connects but no internet](https://routeriphub.com/howto/android-hotspot-connected-no-internet/) | Test the phone’s mobile connection and tethering allowance first. |
 | [Travel eSIM shows signal but no data](https://routeriphub.com/howto/travel-esim-connected-no-internet/) | Check the active data line and provider’s roaming requirements. |
+| [Roku won’t connect to hotel Wi-Fi](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/) | Complete Hotel & Dorm Connect and verify internet access. |
 
 ### Wi-Fi, mesh and extenders
 
@@ -125,6 +126,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: A Roku television in a hotel room displaying the Hotel and Dorm Connect setup option]](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/)
+
+Streaming Devices Wi-Fi & Devices • Dec 25, 2026 • 6 min read • RouterIPHub
+
+## [Roku Won’t Connect to Hotel Wi-Fi? How to Sign In](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/)
+
+Roku won’t connect to hotel Wi-Fi? Use Hotel & Dorm Connect, complete the hotel sign-in on your phone, and check the streaming connection before a reset.
+
+RokuHotel Wi-FiStreaming
+
+ [Read Full Guide →](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/)
 
 [[Image: Traveler checking a phone's mobile data line at an airport]](https://routeriphub.com/howto/travel-esim-connected-no-internet/)
 
