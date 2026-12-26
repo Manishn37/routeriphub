@@ -30,3 +30,22 @@ LINKS += [('/howto/open-192-168-1-1-on-phone/',
   'Enter the verified IPv4 address directly.',
   'Enter the verified IPv4 address directly. See the <a href="/howto/open-192-168-1-1-on-phone/">phone-specific '
   'steps</a> if you are using iPhone or Android.')]
+
+LINKS += [('/howto/192-168-0-1-opens-wrong-router/',
+  '/ip/192-168-0-1/',
+  'Confirm the router’s identity and use the app if your model is managed there.',
+  'Confirm the router’s identity and use the app if your model is managed there. If <a '
+  'href="/howto/192-168-0-1-opens-wrong-router/">192.168.0.1 opens the wrong router</a>, find the intended device’s '
+  'current address.'),
+ ('/howto/192-168-0-1-opens-wrong-router/',
+  '/howto/two-routers-access-point-mode/',
+  'The secondary access point has its own management address, which isn’t the client’s gateway.',
+  'The secondary access point has its own management address, which isn’t the client’s gateway. See what to do when <a '
+  'href="/howto/192-168-0-1-opens-wrong-router/">the gateway opens the wrong router</a>.'),
+ ('/howto/192-168-0-1-opens-wrong-router/',
+  '/howto/access-my-router-settings-page/',
+  'If it belongs to a different router, connect to the right network or use the separately assigned management address '
+  'for the device you want.',
+  'If it belongs to a different router, connect to the right network or use the separately assigned management address '
+  'for the device you want. Follow <a href="/howto/192-168-0-1-opens-wrong-router/">these wrong-router login '
+  'checks</a>.')]

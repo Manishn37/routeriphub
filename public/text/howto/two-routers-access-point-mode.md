@@ -26,7 +26,7 @@ The cable alone doesn’t determine how the second box behaves. A WAN port in **
 
 ## Verifying Zero Double NAT
 
-Start with a client on the second router’s Wi-Fi. In the client’s network details, check the IP, subnet and **Router** or **Default Gateway** field. In the example above, the client should receive an address in the main subnet and show `192.168.1.1` as its gateway. The secondary access point has its own management address, which isn’t the client’s gateway.
+Start with a client on the second router’s Wi-Fi. In the client’s network details, check the IP, subnet and **Router** or **Default Gateway** field. In the example above, the client should receive an address in the main subnet and show `192.168.1.1` as its gateway. The secondary access point has its own management address, which isn’t the client’s gateway. See what to do when [the gateway opens the wrong router](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/).
 
 | What you see | What to check next |
 | --- | --- |
@@ -56,7 +56,7 @@ Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Sources: ASUS and TP-Link access-point setup documentation
+Sources ASUS and TP-Link access-point setup documentation
 
 Updated Dec 18, 2026
 

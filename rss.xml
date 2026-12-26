@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:33:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:33:54 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Why Does 192.168.0.1 Open the Wrong Router?</title>
+      <link>https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/</guid>
+      <description>See why 192.168.0.1 opens your ISP gateway or another router. Find the right login page when two routers, an access point or a mesh system share your home.</description>
+      <pubDate>Sat, 26 Dec 2026 05:33:54 GMT</pubDate>
+    </item>
     <item>
       <title>How to Open 192.168.1.1 on Your Phone</title>
       <link>https://routeriphub.com/howto/open-192-168-1-1-on-phone/</link>

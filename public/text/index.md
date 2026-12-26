@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [Why Does 192.168.0.1 Open the Wrong Router?](https://routeriphub.com/text/howto/192-168-0-1-opens-wrong-router.md) ([HTML](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/))
 - [How to Open 192.168.1.1 on Your Phone](https://routeriphub.com/text/howto/open-192-168-1-1-on-phone.md) ([HTML](https://routeriphub.com/howto/open-192-168-1-1-on-phone/))
 - [Roku Won’t Connect to Hotel Wi-Fi? How to Sign In](https://routeriphub.com/text/howto/roku-wont-connect-hotel-wifi.md) ([HTML](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/))
 - [Travel eSIM Connected but No Internet? Check Data Settings](https://routeriphub.com/text/howto/travel-esim-connected-no-internet.md) ([HTML](https://routeriphub.com/howto/travel-esim-connected-no-internet/))

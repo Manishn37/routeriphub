@@ -31,10 +31,10 @@ Start with the network you’re connected to. The **Default Gateway** or **Route
 
 | Your setup | Where to start | What confirms you found the right device |
 | --- | --- | --- |
-| A home router you set up yourself | Look up the active connection’s gateway. [192.168.1.1](/ip/192-168-1-1/) and [192.168.0.1](/ip/192-168-0-1/) are examples, not addresses to cycle through. | The page identifies the expected brand, model or provider. |
+| A home router you set up yourself | Look up the active connection’s gateway. [192.168.1.1](https://routeriphub.com/ip/192-168-1-1/) and [192.168.0.1](https://routeriphub.com/ip/192-168-0-1/) are examples, not addresses to cycle through. | The page identifies the expected brand, model or provider. |
 | An ASUS router with web management | Follow [ASUS’s Web GUI instructions](https://www.asus.com/support/faq/1005263/) for its documented hostname or current LAN address. | The ASUS sign-in or setup screen loads. |
-| An Xfinity gateway | If your model supports the Admin Tool access toggle, check it in the Xfinity app before trying [10.0.0.1](/ip/10-0-0-1/). Older models do not necessarily have this toggle. | The Xfinity Admin Tool appears; don’t change an access setting unless you manage the gateway and need it. |
-| Separate router and access point | Use the main router’s connected-device list or the secondary unit’s documented discovery method. See [two-router access point mode](/howto/two-routers-access-point-mode/). | The device name or model matches the unit you want, even if the address differs from your default gateway. |
+| An Xfinity gateway | If your model supports the Admin Tool access toggle, check it in the Xfinity app before trying [10.0.0.1](https://routeriphub.com/ip/10-0-0-1/). Older models do not necessarily have this toggle. | The Xfinity Admin Tool appears; don’t change an access setting unless you manage the gateway and need it. |
+| Separate router and access point | Use the main router’s connected-device list or the secondary unit’s documented discovery method. See [two-router access point mode](https://routeriphub.com/howto/two-routers-access-point-mode/). | The device name or model matches the unit you want, even if the address differs from your default gateway. |
 
 The factory address printed on a label may no longer apply if someone changed the router’s LAN address or its operating mode.
 
@@ -137,7 +137,7 @@ Use the operating system’s network details rather than assuming a common IP. P
 4. Find **Router**.
 5. Enter that address in your browser.
 
-Enter the address in the browser and verify the expected login page or status screen before signing in. If Android doesn’t show a gateway on your model, use another device on the same network or the [router IP discovery guide](/find-router-ip/). Some gateways can route traffic without exposing a local web interface.
+Enter the address in the browser and verify the expected login page or status screen before signing in. If Android doesn’t show a gateway on your model, use another device on the same network or the [router IP discovery guide](https://routeriphub.com/find-router-ip/). Some gateways can route traffic without exposing a local web interface.
 
 ## If the Settings Page Will Not Open
 
@@ -165,7 +165,7 @@ Incorrect examples
 
 ### 3. Confirm the address before trying another
 
-If the page times out, check whether the active connection still has the expected gateway. If it belongs to a different router, connect to the right network or use the separately assigned management address for the device you want. For a confirmed `192.168.1.1` timeout, use the [address-specific troubleshooting guide](/howto/why-is-192-168-1-1-not-working/).
+If the page times out, check whether the active connection still has the expected gateway. If it belongs to a different router, connect to the right network or use the separately assigned management address for the device you want. Follow [these wrong-router login checks](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/). For a confirmed `192.168.1.1` timeout, use the [address-specific troubleshooting guide](https://routeriphub.com/howto/why-is-192-168-1-1-not-working/).
 
 ### 4. Check whether your VPN or proxy blocks local access
 
@@ -240,7 +240,7 @@ Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Sources: ASUS Web GUI, Xfinity Admin Tool and Microsoft ipconfig documentation
+Sources ASUS Web GUI, Xfinity Admin Tool and Microsoft ipconfig documentation
 
 Updated Dec 18, 2026
 

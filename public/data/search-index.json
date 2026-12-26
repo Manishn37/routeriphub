@@ -1,5 +1,13 @@
 [
   {
+    "title": "Why Does 192.168.0.1 Open the Wrong Router?",
+    "category": "Setup Guide",
+    "badge": "Router Login",
+    "url": "/howto/192-168-0-1-opens-wrong-router/",
+    "snippet": "See why 192.168.0.1 opens your ISP gateway or another router. Find the right login page when two routers, an access point or a mesh system share your home.",
+    "keywords": "why does 192.168.0.1 open the wrong router? 192 168 0 1 opens wrong router 192.168.0.1 access point isp gateway"
+  },
+  {
     "title": "How to Open 192.168.1.1 on Your Phone",
     "category": "Setup Guide",
     "badge": "Router Login",

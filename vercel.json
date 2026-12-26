@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/192-168-0-1-opens-wrong-router/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/192-168-0-1-opens-wrong-router.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/open-192-168-1-1-on-phone/",
       "has": [
         {
@@ -6327,6 +6339,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/open-192-168-1-1-on-phone/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/192-168-0-1-opens-wrong-router/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/192-168-0-1-opens-wrong-router.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/>; rel=\"canonical\""
         }
       ]
     }
