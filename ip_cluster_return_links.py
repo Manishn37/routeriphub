@@ -49,3 +49,15 @@ LINKS += [('/howto/192-168-0-1-opens-wrong-router/',
   'If it belongs to a different router, connect to the right network or use the separately assigned management address '
   'for the device you want. Follow <a href="/howto/192-168-0-1-opens-wrong-router/">these wrong-router login '
   'checks</a>.')]
+
+LINKS += [('/howto/access-cable-modem-behind-router/',
+  '/ip/192-168-100-1/',
+  'Some cable modems show status without signing in. Others require a separate management login.',
+  'Some cable modems show status without signing in. Others require a separate management login. If the modem sits '
+  'behind a separate router, follow the <a href="/howto/access-cable-modem-behind-router/">cable modem access '
+  'steps</a>.'),
+ ('/howto/access-cable-modem-behind-router/',
+  '/howto/router-keeps-restarting/',
+  'Record the internet status shown there and the lights on the modem or fiber box.',
+  'Record the internet status shown there and the lights on the modem or fiber box. For a standalone cable modem, see '
+  '<a href="/howto/access-cable-modem-behind-router/">how to reach its status page behind a router</a>.')]

@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 64 guide posts
+Showing 65 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -46,6 +46,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [LPB Piso WiFi won’t show the portal](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/) | Find the customer page for your session and check the pause option. |
 | [Open 192.168.1.1 on your phone](https://routeriphub.com/howto/open-192-168-1-1-on-phone/) | Find your phone’s gateway, open the correct router page and check browser warnings. |
 | [192.168.0.1 opens the wrong router](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/) | Distinguish the ISP gateway from an access point or second router. |
+| [Access a cable modem behind a router](https://routeriphub.com/howto/access-cable-modem-behind-router/) | Find the modem status page without confusing it with the Wi-Fi router. |
 
 ### Slow or dropped connections
 
@@ -128,6 +129,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Separate cable modem connected to a Wi-Fi router by Ethernet with the coaxial line entering the modem]](https://routeriphub.com/howto/access-cable-modem-behind-router/)
+
+Router Login Network Access • Dec 26, 2026 • 6 min read • RouterIPHub
+
+## [Access Your Cable Modem Behind a Router (192.168.100.1)](https://routeriphub.com/howto/access-cable-modem-behind-router/)
+
+Open 192.168.100.1 through your Wi-Fi router, check that you’ve reached the cable modem and decide when a direct Ethernet connection is worth trying.
+
+192.168.100.1Cable ModemDOCSIS
+
+ [Read Full Guide →](https://routeriphub.com/howto/access-cable-modem-behind-router/)
 
 [[Image: Home network with an ISP gateway downstairs and wired access point upstairs, labeled with separate management addresses]](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/)
 

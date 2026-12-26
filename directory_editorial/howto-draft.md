@@ -45,6 +45,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [LPB Piso WiFi won’t show the portal](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/) | Find the customer page for your session and check the pause option. |
 | [Open 192.168.1.1 on your phone](https://routeriphub.com/howto/open-192-168-1-1-on-phone/) | Find your phone’s gateway, open the correct router page and check browser warnings. |
 | [192.168.0.1 opens the wrong router](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/) | Distinguish the ISP gateway from an access point or second router. |
+| [Access a cable modem behind a router](https://routeriphub.com/howto/access-cable-modem-behind-router/) | Find the modem status page without confusing it with the Wi-Fi router. |
 
 ### Slow or dropped connections
 

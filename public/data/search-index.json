@@ -1,5 +1,13 @@
 [
   {
+    "title": "Access Your Cable Modem Behind a Router (192.168.100.1)",
+    "category": "Setup Guide",
+    "badge": "Router Login",
+    "url": "/howto/access-cable-modem-behind-router/",
+    "snippet": "Open 192.168.100.1 through your Wi-Fi router, check that you\u2019ve reached the cable modem and decide when a direct Ethernet connection is worth trying.",
+    "keywords": "access your cable modem behind a router (192.168.100.1) access cable modem behind router 192.168.100.1 cable modem docsis"
+  },
+  {
     "title": "Why Does 192.168.0.1 Open the Wrong Router?",
     "category": "Setup Guide",
     "badge": "Router Login",
