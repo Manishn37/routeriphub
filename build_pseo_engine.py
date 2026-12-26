@@ -13248,7 +13248,7 @@ def render_netgear_extender_guide(*, portal):
          netgear_guides.IP_BODY, netgear_guides.IP_FAQ)
     )
     canonical = "https://routeriphub.com" + route
-    date = netgear_guides.UPDATED
+    date = netgear_guides.UPDATED if portal else netgear_guides.IP_UPDATED
     faq_html, faq_schema = netgear_guides.render_faqs(faqs)
     category, category_url = ("Wi-Fi Extenders", "/extenders/") if portal else ("IP Directory", "/ip/")
     breadcrumbs = [("Home", "/"), (category, category_url),
@@ -13274,18 +13274,21 @@ def render_netgear_extender_guide(*, portal):
         {simulator}
         {faq_html}
         <p>RouterIPHub is an independent reference and is not affiliated with NETGEAR.</p>
+        {"" if portal else "<p><em>Checked against manufacturer documentation. Images are generated visual guides; worked addresses are illustrative, and no hands-on testing or measured results are claimed.</em></p>"}
       </div>
     </main>
     """
-    og_slug = "extenders/mywifiext-net-before-after-pairing-ip.webp"
+    og_slug = "extenders/mywifiext-net-before-after-pairing-ip.webp" if portal else "ip/netgear-extender-find-current-ip.webp"
     og_file = os.path.join(PUBLIC_DIR, "images", og_slug)
     og_url = f"https://routeriphub.com/images/{og_slug}" if os.path.isfile(og_file) else None
     if og_url:
         tech_schema["image"] = og_url
-    return (get_header(title, desc, canonical, active_nav="extenders" if portal else "ip",
+    header = get_header(title, desc, canonical, active_nav="extenders" if portal else "ip",
                        breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, faq_schema],
-                       og_image=og_url, og_type="article")
-            + content + get_footer())
+                       og_image=og_url, og_image_alt=None if portal else "Wall-plug extender next to laptop displaying sample connected-device addresses", og_type="article")
+    if not portal:
+        header = header.replace('<meta property="og:image:width" content="1200">', '<meta property="og:image:width" content="1600">').replace('<meta property="og:image:height" content="675">', '<meta property="og:image:height" content="900">')
+    return header + content + get_footer()
 
 
 def generate_custom_192_168_1_250_page():
@@ -23126,7 +23129,7 @@ def generate_sitemaps():
     # 1. ips.xml: Only publish dates for verified editorial revisions.
     from ip_app_guides import GUIDES, EDITED
     ip_updated = {
-        "192-168-1-250": "2026-12-25",
+        "192-168-1-250": netgear_guides.IP_UPDATED,
         "10-0-0-1": "2026-12-25",
         **{ip.replace(".", "-"): EDITED for ip in GUIDES},
         "192-168-100-1": "2026-12-25",
@@ -23531,6 +23534,8 @@ def update_search_index():
                 "snippet": "Compare the Xfinity app and local Admin Tool, enable access where supported, and troubleshoot login and Bridge Mode.",
                 "keywords": "10.0.0.1 10-0-0-1 login admin gateway router setup troubleshooting xfinity comcast cisco"
             })
+        elif ip_item["slug"] == "192-168-1-250":
+            search_index.append({"title": netgear_guides.IP_TITLE, "category": "Gateway IP", "badge": "192.168.1.250", "url": netgear_guides.IP_URL, "snippet": netgear_guides.IP_DESC, "keywords": "192.168.1.250 192-168-1-250 netgear extender IP login device list"})
         else:
             search_index.append({
                 "title": f"{ip_item['ip']} Default Gateway Hub",

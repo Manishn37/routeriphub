@@ -110,7 +110,7 @@ Normal HTML pages remain available. Interactive tools are HTML-only.
 - [192.168.0.1: Router Login, Default Passwords & Setup Guide](https://routeriphub.com/text/ip/192-168-0-1.md) ([HTML](https://routeriphub.com/ip/192-168-0-1/))
 - [192.168.1.1: Router Login, Default Passwords & Setup Guide](https://routeriphub.com/text/ip/192-168-1-1.md) ([HTML](https://routeriphub.com/ip/192-168-1-1/))
 - [192.168.1.2: Secondary Router, AP Login & Setup Guide](https://routeriphub.com/text/ip/192-168-1-2.md) ([HTML](https://routeriphub.com/ip/192-168-1-2/))
-- [192.168.1.250 Not Working? Find Your NETGEAR Extender’s IP](https://routeriphub.com/text/ip/192-168-1-250.md) ([HTML](https://routeriphub.com/ip/192-168-1-250/))
+- [192.168.1.250: Find Your NETGEAR Extender IP After Setup](https://routeriphub.com/text/ip/192-168-1-250.md) ([HTML](https://routeriphub.com/ip/192-168-1-250/))
 - [192.168.1.254: Gateway Login, Access Code & Setup Guide](https://routeriphub.com/text/ip/192-168-1-254.md) ([HTML](https://routeriphub.com/ip/192-168-1-254/))
 - [192.168.10.1 — Router Admin Login, Default Credentials & Setup Guide](https://routeriphub.com/text/ip/192-168-10-1.md) ([HTML](https://routeriphub.com/ip/192-168-10-1/))
 - [192.168.100.1: Cable Modem Status, ONT Login & Signal Guide](https://routeriphub.com/text/ip/192-168-100-1.md) ([HTML](https://routeriphub.com/ip/192-168-100-1/))

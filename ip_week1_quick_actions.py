@@ -59,7 +59,7 @@ def insert_panel(text, slug):
     if slug == "192-168-1-1":
         return require_sub(text, r'(<h2 id="quick-login-check">.*?</h2>\s*<p>.*?</p>)', lambda m: m[0]+"\n"+block, re.S)
     if slug == "192-168-1-250":
-        return replace_once(text, "<h2>Find the extender’s current IP without resetting it</h2>", block+"\n<h2>Find the extender’s current IP without resetting it</h2>")
+        return require_sub(text, r'(<h2[^>]*>Find the extender\s+in your router’s device list</h2>)', lambda m: block+"\n"+m[0])
     if slug == "192-168-50-1":
         return require_sub(text, r'(<section id="quick-answer"[^>]*>.*?)(</section>)', lambda m: m[1]+block+"\n        "+m[2], re.S)
     return require_sub(text, r'(<aside aria-label="Quick Summary"[^>]*>.*?)(</aside>)', lambda m: m[1]+block+"\n        "+m[2], re.S)
@@ -95,11 +95,16 @@ def accurate_claims(text, slug):
 
 def apply_page(text, slug):
     text = accurate_claims(insert_panel(text, slug), slug)
+    if slug == "192-168-1-250":
+        from netgear_extender_guides import IP_UPDATED
+        date = IP_UPDATED
+    else:
+        date = DATE
     # Fixed editorial date: future rebuilds must not pretend to update this content.
-    text = re.sub(r'("dateModified": ")[^"]+(")', rf'\g<1>{DATE}\g<2>', text, count=1)
+    text = re.sub(r'("dateModified": ")[^"]+(")', rf'\g<1>{date}\g<2>', text, count=1)
     text = re.sub(r'(<time datetime=")[^"]+(" class="byline-date">)[^<]+(</time>)', rf'\g<1>{DATE}\g<2>{DISPLAY_DATE}\g<3>', text, count=1)
     if slug == "192-168-1-250":
-        text = re.sub(r'(· Updated <time datetime=")[^"]+(">)[^<]+(</time>)', rf'\g<1>{DATE}\g<2>{DATE}\g<3>', text, count=1)
+        text = re.sub(r'(· Updated <time datetime=")[^"]+(">)[^<]+(</time>)', rf'\g<1>{date}\g<2>{date}\g<3>', text, count=1)
     return text
 
 

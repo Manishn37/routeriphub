@@ -61,3 +61,5 @@ LINKS += [('/howto/access-cable-modem-behind-router/',
   'Record the internet status shown there and the lights on the modem or fiber box.',
   'Record the internet status shown there and the lights on the modem or fiber box. For a standalone cable modem, see '
   '<a href="/howto/access-cable-modem-behind-router/">how to reach its status page behind a router</a>.')]
+
+LINKS += [('/ip/192-168-1-250/', '/find-router-ip/', 'The address shown next to <strong>Router</strong> is your gateway IP.', 'The address shown next to <strong>Router</strong> is your gateway IP. It identifies your main router, not necessarily a secondary device. See <a href="/ip/192-168-1-250/">how to find the NETGEAR extender’s current IP</a>.')]

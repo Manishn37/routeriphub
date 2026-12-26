@@ -53,7 +53,7 @@ Get-NetRoute -DestinationPrefix '0.0.0.0/0' | Select-Object -ExpandProperty Next
 2. Tap **Wi-Fi**.
 3. Ensure you are connected to the network, then tap the blue **(i)** info icon to the right of the network name.
 4. Scroll down to the **IPv4 Address** section.
-5. The address shown next to **Router** is your gateway IP. See [how to open the router page on your phone](https://routeriphub.com/howto/open-192-168-1-1-on-phone/).
+5. The address shown next to **Router** is your gateway IP. It identifies your main router, not necessarily a secondary device. See [how to find the NETGEAR extender’s current IP](https://routeriphub.com/ip/192-168-1-250/). See [how to open the router page on your phone](https://routeriphub.com/howto/open-192-168-1-1-on-phone/).
 
 ## 4. Find Router IP on Android
 
