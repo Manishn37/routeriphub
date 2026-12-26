@@ -22171,7 +22171,10 @@ def generate_tool_pages():
 
         # Tool specific UI embedding
         tool_ui = ""
-        if slug == "subnet-calculator":
+        if slug == "router-login-troubleshooter":
+            from router_login_tool import UI
+            tool_ui = UI
+        elif slug == "subnet-calculator":
             tool_ui = """
       <div class="tool-card">
         <div class="tool-grid-2">
@@ -22562,7 +22565,10 @@ def generate_tool_pages():
 
         # Rich SEO & Educational Content with <h2> headings
         tool_editorial = ""
-        if slug == "subnet-calculator":
+        if slug == "router-login-troubleshooter":
+            from router_login_tool import EDITORIAL
+            tool_editorial = EDITORIAL
+        elif slug == "subnet-calculator":
             tool_editorial = """
       <section style="margin-top: 3.5rem;">
         <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);">How to Use the IPv4 Subnet Calculator</h2>
@@ -23080,6 +23086,9 @@ def generate_tool_pages():
             schemas_json_ld=[web_app_schema],
             include_tools=True,
         ) + wrapped_content + get_footer()
+        if slug == "router-login-troubleshooter":
+            full_html = full_html.replace("Zero-Log / Client-Side", "Selections processed locally")
+            full_html = "\n".join(line.rstrip() for line in full_html.split("\n"))
         with open(os.path.join(tool_dir, "index.html"), "w", encoding="utf-8") as f:
             f.write(full_html)
 
@@ -23902,6 +23911,7 @@ RouterIPHub indexes {model_count} specific router models, {brand_count} major ha
 - [Hardware Brand Directories](https://routeriphub.com/brands/): Master index across {brand_count} major networking hardware manufacturers including Netgear, TP-Link, ASUS, Linksys, and MikroTik.
 - [Private IP Gateway Hubs](https://routeriphub.com/ip/): Comprehensive diagnostic guides for RFC 1918 gateway subnets including 192.168.1.1, 192.168.0.1, 10.0.0.1, 192.168.100.1, and 192.168.1.254.
 - [Interactive Networking Utilities](https://routeriphub.com/tools/): Browser-based networking tools including Subnet Calculator, Wi-Fi QR Code Generator, IP Address Checker, and DNS Propagation Tester.
+- [Router Login Troubleshooter](https://routeriphub.com/tools/router-login-troubleshooter/): Guided next steps for router login problems based on device type and symptom, without probing the local network.
 - [Wi-Fi Range Extenders Directory](https://routeriphub.com/extenders/): Setup portals, fallback IPs (192.168.1.250, 192.168.0.254), and pairing diagnostics for Netgear, TP-Link, and Linksys extenders.
 - [Gateway IP Discovery Guide](https://routeriphub.com/find-router-ip/): Platform-specific terminal commands (Windows, macOS, Linux, iOS, Android) to determine local gateway addresses.
 - [Router Setup & Reset Guides](https://routeriphub.com/howto/): Complete guides archive covering router settings access, Wi-Fi passwords, factory resets, Access Point mode, DNS, Wi-Fi 7, and ONT bridging.
@@ -24121,6 +24131,8 @@ def main():
     apply_extender_editorial_releases(PUBLIC_DIR)
     generate_author_and_about_pages()
     generate_tool_pages()
+    from router_login_tool import apply_hub as apply_router_login_tool_hub
+    apply_router_login_tool_hub(PUBLIC_DIR)
     generate_trust_and_legal_pages(PUBLIC_DIR, get_header, get_footer)
     generate_static_guide_pages(ROOT_DIR, PUBLIC_DIR, get_header, get_footer)
     sync_homepage()

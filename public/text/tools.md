@@ -7,7 +7,15 @@ Canonical HTML: https://routeriphub.com/tools/
 
 Instant, client-side networking utilities engineered for real-life utility. 100% private: no data or passwords ever leave your browser.
 
-[IP Address Checker](https://routeriphub.com/tools/#ip-checker) [DNS Propagation](https://routeriphub.com/tools/#dns-prop) [Wi-Fi QR Generator](https://routeriphub.com/tools/#wifi-qr) [Subnet Calculator](https://routeriphub.com/tools/#subnet-calc) [WPA3 Password Generator](https://routeriphub.com/tools/#pass-gen) [Port Forwarding Directory](https://routeriphub.com/tools/#port-dir) [Gateway Probe](https://routeriphub.com/tools/#gw-probe) [CIDR Cheat-Sheet](https://routeriphub.com/tools/#subnet-cheat-sheet) [Open-Source Router Dataset (GitHub)](https://github.com/routeriphub/default-router-ip-database)
+[Router Login Troubleshooter](https://routeriphub.com/tools/router-login-troubleshooter/) [IP Address Checker](https://routeriphub.com/tools/#ip-checker) [DNS Propagation](https://routeriphub.com/tools/#dns-prop) [Wi-Fi QR Generator](https://routeriphub.com/tools/#wifi-qr) [Subnet Calculator](https://routeriphub.com/tools/#subnet-calc) [WPA3 Password Generator](https://routeriphub.com/tools/#pass-gen) [Port Forwarding Directory](https://routeriphub.com/tools/#port-dir) [Gateway Probe](https://routeriphub.com/tools/#gw-probe) [CIDR Cheat-Sheet](https://routeriphub.com/tools/#subnet-cheat-sheet) [Open-Source Router Dataset (GitHub)](https://github.com/routeriphub/default-router-ip-database)
+
+Guided help
+
+## Can't open your router's settings?
+
+Choose what you see, get a safe next step, and find the right guide. No scanning, passwords, or guesses.
+
+ [Start router login troubleshooting →](https://routeriphub.com/tools/router-login-troubleshooter/)
 
 ## 1. Instant Wi-Fi QR Code Generator & Sign Maker
 

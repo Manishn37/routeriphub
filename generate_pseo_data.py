@@ -818,6 +818,13 @@ EXTENDER_PROFILES = [
 
 TOOL_PAGES = [
     {
+        "slug": "router-login-troubleshooter",
+        "title": "Router Login Troubleshooter",
+        "short_title": "Router Login Troubleshooter",
+        "desc": "Get the right next step when your router login page won't open, opens the wrong router, rejects your password or shows a security warning.",
+        "icon": "radar"
+    },
+    {
         "slug": "subnet-calculator",
         "title": "IPv4 CIDR Subnet Calculator",
         "short_title": "Subnet Calculator",

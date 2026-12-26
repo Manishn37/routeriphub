@@ -375,6 +375,7 @@ Website: https://routeriphub.com
 - [RANGEXTD Extender (192.168.188.1)](https://routeriphub.com/extenders/rangextd-extender/): Fallback IP 192.168.188.1 (http://192.168.188.1 / http://192.168.188.1). Default credentials: admin / admin.
 
 ## 6. Interactive Network Utilities
+- [Router Login Troubleshooter](https://routeriphub.com/tools/router-login-troubleshooter/): Get the right next step when your router login page won't open, opens the wrong router, rejects your password or shows a security warning.
 - [IPv4 CIDR Subnet Calculator](https://routeriphub.com/tools/subnet-calculator/): Calculate network ID, broadcast address, CIDR prefix (/8 to /30), usable host range, and binary subnet masks in real time.
 - [Wi-Fi QR Code Generator & Printable Card](https://routeriphub.com/tools/wifi-qr-code/): Create encrypted WPA2/WPA3 QR codes for seamless smartphone guest network logins. Download high-resolution PNG or printable sign.
 - [Local Router Gateway Auto-Detector](https://routeriphub.com/tools/detect-gateway/): Browser-based WebRTC and local probe utility that detects your active gateway subnet (192.168.1.1, 192.168.0.1, or 10.0.0.1).

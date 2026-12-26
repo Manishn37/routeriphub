@@ -3118,5 +3118,13 @@
     "url": "/howto/tp-link-deco-ethernet-backhaul/",
     "snippet": "If Wi-Fi works downstairs but crawls upstairs, open the Deco app\u2019s network map, tap the upstairs unit, and check whether it connects by Ethernet or Wi-Fi. If you\u2019ve already plugged in a cable but the app still shows Wi-Fi, test the wired path before changing settings or resetting anything.",
     "keywords": "tp-link deco slow upstairs? check ethernet backhaul tp link deco ethernet backhaul tp-link deco mesh wi-fi ethernet backhaul"
+  },
+  {
+    "title": "Router Login Troubleshooter",
+    "category": "Interactive Tool",
+    "badge": "Tool",
+    "url": "/tools/router-login-troubleshooter/",
+    "snippet": "Get the right next step when your router login page won't open, opens the wrong router, rejects your password or shows a security warning.",
+    "keywords": "router login troubleshooter router-login-troubleshooter tool utility networking"
   }
 ]
