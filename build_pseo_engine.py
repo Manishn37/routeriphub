@@ -24129,6 +24129,8 @@ def main():
     apply_contextual_internal_links(PUBLIC_DIR)
     from ip_week1_quick_actions import apply_releases as apply_ip_week1_quick_actions
     apply_ip_week1_quick_actions(PUBLIC_DIR)
+    from ip_cluster_return_links import apply as apply_ip_cluster_return_links
+    apply_ip_cluster_return_links(PUBLIC_DIR)
     generate_sitemaps()
     generate_rss_feed()
     export_datasets()

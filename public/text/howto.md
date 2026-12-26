@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 62 guide posts
+Showing 63 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -44,6 +44,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Open AT&T hotspot settings](https://routeriphub.com/howto/attwifimanager-login/) | Check the hotspot connection before opening ATTWiFiManager. |
 | [Beryl AX settings won’t open at a hotel](https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/) | Check whether your travel router and the hotel use the same address range. |
 | [LPB Piso WiFi won’t show the portal](https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/) | Find the customer page for your session and check the pause option. |
+| [Open 192.168.1.1 on your phone](https://routeriphub.com/howto/open-192-168-1-1-on-phone/) | Find your phone’s gateway, open the correct router page and check browser warnings. |
 
 ### Slow or dropped connections
 
@@ -126,6 +127,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: iPhone Wi-Fi network details with Router set to 192.168.1.1]](https://routeriphub.com/howto/open-192-168-1-1-on-phone/)
+
+Router Login Network Access • Dec 26, 2026 • 5 min read • RouterIPHub
+
+## [How to Open 192.168.1.1 on Your Phone](https://routeriphub.com/howto/open-192-168-1-1-on-phone/)
+
+Open 192.168.1.1 on an iPhone or Android phone. Find your gateway in Wi-Fi settings, open the router login and fix a browser that shows search results.
+
+192.168.1.1iPhoneAndroid
+
+ [Read Full Guide →](https://routeriphub.com/howto/open-192-168-1-1-on-phone/)
 
 [[Image: A Roku television in a hotel room displaying the Hotel and Dorm Connect setup option]](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/)
 

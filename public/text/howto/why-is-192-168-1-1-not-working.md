@@ -110,7 +110,7 @@ Example: use the Default Gateway value for your active adapter. Your address may
 4. Find **Router**.
 5. Enter that address in your browser.
 
-Enter the verified IPv4 address directly. If it shows the expected admin or status page, the browser reached the device. If it shows another router, you may have found the main gateway rather than the device you’re trying to configure.
+Enter the verified IPv4 address directly. See the [phone-specific steps](https://routeriphub.com/howto/open-192-168-1-1-on-phone/) if you are using iPhone or Android. If it shows the expected admin or status page, the browser reached the device. If it shows another router, you may have found the main gateway rather than the device you’re trying to configure.
 
 ## Fix Browser and Network Settings
 
@@ -226,7 +226,7 @@ Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Sources: Microsoft ipconfig, TP-Link support and Chrome Help
+Sources Microsoft ipconfig, TP-Link support and Chrome Help
 
 Updated Dec 18, 2026
 

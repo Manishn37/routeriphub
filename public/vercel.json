@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/open-192-168-1-1-on-phone/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/open-192-168-1-1-on-phone.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/roku-wont-connect-hotel-wifi/",
       "has": [
         {
@@ -6293,6 +6305,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/open-192-168-1-1-on-phone/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/open-192-168-1-1-on-phone.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/open-192-168-1-1-on-phone/>; rel=\"canonical\""
         }
       ]
     }
