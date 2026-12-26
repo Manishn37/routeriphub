@@ -13,9 +13,11 @@
   };
   const roles = {
     main: ["Connect to your main home Wi-Fi or a LAN port; avoid a guest network.", "/routers/", "Find your router model"],
-    isp: ["Confirm the provider's exact gateway or modem model. Some modem pages show connection status only, and some providers require their app.", "/isp/", "Find your provider's guide"],
-    secondary: ["The default gateway might belong to the main router. Look for the secondary unit in its connected-device list and verify the assigned address using the exact model's instructions.", "/extenders/", "Find your extender or access point"],
-    app: ["Identify the exact model and use the manufacturer's documented app if it doesn't offer browser administration.", "/routers/", "Check your model's management method"],
+    isp: ["Confirm the provider's exact gateway or modem model.", "/isp/", "Find your provider's guide"],
+    secondary: ["Find the model label and determine whether the second unit is a router, access point or extender.", "/extenders/", "Find your extender or access point"],
+    apponly: ["Confirm that the exact model documents app-only management. Join the model's intended network and use its official app on a supported device.", "/routers/", "Find your model"],
+    meshweb: ["Confirm the exact mesh model and firmware support web management. Complete any required app setup, then connect to that mesh network.", "/ip/192-168-68-1/", "Example: Deco management address"],
+    meshunknown: ["Identify the mesh model and firmware. Check whether it offers app-only management or also supports a local browser interface.", "/routers/", "Find the mesh model"],
     unknown: ["Read the model label or provider app first; determine whether this is the main router, a secondary device, or a modem.", "/routers/", "Find the device model"]
   };
   const guides = {
@@ -28,23 +30,84 @@
     app: ["Check the documented management app", "Not all routers have a browser login page.", "Use the official app, check that the device is connected to the intended Wi-Fi, and check app permissions (local network or nearby devices when requested by the app). Where the model documents web management, compare access in a browser.", "The app identifies the expected model and network, or you have confirmed the supported management route.", "/howto/asus-router-app-not-working/", "Example: ASUS Router app troubleshooting"],
     nointernet: ["Separate local access from internet access", "A router's settings may work even when the internet is down.", "Stay connected to the intended Wi-Fi. Check whether another device can open the documented local router page and test a normal LAN connection if available. Check provider outage information if all devices are offline.", "Local settings are reachable, or you have determined that local access and internet access both fail.", "/howto/access-my-router-settings-page/", "Access router settings"]
   };
+  // The observed gateway identifies a routing device, not necessarily the device being managed.
+  // Never prescribe the default-gateway browser route to a documented app-only model.
+  function plan(roleKey, symptom, device, guide) {
+    const [title, check, action, success, href, label] = guide;
+    const alert = symptom === "warning" || symptom === "wrong";
+    if (roleKey === "apponly") {
+      const appSteps = {
+        address: "Do not look for a browser login address; use the official app and select the router you own.",
+        timeout: "A browser may not have a login page at all. Open the official app on a supported device and confirm the network and device status.",
+        search: "Close the web search. Do not enter administrator credentials into a search result; open the official app instead.",
+        wrong: "Close the unfamiliar page. Open the official app and select the intended router by its model or network name.",
+        warning: "Close the browser page. Use the documented app; if the app itself gives an unexpected security warning, contact the manufacturer or provider.",
+        password: "Use the documented app account or administrator recovery process, not the Wi-Fi password. A password prompt on an unrelated browser page is not the app login.",
+        app: "Open the official app on a supported device. Verify the connected network and grant local network or nearby-device permission only when documented and needed.",
+        nointernet: "Check whether the official app's management method requires internet access. If cloud sign-in is unavailable, check the connection and provider outage information rather than inventing a local login."
+      };
+      return [alert ? title : "Use the documented app", alert ? check : "An app-only model does not require a browser login or default gateway address.", "Use a supported phone or tablet if your current device cannot run the app.", appSteps[symptom], "The official app identifies the intended router, or you have confirmed the documented app recovery steps.", "/routers/", "Find the exact router model"];
+    }
+    if (roleKey === "unknown" || roleKey === "meshunknown") {
+      const extra = {
+        warning: "Close the unexpected warning. Verify the management method and address in the exact model documentation; contact support if the warning remains unfamiliar.",
+        wrong: "Close the wrong page without entering a password. Compare its model with the hardware label.",
+        password: "Do not guess. Use the documented administrator or app-account recovery only after identifying the intended device.",
+        nointernet: "Check connection and provider status. A cloud-based app may need internet, whereas a documented local management page may work offline."
+      };
+      return [alert ? title : "Identify the documented management method", alert ? check : "A gateway address alone does not tell you whether this device supports browser management.", "Read the model label, identify its role, and check the manufacturer or provider instructions on a supported device.", extra[symptom] || "Use the official app if required. If the model supports browser access, use its documented current address; do not assume the visible gateway is the intended device.", "You know which model you own, its role, and whether it uses an app or a documented web interface.", "/routers/", "Find your model"];
+    }
+    if (roleKey === "meshweb") {
+      const webSteps = {
+        address: "Use the model's documented management address. For supported Deco after app setup, check its LAN IP in the Deco app if 192.168.68.1 is not current.",
+        timeout: "Check firmware and model web-management support. Compare another device connected to the mesh network using the documented address.",
+        search: "Type the exact documented web management address in the browser address bar, only after any required app setup. A supported Deco example is 192.168.68.1; check its current address.",
+        wrong: "Close the wrong page. If an upstream router appears, verify the mesh's own assigned address or use the documented app.",
+        warning: "Stop. Verify the mesh's model, address, and documented scheme before contacting support if the warning is unfamiliar; do not bypass it.",
+        password: "Check the documented account or administrator login for the exact model. A supported Deco may use the owner TP-Link ID; follow the model's recovery process rather than guessing.",
+        app: "Check the official app first. For web-capable mesh models after any required app setup, compare the documented browser interface as well.",
+        nointernet: "Check whether the documented local web interface works while connected to the mesh. The official app may require internet for some features. Compare another device and provider status."
+      };
+      return [alert ? title : "Check the supported mesh management route", alert ? check : "Mesh does not mean app-only; web support varies by model and firmware.", "Confirm the model's current management address in its app or documentation. A gateway can belong to upstream equipment, not the mesh.", webSteps[symptom], "The documented mesh browser page or official app identifies the intended mesh system.", "/ip/192-168-68-1/", "Example: supported Deco login"];
+    }
+    if (roleKey === "secondary" || roleKey === "isp") {
+      const secondary = roleKey === "secondary";
+      const target = secondary ? "secondary device" : "provider's gateway or modem";
+      const locate = secondary ? "Identify the second device's operating mode and assigned management address from the main router's connected-device list or its documented app; do not assume your default gateway is that device." : "Check the provider's model instructions. A modem's status address may be separate from your current default gateway, and the provider may require an app.";
+      const routes = {
+        address: "Open the confirmed management address only if web management is supported, or use the documented official app.",
+        timeout: "Compare another device on the documented network or direct LAN connection where the model permits it. If the model is app-managed, check the official app instead.",
+        search: "If the model supports browser management, enter its exact documented address in the address bar; otherwise use the official app.",
+        wrong: "Close the wrong page. Verify the model and its own confirmed address or app. Do not enter a password on the main router's page unless it is the intended device.",
+        warning: "Stop. Verify the device's model, network, address and documented scheme; contact support if the warning remains unfamiliar. Do not bypass it.",
+        password: "Verify the intended model first. Follow its documented administrator, provider access-code or app-account recovery, not repeated guesses.",
+        app: "Check the official app and its documented permissions if that is the device's management method. If browser management is supported, compare with its verified address.",
+        nointernet: "Check local management using the documented route; an app may require internet. Compare the main router's connection and provider status."
+      };
+      return [title, check, locate, routes[symptom], "The documented management page or app identifies the intended " + target + ".", symptom === "wrong" || secondary ? "/howto/192-168-0-1-opens-wrong-router/" : "/isp/", symptom === "wrong" || secondary ? "Fix access to the wrong router" : "Find your provider's guide"];
+    }
+    return [title, check, device, action, success, href, label];
+  }
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     const device = devices[$("login-device").value];
-    const role = roles[$("login-router").value];
-    const guide = guides[$("login-symptom").value];
+    const roleKey = $("login-router").value;
+    const symptom = $("login-symptom").value;
+    const role = roles[roleKey];
+    const guide = guides[symptom];
     if (!device || !role || !guide) return;
-    const [title, check, action, success, href, label] = guide;
+    const [title, check, routeStep, action, success, href, label] = plan(roleKey, symptom, device, guide);
     $("login-result-title").textContent = title;
     $("login-check").textContent = check;
     const steps = $("login-steps");
     steps.replaceChildren();
-    for (const text of [role[0], device, action]) {
+    for (const text of [role[0], routeStep, action]) {
       const li = document.createElement("li"); li.textContent = text; steps.appendChild(li);
     }
     $("login-success").textContent = "Check your result: " + success;
     const links = $("login-links"); links.replaceChildren();
-    for (const [url, name] of [[href, label], [role[1], role[2]]]) {
+    const contextual = href === role[1] ? ["/brands/", "Find manufacturer guidance"] : [role[1], role[2]];
+    for (const [url, name] of [[href, label], contextual]) {
       const a = document.createElement("a"); a.href = url; a.className = "btn btn-secondary"; a.style.minHeight = "44px"; a.textContent = name + " →"; links.appendChild(a);
     }
     $("login-result").hidden = false;
