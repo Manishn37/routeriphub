@@ -1,5 +1,13 @@
 [
   {
+    "title": "192.168.0.1 vs 192.168.1.1: Which Should You Use?",
+    "category": "Setup Guide",
+    "badge": "Router Login",
+    "url": "/howto/192-168-0-1-vs-192-168-1-1/",
+    "snippet": "Choose between 192.168.0.1 and 192.168.1.1 using the gateway on your device. Find out why both addresses can work or why your router uses another number.",
+    "keywords": "192.168.0.1 vs 192.168.1.1: which should you use? 192 168 0 1 vs 192 168 1 1 192.168.0.1 192.168.1.1 default gateway"
+  },
+  {
     "title": "Router Login Works on Phone but Not Computer",
     "category": "Setup Guide",
     "badge": "Router Login",

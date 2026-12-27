@@ -414,6 +414,215 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': '192-168-0-1-vs-192-168-1-1',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'TP-Link and Microsoft support documentation',
+ 'body_only': True,
+ 'faqs': [('Why does the sticker say something different?',
+           'The sticker usually describes how to reach a new device. An installer can change that address, or a main '
+           'router can assign the unit a different one after a mode change. For the current main router, start with '
+           'the gateway your device reports.'),
+          ('Neither address opens. Should I try more numbers?',
+           'Check the actual gateway and the manufacturer’s instructions. A router can use a different local address, '
+           'a specific HTTPS port or an app. If the address is correct but the browser fails, follow the router '
+           'settings access checks before considering a reset.'),
+          ('Are 192.168.0.1 and 192.168.1.1 on the same network?',
+           'With a 255.255.255.0 (/24) mask, they belong to different subnets. Other masks may group them differently. '
+           'Read the actual subnet mask and gateway from your connected device instead of assuming that changing one '
+           'digit will reach your router.')],
+ 'url': '/howto/192-168-0-1-vs-192-168-1-1/',
+ 'anchor_id': '192-168-0-1-vs-192-168-1-1',
+ 'featured': False,
+ 'badge': 'Router Login',
+ 'category': 'Network Access',
+ 'category_key': 'login',
+ 'meta_title': '192.168.0.1 vs 192.168.1.1: Which Should You Use?',
+ 'meta_desc': 'Choose between 192.168.0.1 and 192.168.1.1 using the gateway on your device. Find out why both '
+              'addresses can work or why your router uses another number.',
+ 'headline': '192.168.0.1 vs 192.168.1.1: Which Should You Use?',
+ 'short_title': '192.168.0.1 vs 192.168.1.1: Which Should You Use?',
+ 'excerpt': 'Choose between 192.168.0.1 and 192.168.1.1 using the gateway on your device. Find out why both addresses '
+            'can work or why your router uses another number.',
+ 'date_published': '2026-12-27',
+ 'date_modified': '2026-12-27',
+ 'publish_timestamp': '2026-12-27T14:30:00+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['192.168.0.1', '192.168.1.1', 'Default Gateway'],
+ 'image': '/images/howto/compare-router-ip-addresses.webp',
+ 'image_alt': 'Two separate home network devices that may use different private gateway addresses',
+ 'inline_hero': True,
+ 'image_width': 1400,
+ 'image_height': 788,
+ 'body_html': '<p>Use the number shown as <strong>Router</strong> or <strong>Default\n'
+              'Gateway</strong> on the device connected to your main home network. If\n'
+              'it says <a href="/ip/192-168-0-1/">192.168.0.1</a>, open\n'
+              'that address. If it says <a href="/ip/192-168-1-1/">192.168.1.1</a>, use that\n'
+              'one. Your router may use a different address altogether.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/compare-router-ip-addresses.webp" alt="Two '
+              'separate home network devices that may use different private gateway addresses" width="1400" '
+              'height="788" decoding="async" fetchpriority="high"></figure>\n'
+              '<h2 id="the-third-number-can-change-which-device-answers">The third\n'
+              'number can change which device answers</h2>\n'
+              '<p>Both addresses are private IPv4 addresses in the same reserved range.\n'
+              'A manufacturer can choose either as a default, and a network owner can\n'
+              'change it during installation. Picking one over the other won’t make\n'
+              'Wi-Fi faster or improve coverage. <a href="https://www.tp-link.com/us/support/faq/2392/" rel="nofollow '
+              'noopener" target="_blank">TP-Link documents\n'
+              'both as defaults</a> on its standard routers.</p>\n'
+              '<p>With the common subnet mask <code>255.255.255.0</code> (/24), the\n'
+              'first three groups identify the local subnet. Other subnet masks can\n'
+              'change how those addresses are grouped. These examples all assume a /24\n'
+              'mask:</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Phone’s IP address</th>\n'
+              '<th>Router field</th>\n'
+              '<th>Address to open</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td><code>192.168.0.83</code></td>\n'
+              '<td><code>192.168.0.1</code></td>\n'
+              '<td><code>192.168.0.1</code></td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td><code>192.168.1.83</code></td>\n'
+              '<td><code>192.168.1.1</code></td>\n'
+              '<td><code>192.168.1.1</code></td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td><code>192.168.1.83</code></td>\n'
+              '<td><code>192.168.1.254</code></td>\n'
+              '<td><code>192.168.1.254</code></td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Look at the last two rows. The phone’s IP is identical in both\n'
+              'examples, yet the router addresses differ. Replacing the last number of\n'
+              'your phone’s address with 1 would fail in the last case; the actual\n'
+              'gateway is <a href="/ip/192-168-1-254/">192.168.1.254</a>.</p>\n'
+              '<h2 id="find-the-right-address-without-guessing">Find the right address\n'
+              'without guessing</h2>\n'
+              '<ol type="1">\n'
+              '<li>Join the Wi-Fi you normally use at home. Avoid a guest network if\n'
+              'you’re trying to manage the router.</li>\n'
+              '<li>Find the field for your device below. Read the complete number,\n'
+              'including the final group.</li>\n'
+              '<li>Type it into the browser’s address bar. Confirm the expected router\n'
+              'or provider name before entering credentials. Stop at unexpected privacy\n'
+              "or certificate warnings; verify the model's documented connection\n"
+              'method.</li>\n'
+              '</ol>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Device</th>\n'
+              '<th>Where to look</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>iPhone or iPad</td>\n'
+              '<td>Settings → Wi-Fi → circled i → Router</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Android</td>\n'
+              '<td>Connected Wi-Fi network details → Gateway, if displayed</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Windows</td>\n'
+              '<td>Command Prompt → <a '
+              'href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig" '
+              'rel="nofollow noopener" target="_blank"><code>ipconfig</code></a>\n'
+              '→ Default Gateway on the active connection</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Mac</td>\n'
+              '<td>System Settings → Network → active connection → Details → TCP/IP →\n'
+              'Router</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<figure class="guide-figure"><img src="/images/howto/compare-router-ip-gateway-field.webp" alt="Worked '
+              'example of a phone IP address and a different Router field" width="1400" height="788" decoding="async" '
+              'loading="lazy"></figure>\n'
+              '<p><em>Read the Router field; the phone’s own address is not the\n'
+              'gateway. The numbers shown are examples.</em></p>\n'
+              '<p>If more than one adapter is active, read the gateway for the\n'
+              'connection you\'re using. If the field is missing, <a href="/find-router-ip/">check another device on\n'
+              'the same network</a>. A public IP lookup shows the address a website\n'
+              'sees and can’t tell you which of these two local pages to open.</p>\n'
+              '<h2 id="what-if-both-addresses-work">What if both addresses work?</h2>\n'
+              '<p>You may own two devices with separate settings pages. For example, an\n'
+              'internet provider’s gateway could use <code>192.168.0.1</code> while a\n'
+              'Wi-Fi router connected behind it uses <code>192.168.1.1</code>. Decide\n'
+              'which setting you need before you sign in.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you want to do</th>\n'
+              '<th>Which device to identify</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Change the bedroom Wi-Fi password</td>\n'
+              '<td>The router or mesh system broadcasting that network</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Check the provider’s connection status</td>\n'
+              '<td>The provider’s gateway or its app</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Manage a second router in access point mode</td>\n'
+              '<td>The second unit’s current management address</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Check the final address in each browser tab. If both take you to the\n'
+              'same URL, you may be looking at a redirect. If two different model names\n'
+              'appear, match each one to its physical label. The <a '
+              'href="/howto/two-routers-access-point-mode/">two-router\n'
+              'guide</a> explains how the main router and an access point share a\n'
+              'network. A configured access point may receive its own management IP\n'
+              'from the main router; <a href="https://www.tp-link.com/us/support/faq/3622/" rel="nofollow noopener" '
+              'target="_blank">TP-Link\'s AP\n'
+              "recovery guidance</a> shows why the main router's client list can help\n"
+              'locate it.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/compare-router-ip-two-routers.webp" alt="Ethernet '
+              'cable linking a provider gateway and a second Wi-Fi router" width="1400" height="788" decoding="async" '
+              'loading="lazy"></figure>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="why-does-the-sticker-say-something-different">Why does the\n'
+              'sticker say something different?</h3>\n'
+              '<p>The sticker usually describes how to reach a new device. An installer\n'
+              'can change that address, or a main router can assign the unit a\n'
+              'different one after a mode change. For the current main router, start\n'
+              'with the gateway your device reports.</p>\n'
+              '<h3 id="neither-address-opens-should-i-try-more-numbers">Neither address\n'
+              'opens. Should I try more numbers?</h3>\n'
+              '<p>Check the actual gateway and the manufacturer’s instructions. A\n'
+              'router can use a different local address, a specific HTTPS port or an\n'
+              'app. If the address is correct but the browser fails, follow the <a '
+              'href="/howto/access-my-router-settings-page/">router\n'
+              'settings access checks</a> before considering a reset.</p>\n'
+              '<h3 id="are-19216801-and-19216811-on-the-same-network">Are 192.168.0.1\n'
+              'and 192.168.1.1 on the same network?</h3>\n'
+              '<p>With a 255.255.255.0 (/24) mask, they belong to different subnets.\n'
+              'Other masks may group them differently. Read the actual subnet mask and\n'
+              'gateway from your connected device instead of assuming that changing one\n'
+              'digit will reach your router.</p>\n'
+              '<p>RouterIPHub independent reference. Checked against TP-Link and\n'
+              'Microsoft documentation on December 27, 2026. The network addresses\n'
+              'shown are worked examples; no hands-on device tests are claimed.</p>\n'
+              '<p><em>Photos are generated visual guides for the documented steps.</em></p>'},
     {'slug': 'router-login-works-on-phone-not-computer',
  'full_toc_labels': True,
  'reference_only': True,

@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 68 guide posts
+Showing 69 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -49,6 +49,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Access a cable modem behind a router](https://routeriphub.com/howto/access-cable-modem-behind-router/) | Find the modem status page without confusing it with the Wi-Fi router. |
 | [Find your ASUS router’s current IP](https://routeriphub.com/howto/asus-router-ip-address-changed/) | Check the gateway and find the assigned address after switching to access point mode. |
 | [Router login works on a phone but not a computer](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/) | Compare browser results and the active connection on both devices before resetting network settings. |
+| [Choose between 192.168.0.1 and 192.168.1.1](https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/) | Use the actual gateway address shown on the connected device, not a guessed default. |
 
 ### Slow or dropped connections
 
@@ -132,6 +133,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Two separate home network devices that may use different private gateway addresses]](https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/)
+
+Router Login Network Access • Dec 27, 2026 • 5 min read • RouterIPHub
+
+## [192.168.0.1 vs 192.168.1.1: Which Should You Use?](https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/)
+
+Choose between 192.168.0.1 and 192.168.1.1 using the gateway on your device. Find out why both addresses can work or why your router uses another number.
+
+192.168.0.1192.168.1.1Default Gateway
+
+ [Read Full Guide →](https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/)
 
 [[Image: Person testing access on a phone and laptop connected to a home network]](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/)
 

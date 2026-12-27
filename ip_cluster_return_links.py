@@ -96,3 +96,14 @@ LINKS += [('/howto/router-login-works-on-phone-not-computer/',
   'Check the original browser’s settings for this address, not the router.',
   'Check the original browser’s settings for this address, not the router. If only your phone works, <a '
   'href="/howto/router-login-works-on-phone-not-computer/">compare its browser and gateway with your computer</a>.')]
+
+LINKS += [('/howto/192-168-0-1-vs-192-168-1-1/',
+  '/ip/192-168-0-1/',
+  'The replacement address is not guaranteed to be <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>.',
+  'The replacement address is not guaranteed to be <a href="/ip/192-168-1-1/"><code>192.168.1.1</code></a>. See <a '
+  'href="/howto/192-168-0-1-vs-192-168-1-1/">how to choose between those two default addresses</a>.'),
+ ('/howto/192-168-0-1-vs-192-168-1-1/',
+  '/ip/192-168-1-1/',
+  'start with that address rather than trying both at random.',
+  'start with that address rather than trying both at random. See <a href="/howto/192-168-0-1-vs-192-168-1-1/">how '
+  'these two common gateway addresses differ</a>.')]

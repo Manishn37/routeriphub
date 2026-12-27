@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [192.168.0.1 vs 192.168.1.1: Which Should You Use?](https://routeriphub.com/text/howto/192-168-0-1-vs-192-168-1-1.md) ([HTML](https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/))
 - [Router Login Works on Phone but Not Computer](https://routeriphub.com/text/howto/router-login-works-on-phone-not-computer.md) ([HTML](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/))
 - [How to Check Modem Signal Levels at 192.168.100.1](https://routeriphub.com/text/howto/check-modem-signal-levels.md) ([HTML](https://routeriphub.com/howto/check-modem-signal-levels/))
 - [ASUS Router IP Address Changed? How to Find It](https://routeriphub.com/text/howto/asus-router-ip-address-changed.md) ([HTML](https://routeriphub.com/howto/asus-router-ip-address-changed/))
