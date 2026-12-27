@@ -74,3 +74,13 @@ LINKS += [('/howto/asus-router-ip-address-changed/',
   'Check that list again if its address changes.',
   'Check that list again if its address changes. If the usual ASUS address no longer opens, <a '
   'href="/howto/asus-router-ip-address-changed/">find the router’s current IP address</a>.')]
+
+LINKS += [('/howto/check-modem-signal-levels/',
+  '/ip/192-168-100-1/',
+  'Your ISP can confirm which channels should be present on your service.',
+  'Your ISP can confirm which channels should be present on your service. For worked downstream, SNR and upstream '
+  'examples, see <a href="/howto/check-modem-signal-levels/">how to check modem signal levels</a>.'),
+ ('/howto/check-modem-signal-levels/',
+  '/howto/access-cable-modem-behind-router/',
+  '<a href="/ip/192-168-100-1/#signal-levels">192.168.100.1\nmodem signal guide</a>',
+  '<a href="/howto/check-modem-signal-levels/">192.168.100.1 modem signal guide</a>')]

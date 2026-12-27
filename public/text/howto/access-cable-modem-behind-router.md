@@ -48,7 +48,7 @@ A modem can show a login form or take you straight to its status screen. The sam
 | NETGEAR CM1000 | From **BASIC Home**, choose **Cable Connection** to view the cable link. |
 | ARRIS SURFboard SB8200 | Look for **Connection**. Some earlier firmware opens it directly, while other versions ask you to sign in. |
 
-If you’re troubleshooting a dropout, take a screenshot before restarting anything. For help interpreting the fields, see our [192.168.100.1 modem signal guide](https://routeriphub.com/ip/192-168-100-1/#signal-levels). Record the time on your phone as well. The modem’s log clock may differ from your local time.
+If you’re troubleshooting a dropout, take a screenshot before restarting anything. For help interpreting the fields, see our [192.168.100.1 modem signal guide](https://routeriphub.com/howto/check-modem-signal-levels/). Record the time on your phone as well. The modem’s log clock may differ from your local time.
 
 | Information to save | What to compare |
 | --- | --- |

@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 66 guide posts
+Showing 67 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -59,6 +59,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Wi-Fi is slow in one room](https://routeriphub.com/howto/wifi-slow-in-one-room/) | Try the same device beside the router and in the room that’s slow. |
 | [Ethernet stops at 100 Mbps](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/) | Read the link speed before changing your internet plan. |
 | [ASUS Speedtest results look wrong](https://routeriphub.com/howto/asus-router-speedtest-not-working/) | Compare a test run on the router with one run on a connected device. |
+| [Check cable modem signal levels](https://routeriphub.com/howto/check-modem-signal-levels/) | Compare downstream power, SNR and upstream readings with the limits for your exact modem. |
 
 ### Phones, computers and connected devices
 
@@ -130,6 +131,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Cable modem on a utility shelf beside a phone displaying its connection status]](https://routeriphub.com/howto/check-modem-signal-levels/)
+
+Internet Troubleshooting Wi-Fi & Mesh • Dec 27, 2026 • 6 min read • RouterIPHub
+
+## [How to Check Modem Signal Levels at 192.168.100.1](https://routeriphub.com/howto/check-modem-signal-levels/)
+
+Check signal levels at 192.168.100.1. Read downstream power, SNR and upstream power using ARRIS SB8200 examples and save useful evidence during an outage.
+
+192.168.100.1Cable ModemDOCSIS
+
+ [Read Full Guide →](https://routeriphub.com/howto/check-modem-signal-levels/)
 
 [[Image: ASUS Wi-Fi router beside a phone checking its local router address]](https://routeriphub.com/howto/asus-router-ip-address-changed/)
 

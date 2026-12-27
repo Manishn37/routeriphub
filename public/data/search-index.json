@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Check Modem Signal Levels at 192.168.100.1",
+    "category": "Setup Guide",
+    "badge": "Internet Troubleshooting",
+    "url": "/howto/check-modem-signal-levels/",
+    "snippet": "Check signal levels at 192.168.100.1. Read downstream power, SNR and upstream power using ARRIS SB8200 examples and save useful evidence during an outage.",
+    "keywords": "how to check modem signal levels at 192.168.100.1 check modem signal levels 192.168.100.1 cable modem docsis"
+  },
+  {
     "title": "ASUS Router IP Address Changed? How to Find It",
     "category": "Setup Guide",
     "badge": "Router Login",

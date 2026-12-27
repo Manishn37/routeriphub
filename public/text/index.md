@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [How to Check Modem Signal Levels at 192.168.100.1](https://routeriphub.com/text/howto/check-modem-signal-levels.md) ([HTML](https://routeriphub.com/howto/check-modem-signal-levels/))
 - [ASUS Router IP Address Changed? How to Find It](https://routeriphub.com/text/howto/asus-router-ip-address-changed.md) ([HTML](https://routeriphub.com/howto/asus-router-ip-address-changed/))
 - [Access Your Cable Modem Behind a Router (192.168.100.1)](https://routeriphub.com/text/howto/access-cable-modem-behind-router.md) ([HTML](https://routeriphub.com/howto/access-cable-modem-behind-router/))
 - [Why Does 192.168.0.1 Open the Wrong Router?](https://routeriphub.com/text/howto/192-168-0-1-opens-wrong-router.md) ([HTML](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/))
