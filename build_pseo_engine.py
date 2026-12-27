@@ -9541,8 +9541,8 @@ def generate_custom_centurylink_c4000_page(isp):
 
 def generate_custom_tmobile_kvd21_page(isp):
     canonical = "https://routeriphub.com/isp/t-mobile-5g-gateway-login-admin-access/"
-    title = "T-Mobile Gateway Login — 192.168.12.1 KVD21 & G4SE"
-    desc = "Open 192.168.12.1 to check your T-Mobile gateway, use T-Life to manage KVD21 Wi-Fi, and see when the Nokia 5G21 supports Wi-Fi changes from a browser."
+    title = "T-Mobile Gateway Login Not Working? Check 192.168.12.1"
+    desc = "T-Mobile gateway login not working? Check what 192.168.12.1 shows, which password you need and when to use T-Life on an Arcadyan KVD21 or Nokia 5G21."
 
     breadcrumbs = [
         ("Home", "/"),
@@ -9552,70 +9552,198 @@ def generate_custom_tmobile_kvd21_page(isp):
 
     tech_schema = {
         "@type": "TechArticle",
-        "headline": "T-Mobile Gateway Login: 192.168.12.1 and T-Life",
+        "headline": "T-Mobile Gateway Login Not Working? Check 192.168.12.1",
         "description": desc,
-        "image": "https://routeriphub.com/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp",
+        "image": "https://routeriphub.com/images/isp/t-mobile-gateway-login-status.webp",
         "mainEntityOfPage": canonical,
         "datePublished": "2026-01-15T08:00:00+00:00",
-        "dateModified": f"{TODAY}T02:00:00+00:00",
+        "dateModified": "2026-12-27T14:30:00+00:00",
         "author": AUTHOR_VIKAS,
         "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}
     }
 
-    faq_schema = {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': 'What is the T-Mobile Home Internet gateway login address?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'On the Arcadyan KVD21, open http://192.168.12.1 from the gateway’s Wi-Fi or Ethernet network.'}}, {'@type': 'Question', 'name': 'Can I change my Wi-Fi password from the gateway page?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'Use T-Life on the Arcadyan KVD21. T-Mobile documents browser Wi-Fi editing for the Nokia 5G21 on a computer.'}}, {'@type': 'Question', 'name': 'Where is the KVD21 Wi-Fi password printed?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'The default Wi-Fi password is on the rear gateway label. If you changed the Wi-Fi password, use your current one.'}}, {'@type': 'Question', 'name': 'Can I recover the admin password without a factory reset?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'It depends on the gateway. Check your exact model’s support instructions. If you only need to change KVD21 Wi-Fi settings, try T-Life first.'}}]}
+    faq_schema = {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': 'What is the T-Mobile Home Internet gateway login address?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'On the Arcadyan KVD21, use http://192.168.12.1 from its Wi-Fi or Ethernet network. The page reports connection information. On another model, check its documented local address and management method before entering credentials.'}}, {'@type': 'Question', 'name': 'Can I change my Wi-Fi password from the gateway page?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'Use T-Life on the Arcadyan KVD21. The Nokia 5G21 supports browser Wi-Fi changes from a computer; its Network → Wi-Fi Networks menu lets you choose the band you want to edit.'}}, {'@type': 'Question', 'name': 'Where is the KVD21 Wi-Fi password printed?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'The default Wi-Fi password is printed on the rear gateway label. If you changed the Wi-Fi password, use your current one rather than the factory value.'}}, {'@type': 'Question', 'name': 'Can I recover the admin password without a factory reset?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'It depends on the gateway. Consult the exact model’s recovery instructions. If you only need to edit KVD21 Wi-Fi settings, try T-Life first.'}}]}
 
     content = f"""
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
     <div class="content-container">
       <div class="silo-badge silo-badge-isp">ISP Gateway Hub</div>
       <h1 style="font-size: 2.15rem; font-weight: 800; margin-bottom: 0.75rem; letter-spacing: -0.02em;">
-        T-Mobile Gateway Login: 192.168.12.1 and T-Life
+        T-Mobile Gateway Login Not Working? Check 192.168.12.1
       </h1>
-<p style="font-size: 1.1rem; color: var(--text-secondary); line-height: 1.6;">On the Arcadyan KVD21, open <code>http://192.168.12.1</code> to check signal, connection status and firmware. To change the Wi-Fi name or password, use <strong>T-Life</strong>. If the browser only shows a status page, you haven't missed a login button.</p>
-<figure class="guide-figure">
-        <img src="/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp" alt="T-Mobile Arcadyan KVD21 gateway settings guide title card." width="1200" height="675" loading="lazy" decoding="async">
-        <figcaption>Confirm the model on your gateway before following the KVD21 guide.</figcaption>
-      </figure>
+<p style="font-size: 1.1rem; color: var(--text-secondary); line-height: 1.6;">If <a href="/ip/192-168-12-1/">192.168.12.1</a> opens a page with signal bars and a QR code on your T-Mobile Arcadyan KVD21, you’ve reached the gateway. Use T-Life for Wi-Fi changes. If the page times out or rejects a password, check the gateway’s model before trying again.</p>
+<figure class="guide-figure"><img src="/images/isp/t-mobile-gateway-login-status.webp" alt="Home 5G gateway beside a phone near a window." width="1400" height="788" decoding="async" fetchpriority="high"><figcaption>A home internet gateway near a window. Check the equipment label before following the model-specific instructions.</figcaption></figure>
 <h2 id="quick-answer" style="font-size: 1.45rem; margin-top: 2.25rem;">Quick Answer</h2>
-<div class="table-responsive"><table class="data-table"><thead><tr><th>You want to</th><th>Where to go</th></tr></thead><tbody><tr><td>Check signal or firmware on Arcadyan KVD21</td><td>Open <code>http://192.168.12.1</code> on the gateway's network.</td></tr><tr><td>Change the KVD21 Wi-Fi name or password</td><td>Use <strong>T-Life</strong>. A status-only browser page is expected.</td></tr><tr><td>Change Wi-Fi on Nokia 5G21 from a computer</td><td>Its web interface supports <strong>Network &rarr; Wi-Fi Networks</strong>.</td></tr></tbody></table></div>
-
+<div class="table-responsive" style="overflow-x:auto"><table class="data-table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col">You want to</th>
+<th scope="col">Where to go</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Check signal or firmware on Arcadyan KVD21</td>
+<td>Open <code>http://192.168.12.1</code> from a device connected to that gateway.</td>
+</tr>
+<tr class="even">
+<td>Change the KVD21 Wi-Fi name or password</td>
+<td>Use T-Life. A status-only browser page is expected.</td>
+</tr>
+<tr class="odd">
+<td>Change Wi-Fi on Nokia 5G21 from a computer</td>
+<td>Its local management page supports Network → Wi-Fi Networks.</td>
+</tr>
+</tbody>
+</table>
+</div>
 <h2 id="t-mobile-gateway-login-details" style="font-size: 1.45rem; margin-top: 2.25rem;">Check Your Gateway Model</h2>
-<p><strong>KVD21</strong> is the model number of the Arcadyan gateway, not a second model. Check the label before using any login instructions. The KVD21's label is on the back, where T-Mobile documents the default Wi-Fi name and password. The <strong>G4SE</strong> is a different gateway; use T-Life for Wi-Fi management rather than assuming the KVD21 or Nokia browser menus apply.</p>
-
+<p>KVD21 is the Arcadyan model number, not a separate gateway. The KVD21’s rear label gives its default Wi-Fi credentials. G4SE is a different gateway; use T-Life rather than assuming the KVD21 or Nokia browser menus apply.</p>
+<p>Read the model number on the gateway itself. A video showing a different T-Mobile box can send you looking for a menu your gateway never displays.</p>
+<figure class="guide-figure"><img src="/images/isp/t-mobile-gateway-check-model-label.webp" alt="Hands checking a home gateway’s equipment label before choosing login steps." width="1400" height="788" decoding="async" loading="lazy"><figcaption>Check the model label on your own gateway before selecting the browser or app instructions.</figcaption></figure>
 <h2 id="how-to-log-in-to-your-t-mobile-gateway" style="font-size: 1.45rem; margin-top: 2.25rem;">Open the Local Gateway Page</h2>
-<ol><li>Connect to your own T-Mobile gateway over Wi-Fi or Ethernet.</li><li>Type <code>http://192.168.12.1</code> in the browser address bar.</li><li>On the Arcadyan KVD21, look for connection status, signal and firmware. If you only see status and a T-Life QR code, there is no Wi-Fi menu to unlock.</li></ol><p>See <a href="https://www.t-mobile.com/support/home-internet/arcadyan-gateway" target="_blank" rel="nofollow noopener">T-Mobile's current KVD21 instructions</a>.</p>
-
+<ol type="1">
+<li>Connect directly to your own gateway over Wi-Fi or Ethernet, rather than a guest network or separate router.</li>
+<li>Type <code>http://192.168.12.1</code> into your browser’s address bar for a supported gateway. Use the documented protocol for your exact model.</li>
+<li>Look for the screen in the table below.</li>
+</ol>
+<div class="table-responsive" style="overflow-x:auto"><table class="data-table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col">What the browser shows</th>
+<th scope="col">What to do next</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Signal bars, firmware and a QR code</td>
+<td>On the KVD21, this is the status page. Use T-Life to edit Wi-Fi.</td>
+</tr>
+<tr class="even">
+<td>Username and password prompt</td>
+<td>Confirm the model supports browser administration. The Nokia 5G21 does on a computer.</td>
+</tr>
+<tr class="odd">
+<td>Your own mesh router’s dashboard</td>
+<td>Connect directly to the T-Mobile gateway’s Wi-Fi or Ethernet for this test.</td>
+</tr>
+<tr class="even">
+<td>Search results</td>
+<td>Type the documented local address into the browser’s address bar instead of its search box.</td>
+</tr>
+<tr class="odd">
+<td>Unfamiliar page or privacy/certificate warning</td>
+<td>Stop and confirm the correct model, address and access method before entering credentials.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<figure class="guide-figure"><img src="/images/isp/t-mobile-gateway-direct-ethernet.webp" alt="Laptop Ethernet adapter connected directly to a home internet gateway." width="1400" height="788" decoding="async" loading="lazy"><figcaption>Try a direct Ethernet connection to the gateway if the browser times out.</figcaption></figure>
+<p>See <a href="https://www.t-mobile.com/support/home-internet/arcadyan-gateway" rel="nofollow noopener" target="_blank">T-Mobile’s KVD21 browser instructions</a>. If you use a Nokia 5G21, the <a href="https://www.t-mobile.com/support/home-internet/nokia-gateway.html" rel="nofollow noopener" target="_blank">Nokia model guide</a> documents the web login and Wi-Fi editing from a computer. The original local login details are on the underside of that gateway.</p>
 <h2 id="change-your-t-mobile-wi-fi-name-and-password" style="font-size: 1.45rem; margin-top: 2.25rem;">Change Your T-Mobile Wi-Fi Name and Password</h2>
-<p>In T-Life, sign in with the T-Mobile ID tied to your Home Internet service. Open <strong>Home Internet</strong>, go to <strong>My Wi-Fi</strong>, select the network you want to edit and save its new name or password. Reconnect your devices with the new details. On a computer, the <a href="https://www.t-mobile.com/support/home-internet/nokia-gateway.html" target="_blank" rel="nofollow noopener">Nokia 5G21</a> also supports browser changes under <strong>Network &rarr; Wi-Fi Networks</strong>.</p>
-
-<h2 id="admin-password-vs-wi-fi-password" style="font-size: 1.45rem; margin-top: 2.25rem;">Admin Password vs. Wi-Fi Password</h2>
-<p>The Wi-Fi password joins the network. The admin password is only for a management screen that asks for it. Your T-Mobile ID signs you in to T-Life. If a supported local management screen asks for a password, use the one set for that screen or the applicable admin field on your own gateway label. Don't guess a universal password.</p>
-
+<ol type="1">
+<li>Open T-Life and sign in with the T-Mobile ID associated with your internet service. Select <strong>Home Internet</strong>.</li>
+<li>Go to <strong>My Wi-Fi</strong>. Select the exact network under <strong>My networks</strong>, particularly if you have separate bands or a guest network.</li>
+<li>Edit its Wi-Fi name or password and select <strong>Save</strong>. Keep the new details handy before saving.</li>
+<li>Reconnect one phone using the new details. Temporarily switch off cellular data, load a new website, then restore cellular data.</li>
+</ol>
+<p>T-Mobile says the gateway must be connected to its network and able to receive data for <a href="https://www.t-mobile.com/support/home-internet/app" rel="nofollow noopener" target="_blank">T-Life remote management</a>. A failure there doesn’t necessarily mean the local Wi-Fi connection has failed. On a Nokia 5G21, you can use <strong>Network → Wi-Fi Networks</strong> in the desktop web interface to edit the settings for the chosen band.</p>
+<p>If your devices normally connect to a separate mesh system, check its network name first. Changing the T-Mobile gateway’s Wi-Fi password won’t change your separate mesh router’s password. See <a href="/howto/change-wifi-password/">how to change a Wi-Fi name or password</a> for help reconnecting devices.</p>
+<h2 id="admin-password-vs-wi-fi-password" style="font-size: 1.45rem; margin-top: 2.25rem;">Admin Password vs. Wi-Fi Password</h2>
+<p>Check the wording above the password box. Three different sign-ins can appear while you’re trying to make one change.</p>
+<div class="table-responsive" style="overflow-x:auto"><table class="data-table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col">Where you’re signing in</th>
+<th scope="col">What belongs there</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Your phone’s Wi-Fi settings</td>
+<td>Current password for the selected Wi-Fi network</td>
+</tr>
+<tr class="even">
+<td>T-Life account sign-in</td>
+<td>T-Mobile ID associated with the internet service</td>
+</tr>
+<tr class="odd">
+<td>Supported gateway’s local admin page</td>
+<td>Gateway admin credentials, including any password you set</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Do not guess a universal admin password. A printed credential may no longer work if you changed it.</p>
 <h2 id="if-192-168-12-1-will-not-open" style="font-size: 1.45rem; margin-top: 2.25rem;">If 192.168.12.1 Will Not Open</h2>
-<p>Check that you're connected to the T-Mobile gateway itself. A separate router or guest network can put your device on a different network. Try an Ethernet connection directly to the gateway and retype the documented address. If your VPN blocks local access, disconnect it briefly and reconnect it afterward. If a login page or security warning looks unexpected, verify the address and model before entering credentials.</p>
-
+<p>Connect a personal device directly to the gateway’s own network. T-Mobile advises disconnecting active VPN sessions for the KVD21 local page. If you use a personal VPN, pause it briefly on your trusted home network and turn it back on when finished. Leave work-managed network settings alone; use another authorized device instead.</p>
+<div class="table-responsive" style="overflow-x:auto"><table class="data-table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th scope="col">Test</th>
+<th scope="col">What the result tells you</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A directly wired computer opens the page</td>
+<td>The gateway is reachable by Ethernet. Check which Wi-Fi network the phone joined.</td>
+</tr>
+<tr class="even">
+<td>The page opens and shows weak cellular signal</td>
+<td>The local connection works. Check gateway placement or mobile service.</td>
+</tr>
+<tr class="odd">
+<td>T-Life works but the browser fails</td>
+<td>Use the app for supported tasks and verify the exact model’s browser capability.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>If neither device opens the expected page, <a href="/find-router-ip/">check the current gateway address</a>. A separate router or guest network may route you to another device.</p>
 <h2 id="if-the-admin-password-is-rejected" style="font-size: 1.45rem; margin-top: 2.25rem;">If the Admin Password Is Rejected</h2>
-<p>Check what is asking: a Wi-Fi connection, T-Life account sign-in, or a browser admin screen. If your only goal is to change the KVD21's Wi-Fi, switch to T-Life instead of trying more browser passwords. For a gateway that does support browser administration, use any custom admin password you set.</p>
-
+<p>On a Nokia 5G21, check the original username and password on the underside label if you haven’t changed them. Use the saved custom credentials if you have.</p>
+<p>If you only need to change KVD21 Wi-Fi, use T-Life. That browser page has no Wi-Fi editor to unlock. If the T-Mobile ID is locked, recover the account first; resetting a gateway won’t recover the account.</p>
 <h2 id="reset-the-admin-password-without-physical-reset" style="font-size: 1.45rem; margin-top: 2.25rem;">If You Forgot the Admin Password</h2>
-<p>Don't assume the old LTE gateway's reset menu works on a 5G model. Follow the instructions for the exact gateway on its label or contact T-Mobile before resetting. If only the T-Mobile ID is locked, recover the account first; resetting the gateway won't recover your T-Mobile ID.</p>
-
+<p>Recovery steps depend on the exact gateway. Use the model instructions or contact T-Mobile instead of trying a reset menu demonstrated on a different model.</p>
+<h3 id="why-does-t-life-show-my-old-gateway-offline">Why does T-Life show my old gateway offline?</h3>
+<p>If you recently received replacement hardware, T-Mobile documents a flow starting with the old offline gateway on <strong>Overview</strong>. Select that gateway, open its overview and select <strong>Add new gateway</strong>. If the old entry is missing, verify the account and internet line with T-Mobile.</p>
 <h2 id="when-to-factory-reset-the-gateway" style="font-size: 1.45rem; margin-top: 2.25rem;">When to Factory Reset the Gateway</h2>
-<p>A restart preserves your settings. A factory reset can remove custom Wi-Fi settings and disconnect every device. Only use the reset procedure documented for your own gateway after the checks above and when you're ready to set it up again.</p>
-
+<p>A restart preserves your settings. A factory reset can remove custom Wi-Fi settings and disconnect every device. Only use the reset procedure documented for your own gateway after the checks above and when you’re ready to set it up again. A reset won’t add a Wi-Fi editor to a status page.</p>
 <h2 id="common-mistakes" style="font-size: 1.45rem; margin-top: 2.25rem;">Common Mistakes</h2>
-<ul><li>Looking for a Wi-Fi editor on the KVD21 browser status page.</li><li>Entering the Wi-Fi key when T-Life asks for your T-Mobile ID.</li><li>Using reset instructions for a different model.</li></ul>
-<h2 id="faqs">FAQs</h2>
-<h3>What is the T-Mobile Home Internet gateway login address?</h3>
-<p>On the Arcadyan KVD21, open http://192.168.12.1 from the gateway’s Wi-Fi or Ethernet network.</p>
-<h3>Can I change my Wi-Fi password from the gateway page?</h3>
-<p>Use T-Life on the Arcadyan KVD21. T-Mobile documents browser Wi-Fi editing for the Nokia 5G21 on a computer.</p>
-<h3>Where is the KVD21 Wi-Fi password printed?</h3>
-<p>The default Wi-Fi password is on the rear gateway label. If you changed the Wi-Fi password, use your current one.</p>
-<h3>Can I recover the admin password without a factory reset?</h3>
-<p>It depends on the gateway. Check your exact model’s support instructions. If you only need to change KVD21 Wi-Fi settings, try T-Life first.</p>
-<h2 id="the-bottom-line">The Bottom Line</h2>
-<p>On the KVD21, use the browser for status and T-Life for Wi-Fi changes. Check the model label before following a login or reset guide.</p>
+<ul>
+<li>Looking for a Wi-Fi editor on the KVD21 browser status page.</li>
+<li>Entering the Wi-Fi key when T-Life asks for your T-Mobile ID.</li>
+<li>Using reset instructions for a different model.</li>
+</ul>
+<h2 id="faqs" style="font-size: 1.45rem; margin-top: 2.25rem;">FAQs</h2>
+<h3 id="what-is-the-t-mobile-home-internet-gateway-login-address">What is the T-Mobile Home Internet gateway login address?</h3>
+<p>On the Arcadyan KVD21, use <code>http://192.168.12.1</code> from its Wi-Fi or Ethernet network. The page reports connection information. On another model, check its documented local address and management method before entering credentials.</p>
+<h3 id="can-i-change-my-wi-fi-password-from-the-gateway-page">Can I change my Wi-Fi password from the gateway page?</h3>
+<p>Use T-Life on the Arcadyan KVD21. The Nokia 5G21 supports browser Wi-Fi changes from a computer; its Network → Wi-Fi Networks menu lets you choose the band you want to edit.</p>
+<h3 id="where-is-the-kvd21-wi-fi-password-printed">Where is the KVD21 Wi-Fi password printed?</h3>
+<p>The default Wi-Fi password is printed on the rear gateway label. If you changed the Wi-Fi password, use your current one rather than the factory value.</p>
+<h3 id="can-i-recover-the-admin-password-without-a-factory-reset">Can I recover the admin password without a factory reset?</h3>
+<p>It depends on the gateway. Consult the exact model’s recovery instructions. If you only need to edit KVD21 Wi-Fi settings, try T-Life first.</p>
+<h2 id="the-bottom-line" style="font-size: 1.45rem; margin-top: 2.25rem;">Before you contact T-Mobile</h2>
+<p>Note your gateway model, the error you see, and whether Ethernet and T-Life work. That tells support which connection or sign-in failed without erasing your settings.</p>
+<p><em>By RouterIPHub · Site owner <a href="/authors/vikas-behl/">Vikas Behl</a>. Checked against T-Mobile model and app documentation on December 27, 2026. Photos are generated visual guides for the documented steps; no hands-on device tests or measured results are claimed.</em></p>
 
       <!-- Diagnostic Probe Tool -->
       <div class="card" style="margin: 2rem 0; padding: 1.25rem; border: 1px solid var(--border-color); background: var(--bg-card); border-radius: var(--radius-md);">
@@ -9632,7 +9760,7 @@ def generate_custom_tmobile_kvd21_page(isp):
       </div>
 
       <!-- Author/Reviewer Byline Card at End of Article -->
-      {get_byline_html()}
+      {get_byline_html("December 27, 2026").replace(TODAY, "2026-12-27")}
 
       <!-- Cross Silo Links -->
       {build_isp_internal_links_html('t-mobile-5g-gateway-login-admin-access', '192.168.12.1', '192.168.1.1')}
@@ -9645,7 +9773,8 @@ def generate_custom_tmobile_kvd21_page(isp):
     content = content.replace("Written &amp; Tested by", "Author").replace("&#10003; Hardware Verified", "").replace("Reviewed by", "Publisher").replace("RouterIPHub Technical Lab</a>", "RouterIPHub</a>")
     import re
     content = re.sub(r"Verified and maintained by .*? under controlled lab conditions\.", "This revision was checked against T-Mobile's model documentation.", content, count=1)
-    return get_header(title, desc, canonical, active_nav="isp", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, faq_schema], og_image="https://routeriphub.com/images/isp/t-mobile-kvd21-192-168-12-1-gateway-login-guide.webp", og_image_alt="T-Mobile Arcadyan KVD21 gateway settings guide title card.", og_type="article") + content + get_footer()
+    result = get_header(title, desc, canonical, active_nav="isp", breadcrumbs=breadcrumbs, schemas_json_ld=[tech_schema, faq_schema], og_image="https://routeriphub.com/images/isp/t-mobile-gateway-login-status.webp", og_image_alt="Home 5G gateway beside a phone near a window.", og_type="article") + content + get_footer()
+    return result.replace('og:image:width" content="1200"', 'og:image:width" content="1400"').replace('og:image:height" content="675"', 'og:image:height" content="788"')
 
 
 def generate_custom_spectrum_sac2v1k_page(isp):
@@ -23440,6 +23569,9 @@ def update_search_index():
                 "keywords": "verizon fios cr1000a g3100 g1100 192.168.1.1 myfiosgateway router admin login password"
             })
             continue
+        if isp["slug"] == "t-mobile-5g-gateway-login-admin-access":
+            search_index.append({'title': 'T-Mobile Gateway Login Not Working? Check 192.168.12.1', 'category': 'ISP Gateway', 'badge': 'T-Mobile Home Internet', 'url': '/isp/t-mobile-5g-gateway-login-admin-access/', 'snippet': 'T-Mobile gateway login not working? Check what 192.168.12.1 shows, which password you need and when to use T-Life on an Arcadyan KVD21 or Nokia 5G21.', 'keywords': 't-mobile home internet gateway login 192.168.12.1 KVD21 Arcadyan Nokia 5G21 T-Life password status'})
+            continue
         search_index.append({
             "title": f"{isp['isp_name']} Gateway Login — {isp['default_ip']} Admin Access",
             "category": "ISP Gateway",
@@ -24007,6 +24139,9 @@ Website: https://routeriphub.com
     for isp in ISP_GATEWAYS:
         if isp["slug"] == "xfinity-gateway-login-admin-access":
             llms_full_txt += "- [Xfinity Gateway Login](https://routeriphub.com/isp/xfinity-gateway-login-admin-access/): Use the app-set Admin Tool password on XB6, XB7, XB8 or XB10. Earlier enabled setups may still use the labeled Admin Tool password.\n"
+            continue
+        if isp["slug"] == "t-mobile-5g-gateway-login-admin-access":
+            llms_full_txt += '- [T-Mobile Gateway Login Not Working? Check 192.168.12.1](https://routeriphub.com/isp/t-mobile-5g-gateway-login-admin-access/): Arcadyan KVD21 browser shows status only; use T-Life for Wi-Fi changes. Nokia 5G21 supports desktop web editing; use model-specific credentials.\n'
             continue
         llms_full_txt += f"- [{isp['isp_name']} {isp['gateway_name']}](https://routeriphub.com/isp/{isp['slug']}/): Gateway {isp['default_ip']} ({isp['web_address']}). Default login: {isp['default_username']} / {isp['default_password']}.\n"
 

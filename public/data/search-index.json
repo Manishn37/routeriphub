@@ -2280,12 +2280,12 @@
     "keywords": "spectrum (charter) spectrum-router-login-admin-access 192.168.1.1 gateway admin login password bridge mode"
   },
   {
-    "title": "T-Mobile Home Internet Gateway Login \u2014 192.168.12.1 Admin Access",
+    "title": "T-Mobile Gateway Login Not Working? Check 192.168.12.1",
     "category": "ISP Gateway",
     "badge": "T-Mobile Home Internet",
     "url": "/isp/t-mobile-5g-gateway-login-admin-access/",
-    "snippet": "Access your T-Mobile Home Internet gateway at 192.168.12.1. Complete setup guide for T-Mobile 5G Gateway (KVD21, Arcadyan, G4SE), default credentials, bridge mode, and troubleshooting.",
-    "keywords": "t-mobile home internet t-mobile-5g-gateway-login-admin-access 192.168.12.1 gateway admin login password bridge mode"
+    "snippet": "T-Mobile gateway login not working? Check what 192.168.12.1 shows, which password you need and when to use T-Life on an Arcadyan KVD21 or Nokia 5G21.",
+    "keywords": "t-mobile home internet gateway login 192.168.12.1 KVD21 Arcadyan Nokia 5G21 T-Life password status"
   },
   {
     "title": "CenturyLink / Quantum Fiber Gateway Login \u2014 192.168.0.1 Admin Access",
