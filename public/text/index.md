@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [ASUS Router IP Address Changed? How to Find It](https://routeriphub.com/text/howto/asus-router-ip-address-changed.md) ([HTML](https://routeriphub.com/howto/asus-router-ip-address-changed/))
 - [Access Your Cable Modem Behind a Router (192.168.100.1)](https://routeriphub.com/text/howto/access-cable-modem-behind-router.md) ([HTML](https://routeriphub.com/howto/access-cable-modem-behind-router/))
 - [Why Does 192.168.0.1 Open the Wrong Router?](https://routeriphub.com/text/howto/192-168-0-1-opens-wrong-router.md) ([HTML](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/))
 - [How to Open 192.168.1.1 on Your Phone](https://routeriphub.com/text/howto/open-192-168-1-1-on-phone.md) ([HTML](https://routeriphub.com/howto/open-192-168-1-1-on-phone/))

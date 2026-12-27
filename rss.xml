@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:30:00 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>ASUS Router IP Address Changed? How to Find It</title>
+      <link>https://routeriphub.com/howto/asus-router-ip-address-changed/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/asus-router-ip-address-changed/</guid>
+      <description>Find your ASUS router’s current IP address after a network change. Check the gateway, locate an access point and confirm the correct ASUS login page.</description>
+      <pubDate>Sun, 27 Dec 2026 00:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>Access Your Cable Modem Behind a Router (192.168.100.1)</title>
       <link>https://routeriphub.com/howto/access-cable-modem-behind-router/</link>

@@ -46,6 +46,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Open 192.168.1.1 on your phone](https://routeriphub.com/howto/open-192-168-1-1-on-phone/) | Find your phone’s gateway, open the correct router page and check browser warnings. |
 | [192.168.0.1 opens the wrong router](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/) | Distinguish the ISP gateway from an access point or second router. |
 | [Access a cable modem behind a router](https://routeriphub.com/howto/access-cable-modem-behind-router/) | Find the modem status page without confusing it with the Wi-Fi router. |
+| [Find your ASUS router’s current IP](https://routeriphub.com/howto/asus-router-ip-address-changed/) | Check the gateway and find the assigned address after switching to access point mode. |
 
 ### Slow or dropped connections
 

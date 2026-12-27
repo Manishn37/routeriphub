@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 65 guide posts
+Showing 66 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -47,6 +47,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Open 192.168.1.1 on your phone](https://routeriphub.com/howto/open-192-168-1-1-on-phone/) | Find your phone’s gateway, open the correct router page and check browser warnings. |
 | [192.168.0.1 opens the wrong router](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/) | Distinguish the ISP gateway from an access point or second router. |
 | [Access a cable modem behind a router](https://routeriphub.com/howto/access-cable-modem-behind-router/) | Find the modem status page without confusing it with the Wi-Fi router. |
+| [Find your ASUS router’s current IP](https://routeriphub.com/howto/asus-router-ip-address-changed/) | Check the gateway and find the assigned address after switching to access point mode. |
 
 ### Slow or dropped connections
 
@@ -129,6 +130,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: ASUS Wi-Fi router beside a phone checking its local router address]](https://routeriphub.com/howto/asus-router-ip-address-changed/)
+
+Router Login Network Access • Dec 27, 2026 • 6 min read • RouterIPHub
+
+## [ASUS Router IP Address Changed? How to Find It](https://routeriphub.com/howto/asus-router-ip-address-changed/)
+
+Find your ASUS router’s current IP address after a network change. Check the gateway, locate an access point and confirm the correct ASUS login page.
+
+ASUS192.168.50.1Access Point
+
+ [Read Full Guide →](https://routeriphub.com/howto/asus-router-ip-address-changed/)
 
 [[Image: Separate cable modem connected to a Wi-Fi router by Ethernet with the coaxial line entering the modem]](https://routeriphub.com/howto/access-cable-modem-behind-router/)
 

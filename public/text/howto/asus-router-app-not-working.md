@@ -58,7 +58,7 @@ If it still won’t connect, update the app and restart the phone. In the browse
 
 In [access point mode](https://routeriphub.com/howto/two-routers-access-point-mode/), the ASUS unit provides Wi-Fi while your provider’s box routes traffic. That’s why the phone’s gateway can open the provider’s page even when the Wi-Fi name says ASUS.
 
-Open the main router’s connected-device list. Find the ASUS unit by model or device name and type its assigned address into your browser. If the ASUS sign-in page appears, you’ve found the access point. Check that list again if its address changes.
+Open the main router’s connected-device list. Find the ASUS unit by model or device name and type its assigned address into your browser. If the ASUS sign-in page appears, you’ve found the access point. Check that list again if its address changes. If the usual ASUS address no longer opens, [find the router’s current IP address](https://routeriphub.com/howto/asus-router-ip-address-changed/).
 
 ## Frequently asked questions
 

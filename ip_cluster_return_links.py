@@ -63,3 +63,14 @@ LINKS += [('/howto/access-cable-modem-behind-router/',
   '<a href="/howto/access-cable-modem-behind-router/">how to reach its status page behind a router</a>.')]
 
 LINKS += [('/ip/192-168-1-250/', '/find-router-ip/', 'The address shown next to <strong>Router</strong> is your gateway IP.', 'The address shown next to <strong>Router</strong> is your gateway IP. It identifies your main router, not necessarily a secondary device. See <a href="/ip/192-168-1-250/">how to find the NETGEAR extender’s current IP</a>.')]
+
+LINKS += [('/howto/asus-router-ip-address-changed/',
+  '/ip/192-168-50-1/',
+  'The gateway address alone may take you to the main router instead of the ASUS.',
+  'The gateway address alone may take you to the main router instead of the ASUS. See <a '
+  'href="/howto/asus-router-ip-address-changed/">how to find the ASUS router’s current IP address</a>.'),
+ ('/howto/asus-router-ip-address-changed/',
+  '/howto/asus-router-app-not-working/',
+  'Check that list again if its address changes.',
+  'Check that list again if its address changes. If the usual ASUS address no longer opens, <a '
+  'href="/howto/asus-router-ip-address-changed/">find the router’s current IP address</a>.')]
