@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 67 guide posts
+Showing 68 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -48,6 +48,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [192.168.0.1 opens the wrong router](https://routeriphub.com/howto/192-168-0-1-opens-wrong-router/) | Distinguish the ISP gateway from an access point or second router. |
 | [Access a cable modem behind a router](https://routeriphub.com/howto/access-cable-modem-behind-router/) | Find the modem status page without confusing it with the Wi-Fi router. |
 | [Find your ASUS router’s current IP](https://routeriphub.com/howto/asus-router-ip-address-changed/) | Check the gateway and find the assigned address after switching to access point mode. |
+| [Router login works on a phone but not a computer](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/) | Compare browser results and the active connection on both devices before resetting network settings. |
 
 ### Slow or dropped connections
 
@@ -131,6 +132,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Person testing access on a phone and laptop connected to a home network]](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/)
+
+Router Login Network Access • Dec 27, 2026 • 5 min read • RouterIPHub
+
+## [Router Login Works on Phone but Not Computer](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/)
+
+Router login works on your phone but fails on your computer? Compare gateway addresses, test a second browser and check Windows or Mac network settings.
+
+Router LoginPhoneWindowsmacOS
+
+ [Read Full Guide →](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/)
 
 [[Image: Cable modem on a utility shelf beside a phone displaying its connection status]](https://routeriphub.com/howto/check-modem-signal-levels/)
 

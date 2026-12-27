@@ -17,7 +17,7 @@ Connect to your own network and verify your router’s gateway before signing in
 | --- | --- |
 | Wrong network connection | Connect to the router’s Wi-Fi or use an Ethernet cable |
 | Router uses a different address | Read your [gateway address](https://routeriphub.com/find-router-ip/) first. If the device you need is an access point, check its assigned management address. |
-| Same address works in another browser | Check the original browser’s settings for this address, not the router. |
+| Same address works in another browser | Check the original browser’s settings for this address, not the router. If only your phone works, [compare its browser and gateway with your computer](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/). |
 | Typing mistake | Enter `192.168.1.1` exactly, without `.com` |
 | Gateway is blank on the active connection | Check Wi-Fi or the Ethernet link before retrying an address. |
 | An unexpected sign-in page appears | Stop. Verify the network and device before entering anything. |

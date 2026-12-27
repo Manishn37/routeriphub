@@ -1,5 +1,13 @@
 [
   {
+    "title": "Router Login Works on Phone but Not Computer",
+    "category": "Setup Guide",
+    "badge": "Router Login",
+    "url": "/howto/router-login-works-on-phone-not-computer/",
+    "snippet": "Router login works on your phone but fails on your computer? Compare gateway addresses, test a second browser and check Windows or Mac network settings.",
+    "keywords": "router login works on phone but not computer router login works on phone not computer router login phone windows macos"
+  },
+  {
     "title": "How to Check Modem Signal Levels at 192.168.100.1",
     "category": "Setup Guide",
     "badge": "Internet Troubleshooting",

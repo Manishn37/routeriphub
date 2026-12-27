@@ -61,7 +61,7 @@ Start with both screens open. Compare the actual Wi-Fi connections, then compare
 | --- | --- |
 | The gateways differ | Rejoin the same home network and read both addresses again. |
 | The page opens with cellular data off | Choose to stay on your home Wi-Fi if prompted. Turn cellular data back on after the test. |
-| Only one browser fails | Check the saved address and try a fresh tab in the working browser. |
+| Only one browser fails | Check the saved address and try a fresh tab in the working browser. If the phone opens the page but the computer does not, see [how to isolate a computer-only login problem](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/). |
 | Neither device can open the address | Follow the [192.168.1.1 browser troubleshooting guide](https://routeriphub.com/howto/why-is-192-168-1-1-not-working/). |
 
 If a personal VPN blocks local devices, check whether it allows local network access. On a work-managed phone, try a personal device you’re authorized to use.

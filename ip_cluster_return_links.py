@@ -84,3 +84,15 @@ LINKS += [('/howto/check-modem-signal-levels/',
   '/howto/access-cable-modem-behind-router/',
   '<a href="/ip/192-168-100-1/#signal-levels">192.168.100.1\nmodem signal guide</a>',
   '<a href="/howto/check-modem-signal-levels/">192.168.100.1 modem signal guide</a>')]
+
+LINKS += [('/howto/router-login-works-on-phone-not-computer/',
+  '/howto/open-192-168-1-1-on-phone/',
+  'Check the saved address and try a fresh tab in the working\nbrowser.',
+  'Check the saved address and try a fresh tab in the working\n'
+  'browser. If the phone opens the page but the computer does not, see <a '
+  'href="/howto/router-login-works-on-phone-not-computer/">how to isolate a computer-only login problem</a>.'),
+ ('/howto/router-login-works-on-phone-not-computer/',
+  '/howto/why-is-192-168-1-1-not-working/',
+  'Check the original browser’s settings for this address, not the router.',
+  'Check the original browser’s settings for this address, not the router. If only your phone works, <a '
+  'href="/howto/router-login-works-on-phone-not-computer/">compare its browser and gateway with your computer</a>.')]
