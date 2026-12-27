@@ -132,7 +132,7 @@ If you use the Wi-Fi built into your provider’s box, start with [ISP gateway l
 
 [[Image: Separate cable modem connected to a Wi-Fi router by Ethernet with the coaxial line entering the modem]](https://routeriphub.com/howto/access-cable-modem-behind-router/)
 
-Router Login Network Access • Dec 26, 2026 • 6 min read • RouterIPHub
+Router Login Network Access • Dec 27, 2026 • 6 min read • RouterIPHub
 
 ## [Access Your Cable Modem Behind a Router (192.168.100.1)](https://routeriphub.com/howto/access-cable-modem-behind-router/)
 

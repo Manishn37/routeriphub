@@ -58,6 +58,16 @@ If you’re troubleshooting a dropout, take a screenshot before restarting anyth
 
 If you need to share a screenshot publicly, hide serial numbers, MAC addresses and public IP addresses. For a whole-home outage, also [check your router’s system uptime](https://routeriphub.com/howto/router-keeps-restarting/) before you unplug it. That reading helps distinguish a router reboot from a loss of cable service.
 
+## Will plugging into the router help?
+
+[Image: A second Ethernet cable in a router LAN port while the modem stays connected to the WAN port.]
+
+Before disconnecting the modem, check access over a wired connection to the router. Leave the Ethernet cable between the modem and router plugged in. Connect a laptop to a LAN port on the router, not its Internet or WAN port. Turn the laptop’s Wi-Fi off temporarily and retry the modem’s documented address.
+
+If the modem page opens, collect the readings there. Check whether the wireless device was connected to a [guest Wi-Fi network](https://routeriphub.com/howto/guest-wifi-network-setup/) or another network that restricts access to local devices. There is no need to weaken guest isolation just to open the status page.
+
+If the page still times out, check the model’s instructions before moving to the direct-modem test below. Restore the laptop’s Wi-Fi after the check.
+
 ## When is a direct Ethernet test worth it?
 
 Use a direct connection when the modem’s documentation recommends it and you still can’t open the page through the router. Disconnecting the router can take the whole household offline. If someone is on a call, save the test for later.
@@ -95,7 +105,7 @@ Senior Technical Support & Network Engineer
 
 Sources ARRIS and NETGEAR support documentation
 
-Updated Dec 26, 2026
+Updated Dec 27, 2026
 
 ### Default Gateway Directories & Subnets
 
@@ -118,6 +128,7 @@ Browse factory default credentials, setup guides, and model databases by brand:
 - [Try this before unplugging the router](https://routeriphub.com/howto/access-cable-modem-behind-router/#try-this-before-unplugging-the-router)
 - [What does each tab show?](https://routeriphub.com/howto/access-cable-modem-behind-router/#what-does-each-tab-show)
 - [Where to find the modem readings](https://routeriphub.com/howto/access-cable-modem-behind-router/#where-to-find-the-modem-readings)
+- [Will plugging into the router help?](https://routeriphub.com/howto/access-cable-modem-behind-router/#will-plugging-into-the-router-help)
 - [When is a direct Ethernet test worth it?](https://routeriphub.com/howto/access-cable-modem-behind-router/#when-is-a-direct-ethernet-test-worth-it)
 - [Frequently asked questions](https://routeriphub.com/howto/access-cable-modem-behind-router/#frequently-asked-questions)
 

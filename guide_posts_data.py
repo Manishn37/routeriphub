@@ -448,7 +448,7 @@ GUIDE_POSTS = [
  'excerpt': 'Open 192.168.100.1 through your Wi-Fi router, check that you’ve reached the cable modem and decide when a '
             'direct Ethernet connection is worth trying.',
  'date_published': '2026-12-26',
- 'date_modified': '2026-12-26',
+ 'date_modified': '2026-12-27',
  'publish_timestamp': '2026-12-26T13:30:00+00:00',
  'read_time': '6 min read',
  'tags': ['192.168.100.1', 'Cable Modem', 'DOCSIS'],
@@ -600,6 +600,20 @@ GUIDE_POSTS = [
               'href="/howto/router-keeps-restarting/">check your\n'
               'router’s system uptime</a> before you unplug it. That reading helps\n'
               'distinguish a router reboot from a loss of cable service.</p>\n'
+              '<h2 id="will-plugging-into-the-router-help">Will plugging into the router help?</h2>\n'
+              '<figure class="guide-figure"><img src="/images/howto/cable-modem-router-lan-test.webp" alt="A second Ethernet cable in a router LAN port while the modem stays connected to the WAN port." width="1400" height="788" decoding="async" loading="lazy"></figure>\n'
+              '<p>Before disconnecting the modem, check access over a wired connection to\n'
+              'the router. Leave the Ethernet cable between the modem and router plugged\n'
+              'in. Connect a laptop to a LAN port on the router, not its Internet or WAN\n'
+              'port. Turn the laptop’s Wi-Fi off temporarily and retry the modem’s\n'
+              'documented address.</p>\n'
+              '<p>If the modem page opens, collect the readings there. Check whether the\n'
+              'wireless device was connected to a <a href="/howto/guest-wifi-network-setup/">guest\n'
+              'Wi-Fi network</a> or another network that restricts access to local devices.\n'
+              'There is no need to weaken guest isolation just to open the status page.</p>\n'
+              '<p>If the page still times out, check the model’s instructions before\n'
+              'moving to the direct-modem test below. Restore the laptop’s Wi-Fi after\n'
+              'the check.</p>\n'
               '<h2 id="when-is-a-direct-ethernet-test-worth-it">When is a direct\n'
               'Ethernet test worth it?</h2>\n'
               '<p>Use a direct connection when the modem’s documentation recommends it\n'
