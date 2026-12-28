@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [Why Does My Router’s IP Address Keep Changing?](https://routeriphub.com/text/howto/router-ip-address-keeps-changing.md) ([HTML](https://routeriphub.com/howto/router-ip-address-keeps-changing/))
 - [Can You Access Router Settings Without Internet?](https://routeriphub.com/text/howto/access-router-settings-without-internet.md) ([HTML](https://routeriphub.com/howto/access-router-settings-without-internet/))
 - [How to Find Your Extender’s IP After Setup](https://routeriphub.com/text/howto/find-extender-ip-after-setup.md) ([HTML](https://routeriphub.com/howto/find-extender-ip-after-setup/))
 - [How to Access a Router in Access Point Mode](https://routeriphub.com/text/howto/access-router-in-access-point-mode.md) ([HTML](https://routeriphub.com/howto/access-router-in-access-point-mode/))

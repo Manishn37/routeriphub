@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 72 guide posts
+Showing 73 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -50,6 +50,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Find your ASUS router’s current IP](https://routeriphub.com/howto/asus-router-ip-address-changed/) | Check the gateway and find the assigned address after switching to access point mode. |
 | [Router login works on a phone but not a computer](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/) | Compare browser results and the active connection on both devices before resetting network settings. |
 | [Choose between 192.168.0.1 and 192.168.1.1](https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/) | Use the actual gateway address shown on the connected device, not a guessed default. |
+| [Why the router IP changes](https://routeriphub.com/howto/router-ip-address-keeps-changing/) | Compare the address that changed with local gateway, WAN and public IP readings. |
 
 ### Slow or dropped connections
 
@@ -136,6 +137,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Phone Wi-Fi details showing a device IP and router address on a home network]](https://routeriphub.com/howto/router-ip-address-keeps-changing/)
+
+Router Login Network Access • Dec 28, 2026 • 6 min read • RouterIPHub
+
+## [Why Does My Router’s IP Address Keep Changing?](https://routeriphub.com/howto/router-ip-address-keeps-changing/)
+
+Find out why your router IP keeps changing. Compare local, WAN and public IPv4 addresses and learn when a DHCP reservation or a call to your ISP can help.
+
+Gateway IPWAN IPPublic IPDHCP
+
+ [Read Full Guide →](https://routeriphub.com/howto/router-ip-address-keeps-changing/)
 
 [[Image: Phone connected to home Wi-Fi but reporting no internet access]](https://routeriphub.com/howto/access-router-settings-without-internet/)
 

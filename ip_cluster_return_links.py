@@ -163,3 +163,22 @@ LINKS += [('/howto/access-router-settings-without-internet/',
   'try opening the router’s local page during the outage.',
   'try opening the router’s local page during the outage. See <a '
   'href="/howto/access-router-settings-without-internet/">how to reach router settings without internet service</a>.')]
+
+LINKS += [('/howto/router-ip-address-keeps-changing/',
+  '/find-router-ip/',
+  'The address shown next to <strong>Router</strong> is your gateway IP. It identifies your main router, not '
+  'necessarily a secondary device.',
+  'The address shown next to <strong>Router</strong> is your gateway IP. It identifies your main router, not '
+  'necessarily a secondary device. If the address changes, <a href="/howto/router-ip-address-keeps-changing/">compare '
+  'the gateway, client and public IP</a> before changing settings.'),
+ ('/howto/router-ip-address-keeps-changing/',
+  '/ip/192-168-1-1/',
+  'See <a href="/howto/192-168-0-1-vs-192-168-1-1/">how these two common gateway addresses differ</a>.',
+  'See <a href="/howto/192-168-0-1-vs-192-168-1-1/">how these two common gateway addresses differ</a>, or <a '
+  'href="/howto/router-ip-address-keeps-changing/">check which IP actually changed</a> if your old bookmark stops '
+  'working.'),
+ ('/howto/router-ip-address-keeps-changing/',
+  '/howto/two-routers-access-point-mode/',
+  'The secondary access point has its own management address, which isn’t the client’s gateway.',
+  'The secondary access point has its own management address, which isn’t the client’s gateway. If your gateway '
+  'changes between rooms, <a href="/howto/router-ip-address-keeps-changing/">compare the address on each network</a>.')]

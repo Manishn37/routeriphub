@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/router-ip-address-keeps-changing/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/router-ip-address-keeps-changing.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/access-router-settings-without-internet/",
       "has": [
         {
@@ -6633,6 +6645,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/access-router-settings-without-internet/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/router-ip-address-keeps-changing/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/router-ip-address-keeps-changing.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/router-ip-address-keeps-changing/>; rel=\"canonical\""
         }
       ]
     }

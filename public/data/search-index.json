@@ -1,5 +1,13 @@
 [
   {
+    "title": "Why Does My Router\u2019s IP Address Keep Changing?",
+    "category": "Setup Guide",
+    "badge": "Router Login",
+    "url": "/howto/router-ip-address-keeps-changing/",
+    "snippet": "Find out why your router IP keeps changing. Compare local, WAN and public IPv4 addresses and learn when a DHCP reservation or a call to your ISP can help.",
+    "keywords": "why does my router\u2019s ip address keep changing? router ip address keeps changing gateway ip wan ip public ip dhcp"
+  },
+  {
     "title": "Can You Access Router Settings Without Internet?",
     "category": "Setup Guide",
     "badge": "Internet Troubleshooting",

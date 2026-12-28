@@ -414,6 +414,229 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'router-ip-address-keeps-changing',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Microsoft, IETF, NETGEAR and Google support documentation',
+ 'body_only': True,
+ 'faqs': [('Does restarting always give me a new IP?',
+           'No. A dynamic address can be issued again. A restart can interrupt your connection without changing the '
+           "public address at all. If the connection works, there's little reason to restart the router just to test "
+           'the number.'),
+          ('Why does the WAN IP differ from a public IP checker?',
+           'Another router or your provider may translate addresses before traffic reaches the internet. A VPN can '
+           "also change what a website sees. If you're troubleshooting a work service or remote access, tell support "
+           'which address changed, where you read it and whether you used the same connection.'),
+          ('If my phone’s IP changes, do I have to reconnect my other devices?',
+           'Usually no. If the phone has a different local address but the same working gateway, other devices can '
+           'continue using the network. Only revisit their settings if they rely on a fixed address or if their own '
+           'connectivity fails.')],
+ 'url': '/howto/router-ip-address-keeps-changing/',
+ 'anchor_id': 'router-ip-address-keeps-changing',
+ 'featured': False,
+ 'badge': 'Router Login',
+ 'category': 'Network Access',
+ 'category_key': 'login',
+ 'meta_title': 'Why Does My Router’s IP Address Keep Changing?',
+ 'meta_desc': 'Find out why your router IP keeps changing. Compare local, WAN and public IPv4 addresses and learn when '
+              'a DHCP reservation or a call to your ISP can help.',
+ 'headline': 'Why Does My Router’s IP Address Keep Changing?',
+ 'short_title': 'Why Does My Router’s IP Address Keep Changing?',
+ 'excerpt': 'Find out why your router IP keeps changing. Compare local, WAN and public IPv4 addresses and learn when a '
+            'DHCP reservation or a call to your ISP can help.',
+ 'date_published': '2026-12-28',
+ 'date_modified': '2026-12-28',
+ 'publish_timestamp': '2026-12-28T14:30:00+00:00',
+ 'read_time': '6 min read',
+ 'tags': ['Gateway IP', 'WAN IP', 'Public IP', 'DHCP'],
+ 'image': '/images/howto/router-ip-changing-phone-network-details.webp',
+ 'image_alt': 'Phone Wi-Fi details showing a device IP and router address on a home network',
+ 'inline_hero': True,
+ 'image_width': 1400,
+ 'image_height': 788,
+ 'body_html': '<p>Check where you saw the address change. Your provider can assign a\n'
+              "different internet address while your router's local login stays the\n"
+              'same. If the <strong>Default Gateway</strong> itself changes, check\n'
+              'which network you joined and whether another router or access point is\n'
+              'involved.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/router-ip-changing-phone-network-details.webp" '
+              'alt="Phone Wi-Fi details showing a device IP and router address on a home network" width="1400" '
+              'height="788" decoding="async" fetchpriority="high"></figure>\n'
+              '<h2 id="which-address-changed">Which address changed?</h2>\n'
+              '<p>A public IP checker, a Wi-Fi settings screen and a router dashboard\n'
+              'can show different addresses at the same moment. Compare the same field\n'
+              'on the same connection each time.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Where you saw it</th>\n'
+              '<th>What the number belongs to</th>\n'
+              '<th>Why it can change</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Public IP checker</td>\n'
+              '<td>The internet connection visible to that website</td>\n'
+              '<td>A new provider assignment, cellular connection or VPN server</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>WAN or Internet IP</td>\n'
+              '<td>The internet-facing side of your router</td>\n'
+              '<td>A lease from the ISP or another gateway</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Router or Default Gateway</td>\n'
+              '<td>The next router your device uses to reach other networks</td>\n'
+              '<td>A different network, new equipment or a LAN configuration\n'
+              'change</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              "<td>IP Address in your phone's Wi-Fi details</td>\n"
+              '<td>The phone</td>\n'
+              '<td>A new local address assigned by DHCP</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              "<p>For example, suppose your laptop's IPv4 address changes from\n"
+              '<code>192.168.1.24</code> to <code>192.168.1.58</code>. If the gateway\n'
+              'still reads <a href="/ip/192-168-1-1/">192.168.1.1</a>, the\n'
+              "router's login address stayed the same. Your laptop received a different\n"
+              'address on the same network.</p>\n'
+              '<h2 id="run-a-before-and-after-check">Run a before-and-after check</h2>\n'
+              '<ol type="1">\n'
+              '<li>While the connection works, record your Wi-Fi name or Ethernet\n'
+              'connection. <a href="/find-router-ip/">Find the\n'
+              'current gateway</a> and write it down. On Windows, for example, open\n'
+              'Command Prompt and type <code>ipconfig</code>; read <strong>Default\n'
+              'Gateway</strong> for the connected adapter.</li>\n'
+              '<li>If your router has a management dashboard, record its LAN IP and its\n'
+              'WAN IPv4 address, if both are visible.</li>\n'
+              '<li>If the change appeared on a website, check your <a href="/tools/ip-address-checker/">public IP\n'
+              'address</a> using the same device. Note whether a VPN or cellular data\n'
+              'is active.</li>\n'
+              '<li>When the problem happens again, repeat those checks before\n'
+              'rebooting. Compare IPv4 with IPv4, using the same adapter and\n'
+              'connection. Keep full addresses and screenshots private.</li>\n'
+              '</ol>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What changed between checks</th>\n'
+              '<th>What to investigate</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Only the address seen by websites</td>\n'
+              '<td>Check your VPN, connection type and whether the provider shares\n'
+              'public addresses.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>The WAN address changed but the gateway stayed the same</td>\n'
+              '<td>Ask whether your provider assigns dynamic addresses. If you have two\n'
+              'routers, the upstream one may issue the WAN lease.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>The gateway changed as well</td>\n'
+              '<td>Check the Wi-Fi name, Ethernet dock, mesh operating mode and any\n'
+              'recent router replacement.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<figure class="guide-figure"><img src="/images/howto/router-ip-before-after-notes.webp" alt="Example '
+              'before-and-after notes showing the same gateway and two different device addresses" width="1400" '
+              'height="788" decoding="async" loading="lazy"></figure>\n'
+              '<p>The two readings need not match. Unless the router is directly\n'
+              'connected to the internet with a public IPv4 address, a WAN address can\n'
+              'be private or shared by the provider. For example, <a '
+              'href="https://datatracker.ietf.org/doc/html/rfc6598" rel="nofollow noopener" target="_blank">RFC '
+              '6598</a>\n'
+              'reserves the range <code>100.64.0.0/10</code> for provider shared\n'
+              'address space. If the WAN reading is in that range and the public IPv4\n'
+              'differs, ask the ISP whether it uses carrier-grade NAT (CGNAT).</p>\n'
+              '<h2 id="the-login-address-changes-when-i-move-rooms">The login address\n'
+              'changes when I move rooms</h2>\n'
+              '<p>Check the gateway near the main router, then again in the room where\n'
+              'the bookmark fails. A phone can switch between two routers that\n'
+              'broadcast the same Wi-Fi name. If one gives you <code>192.168.1.1</code>\n'
+              'and the other gives you <a href="/ip/192-168-0-1/">192.168.0.1</a>, check\n'
+              'whether both are running as separate routers on different networks.</p>\n'
+              '<p>In a home set up as one network, moving between access points usually\n'
+              "leaves the main gateway unchanged. If the second unit's own settings\n"
+              'page moves, look for its current lease on the main router. The <a '
+              'href="/howto/two-routers-access-point-mode/">two-router\n'
+              'setup guide</a> explains the difference.</p>\n'
+              '<p>If the gateway alternates on one wired connection with no changes to\n'
+              'the network, check for a second DHCP server. Record which gateway\n'
+              'appears each time and confirm the network layout before turning off DHCP\n'
+              'anywhere. In particular, do not disable the server your working devices\n'
+              'rely on just to test this theory.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/router-ip-changing-between-rooms.webp" alt="Two '
+              'separate routers in nearby rooms where a device may join different networks" width="1400" height="788" '
+              'decoding="async" loading="lazy"></figure>\n'
+              '<h2 id="how-to-keep-the-right-address-stable">How to keep the right\n'
+              'address stable</h2>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What needs a consistent address</th>\n'
+              '<th>Option to consider</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>A printer, extender or access point</td>\n'
+              "<td>Reserve the device's IP on the router that assigns its lease.</td>\n"
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>A public IPv4 address required by a work allowlist</td>\n'
+              '<td>Ask the ISP whether it provides a static public IPv4 address.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>A bookmark for the main router</td>\n'
+              "<td>Confirm the router's current LAN address and save it once you have\n"
+              'identified the correct device.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>A DHCP reservation is for a device on your local network. On\n'
+              'supported NETGEAR routers, for instance, the <a '
+              'href="https://kb.netgear.com/25722/What-is-address-reservation-and-how-do-I-set-it-up-on-my-NETGEAR-router" '
+              'rel="nofollow noopener" target="_blank">address\n'
+              'reservation settings</a> are under <strong>ADVANCED → Setup → LAN\n'
+              'Setup</strong>; the exact label can vary by model. After saving a\n'
+              "reservation, check the device's address the next time it requests a\n"
+              'lease. Reserving an address there will not give you a fixed public\n'
+              'IP.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="does-restarting-always-give-me-a-new-ip">Does restarting always\n'
+              'give me a new IP?</h3>\n'
+              '<p>No. A dynamic address can be issued again. A restart can interrupt\n'
+              'your connection without changing the public address at all. If the\n'
+              "connection works, there's little reason to restart the router just to\n"
+              'test the number.</p>\n'
+              '<h3 id="why-does-the-wan-ip-differ-from-a-public-ip-checker">Why does\n'
+              'the WAN IP differ from a public IP checker?</h3>\n'
+              '<p>Another router or your provider may translate addresses before\n'
+              'traffic reaches the internet. A VPN can also change what a website sees.\n'
+              "If you're troubleshooting a work service or remote access, tell support\n"
+              'which address changed, where you read it and whether you used the same\n'
+              'connection.</p>\n'
+              '<h3 id="if-my-phones-ip-changes-do-i-have-to-reconnect-my-other-devices">If\n'
+              'my phone’s IP changes, do I have to reconnect my other devices?</h3>\n'
+              '<p>Usually no. If the phone has a different local address but the same\n'
+              'working gateway, other devices can continue using the network. Only\n'
+              'revisit their settings if they rely on a fixed address or if their own\n'
+              'connectivity fails.</p>\n'
+              '<p>RouterIPHub independent reference. Checked against Microsoft, IETF,\n'
+              'NETGEAR and Google support documentation on December 27, 2026. Address\n'
+              'readings are worked examples; no hands-on device tests are claimed.</p>\n'
+              '<p><em>Photos are generated visual guides for the documented steps.</em></p>'},
     {'slug': 'access-router-settings-without-internet',
  'full_toc_labels': True,
  'reference_only': True,
