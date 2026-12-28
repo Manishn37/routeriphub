@@ -414,6 +414,244 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'access-tp-link-deco-without-app',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'TP-Link support and model-specific firmware documentation',
+ 'body_only': True,
+ 'faqs': [('Can I use a manager account if the owner is away?',
+           'TP-Link restricts browser access to the network owner. If a manager can still use the app, check whether '
+           'the task is available there. An owner can also export a log from a computer on the Deco network without '
+           'handing over the account password.'),
+          ('Can I set up a new Deco from a PC?',
+           "TP-Link's documented setup uses the Deco app for Android or iOS. The browser instructions apply to an "
+           "existing, configured network that supports web management. If you're replacing a lost phone, install the "
+           'app on a compatible replacement device and sign in with the existing owner account before considering a '
+           'reset.'),
+          ('Can I reach a supported Deco when the internet is down?',
+           'Yes, if the Deco is already configured, its local web interface is available and your device is still '
+           'connected to its network. If the owner login is unavailable or the system has lost power, a web browser '
+           'alone cannot fix that.')],
+ 'url': '/howto/access-tp-link-deco-without-app/',
+ 'anchor_id': 'access-tp-link-deco-without-app',
+ 'featured': False,
+ 'badge': 'Router App Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'How to Access TP-Link Deco Without the App',
+ 'meta_desc': 'Open a supported TP-Link Deco without the app. Check the owner login, find the local web page and '
+              'export a system log when your phone is unavailable.',
+ 'headline': 'How to Access TP-Link Deco Without the App',
+ 'short_title': 'How to Access TP-Link Deco Without the App',
+ 'excerpt': 'Open a supported TP-Link Deco without the app. Check the owner login, find the local web page and export '
+            'a system log when your phone is unavailable.',
+ 'date_published': '2026-12-28',
+ 'date_modified': '2026-12-28',
+ 'publish_timestamp': '2026-12-28T14:30:00+00:00',
+ 'read_time': '6 min read',
+ 'tags': ['TP-Link Deco', '192.168.68.1', 'Web Management', 'System Log'],
+ 'image': '/images/howto/deco-browser-access-ethernet-laptop.webp',
+ 'image_alt': 'Ethernet cable connected to a white Deco-style mesh unit beside a laptop',
+ 'inline_hero': True,
+ 'image_width': 1400,
+ 'image_height': 788,
+ 'body_html': '<p>If your Deco network is already set up and supports web management,\n'
+              'connect to its Wi-Fi or Ethernet and open <code>tplinkdeco.net</code> or\n'
+              '<a href="/ip/192-168-68-1/">192.168.68.1</a> in a\n'
+              "browser. Use the <strong>owner's TP-Link ID password</strong>. Initial\n"
+              'setup requires the Deco app, and available browser controls vary by\n'
+              'model.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/deco-browser-access-ethernet-laptop.webp" '
+              'alt="Ethernet cable connected to a white Deco-style mesh unit beside a laptop" width="1400" '
+              'height="788" decoding="async" fetchpriority="high"></figure>\n'
+              '<h2 id="can-the-browser-do-what-you-need">Can the browser do what you\n'
+              'need?</h2>\n'
+              "<p>If you're borrowing a laptop because your phone is unavailable, start\n"
+              'with the task you need to finish.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Task</th>\n'
+              '<th>Where to start</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              "<td>Open an existing network's web dashboard</td>\n"
+              '<td>Use a browser connected to the Deco network if the model and\n'
+              'firmware support it.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Collect a system log for TP-Link support</td>\n'
+              '<td>Look under Advanced on a web interface that includes the log\n'
+              'option.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Change the Wi-Fi name or password</td>\n'
+              '<td>TP-Link documents this under More → Wi-Fi Settings in the Deco\n'
+              'app.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Set up a new or factory-reset Deco</td>\n'
+              '<td>Follow the Deco app setup process for your model.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>Web support is not universal. For example, TP-Link’s <a '
+              'href="https://www.tp-link.com/uk/support/faq/1599/?app=deco" rel="nofollow noopener" '
+              'target="_blank">firmware\n'
+              'update guide</a> documents web firmware updates on the Deco M9 Plus V2\n'
+              'with firmware 1.4.0 or later; its <a href="https://www.tp-link.com/uk/support/download/deco-x55/v1/" '
+              'rel="nofollow noopener" target="_blank">Deco X55\n'
+              'V1 release documentation</a> confirms web controls on the EU V1 1.11.1\n'
+              "build. TP-Link's older troubleshooting FAQ lists the M3W as an example\n"
+              'without web management at the time. That is not a guarantee about every\n'
+              'later firmware release. Check the support page for your actual model,\n'
+              'hardware revision and region.</p>\n'
+              '<p>A factory reset is particularly unhelpful if your phone is\n'
+              'unavailable. You could lose the working network you need to open the\n'
+              'browser page.</p>\n'
+              '<h2 id="log-in-from-a-laptop-or-phone">Log in from a laptop or\n'
+              'phone</h2>\n'
+              '<ol type="1">\n'
+              "<li>Join the Deco's main Wi-Fi. If you have an Ethernet cable and a\n"
+              'spare LAN port, you can instead connect the laptop directly to the main\n'
+              'Deco unit. Leave its existing internet or upstream router cable in\n'
+              'place.</li>\n'
+              "<li>Type <code>tplinkdeco.net</code> directly in the browser's address\n"
+              'bar. If the name fails, try the current Deco LAN address. The default on\n'
+              'many systems is <code>192.168.68.1</code>.</li>\n'
+              '<li>Check the page against <a href="https://www.tp-link.com/us/support/faq/2641/" rel="nofollow '
+              'noopener" target="_blank">TP-Link\'s local web\n'
+              'login instructions</a>. TP-Link documents a self-signed certificate on\n'
+              'its local interface, which can produce a browser warning. A warning\n'
+              "alone cannot establish the page's identity. If you see an unexpected\n"
+              'domain, a different brand or a privacy warning you cannot verify, stop\n'
+              'before entering the account password.</li>\n'
+              '<li>On the owner login screen, enter the TP-Link ID password of the\n'
+              'account that owns this network. Confirm that the dashboard shows your\n'
+              'Deco system.</li>\n'
+              '</ol>\n'
+              '<p>The web page can be reachable during an internet outage if you are\n'
+              'still connected to the Deco. If a unit has a red light, check <a '
+              'href="/howto/tp-link-deco-red-light/">which Deco\n'
+              'unit lost its connection</a> before changing the network.</p>\n'
+              '<h2 id="what-if-192168681-opens-nothing">What if 192.168.68.1 opens\n'
+              'nothing?</h2>\n'
+              '<p>The right address depends on which box handles routing. You can\n'
+              'narrow it down without the app.</p>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Network setup</th>\n'
+              '<th>How to find the address</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Deco runs in router mode</td>\n'
+              '<td><a href="/find-router-ip/">Read the\n'
+              'gateway</a> on a device connected to the main Deco network. Try that\n'
+              'address if it differs from the default.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Deco runs in access point mode</td>\n'
+              '<td><a href="/howto/access-my-router-settings-page/">Open\n'
+              "the main router's device list</a> and identify the main Deco's assigned\n"
+              'address.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              "<td>Your laptop is connected to the provider's separate router\n"
+              'Wi-Fi</td>\n'
+              '<td>Switch to the Deco network and try the local name again.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<figure class="guide-figure"><img src="/images/howto/deco-access-point-parent-router-cabling.webp" '
+              'alt="A separate mesh unit connected by Ethernet to an upstream router that manages network addresses" '
+              'width="1400" height="788" decoding="async" loading="lazy"></figure>\n'
+              '<p>If you regain app access, <strong>More → Advanced → LAN IP</strong>\n'
+              'shows the configured address on supported router-mode networks. In\n'
+              'access point mode, the upstream router supplies DHCP addresses to\n'
+              "devices. The phone's gateway may be that upstream router, not Deco's\n"
+              'management address.</p>\n'
+              '<p>If the local page remains unavailable, try another browser on the\n'
+              "same Deco connection. Check the model and its firmware against TP-Link's\n"
+              'documentation. A missing web interface does not automatically mean the\n'
+              'Deco is faulty.</p>\n'
+              '<h2 id="why-does-my-password-work-in-the-app-but-fail-here">Why does my\n'
+              'password work in the app but fail here?</h2>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              "<th>What you're using</th>\n"
+              '<th>What it allows</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Wi-Fi password</td>\n'
+              '<td>Lets a laptop or phone join the network</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Manager TP-Link ID</td>\n'
+              '<td>Can have app permissions, but cannot use the web login</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Owner TP-Link ID</td>\n'
+              '<td>The account required for the supported web login</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>If you belong to multiple Deco networks, check which account owns the\n'
+              "one you're connected to. An account can own one network and manage\n"
+              'another.</p>\n'
+              '<h2 id="export-a-deco-system-log-without-the-app">Export a Deco system\n'
+              'log without the app</h2>\n'
+              '<p>If TP-Link support needs a log after a dropout, note the time and\n'
+              'which room lost Wi-Fi. On a supported interface with the log option,\n'
+              'TP-Link\'s <a href="https://www.tp-link.com/us/support/faq/4825/" rel="nofollow noopener" '
+              'target="_blank">system\n'
+              'log procedure</a> directs you to open <strong>Advanced → System → System\n'
+              'Log</strong>. Set <strong>Log Type</strong> to <strong>ALL</strong>,\n'
+              'then choose <strong>SAVE TO LOCAL</strong>.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/deco-web-export-system-log.webp" alt="Browser view '
+              'of the system log controls with Log Type ALL and SAVE TO LOCAL" width="1400" height="788" '
+              'decoding="async" loading="lazy"></figure>\n'
+              "<p>Confirm that the file has reached your browser's downloads. Send it\n"
+              'privately through your support case, adding the time and time zone of\n'
+              'the incident. Logs may contain device identifiers or network details;\n'
+              "don't post them publicly. If the menu is missing, tell support your\n"
+              'model and firmware.</p>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="can-i-use-a-manager-account-if-the-owner-is-away">Can I use a\n'
+              'manager account if the owner is away?</h3>\n'
+              '<p>TP-Link restricts browser access to the network owner. If a manager\n'
+              'can still use the app, check whether the task is available there. An\n'
+              'owner can also export a log from a computer on the Deco network without\n'
+              'handing over the account password.</p>\n'
+              '<h3 id="can-i-set-up-a-new-deco-from-a-pc">Can I set up a new Deco from\n'
+              'a PC?</h3>\n'
+              "<p>TP-Link's documented setup uses the Deco app for Android or iOS. The\n"
+              'browser instructions apply to an existing, configured network that\n'
+              "supports web management. If you're replacing a lost phone, install the\n"
+              'app on a compatible replacement device and sign in with the existing\n'
+              'owner account before considering a reset.</p>\n'
+              '<h3 id="can-i-reach-a-supported-deco-when-the-internet-is-down">Can I\n'
+              'reach a supported Deco when the internet is down?</h3>\n'
+              '<p>Yes, if the Deco is already configured, its local web interface is\n'
+              'available and your device is still connected to its network. If the\n'
+              'owner login is unavailable or the system has lost power, a web browser\n'
+              'alone cannot fix that.</p>\n'
+              '<p>RouterIPHub independent reference. Checked against TP-Link support\n'
+              'and exact-model firmware documentation on December 27, 2026. No hands-on\n'
+              'device tests are claimed.</p>\n'
+              '<p><em>Checked against official support documentation. Photos are generated visual guides for the '
+              'documented steps; no hands-on device tests or measured results are claimed.</em></p>'},
     {'slug': 'router-ip-address-keeps-changing',
  'full_toc_labels': True,
  'reference_only': True,

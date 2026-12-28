@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 73 guide posts
+Showing 74 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -100,6 +100,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Set up 6 GHz Wi-Fi](https://routeriphub.com/howto/wifi-7-6ghz-setup-guide/) | Check device compatibility before changing Wi-Fi 6E or Wi-Fi 7 settings. |
 | [Access a router in AP mode](https://routeriphub.com/howto/access-router-in-access-point-mode/) | Find the secondary device’s address after connecting it to your main router, including recovery after a subnet change. |
 | [Find an extender’s current IP after setup](https://routeriphub.com/howto/find-extender-ip-after-setup/) | Identify the correct mixed-brand extender from router entries before opening its management page. |
+| [Access TP-Link Deco without the app](https://routeriphub.com/howto/access-tp-link-deco-without-app/) | Check whether your configured Deco supports local browser management and export a system log. |
 
 ### Firmware and security
 
@@ -137,6 +138,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Ethernet cable connected to a white Deco-style mesh unit beside a laptop]](https://routeriphub.com/howto/access-tp-link-deco-without-app/)
+
+Router App Troubleshooting Wi-Fi & Mesh • Dec 28, 2026 • 6 min read • RouterIPHub
+
+## [How to Access TP-Link Deco Without the App](https://routeriphub.com/howto/access-tp-link-deco-without-app/)
+
+Open a supported TP-Link Deco without the app. Check the owner login, find the local web page and export a system log when your phone is unavailable.
+
+TP-Link Deco192.168.68.1Web ManagementSystem Log
+
+ [Read Full Guide →](https://routeriphub.com/howto/access-tp-link-deco-without-app/)
 
 [[Image: Phone Wi-Fi details showing a device IP and router address on a home network]](https://routeriphub.com/howto/router-ip-address-keeps-changing/)
 

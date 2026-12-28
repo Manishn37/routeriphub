@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/access-tp-link-deco-without-app/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/access-tp-link-deco-without-app.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/router-ip-address-keeps-changing/",
       "has": [
         {
@@ -6667,6 +6679,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/router-ip-address-keeps-changing/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/access-tp-link-deco-without-app/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/access-tp-link-deco-without-app.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/access-tp-link-deco-without-app/>; rel=\"canonical\""
         }
       ]
     }

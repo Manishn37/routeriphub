@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Access TP-Link Deco Without the App",
+    "category": "Setup Guide",
+    "badge": "Router App Troubleshooting",
+    "url": "/howto/access-tp-link-deco-without-app/",
+    "snippet": "Open a supported TP-Link Deco without the app. Check the owner login, find the local web page and export a system log when your phone is unavailable.",
+    "keywords": "how to access tp-link deco without the app access tp link deco without app tp-link deco 192.168.68.1 web management system log"
+  },
+  {
     "title": "Why Does My Router\u2019s IP Address Keep Changing?",
     "category": "Setup Guide",
     "badge": "Router Login",

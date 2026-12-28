@@ -62,7 +62,7 @@ Not by itself. If the main unit is working and one satellite is red, focus on th
 
 ### Should I factory-reset a red Deco?
 
-Leave the reset button alone while you run the checks above. A reset can erase settings or make you add the satellite again. It won’t repair an outage. Note the LED pattern, the affected unit and the check that made a difference before you call support.
+Leave the reset button alone while you run the checks above. A reset can erase settings or make you add the satellite again. It won’t repair an outage. Note the LED pattern, the affected unit and the check that made a difference before you call support. A configured Deco with a supported browser interface may let you [save a system log without the app](https://routeriphub.com/howto/access-tp-link-deco-without-app/).
 
 VB
 

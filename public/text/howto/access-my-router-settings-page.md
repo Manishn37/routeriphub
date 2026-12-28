@@ -27,7 +27,7 @@ Common router management addresses include [`192.168.1.1`](https://routeriphub.c
 
 ## Find Your Router’s Management Address
 
-Start with the network you’re connected to. The **Default Gateway** or **Router** value usually points to the device routing traffic for that network. If you’re trying to manage a separate access point or a mesh node, the gateway may belong to the main router. Look for that other device in the main router’s connected-device list or in the manufacturer’s app. For a fixed or previously assigned address, see [how to access a router in access point mode](https://routeriphub.com/howto/access-router-in-access-point-mode/).
+Start with the network you’re connected to. The **Default Gateway** or **Router** value usually points to the device routing traffic for that network. If you’re trying to manage a separate access point or a mesh node, the gateway may belong to the main router. Look for that other device in the main router’s connected-device list or in the manufacturer’s app. For a supported TP-Link mesh device, see [the Deco browser management checks](https://routeriphub.com/howto/access-tp-link-deco-without-app/). For a fixed or previously assigned address, see [how to access a router in access point mode](https://routeriphub.com/howto/access-router-in-access-point-mode/).
 
 | Your setup | Where to start | What confirms you found the right device |
 | --- | --- | --- |

@@ -99,6 +99,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Set up 6 GHz Wi-Fi](https://routeriphub.com/howto/wifi-7-6ghz-setup-guide/) | Check device compatibility before changing Wi-Fi 6E or Wi-Fi 7 settings. |
 | [Access a router in AP mode](https://routeriphub.com/howto/access-router-in-access-point-mode/) | Find the secondary device’s address after connecting it to your main router, including recovery after a subnet change. |
 | [Find an extender’s current IP after setup](https://routeriphub.com/howto/find-extender-ip-after-setup/) | Identify the correct mixed-brand extender from router entries before opening its management page. |
+| [Access TP-Link Deco without the app](https://routeriphub.com/howto/access-tp-link-deco-without-app/) | Check whether your configured Deco supports local browser management and export a system log. |
 
 ### Firmware and security
 

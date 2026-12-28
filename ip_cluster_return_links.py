@@ -182,3 +182,21 @@ LINKS += [('/howto/router-ip-address-keeps-changing/',
   'The secondary access point has its own management address, which isn’t the client’s gateway.',
   'The secondary access point has its own management address, which isn’t the client’s gateway. If your gateway '
   'changes between rooms, <a href="/howto/router-ip-address-keeps-changing/">compare the address on each network</a>.')]
+
+LINKS += [('/howto/access-tp-link-deco-without-app/',
+  '/ip/192-168-68-1/',
+  'Available controls depend on the model and firmware.</p><h3>Find a Deco in Access Point mode</h3>',
+  'Available controls depend on the model and firmware. See <a href="/howto/access-tp-link-deco-without-app/">Deco '
+  'browser access, owner login and system log checks</a> if the app is unavailable.</p><h3>Find a Deco in Access Point '
+  'mode</h3>'),
+ ('/howto/access-tp-link-deco-without-app/',
+  '/howto/tp-link-deco-red-light/',
+  'Note the LED pattern, the affected unit and the check that made a difference before you call support.</p>',
+  'Note the LED pattern, the affected unit and the check that made a difference before you call support. A configured '
+  'Deco with a supported browser interface may let you <a href="/howto/access-tp-link-deco-without-app/">save a system '
+  'log without the app</a>.</p>'),
+ ('/howto/access-tp-link-deco-without-app/',
+  '/howto/access-my-router-settings-page/',
+  'Look for that other device in the main router’s connected-device list or in the manufacturer’s app.',
+  'Look for that other device in the main router’s connected-device list or in the manufacturer’s app. For a supported '
+  'TP-Link mesh device, see <a href="/howto/access-tp-link-deco-without-app/">the Deco browser management checks</a>.')]
