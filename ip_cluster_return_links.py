@@ -107,3 +107,22 @@ LINKS += [('/howto/192-168-0-1-vs-192-168-1-1/',
   'start with that address rather than trying both at random.',
   'start with that address rather than trying both at random. See <a href="/howto/192-168-0-1-vs-192-168-1-1/">how '
   'these two common gateway addresses differ</a>.')]
+
+LINKS += [('/howto/access-router-in-access-point-mode/',
+  '/howto/two-routers-access-point-mode/',
+  'See what to do when <a href="/howto/192-168-0-1-opens-wrong-router/">the gateway opens the wrong router</a>.',
+  'See what to do when <a href="/howto/192-168-0-1-opens-wrong-router/">the gateway opens the wrong router</a>. To log '
+  'in to the secondary unit after setup, <a href="/howto/access-router-in-access-point-mode/">find its AP management '
+  'address</a>.'),
+ ('/howto/access-router-in-access-point-mode/',
+  '/howto/access-my-router-settings-page/',
+  'Look for that other device in the main router’s connected-device list or in the manufacturer’s app.',
+  'Look for that other device in the main router’s connected-device list or in the manufacturer’s app. For a fixed or '
+  'previously assigned address, see <a href="/howto/access-router-in-access-point-mode/">how to access a router in '
+  'access point mode</a>.'),
+ ('/howto/access-router-in-access-point-mode/',
+  '/howto/192-168-0-1-opens-wrong-router/',
+  'with a manually assigned address may be absent, even while it’s\nworking.',
+  'with a manually assigned address may be absent, even while it’s\n'
+  'working. See <a href="/howto/access-router-in-access-point-mode/">how to recover access to an AP with a fixed '
+  'address</a>.')]

@@ -95,6 +95,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Move a mesh Wi-Fi node](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/) | Check how the node connects back to the main router. |
 | [Create a guest Wi-Fi network](https://routeriphub.com/howto/guest-wifi-network-setup/) | Give visitors access and check which home devices they can reach. |
 | [Set up 6 GHz Wi-Fi](https://routeriphub.com/howto/wifi-7-6ghz-setup-guide/) | Check device compatibility before changing Wi-Fi 6E or Wi-Fi 7 settings. |
+| [Access a router in AP mode](https://routeriphub.com/howto/access-router-in-access-point-mode/) | Find the secondary device’s address after connecting it to your main router, including recovery after a subnet change. |
 
 ### Firmware and security
 

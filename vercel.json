@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/access-router-in-access-point-mode/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/access-router-in-access-point-mode.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/192-168-0-1-vs-192-168-1-1/",
       "has": [
         {
@@ -6531,6 +6543,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/access-router-in-access-point-mode/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/access-router-in-access-point-mode.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/access-router-in-access-point-mode/>; rel=\"canonical\""
         }
       ]
     }

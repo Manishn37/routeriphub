@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Access a Router in Access Point Mode",
+    "category": "Setup Guide",
+    "badge": "Network Topology",
+    "url": "/howto/access-router-in-access-point-mode/",
+    "snippet": "Find a router\u2019s management address after switching to access point mode. Check the main router\u2019s client list and recover a previously assigned fixed IP.",
+    "keywords": "how to access a router in access point mode access router in access point mode access point lan ip dhcp router login"
+  },
+  {
     "title": "192.168.0.1 vs 192.168.1.1: Which Should You Use?",
     "category": "Setup Guide",
     "badge": "Router Login",

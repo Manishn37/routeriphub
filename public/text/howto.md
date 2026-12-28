@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 69 guide posts
+Showing 70 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -96,6 +96,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Move a mesh Wi-Fi node](https://routeriphub.com/howto/mesh-wifi-backhaul-optimization/) | Check how the node connects back to the main router. |
 | [Create a guest Wi-Fi network](https://routeriphub.com/howto/guest-wifi-network-setup/) | Give visitors access and check which home devices they can reach. |
 | [Set up 6 GHz Wi-Fi](https://routeriphub.com/howto/wifi-7-6ghz-setup-guide/) | Check device compatibility before changing Wi-Fi 6E or Wi-Fi 7 settings. |
+| [Access a router in AP mode](https://routeriphub.com/howto/access-router-in-access-point-mode/) | Find the secondary device’s address after connecting it to your main router, including recovery after a subnet change. |
 
 ### Firmware and security
 
@@ -133,6 +134,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Main home router and a separate access point on different shelves]](https://routeriphub.com/howto/access-router-in-access-point-mode/)
+
+Network Topology Wi-Fi & Mesh • Dec 28, 2026 • 6 min read • RouterIPHub
+
+## [How to Access a Router in Access Point Mode](https://routeriphub.com/howto/access-router-in-access-point-mode/)
+
+Find a router’s management address after switching to access point mode. Check the main router’s client list and recover a previously assigned fixed IP.
+
+Access PointLAN IPDHCPRouter Login
+
+ [Read Full Guide →](https://routeriphub.com/howto/access-router-in-access-point-mode/)
 
 [[Image: Two separate home network devices that may use different private gateway addresses]](https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/)
 

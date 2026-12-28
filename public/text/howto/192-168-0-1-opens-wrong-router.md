@@ -51,7 +51,7 @@ A matching gateway alone doesn’t prove which mode the equipment uses. Check th
 
 ## The second router is missing from the list
 
-A DHCP list shows addresses the router has leased. An access point with a manually assigned address may be absent, even while it’s working.
+A DHCP list shows addresses the router has leased. An access point with a manually assigned address may be absent, even while it’s working. See [how to recover access to an AP with a fixed address](https://routeriphub.com/howto/access-router-in-access-point-mode/).
 
 | Clue | Where to look next |
 | --- | --- |
