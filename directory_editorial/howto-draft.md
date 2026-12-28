@@ -61,6 +61,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Ethernet stops at 100 Mbps](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/) | Read the link speed before changing your internet plan. |
 | [ASUS Speedtest results look wrong](https://routeriphub.com/howto/asus-router-speedtest-not-working/) | Compare a test run on the router with one run on a connected device. |
 | [Check cable modem signal levels](https://routeriphub.com/howto/check-modem-signal-levels/) | Compare downstream power, SNR and upstream readings with the limits for your exact modem. |
+| [Access router settings without internet](https://routeriphub.com/howto/access-router-settings-without-internet/) | Compare local access and WAN status during an outage before restarting or resetting equipment. |
 
 ### Phones, computers and connected devices
 

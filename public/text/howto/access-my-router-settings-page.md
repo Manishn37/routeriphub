@@ -214,6 +214,8 @@ The most common addresses are 192.168.1.1 and 192.168.0.1. Some routers and gate
 
 A supported local web interface can work even when your internet service is down. Your phone or computer still needs a working connection to the router, and the model must allow local web access. Some provider apps or cloud-managed systems may require internet for their own sign-in.
 
+For an outage, use the [router settings without internet guide](https://routeriphub.com/howto/access-router-settings-without-internet/) to collect local status information before restarting.
+
 ### What username and password should I use?
 
 Use the current administrator password for this router and enter a username only if the model asks for one. A label that shows only a Wi-Fi key does not supply the administrator password.

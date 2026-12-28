@@ -414,6 +414,234 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'access-router-settings-without-internet',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'TP-Link and Microsoft support documentation',
+ 'body_only': True,
+ 'faqs': [('What if no router login page opens?',
+           "If the phone stayed on Wi-Fi but the local page doesn't open, try another device and compare its gateway. "
+           'A Windows computer showing a self-assigned 169.254.x.x address and no gateway may not have received a DHCP '
+           'lease; check the local link and the router’s status first. Microsoft’s Windows troubleshooting guide also '
+           "describes checking the gateway and testing reachability. Don't infer the router is broken from a missing "
+           'ping reply alone; a device or firewall may be configured not to respond. If the model uses only an app, a '
+           'browser timeout may be expected. Use the exact model’s access instructions.'),
+          ('Can I use mobile data to open my home router’s private IP?',
+           'Cellular data alone doesn’t put your phone on your home network. A manufacturer’s remote app may work if '
+           'it was already set up and the router still has internet access. You don’t need to enable remote '
+           'administration for a local outage check.'),
+          ('Should I reset the router if I can’t log in?',
+           'First confirm the address and whether the router supports browser access. Check your provider’s gateway '
+           'instructions for any app requirements. A factory reset can remove settings you need to reconnect and make '
+           'online setup harder during an outage.')],
+ 'url': '/howto/access-router-settings-without-internet/',
+ 'anchor_id': 'access-router-settings-without-internet',
+ 'featured': False,
+ 'badge': 'Internet Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'Can You Access Router Settings Without Internet?',
+ 'meta_desc': 'Access router settings during an internet outage over Wi-Fi or Ethernet. Check what still works locally '
+              'and which settings may need an online account.',
+ 'headline': 'Can You Access Router Settings Without Internet?',
+ 'short_title': 'Can You Access Router Settings Without Internet?',
+ 'excerpt': 'Access router settings during an internet outage over Wi-Fi or Ethernet. Check what still works locally '
+            'and which settings may need an online account.',
+ 'date_published': '2026-12-28',
+ 'date_modified': '2026-12-28',
+ 'publish_timestamp': '2026-12-28T00:30:00+00:00',
+ 'read_time': '6 min read',
+ 'tags': ['Router Settings', 'Local Network', 'Internet Outage', 'WAN'],
+ 'image': '/images/howto/router-settings-without-internet.webp',
+ 'image_alt': 'Phone connected to home Wi-Fi but reporting no internet access',
+ 'inline_hero': True,
+ 'image_width': 1400,
+ 'image_height': 788,
+ 'body_html': '<p>Yes. If your router is powered on and supports a local settings page,\n'
+              'you can open it over home Wi-Fi or Ethernet during an internet outage.\n'
+              'Stay connected even if your phone says <strong>No Internet</strong>.\n'
+              'Settings that require an online account may have to wait until service\n'
+              'returns.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/router-settings-without-internet.webp" alt="Phone '
+              'connected to home Wi-Fi but reporting no internet access" width="1400" height="788" decoding="async" '
+              'fetchpriority="high"></figure>\n'
+              '<h2 id="try-the-local-page-while-the-internet-is-down">Try the local\n'
+              'page while the internet is down</h2>\n'
+              '<p>Keep the cables in place. The connection between your device and\n'
+              'router can work while the connection from the router to your provider is\n'
+              'down.</p>\n'
+              '<ol type="1">\n'
+              '<li>Join the main home Wi-Fi. If the phone asks whether to stay\n'
+              'connected without internet, choose to stay. Temporarily turn off mobile\n'
+              'data so the test uses Wi-Fi.</li>\n'
+              '<li>Look for <strong>Router</strong> in the iPhone’s Wi-Fi details or\n'
+              '<strong>Gateway</strong> on Android. On a computer, <a href="/find-router-ip/">find the gateway for '
+              'your\n'
+              'active connection</a>.</li>\n'
+              '<li>Open a fresh browser tab. If your device lists <a href="/ip/192-168-1-1/">192.168.1.1</a>, type\n'
+              'that address in the address bar. Use the actual gateway for the router\n'
+              'you manage and follow the model’s documented HTTP or HTTPS method. If\n'
+              'you’re trying to reach a separate access point, its management address\n'
+              'may be different.</li>\n'
+              '<li>Check that the sign-in screen belongs to the router you manage. Sign\n'
+              'in with the local admin credentials if your model supports them. Stop if\n'
+              'you see an unfamiliar screen or an unexpected browser security warning;\n'
+              'verify the address and documented connection method first.</li>\n'
+              '<li>Turn mobile data back on when you finish the Wi-Fi test.</li>\n'
+              '</ol>\n'
+              '<p>If the Wi-Fi name has disappeared, connect a laptop to a\n'
+              '<strong>LAN</strong> port on the router and switch off the laptop’s\n'
+              'Wi-Fi for the test. Leave the cable from the modem to the router’s\n'
+              'Internet port alone. Turn Wi-Fi back on when you finish. <a '
+              'href="https://www.tp-link.com/us/support/faq/87/" rel="nofollow noopener" target="_blank">TP-Link’s '
+              'local router\n'
+              'login guide</a> confirms that its supported browser interfaces need a\n'
+              'local connection rather than an active internet service.</p>\n'
+              '<figure class="guide-figure"><img src="/images/howto/router-settings-offline-lan-connection.webp" '
+              'alt="Ethernet cable joining a laptop to a router LAN port while the WAN cable stays connected" '
+              'width="1400" height="788" decoding="async" loading="lazy"></figure>\n'
+              '<h2 id="what-the-result-tells-you">What the result tells you</h2>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What happens</th>\n'
+              '<th>What you’ve learned</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Router dashboard opens and shows Internet disconnected</td>\n'
+              '<td>The local network is working far enough to reach the router. Check\n'
+              'its Internet or WAN status.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>The router app will not sign in, but the browser works</td>\n'
+              '<td>The app may need an online account service. Use the local controls\n'
+              'available on this model.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>The laptop opens the page over Ethernet only</td>\n'
+              '<td>Check the Wi-Fi network you joined and whether it permits access to\n'
+              'the router.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>No device gets a gateway address</td>\n'
+              '<td>Check router power, startup status and local connections before\n'
+              'troubleshooting an external website.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<figure class="guide-figure"><img src="/images/howto/router-local-wan-status.webp" alt="Router’s local '
+              'status dashboard reporting that internet access is disconnected" width="1400" height="788" '
+              'decoding="async" loading="lazy"></figure>\n'
+              '<p>A local login page can also open on some mesh systems. TP-Link’s <a '
+              'href="https://www.tp-link.com/us/support/faq/2641/" rel="nofollow noopener" target="_blank">Deco '
+              'browser access\n'
+              "requirements</a> specify that an active internet connection isn't needed\n"
+              'on supported systems, although the Deco network must already be set up.\n'
+              'The controls available in the browser vary by model and firmware; the\n'
+              'owner’s TP-Link ID password is required for supported web access.</p>\n'
+              '<h2 id="what-can-you-do-while-offline">What can you do while\n'
+              'offline?</h2>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Task</th>\n'
+              '<th>What to expect</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Read router uptime, logs or attached devices</td>\n'
+              '<td>Often available on a local dashboard</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Change Wi-Fi settings</td>\n'
+              '<td>Possible if the local interface provides those controls. Saving may\n'
+              'disconnect you.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Download firmware or complete an online account recovery</td>\n'
+              '<td>Requires a route to the relevant online service</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Check whether your neighborhood has an outage</td>\n'
+              '<td>Use cellular data or another working connection to check with the\n'
+              'provider.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<p>If the outage began while you were working, save a record before\n'
+              'changing anything. A restart can clear useful information, especially if\n'
+              'you’re trying to find out <a href="/howto/router-keeps-restarting/">whether\n'
+              'the router restarted on its own</a>.</p>\n'
+              "<p>Don't restart immediately simply because the WAN status says\n"
+              'disconnected. Look for the time, link state and any message your router\n'
+              'supplies. A router page that opens tells you the local connection\n'
+              'worked, but it does not prove that the provider is responsible for the\n'
+              'outage. The WAN cable, modem, optical network terminal, router or\n'
+              'service could be involved. Check the relevant device status without\n'
+              'removing equipment connections.</p>\n'
+              '<h2 id="three-details-worth-saving-for-support">Three details worth\n'
+              'saving for support</h2>\n'
+              '<div class="table-container" style="overflow-x:auto"><table class="table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Detail</th>\n'
+              '<th>Where to find it</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Time the problem started</td>\n'
+              '<td>Your phone’s clock</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Router running time</td>\n'
+              '<td>System Uptime or a similar field on the router</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Internet connection message</td>\n'
+              '<td>Internet, WAN or a provider status screen</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table>\n'
+              '</div>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="what-if-no-router-login-page-opens">What if no router login page\n'
+              'opens?</h3>\n'
+              "<p>If the phone stayed on Wi-Fi but the local page doesn't open, try\n"
+              'another device and compare its gateway. A Windows computer showing a\n'
+              'self-assigned <code>169.254.x.x</code> address and no gateway may not\n'
+              'have received a DHCP lease; check the local link and the router’s status\n'
+              'first. <a '
+              'href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows" '
+              'rel="nofollow noopener" target="_blank">Microsoft’s\n'
+              'Windows troubleshooting guide</a> also describes checking the gateway\n'
+              "and testing reachability. Don't infer the router is broken from a\n"
+              'missing ping reply alone; a device or firewall may be configured not to\n'
+              'respond. If the model uses only an app, a browser timeout may be\n'
+              'expected. Use the exact model’s access instructions.</p>\n'
+              '<h3 id="can-i-use-mobile-data-to-open-my-home-routers-private-ip">Can I\n'
+              'use mobile data to open my home router’s private IP?</h3>\n'
+              '<p>Cellular data alone doesn’t put your phone on your home network. A\n'
+              'manufacturer’s remote app may work if it was already set up and the\n'
+              'router still has internet access. You don’t need to enable remote\n'
+              'administration for a local outage check.</p>\n'
+              '<h3 id="should-i-reset-the-router-if-i-cant-log-in">Should I reset the\n'
+              'router if I can’t log in?</h3>\n'
+              '<p>First confirm the address and whether the router supports browser\n'
+              'access. Check your <a href="/isp/">provider’s\n'
+              'gateway instructions</a> for any app requirements. A factory reset can\n'
+              'remove settings you need to reconnect and make online setup harder\n'
+              'during an outage.</p>\n'
+              '<p>RouterIPHub independent reference. Checked against TP-Link and\n'
+              'Microsoft support documentation on December 27, 2026. The addresses are\n'
+              'worked examples; no hands-on device tests are claimed.</p>\n'
+              '<p><em>Photos are generated visual guides for the documented steps.</em></p>'},
     {'slug': 'find-extender-ip-after-setup',
  'full_toc_labels': True,
  'reference_only': True,

@@ -145,3 +145,21 @@ LINKS += [('/howto/find-extender-ip-after-setup/',
   'If it doesn’t, look for the extender’s current IP address in your router’s connected-device list.',
   'If it doesn’t, look for the extender’s current IP address in your router’s connected-device list. See <a '
   'href="/howto/find-extender-ip-after-setup/">how to tell similar extender entries apart</a>.')]
+
+LINKS += [('/howto/access-router-settings-without-internet/',
+  '/howto/access-my-router-settings-page/',
+  'Some provider apps or cloud-managed systems may require internet for their own sign-in.</p>',
+  'Some provider apps or cloud-managed systems may require internet for their own sign-in.</p>\n'
+  '<p>For an outage, use the <a href="/howto/access-router-settings-without-internet/">router settings without '
+  'internet guide</a> to collect local status information before restarting.</p>'),
+ ('/howto/access-router-settings-without-internet/',
+  '/howto/wifi-connected-no-internet-android-iphone/',
+  'Look for an Internet/WAN status or model-specific diagnostics.',
+  'Look for an Internet/WAN status or model-specific diagnostics. Follow <a '
+  'href="/howto/access-router-settings-without-internet/">these local router-access checks during an outage</a> before '
+  'changing settings.'),
+ ('/howto/access-router-settings-without-internet/',
+  '/howto/router-keeps-restarting/',
+  'try opening the router’s local page during the outage.',
+  'try opening the router’s local page during the outage. See <a '
+  'href="/howto/access-router-settings-without-internet/">how to reach router settings without internet service</a>.')]

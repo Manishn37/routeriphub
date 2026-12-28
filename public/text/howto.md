@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 71 guide posts
+Showing 72 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -62,6 +62,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Ethernet stops at 100 Mbps](https://routeriphub.com/howto/ethernet-stuck-at-100-mbps/) | Read the link speed before changing your internet plan. |
 | [ASUS Speedtest results look wrong](https://routeriphub.com/howto/asus-router-speedtest-not-working/) | Compare a test run on the router with one run on a connected device. |
 | [Check cable modem signal levels](https://routeriphub.com/howto/check-modem-signal-levels/) | Compare downstream power, SNR and upstream readings with the limits for your exact modem. |
+| [Access router settings without internet](https://routeriphub.com/howto/access-router-settings-without-internet/) | Compare local access and WAN status during an outage before restarting or resetting equipment. |
 
 ### Phones, computers and connected devices
 
@@ -135,6 +136,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Phone connected to home Wi-Fi but reporting no internet access]](https://routeriphub.com/howto/access-router-settings-without-internet/)
+
+Internet Troubleshooting Wi-Fi & Mesh • Dec 28, 2026 • 6 min read • RouterIPHub
+
+## [Can You Access Router Settings Without Internet?](https://routeriphub.com/howto/access-router-settings-without-internet/)
+
+Access router settings during an internet outage over Wi-Fi or Ethernet. Check what still works locally and which settings may need an online account.
+
+Router SettingsLocal NetworkInternet OutageWAN
+
+ [Read Full Guide →](https://routeriphub.com/howto/access-router-settings-without-internet/)
 
 [[Image: Two differently shaped Wi-Fi extenders installed in a home]](https://routeriphub.com/howto/find-extender-ip-after-setup/)
 

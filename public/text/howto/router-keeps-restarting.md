@@ -48,7 +48,7 @@ Now suppose the same screen shows five days of system uptime and five minutes on
 
 If the WAN port timer restarted, check the cable between the router’s WAN port and the modem or fiber box.
 
-Both timers can keep counting through an internet outage. If wired and wireless devices lose internet together, try opening the router’s local page during the outage. Record the internet status shown there and the lights on the modem or fiber box. For a standalone cable modem, see [how to reach its status page behind a router](https://routeriphub.com/howto/access-cable-modem-behind-router/).
+Both timers can keep counting through an internet outage. If wired and wireless devices lose internet together, try opening the router’s local page during the outage. See [how to reach router settings without internet service](https://routeriphub.com/howto/access-router-settings-without-internet/). Record the internet status shown there and the lights on the modem or fiber box. For a standalone cable modem, see [how to reach its status page behind a router](https://routeriphub.com/howto/access-cable-modem-behind-router/).
 
 ## Why does my router restart at the same time every night?
 

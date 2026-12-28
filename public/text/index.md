@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [Can You Access Router Settings Without Internet?](https://routeriphub.com/text/howto/access-router-settings-without-internet.md) ([HTML](https://routeriphub.com/howto/access-router-settings-without-internet/))
 - [How to Find Your Extender’s IP After Setup](https://routeriphub.com/text/howto/find-extender-ip-after-setup.md) ([HTML](https://routeriphub.com/howto/find-extender-ip-after-setup/))
 - [How to Access a Router in Access Point Mode](https://routeriphub.com/text/howto/access-router-in-access-point-mode.md) ([HTML](https://routeriphub.com/howto/access-router-in-access-point-mode/))
 - [192.168.0.1 vs 192.168.1.1: Which Should You Use?](https://routeriphub.com/text/howto/192-168-0-1-vs-192-168-1-1.md) ([HTML](https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/))

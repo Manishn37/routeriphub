@@ -1,5 +1,13 @@
 [
   {
+    "title": "Can You Access Router Settings Without Internet?",
+    "category": "Setup Guide",
+    "badge": "Internet Troubleshooting",
+    "url": "/howto/access-router-settings-without-internet/",
+    "snippet": "Access router settings during an internet outage over Wi-Fi or Ethernet. Check what still works locally and which settings may need an online account.",
+    "keywords": "can you access router settings without internet? access router settings without internet router settings local network internet outage wan"
+  },
+  {
     "title": "How to Find Your Extender\u2019s IP After Setup",
     "category": "Setup Guide",
     "badge": "Wi-Fi Extenders",
