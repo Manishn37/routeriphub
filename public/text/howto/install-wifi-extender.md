@@ -52,7 +52,7 @@ During app or browser setup, select the main router’s Wi-Fi when prompted. Sup
 2. Type the documented setup address in the browser address bar. See the [TP-Link setup address guide](https://routeriphub.com/extenders/tplinkrepeater-net/) or the [NETGEAR setup address guide](https://routeriphub.com/extenders/mywifiext-net/) if your model lists one of those names.
 3. Use the setup wizard to select your home Wi-Fi and join it. The extender’s management password, if requested, is separate from the password for joining your home Wi-Fi.
 
-After pairing, the setup hostname may still work on the correct network. If it doesn’t, look for the extender’s current IP address in your router’s connected-device list. If you see an unexpected sign-in page or security warning, verify the address before entering a password.
+After pairing, the setup hostname may still work on the correct network. If it doesn’t, look for the extender’s current IP address in your router’s connected-device list. See [how to tell similar extender entries apart](https://routeriphub.com/howto/find-extender-ip-after-setup/). If you see an unexpected sign-in page or security warning, verify the address before entering a password.
 
 ## Step 2: Match Your Wi-Fi Name or Add `_EXT`?
 
@@ -74,7 +74,7 @@ Give the extender time to reconnect after moving it. Check the router-link light
 | Router link looks good, but the phone loses Wi-Fi in the room | Try another outlet with fewer walls between the extender and the room. Check the router link again after moving it. |
 | Both links seem good, but the same problem happens on the main Wi-Fi | Fix the router or internet outage before changing the extender setup. |
 
-A wired [access point](/howto/two-routers-access-point-mode/) is an option if no outlet gives you a good link to both places.
+A wired [access point](https://routeriphub.com/howto/two-routers-access-point-mode/) is an option if no outlet gives you a good link to both places.
 
 ## Step 4: Repeater Mode vs. Access Point (AP) Mode
 
@@ -132,7 +132,7 @@ Site Owner [Vikas Behl](https://routeriphub.com/authors/vikas-behl/) 12+ Yrs Exp
 
 Senior Technical Support & Network Engineer
 
-Sources: TP-Link and NETGEAR extender manuals and product specifications
+Sources TP-Link and NETGEAR extender manuals and product specifications
 
 Updated Dec 18, 2026
 

@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 70 guide posts
+Showing 71 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -97,6 +97,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Create a guest Wi-Fi network](https://routeriphub.com/howto/guest-wifi-network-setup/) | Give visitors access and check which home devices they can reach. |
 | [Set up 6 GHz Wi-Fi](https://routeriphub.com/howto/wifi-7-6ghz-setup-guide/) | Check device compatibility before changing Wi-Fi 6E or Wi-Fi 7 settings. |
 | [Access a router in AP mode](https://routeriphub.com/howto/access-router-in-access-point-mode/) | Find the secondary device’s address after connecting it to your main router, including recovery after a subnet change. |
+| [Find an extender’s current IP after setup](https://routeriphub.com/howto/find-extender-ip-after-setup/) | Identify the correct mixed-brand extender from router entries before opening its management page. |
 
 ### Firmware and security
 
@@ -134,6 +135,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Two differently shaped Wi-Fi extenders installed in a home]](https://routeriphub.com/howto/find-extender-ip-after-setup/)
+
+Wi-Fi Extenders Wi-Fi & Mesh • Dec 28, 2026 • 6 min read • RouterIPHub
+
+## [How to Find Your Extender’s IP After Setup](https://routeriphub.com/howto/find-extender-ip-after-setup/)
+
+Find an extender’s IP address after setup using your router’s device list. Identify NETGEAR, TP-Link and Linksys units even when the Wi-Fi names match.
+
+Wi-Fi ExtenderAssigned IPNETGEARTP-LinkLinksys
+
+ [Read Full Guide →](https://routeriphub.com/howto/find-extender-ip-after-setup/)
 
 [[Image: Main home router and a separate access point on different shelves]](https://routeriphub.com/howto/access-router-in-access-point-mode/)
 

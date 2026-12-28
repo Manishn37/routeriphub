@@ -2,7 +2,7 @@
 
 Canonical HTML: https://routeriphub.com/extenders/
 
-If you’re setting up a new or reset Wi-Fi extender, use the network name and setup method in its instructions. If it already works and you just need to sign in, find its current IP address in your main router’s connected devices.
+If you’re setting up a new or reset Wi-Fi extender, use the network name and setup method in its instructions. If it already works and you just need to sign in, find its current IP address in your main router’s connected devices. For a mixed-brand network or similar device entries, [identify your extender’s current IP after setup](https://routeriphub.com/howto/find-extender-ip-after-setup/).
 
 [Image: Home Wi-Fi router on a console and a plug-in range extender in the hallway]
 

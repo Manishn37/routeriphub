@@ -126,3 +126,22 @@ LINKS += [('/howto/access-router-in-access-point-mode/',
   'with a manually assigned address may be absent, even while it’s\n'
   'working. See <a href="/howto/access-router-in-access-point-mode/">how to recover access to an AP with a fixed '
   'address</a>.')]
+
+LINKS += [('/howto/find-extender-ip-after-setup/',
+  '/extenders/',
+  'If it already works and you just need to sign in, find its current IP address in your main router’s connected '
+  'devices.',
+  'If it already works and you just need to sign in, find its current IP address in your main router’s connected '
+  'devices. For a mixed-brand network or similar device entries, <a '
+  'href="/howto/find-extender-ip-after-setup/">identify your extender’s current IP after setup</a>.'),
+ ('/howto/find-extender-ip-after-setup/',
+  '/ip/192-168-1-250/',
+  'If you can’t find the expected screen, check the <a href="/extenders/">extender login directory</a>.',
+  'If you can’t find the expected screen, check the <a href="/extenders/">extender login directory</a>. For another '
+  'brand or mixed-brand network, use <a href="/howto/find-extender-ip-after-setup/">the cross-brand extender IP lookup '
+  'steps</a>.'),
+ ('/howto/find-extender-ip-after-setup/',
+  '/howto/install-wifi-extender/',
+  'If it doesn’t, look for the extender’s current IP address in your router’s connected-device list.',
+  'If it doesn’t, look for the extender’s current IP address in your router’s connected-device list. See <a '
+  'href="/howto/find-extender-ip-after-setup/">how to tell similar extender entries apart</a>.')]

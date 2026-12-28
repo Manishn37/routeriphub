@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/find-extender-ip-after-setup/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/find-extender-ip-after-setup.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/access-router-in-access-point-mode/",
       "has": [
         {
@@ -6565,6 +6577,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/access-router-in-access-point-mode/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/find-extender-ip-after-setup/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/find-extender-ip-after-setup.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/find-extender-ip-after-setup/>; rel=\"canonical\""
         }
       ]
     }
