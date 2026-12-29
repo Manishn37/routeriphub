@@ -305,6 +305,7 @@ Website: https://routeriphub.com
 - [PLDT Default Router Login (Home WiFi & Fiber)](https://routeriphub.com/routers/pldt/): Gateway 192.168.1.1 (https://192.168.1.1). Credentials: admin / 1234. Reset: Check your exact model recovery procedure before resetting. Hold the rear recessed reset button for 10-15 seconds until the status LEDs blink. Release and wait 3-5 minutes for the gateway to restore factory defaults.
 
 ## 3. Network Setup & Troubleshooting Guides
+- [How to See Who Is Connected to Your Wi-Fi Router](https://routeriphub.com/howto/see-who-is-connected-to-wifi/): See who is connected to your Wi-Fi router, match an unknown device to your phone and tell active wireless connections from old leases and wired devices.
 - [192.168.1.1 Admin Password Incorrect? What to Try](https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/): If 192.168.1.1 rejects your admin password, check saved logins, identify the prompt and try the recovery options for your router before a factory reset.
 - [How to Access Wireless Settings at 192.168.1.1](https://routeriphub.com/howto/wireless-settings-192-168-1-1/): Open wireless settings at 192.168.1.1. Find the Wi-Fi menu on NETGEAR, TP-Link or PLDT, match the network name and see what to do if options are missing.
 - [How to Access TP-Link Deco Without the App](https://routeriphub.com/howto/access-tp-link-deco-without-app/): Open a supported TP-Link Deco without the app. Check the owner login, find the local web page and export a system log when your phone is unavailable.

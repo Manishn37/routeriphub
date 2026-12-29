@@ -94,7 +94,7 @@ After signing in, look for menus such as:
 - WAN or Internet
 - Security
 - Administration
-- Connected Devices
+- [Connected Devices: find active Wi-Fi clients](https://routeriphub.com/howto/see-who-is-connected-to-wifi/)
 - Parental Controls
 - Port Forwarding
 - Firmware Update

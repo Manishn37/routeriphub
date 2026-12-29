@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 76 guide posts
+Showing 77 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -86,6 +86,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Android hotspot connects but no internet](https://routeriphub.com/howto/android-hotspot-connected-no-internet/) | Test the phone’s mobile connection and tethering allowance first. |
 | [Travel eSIM shows signal but no data](https://routeriphub.com/howto/travel-esim-connected-no-internet/) | Check the active data line and provider’s roaming requirements. |
 | [Roku won’t connect to hotel Wi-Fi](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/) | Complete Hotel & Dorm Connect and verify internet access. |
+| [See who is connected to your Wi-Fi](https://routeriphub.com/howto/see-who-is-connected-to-wifi/) | Distinguish active wireless devices from old entries and compare the address with your device. |
 
 ### Wi-Fi, mesh and extenders
 
@@ -140,6 +141,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Router attached devices table showing Wi-Fi bands, Ethernet, IP addresses and status]](https://routeriphub.com/howto/see-who-is-connected-to-wifi/)
+
+Connected Devices Wi-Fi & Mesh • Dec 29, 2026 • 5 min read • RouterIPHub
+
+## [How to See Who Is Connected to Your Wi-Fi Router](https://routeriphub.com/howto/see-who-is-connected-to-wifi/)
+
+See who is connected to your Wi-Fi router, match an unknown device to your phone and tell active wireless connections from old leases and wired devices.
+
+Connected DevicesWi-FiAttached DevicesMAC Address
+
+ [Read Full Guide →](https://routeriphub.com/howto/see-who-is-connected-to-wifi/)
 
 [[Image: Router login at 192.168.1.1 showing incorrect password with masked input]](https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/)
 

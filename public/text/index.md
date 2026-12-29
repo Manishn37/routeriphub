@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [How to See Who Is Connected to Your Wi-Fi Router](https://routeriphub.com/text/howto/see-who-is-connected-to-wifi.md) ([HTML](https://routeriphub.com/howto/see-who-is-connected-to-wifi/))
 - [192.168.1.1 Admin Password Incorrect? What to Try](https://routeriphub.com/text/howto/192-168-1-1-admin-password-incorrect.md) ([HTML](https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/))
 - [How to Access Wireless Settings at 192.168.1.1](https://routeriphub.com/text/howto/wireless-settings-192-168-1-1.md) ([HTML](https://routeriphub.com/howto/wireless-settings-192-168-1-1/))
 - [How to Access TP-Link Deco Without the App](https://routeriphub.com/text/howto/access-tp-link-deco-without-app.md) ([HTML](https://routeriphub.com/howto/access-tp-link-deco-without-app/))

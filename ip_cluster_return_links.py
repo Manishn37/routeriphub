@@ -232,3 +232,13 @@ LINKS += [('/howto/192-168-1-1-admin-password-incorrect/',
   'Trying a guessed credential doesn’t tell you whether you’re on the correct device or whether someone '
   'changed its password. See the <a href="/howto/192-168-1-1-admin-password-incorrect/">admin password '
   'rejected troubleshooting guide</a>.')]
+
+LINKS += [('/howto/see-who-is-connected-to-wifi/',
+  '/howto/access-my-router-settings-page/',
+  '<li>Connected Devices</li>',
+  '<li><a href="/howto/see-who-is-connected-to-wifi/">Connected Devices: find active Wi-Fi clients</a></li>'),
+ ('/howto/see-who-is-connected-to-wifi/',
+  '/ip/192-168-1-1/',
+  'check the main router’s device list if the access point received its address automatically.',
+  'check the main router’s device list if the access point received its address automatically. Learn how to '
+  '<a href="/howto/see-who-is-connected-to-wifi/">identify devices in the connected-client list</a>.')]

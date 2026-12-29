@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/see-who-is-connected-to-wifi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/see-who-is-connected-to-wifi.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/192-168-1-1-admin-password-incorrect/",
       "has": [
         {
@@ -6769,6 +6781,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/see-who-is-connected-to-wifi/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/see-who-is-connected-to-wifi.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/see-who-is-connected-to-wifi/>; rel=\"canonical\""
         }
       ]
     }
