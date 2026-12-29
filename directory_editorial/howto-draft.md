@@ -116,6 +116,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Plan an OpenWrt 24.10 upgrade](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/) | Check device support and backup options before selecting an image. |
 | [Linksys E5600 security advisory](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/) | Check firmware 1.1.0.26 and support status before replacing the router. |
 | [Four older GL.iNet router security alerts](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/) | Identify affected GL.iNet 3.x hardware and check support status. |
+| [TP-Link MediaTek firmware lookup](https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/) | Match 27 advisory entries by hardware revision, region and full firmware build. |
 
 ### Provider equipment and resets
 

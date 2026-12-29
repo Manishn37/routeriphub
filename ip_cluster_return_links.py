@@ -266,3 +266,16 @@ LINKS += [('/howto/gl-inet-cve-2026-160464-160465/',
   'An update prompt alone is no reason to erase your settings or change passwords.',
   'An update prompt alone is no reason to erase your settings or change passwords.  For older 3.x devices, '
   'see the <a href="/howto/gl-inet-cve-2026-160464-160465/">separate December GL.iNet advisory</a>.')]
+
+LINKS += [('/howto/tp-link-mediatek-wifi-firmware-update/',
+  '/brands/tp-link/',
+  'for your exact model and region.',
+  'for your exact model and region.  See the <a '
+  'href="/howto/tp-link-mediatek-wifi-firmware-update/">MediaTek security firmware lookup</a> for affected '
+  'variants.'),
+ ('/howto/tp-link-mediatek-wifi-firmware-update/',
+  '/howto/tp-link-router-security-update/',
+  'explains how to distinguish the newest available firmware from ongoing manufacturer support.',
+  'explains how to distinguish the newest available firmware from ongoing manufacturer support.  For '
+  'CVE-2026-79062, use the <a href="/howto/tp-link-mediatek-wifi-firmware-update/">model and firmware '
+  'lookup</a>.')]

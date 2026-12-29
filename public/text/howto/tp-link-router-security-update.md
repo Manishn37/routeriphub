@@ -125,7 +125,7 @@ Installing an exceptional security patch doesn't mean the router has returned to
 
 If your model is no longer maintained, consider replacing it with a supported device. While arranging a replacement, install any applicable official updates, disable unnecessary remote management and use a strong administrator password.
 
-Our guide to [checking router security support](https://routeriphub.com/howto/check-router-security-updates/) explains how to distinguish the newest available firmware from ongoing manufacturer support.
+Our guide to [checking router security support](https://routeriphub.com/howto/check-router-security-updates/) explains how to distinguish the newest available firmware from ongoing manufacturer support. For CVE-2026-79062, use the [model and firmware lookup](https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/).
 
 ## 6. Check your router after the security update
 

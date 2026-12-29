@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 79 guide posts
+Showing 80 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -117,6 +117,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Plan an OpenWrt 24.10 upgrade](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/) | Check device support and backup options before selecting an image. |
 | [Linksys E5600 security advisory](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/) | Check firmware 1.1.0.26 and support status before replacing the router. |
 | [Four older GL.iNet router security alerts](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/) | Identify affected GL.iNet 3.x hardware and check support status. |
+| [TP-Link MediaTek firmware lookup](https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/) | Match 27 advisory entries by hardware revision, region and full firmware build. |
 
 ### Provider equipment and resets
 
@@ -143,6 +144,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Older home router and compact gateway beside a laptop]](https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/)
+
+Security advisory Router Security • Dec 29, 2026 • 10 min read • RouterIPHub
+
+## [MediaTek Wi-Fi Flaw: Which TP-Link Routers Need an Update?](https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/)
+
+Find the TP-Link firmware that fixes CVE-2026-79062 for your exact model and see why the separate MediaTek Wi-Fi alert still has no confirmed model list.
+
+TP-LinkMediaTekCVE-2026-79062Firmware
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/)
 
 [[Image: Compact travel network equipment beside a travel bag on a hotel desk]](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/)
 

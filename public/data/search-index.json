@@ -1,5 +1,13 @@
 [
   {
+    "title": "MediaTek Wi-Fi Flaw: Which TP-Link Routers Need an Update?",
+    "category": "Setup Guide",
+    "badge": "Security advisory",
+    "url": "/howto/tp-link-mediatek-wifi-firmware-update/",
+    "snippet": "Find the TP-Link firmware that fixes CVE-2026-79062 for your exact model and see why the separate MediaTek Wi-Fi alert still has no confirmed model list.",
+    "keywords": "mediatek wi-fi flaw: which tp-link routers need an update? tp link mediatek wifi firmware update tp-link mediatek cve-2026-79062 firmware"
+  },
+  {
     "title": "GL.iNet Router Security Alert: Four Older Models Affected",
     "category": "Setup Guide",
     "badge": "Security advisory",

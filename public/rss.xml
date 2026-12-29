@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:48:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:48:33 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>MediaTek Wi-Fi Flaw: Which TP-Link Routers Need an Update?</title>
+      <link>https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/</guid>
+      <description>Find the TP-Link firmware that fixes CVE-2026-79062 for your exact model and see why the separate MediaTek Wi-Fi alert still has no confirmed model list.</description>
+      <pubDate>Tue, 29 Dec 2026 04:48:33 GMT</pubDate>
+    </item>
     <item>
       <title>GL.iNet Router Security Alert: Four Older Models Affected</title>
       <link>https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/</link>
