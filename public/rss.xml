@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:48:18 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Linksys E5600 Critical Vulnerability: What Owners Should Do</title>
+      <link>https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/</guid>
+      <description>Check if your Linksys E5600 runs firmware 1.1.0.26. Learn how to turn off remote management and what to do about CVE-2026-160180 after support has ended.</description>
+      <pubDate>Tue, 29 Dec 2026 04:48:18 GMT</pubDate>
+    </item>
     <item>
       <title>How to See Who Is Connected to Your Wi-Fi Router</title>
       <link>https://routeriphub.com/howto/see-who-is-connected-to-wifi/</link>

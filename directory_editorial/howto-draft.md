@@ -114,6 +114,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Update a GL.iNet Beryl AX](https://routeriphub.com/howto/update-gl-inet-beryl-ax-firmware/) | Confirm the GL-MT3000 model number and check the version after updating. |
 | [Update a NETGEAR Nighthawk](https://routeriphub.com/howto/update-netgear-nighthawk-firmware/) | Find the update for your model and confirm it installed. |
 | [Plan an OpenWrt 24.10 upgrade](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/) | Check device support and backup options before selecting an image. |
+| [Linksys E5600 security advisory](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/) | Check firmware 1.1.0.26 and support status before replacing the router. |
 
 ### Provider equipment and resets
 

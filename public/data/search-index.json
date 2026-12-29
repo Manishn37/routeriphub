@@ -1,5 +1,13 @@
 [
   {
+    "title": "Linksys E5600 Critical Vulnerability: What Owners Should Do",
+    "category": "Setup Guide",
+    "badge": "Security advisory",
+    "url": "/howto/linksys-e5600-cve-2026-160180/",
+    "snippet": "Check if your Linksys E5600 runs firmware 1.1.0.26. Learn how to turn off remote management and what to do about CVE-2026-160180 after support has ended.",
+    "keywords": "linksys e5600 critical vulnerability: what owners should do linksys e5600 cve 2026 160180 linksys e5600 cve-2026-160180 firmware 192.168.1.1"
+  },
+  {
     "title": "How to See Who Is Connected to Your Wi-Fi Router",
     "category": "Setup Guide",
     "badge": "Connected Devices",

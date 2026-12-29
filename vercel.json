@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/linksys-e5600-cve-2026-160180/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/linksys-e5600-cve-2026-160180.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/see-who-is-connected-to-wifi/",
       "has": [
         {
@@ -6803,6 +6815,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/see-who-is-connected-to-wifi/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/linksys-e5600-cve-2026-160180/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/linksys-e5600-cve-2026-160180.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/>; rel=\"canonical\""
         }
       ]
     }

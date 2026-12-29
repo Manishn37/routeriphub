@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 77 guide posts
+Showing 78 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -115,6 +115,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Update a GL.iNet Beryl AX](https://routeriphub.com/howto/update-gl-inet-beryl-ax-firmware/) | Confirm the GL-MT3000 model number and check the version after updating. |
 | [Update a NETGEAR Nighthawk](https://routeriphub.com/howto/update-netgear-nighthawk-firmware/) | Find the update for your model and confirm it installed. |
 | [Plan an OpenWrt 24.10 upgrade](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/) | Check device support and backup options before selecting an image. |
+| [Linksys E5600 security advisory](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/) | Check firmware 1.1.0.26 and support status before replacing the router. |
 
 ### Provider equipment and resets
 
@@ -141,6 +142,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Older home router next to a separate provider gateway]](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/)
+
+Security advisory Router Security • Dec 29, 2026 • 7 min read • RouterIPHub
+
+## [Linksys E5600 Critical Vulnerability: What Owners Should Do](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/)
+
+Check if your Linksys E5600 runs firmware 1.1.0.26. Learn how to turn off remote management and what to do about CVE-2026-160180 after support has ended.
+
+Linksys E5600CVE-2026-160180Firmware192.168.1.1
+
+ [Read Full Guide →](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/)
 
 [[Image: Router attached devices table showing Wi-Fi bands, Ethernet, IP addresses and status]](https://routeriphub.com/howto/see-who-is-connected-to-wifi/)
 

@@ -60,7 +60,7 @@ If your ISP modem operates on the same `192.168.1.1` subnet, connecting a Linksy
 2. **Enter Verified Gateway Credentials:** Open `http://192.168.1.1` in Chrome, Safari, or Firefox and sign in with factory preset `admin / admin` unless a randomized password is printed on the chassis sticker.
 3. **Inspect Chassis & Port Status Before Resetting:** Confirm the Power, WAN/Internet, and Wi-Fi LEDs are steady. If custom admin credentials were lost, perform a timed hardware reset while powered on and wait 2–3 minutes for DHCP services on `192.168.1.1, 192.168.0.1` to reinitialize.
 4. **Use Wired Ethernet Fallback When Unreachable:** If Wi-Fi drops during password updates or gateway pages time out over wireless, plug a laptop directly into LAN Port 1 with a patch cable before browsing to `http://192.168.1.1`.
-5. **Harden Firmware & Management Access:** Immediately replace default factory passwords, disable remote WAN administration unless VPN-protected, and check for signed firmware patches inside the web UI or **Linksys App**.
+5. **Harden Firmware & Management Access:** Immediately replace default factory passwords, disable remote WAN administration unless VPN-protected, and check for signed firmware patches inside the web UI or **Linksys App**. For E5600 owners, see [CVE-2026-160180 and support status](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/).
 
 ### Reachability Check for Linksys Subnets
 

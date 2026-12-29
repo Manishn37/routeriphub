@@ -242,3 +242,15 @@ LINKS += [('/howto/see-who-is-connected-to-wifi/',
   'check the main router’s device list if the access point received its address automatically.',
   'check the main router’s device list if the access point received its address automatically. Learn how to '
   '<a href="/howto/see-who-is-connected-to-wifi/">identify devices in the connected-client list</a>.')]
+
+LINKS += [('/howto/linksys-e5600-cve-2026-160180/',
+  '/brands/linksys/',
+  'check for signed firmware patches inside the web UI or <strong>Linksys App</strong>.',
+  'check for signed firmware patches inside the web UI or <strong>Linksys App</strong>.  For E5600 owners, '
+  'see <a href="/howto/linksys-e5600-cve-2026-160180/">CVE-2026-160180 and support status</a>.'),
+ ('/howto/linksys-e5600-cve-2026-160180/',
+  '/howto/check-router-security-updates/',
+  'Those steps reduce exposure; they don’t replace security patches.',
+  'Those steps reduce exposure; they don’t replace security patches.  The <a '
+  'href="/howto/linksys-e5600-cve-2026-160180/">Linksys E5600 security notice</a> shows why an up-to-date '
+  'unsupported router may still need replacing.')]
