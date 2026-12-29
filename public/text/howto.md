@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 81 guide posts
+Showing 82 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -130,6 +130,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Use a personal router with a fiber gateway](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/) | Check which handoff your provider supports before changing modes. |
 | [Prepare for a factory reset](https://routeriphub.com/howto/30-second-hard-factory-reset/) | Work out what to save and how to restore service afterward. |
 | [Xfinity Wi-Fi settings grayed out](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/) | Check the gateway model and tell automatic Wi-Fi controls from missing Admin Tool access. |
+| [AT&T Device Access Code not working](https://routeriphub.com/howto/att-device-access-code-not-working/) | Check the installed gateway label, the correct credential prompt and recovery options before a reset. |
 
 ### DNS, IPv6 and gaming
 
@@ -145,6 +146,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Local gateway screen at 192.168.1.254 with invalid Device Access Code message]](https://routeriphub.com/howto/att-device-access-code-not-working/)
+
+AT&T Login Login & Access • Dec 29, 2026 • 5 min read • RouterIPHub
+
+## [AT&T Device Access Code Not Working?](https://routeriphub.com/howto/att-device-access-code-not-working/)
+
+Fix a rejected AT&T Device Access Code at 192.168.1.254. Check the current gateway label, rule out an old code and see what to do before a factory reset.
+
+AT&T192.168.1.254Device Access CodeBGW320
+
+ [Read Full Guide →](https://routeriphub.com/howto/att-device-access-code-not-working/)
 
 [[Image: Local gateway Wi-Fi settings showing greyed-out Auto channel and channel width controls]](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/)
 

@@ -194,7 +194,7 @@ Port forwarding allows specific devices to receive incoming connections from the
 
 **Cause:** You may be using the Wi‑Fi password instead of the gateway access code.
 
-**Fix:** Check the gateway label and enter the access code exactly as printed. Access codes are case-sensitive.
+**Fix:** Check the gateway label and enter the access code exactly as printed. Access codes are case-sensitive. For more recovery options, see [what to do if your AT&T Device Access Code is rejected](https://routeriphub.com/howto/att-device-access-code-not-working/).
 
 ### Wi-Fi Works but Admin Page Does Not
 

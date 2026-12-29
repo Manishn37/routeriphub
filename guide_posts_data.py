@@ -414,6 +414,193 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'att-device-access-code-not-working',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'AT&T gateway and Smart Home Manager support documentation',
+ 'body_only': True,
+ 'faqs': [('The replacement gateway kept my Wi-Fi name. Is the code the same?',
+           'A familiar Wi-Fi name doesn’t establish which device code is valid. Your phones may reconnect '
+           'automatically while the replacement unit has its own printed code. Check the model and label on '
+           'the installed unit before using an old saved entry.'),
+          ('Will unplugging the gateway restore the printed code?',
+           'An ordinary restart preserves saved settings. If you need to restore the factory code, use '
+           'AT&T’s documented reset procedure for the exact gateway model and confirm you can read its label '
+           'first. After you regain access, store the new code separately from your Wi-Fi password.')],
+ 'url': '/howto/att-device-access-code-not-working/',
+ 'anchor_id': 'att-device-access-code-not-working',
+ 'featured': False,
+ 'badge': 'AT&T Login',
+ 'category': 'Login & Access',
+ 'category_key': 'login',
+ 'meta_title': 'AT&T Device Access Code Not Working?',
+ 'meta_desc': 'Fix a rejected AT&T Device Access Code at 192.168.1.254. Check the current gateway label, '
+              'rule out an old code and see what to do before a factory reset.',
+ 'headline': 'AT&T Device Access Code Not Working?',
+ 'short_title': 'AT&T Device Access Code Not Working?',
+ 'excerpt': 'Fix a rejected AT&T Device Access Code at 192.168.1.254. Check the current gateway label, rule '
+            'out an old code and see what to do before a factory reset.',
+ 'date_published': '2026-12-29',
+ 'date_modified': '2026-12-29',
+ 'publish_timestamp': '2026-12-29T14:30:00+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['AT&T', '192.168.1.254', 'Device Access Code', 'BGW320'],
+ 'image': '/images/howto/att-device-access-code-rejected.webp',
+ 'image_alt': 'Local gateway screen at 192.168.1.254 with invalid Device Access Code message',
+ 'inline_hero': True,
+ 'image_width': 1200,
+ 'image_height': 675,
+ 'body_html': '<p>If your AT&amp;T gateway rejects the Device Access Code at <a '
+              'href="/ip/192-168-1-254/">192.168.1.254</a>, read the label on the gateway that’s connected '
+              'now. Look for <strong>Device Access Code</strong> or the equivalent administrator-code label '
+              'on your model. If someone changed that code, the printed value may no longer work.</p>\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/att-device-access-code-rejected.webp" width="1200" height="675" '
+              'fetchpriority="high" decoding="async" alt="Local gateway screen at 192.168.1.254 with invalid '
+              'Device Access Code message">\n'
+              '<figcaption>Reaching the gateway page does not mean the protected setting accepts the '
+              'code.</figcaption>\n'
+              '</figure>\n'
+              '\n'
+              '<h2 id="why-can-i-open-the-gateway-but-still-get-a-password-prompt">Why can I open the '
+              'gateway but still get a password prompt?</h2>\n'
+              '<p>Some AT&amp;T gateways let you view connection information before asking for a code. You '
+              'may see the prompt only when you open a protected setting or try to save a change. Reaching '
+              'the status page tells you the connection works. The gateway still needs permission to make '
+              'the edit. AT&amp;T’s <a href="https://www.att.com/support/article/internet/KM1322413/" '
+              'rel="nofollow noopener" target="_blank">BGW210 and BGW320 passthrough instructions</a> '
+              'document an access-code prompt for that particular advanced setting.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Where the prompt appears</th>\n'
+              '<th>What to use</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Your phone asks to join the home network</td>\n'
+              '<td>Current Wi-Fi password</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>The gateway asks for Device Access Code</td>\n'
+              '<td>Current code for that particular gateway</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Smart Home Manager asks you to sign in</td>\n'
+              '<td>The AT&amp;T account associated with the internet service</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If you just want to connect a new TV, check the Wi-Fi password first. Changing the '
+              'gateway’s access code won’t update the password the TV needs.</p>\n'
+              '<h2 id="check-the-code-against-the-right-gateway">Check the code against the right '
+              'gateway</h2>\n'
+              '<ol type="1">\n'
+              '<li>Connect to the main AT&amp;T gateway’s Wi-Fi or an available LAN port. If you use a '
+              'separate mesh system, check where the cable from the mesh router leads.</li>\n'
+              '<li>Open the local address and use the HTTP or HTTPS method documented for your gateway. If '
+              'the page shows an unexpected brand or a browser security warning you can’t verify, stop '
+              'before entering the code and <a href="/find-router-ip/">identify the gateway you’re connected '
+              'to</a>.</li>\n'
+              '<li>Find the access-code label on the current unit; its placement varies by model. If '
+              'AT&amp;T replaced the gateway, put aside any photograph of the previous label.</li>\n'
+              '<li>Clear any value the browser filled in. Type the code exactly as printed if it’s '
+              'unchanged. Otherwise, use the one you set. Watch for similar characters and extra spaces if '
+              'you copied it.</li>\n'
+              '<li>If the gateway displays a lockout message, follow the waiting period on screen. Keep the '
+              'code and any photograph of the label private.</li>\n'
+              '</ol>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/att-installed-gateway-access-code-label.webp" width="1200" '
+              'height="675" loading="lazy" decoding="async" alt="Person checking the current BGW320-style '
+              'gateway label with the device code obscured">\n'
+              '<figcaption>Use the label on the installed gateway. Keep the codes private.</figcaption>\n'
+              '</figure>\n'
+              '<h3 id="the-replacement-gateway-kept-my-wi-fi-name-is-the-code-the-same">The replacement '
+              'gateway kept my Wi-Fi name. Is the code the same?</h3>\n'
+              '<p>A familiar Wi-Fi name doesn’t establish which device code is valid. Your phones may '
+              'reconnect automatically while the replacement unit has its own printed code. Check the model '
+              'and label on the installed unit before using an old saved entry.</p>\n'
+              '<h2 id="can-i-finish-the-task-another-way">Can I finish the task another way?</h2>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you need</th>\n'
+              '<th>Next step</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Change the Wi-Fi name or password</td>\n'
+              '<td>For a BGW320, AT&amp;T documents opening Smart Home Manager, selecting <strong>My '
+              'Wi-Fi</strong> and choosing <strong>Edit</strong> beside the setting. Menus can differ on '
+              'other equipment.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Check which router manages your Wi-Fi</td>\n'
+              '<td>Compare the Wi-Fi name in the app with the one your phone joined.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Set up your own router</td>\n'
+              '<td>Check the <a href="/howto/which-port-plug-router-att-gateway/">AT&amp;T gateway '
+              'connection guide</a> before changing passthrough settings.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>Smart Home Manager can handle some routine tasks. If the local interface requires a Device '
+              'Access Code for a specific advanced change, follow the <a '
+              'href="/isp/att-fiber-gateway-login-admin-access/">AT&amp;T gateway guide</a> for that '
+              'model.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/att-smart-home-manager-my-wifi.webp" width="1200" height="675" '
+              'loading="lazy" decoding="async" alt="Person holding a phone showing Smart Home Manager My '
+              'Wi-Fi and Edit controls">\n'
+              '<figcaption>Some routine Wi-Fi changes can be made through Smart Home Manager.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="what-if-the-code-was-changed-and-nobody-knows-it">What if the code was changed and '
+              'nobody knows it?</h2>\n'
+              '<p>AT&amp;T’s <a href="https://www.att.com/support/article/internet/KM1049866/" rel="nofollow '
+              'noopener" target="_blank">access-code recovery guidance</a> documents a factory reset as a '
+              'way to restore the original settings, including the access code, when a custom one is lost. '
+              'Before doing that, ask the person who installed the gateway whether they saved the updated '
+              'code. If the label is damaged or unreadable, contact AT&amp;T first.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Before a reset</th>\n'
+              '<th>Why it matters</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Record the Wi-Fi name and any custom network settings you can still view.</td>\n'
+              '<td>You may need to reconnect devices afterward.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Check whether you use IP Passthrough or forwarding rules.</td>\n'
+              '<td>Your own router or services may need those settings restored.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Choose a time when the connection can go offline.</td>\n'
+              '<td>Resetting removes custom settings and interrupts service. If an alarm, medical device or '
+              'home-phone service relies on the gateway, arrange help first.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<h3 id="will-unplugging-the-gateway-restore-the-printed-code">Will unplugging the gateway '
+              'restore the printed code?</h3>\n'
+              '<p>An ordinary restart preserves saved settings. If you need to restore the factory code, use '
+              '<a href="https://www.att.com/support/article-modal/internet/KM1010361/" rel="nofollow '
+              'noopener" target="_blank">AT&amp;T’s documented reset procedure</a> for the exact gateway '
+              'model and confirm you can read its label first. After you regain access, store the new code '
+              'separately from your Wi-Fi password.</p>\n'
+              '<p><em>By RouterIPHub · Site owner Vikas Behl. This guide follows AT&amp;T’s published '
+              'gateway and Smart Home Manager instructions. No hands-on hardware test results are '
+              'claimed.</em></p>\n'},
     {'slug': 'xfinity-wifi-settings-grayed-out',
  'full_toc_labels': True,
  'reference_only': True,

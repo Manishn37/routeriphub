@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/att-device-access-code-not-working/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/att-device-access-code-not-working.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/xfinity-wifi-settings-grayed-out/",
       "has": [
         {
@@ -6939,6 +6951,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/att-device-access-code-not-working/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/att-device-access-code-not-working.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/att-device-access-code-not-working/>; rel=\"canonical\""
         }
       ]
     }

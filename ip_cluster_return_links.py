@@ -293,3 +293,16 @@ LINKS += [('/howto/xfinity-wifi-settings-grayed-out/',
   '<a href="https://www.xfinity.com/support/articles/wifi-change-admin-tool">See Xfinity’s Wi-Fi settings '
   'instructions</a>. If channel controls are unavailable, see <a '
   'href="/howto/xfinity-wifi-settings-grayed-out/">Xfinity Wi-Fi settings grayed out</a>.')]
+
+LINKS += [('/howto/att-device-access-code-not-working/',
+  '/ip/192-168-1-254/',
+  'A factory reset can erase Wi-Fi settings, port forwards, IP Passthrough and a changed access code.',
+  'A factory reset can erase Wi-Fi settings, port forwards, IP Passthrough and a changed access code. If you '
+  'have AT&T equipment, try the <a href="/howto/att-device-access-code-not-working/">Device Access Code '
+  'rejection checks</a> first.'),
+ ('/howto/att-device-access-code-not-working/',
+  '/isp/att-fiber-gateway-login-admin-access/',
+  'Access codes are case-sensitive.</p>',
+  'Access codes are case-sensitive. For more recovery options, see <a '
+  'href="/howto/att-device-access-code-not-working/">what to do if your AT&T Device Access Code is '
+  'rejected</a>.</p>')]

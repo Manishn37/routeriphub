@@ -1,5 +1,13 @@
 [
   {
+    "title": "AT&T Device Access Code Not Working?",
+    "category": "Setup Guide",
+    "badge": "AT&T Login",
+    "url": "/howto/att-device-access-code-not-working/",
+    "snippet": "Fix a rejected AT&T Device Access Code at 192.168.1.254. Check the current gateway label, rule out an old code and see what to do before a factory reset.",
+    "keywords": "at&t device access code not working? att device access code not working at&t 192.168.1.254 device access code bgw320"
+  },
+  {
     "title": "Xfinity Wi-Fi Settings Grayed Out at 10.0.0.1?",
     "category": "Setup Guide",
     "badge": "Xfinity Wi-Fi",
