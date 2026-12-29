@@ -279,3 +279,17 @@ LINKS += [('/howto/tp-link-mediatek-wifi-firmware-update/',
   'explains how to distinguish the newest available firmware from ongoing manufacturer support.  For '
   'CVE-2026-79062, use the <a href="/howto/tp-link-mediatek-wifi-firmware-update/">model and firmware '
   'lookup</a>.')]
+
+LINKS += [('/howto/xfinity-wifi-settings-grayed-out/',
+  '/ip/10-0-0-1/',
+  'A factory reset can erase the Admin Tool password, Wi-Fi settings, Bridge Mode, and custom network rules.',
+  'A factory reset can erase the Admin Tool password, Wi-Fi settings, Bridge Mode, and custom network rules. '
+  'If settings are grayed out, check <a href="/howto/xfinity-wifi-settings-grayed-out/">which Xfinity '
+  'gateway Wi-Fi controls are managed automatically</a> first.'),
+ ('/howto/xfinity-wifi-settings-grayed-out/',
+  '/isp/xfinity-gateway-login-admin-access/',
+  '<a href="https://www.xfinity.com/support/articles/wifi-change-admin-tool">See Xfinity’s Wi-Fi settings '
+  'instructions</a>.',
+  '<a href="https://www.xfinity.com/support/articles/wifi-change-admin-tool">See Xfinity’s Wi-Fi settings '
+  'instructions</a>. If channel controls are unavailable, see <a '
+  'href="/howto/xfinity-wifi-settings-grayed-out/">Xfinity Wi-Fi settings grayed out</a>.')]

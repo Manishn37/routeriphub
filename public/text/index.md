@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [Xfinity Wi-Fi Settings Grayed Out at 10.0.0.1?](https://routeriphub.com/text/howto/xfinity-wifi-settings-grayed-out.md) ([HTML](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/))
 - [MediaTek Wi-Fi Flaw: Which TP-Link Routers Need an Update?](https://routeriphub.com/text/howto/tp-link-mediatek-wifi-firmware-update.md) ([HTML](https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/))
 - [GL.iNet Router Security Alert: Four Older Models Affected](https://routeriphub.com/text/howto/gl-inet-cve-2026-160464-160465.md) ([HTML](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/))
 - [Linksys E5600 Critical Vulnerability: What Owners Should Do](https://routeriphub.com/text/howto/linksys-e5600-cve-2026-160180.md) ([HTML](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/))

@@ -1,5 +1,13 @@
 [
   {
+    "title": "Xfinity Wi-Fi Settings Grayed Out at 10.0.0.1?",
+    "category": "Setup Guide",
+    "badge": "Xfinity Wi-Fi",
+    "url": "/howto/xfinity-wifi-settings-grayed-out/",
+    "snippet": "Wi-Fi settings grayed out at 10.0.0.1? Check which Xfinity gateways manage channels automatically and where you can edit your network name and password.",
+    "keywords": "xfinity wi-fi settings grayed out at 10.0.0.1? xfinity wifi settings grayed out xfinity 10.0.0.1 wi-fi settings channel selection"
+  },
+  {
     "title": "MediaTek Wi-Fi Flaw: Which TP-Link Routers Need an Update?",
     "category": "Setup Guide",
     "badge": "Security advisory",

@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 80 guide posts
+Showing 81 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -129,6 +129,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Add a second router as an access point](https://routeriphub.com/howto/two-routers-access-point-mode/) | Keep the first router in charge of the network while extending Wi-Fi. |
 | [Use a personal router with a fiber gateway](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/) | Check which handoff your provider supports before changing modes. |
 | [Prepare for a factory reset](https://routeriphub.com/howto/30-second-hard-factory-reset/) | Work out what to save and how to restore service afterward. |
+| [Xfinity Wi-Fi settings grayed out](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/) | Check the gateway model and tell automatic Wi-Fi controls from missing Admin Tool access. |
 
 ### DNS, IPv6 and gaming
 
@@ -144,6 +145,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Local gateway Wi-Fi settings showing greyed-out Auto channel and channel width controls]](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/)
+
+Xfinity Wi-Fi Wi-Fi & Mesh • Dec 29, 2026 • 5 min read • RouterIPHub
+
+## [Xfinity Wi-Fi Settings Grayed Out at 10.0.0.1?](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/)
+
+Wi-Fi settings grayed out at 10.0.0.1? Check which Xfinity gateways manage channels automatically and where you can edit your network name and password.
+
+Xfinity10.0.0.1Wi-Fi SettingsChannel Selection
+
+ [Read Full Guide →](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/)
 
 [[Image: Older home router and compact gateway beside a laptop]](https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/)
 

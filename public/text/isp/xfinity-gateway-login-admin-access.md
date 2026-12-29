@@ -135,7 +135,7 @@ Use the **Xfinity app** for simple everyday tasks. Use **10.0.0.1** when you nee
 
 ## How to Change Wi-Fi Name and Password
 
-On XB6 or newer, or if you use Xfinity WiFi Extenders, change your Wi-Fi name and password in the Xfinity app. Follow Xfinity’s instructions for older models. [See Xfinity’s Wi-Fi settings instructions](https://www.xfinity.com/support/articles/wifi-change-admin-tool).
+On XB6 or newer, or if you use Xfinity WiFi Extenders, change your Wi-Fi name and password in the Xfinity app. Follow Xfinity’s instructions for older models. [See Xfinity’s Wi-Fi settings instructions](https://www.xfinity.com/support/articles/wifi-change-admin-tool). If channel controls are unavailable, see [Xfinity Wi-Fi settings grayed out](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/).
 
 Use a Wi‑Fi password with at least 12 characters. Include uppercase letters, lowercase letters, numbers, and symbols.
 

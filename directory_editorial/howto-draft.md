@@ -128,6 +128,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Add a second router as an access point](https://routeriphub.com/howto/two-routers-access-point-mode/) | Keep the first router in charge of the network while extending Wi-Fi. |
 | [Use a personal router with a fiber gateway](https://routeriphub.com/howto/fiber-ont-bridge-mode-setup/) | Check which handoff your provider supports before changing modes. |
 | [Prepare for a factory reset](https://routeriphub.com/howto/30-second-hard-factory-reset/) | Work out what to save and how to restore service afterward. |
+| [Xfinity Wi-Fi settings grayed out](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/) | Check the gateway model and tell automatic Wi-Fi controls from missing Admin Tool access. |
 
 ### DNS, IPv6 and gaming
 
