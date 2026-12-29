@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [GL.iNet Router Security Alert: Four Older Models Affected](https://routeriphub.com/text/howto/gl-inet-cve-2026-160464-160465.md) ([HTML](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/))
 - [Linksys E5600 Critical Vulnerability: What Owners Should Do](https://routeriphub.com/text/howto/linksys-e5600-cve-2026-160180.md) ([HTML](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/))
 - [How to See Who Is Connected to Your Wi-Fi Router](https://routeriphub.com/text/howto/see-who-is-connected-to-wifi.md) ([HTML](https://routeriphub.com/howto/see-who-is-connected-to-wifi/))
 - [192.168.1.1 Admin Password Incorrect? What to Try](https://routeriphub.com/text/howto/192-168-1-1-admin-password-incorrect.md) ([HTML](https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/))

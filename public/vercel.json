@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/gl-inet-cve-2026-160464-160465/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/gl-inet-cve-2026-160464-160465.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/linksys-e5600-cve-2026-160180/",
       "has": [
         {
@@ -6837,6 +6849,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/gl-inet-cve-2026-160464-160465/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/gl-inet-cve-2026-160464-160465.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/>; rel=\"canonical\""
         }
       ]
     }

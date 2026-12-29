@@ -254,3 +254,15 @@ LINKS += [('/howto/linksys-e5600-cve-2026-160180/',
   'Those steps reduce exposure; they don’t replace security patches.  The <a '
   'href="/howto/linksys-e5600-cve-2026-160180/">Linksys E5600 security notice</a> shows why an up-to-date '
   'unsupported router may still need replacing.')]
+
+LINKS += [('/howto/gl-inet-cve-2026-160464-160465/',
+  '/brands/gl-inet/',
+  'check for signed firmware patches inside the web UI or <strong>GL.iNet App</strong>.',
+  'check for signed firmware patches inside the web UI or <strong>GL.iNet App</strong>.  Check the <a '
+  'href="/howto/gl-inet-cve-2026-160464-160465/">four older GL.iNet models affected by the December security '
+  'alerts</a>.'),
+ ('/howto/gl-inet-cve-2026-160464-160465/',
+  '/howto/gl-inet-router-security-update-cve-2026-156901/',
+  'An update prompt alone is no reason to erase your settings or change passwords.',
+  'An update prompt alone is no reason to erase your settings or change passwords.  For older 3.x devices, '
+  'see the <a href="/howto/gl-inet-cve-2026-160464-160465/">separate December GL.iNet advisory</a>.')]

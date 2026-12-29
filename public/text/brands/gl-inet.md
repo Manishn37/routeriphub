@@ -50,7 +50,7 @@ If your ISP modem operates on the same `192.168.8.1` subnet, connecting a GL.iNe
 2. **Enter Verified Gateway Credentials:** Open `http://192.168.8.1` in Chrome, Safari, or Firefox and sign in with factory preset `root / admin (or set on setup)` unless a randomized password is printed on the chassis sticker.
 3. **Inspect Chassis & Port Status Before Resetting:** Confirm the Power, WAN/Internet, and Wi-Fi LEDs are steady. If custom admin credentials were lost, perform a timed hardware reset while powered on and wait 2–3 minutes for DHCP services on `192.168.8.1` to reinitialize.
 4. **Use Wired Ethernet Fallback When Unreachable:** If Wi-Fi drops during password updates or gateway pages time out over wireless, plug a laptop directly into LAN Port 1 with a patch cable before browsing to `http://192.168.8.1`.
-5. **Harden Firmware & Management Access:** Immediately replace default factory passwords, disable remote WAN administration unless VPN-protected, and check for signed firmware patches inside the web UI or **GL.iNet App**.
+5. **Harden Firmware & Management Access:** Immediately replace default factory passwords, disable remote WAN administration unless VPN-protected, and check for signed firmware patches inside the web UI or **GL.iNet App**. Check the [four older GL.iNet models affected by the December security alerts](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/).
 
 ### Reachability Check for GL.iNet Subnets
 

@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 78 guide posts
+Showing 79 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -116,6 +116,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Update a NETGEAR Nighthawk](https://routeriphub.com/howto/update-netgear-nighthawk-firmware/) | Find the update for your model and confirm it installed. |
 | [Plan an OpenWrt 24.10 upgrade](https://routeriphub.com/howto/openwrt-24-10-end-of-life-upgrade/) | Check device support and backup options before selecting an image. |
 | [Linksys E5600 security advisory](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/) | Check firmware 1.1.0.26 and support status before replacing the router. |
+| [Four older GL.iNet router security alerts](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/) | Identify affected GL.iNet 3.x hardware and check support status. |
 
 ### Provider equipment and resets
 
@@ -142,6 +143,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Compact travel network equipment beside a travel bag on a hotel desk]](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/)
+
+Security advisory Router Security • Dec 29, 2026 • 6 min read • RouterIPHub
+
+## [GL.iNet Router Security Alert: Four Older Models Affected](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/)
+
+Check four older GL.iNet routers for CVE-2026-160464 and CVE-2026-160465. Find the firmware version, check support and decide when to retire your router.
+
+GL.iNetCVE-2026-160464CVE-2026-160465192.168.8.1
+
+ [Read Full Guide →](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/)
 
 [[Image: Older home router next to a separate provider gateway]](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/)
 
