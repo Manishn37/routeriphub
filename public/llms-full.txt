@@ -305,6 +305,7 @@ Website: https://routeriphub.com
 - [PLDT Default Router Login (Home WiFi & Fiber)](https://routeriphub.com/routers/pldt/): Gateway 192.168.1.1 (https://192.168.1.1). Credentials: admin / 1234. Reset: Check your exact model recovery procedure before resetting. Hold the rear recessed reset button for 10-15 seconds until the status LEDs blink. Release and wait 3-5 minutes for the gateway to restore factory defaults.
 
 ## 3. Network Setup & Troubleshooting Guides
+- [How to Access Wireless Settings at 192.168.1.1](https://routeriphub.com/howto/wireless-settings-192-168-1-1/): Open wireless settings at 192.168.1.1. Find the Wi-Fi menu on NETGEAR, TP-Link or PLDT, match the network name and see what to do if options are missing.
 - [How to Access TP-Link Deco Without the App](https://routeriphub.com/howto/access-tp-link-deco-without-app/): Open a supported TP-Link Deco without the app. Check the owner login, find the local web page and export a system log when your phone is unavailable.
 - [Why Does My Router’s IP Address Keep Changing?](https://routeriphub.com/howto/router-ip-address-keeps-changing/): Find out why your router IP keeps changing. Compare local, WAN and public IPv4 addresses and learn when a DHCP reservation or a call to your ISP can help.
 - [Can You Access Router Settings Without Internet?](https://routeriphub.com/howto/access-router-settings-without-internet/): Access router settings during an internet outage over Wi-Fi or Ethernet. Check what still works locally and which settings may need an online account.

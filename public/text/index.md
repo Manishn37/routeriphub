@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [How to Access Wireless Settings at 192.168.1.1](https://routeriphub.com/text/howto/wireless-settings-192-168-1-1.md) ([HTML](https://routeriphub.com/howto/wireless-settings-192-168-1-1/))
 - [How to Access TP-Link Deco Without the App](https://routeriphub.com/text/howto/access-tp-link-deco-without-app.md) ([HTML](https://routeriphub.com/howto/access-tp-link-deco-without-app/))
 - [Why Does My Router’s IP Address Keep Changing?](https://routeriphub.com/text/howto/router-ip-address-keeps-changing.md) ([HTML](https://routeriphub.com/howto/router-ip-address-keeps-changing/))
 - [Can You Access Router Settings Without Internet?](https://routeriphub.com/text/howto/access-router-settings-without-internet.md) ([HTML](https://routeriphub.com/howto/access-router-settings-without-internet/))

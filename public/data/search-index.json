@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Access Wireless Settings at 192.168.1.1",
+    "category": "Setup Guide",
+    "badge": "Router Settings",
+    "url": "/howto/wireless-settings-192-168-1-1/",
+    "snippet": "Open wireless settings at 192.168.1.1. Find the Wi-Fi menu on NETGEAR, TP-Link or PLDT, match the network name and see what to do if options are missing.",
+    "keywords": "how to access wireless settings at 192.168.1.1 wireless settings 192 168 1 1 192.168.1.1 wireless settings ssid wi-fi password"
+  },
+  {
     "title": "How to Access TP-Link Deco Without the App",
     "category": "Setup Guide",
     "badge": "Router App Troubleshooting",

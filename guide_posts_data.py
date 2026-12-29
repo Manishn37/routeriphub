@@ -414,6 +414,192 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'wireless-settings-192-168-1-1',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'NETGEAR, TP-Link and PLDT support documentation',
+ 'body_only': True,
+ 'faqs': [('Why is there only one network name?',
+           'A router can use one name for both 2.4 GHz and 5 GHz. On TP-Link models with Smart Connect, one '
+           'set of fields can apply to both bands. Check the band labels before you save. You can keep a '
+           'shared name if both bands are working.'),
+          ('What if the browser disconnects when I save?',
+           'Open your phone’s Wi-Fi list. If you changed the name, join the new one. If you kept the name '
+           'and changed the password, update the saved connection. Confirm your phone is on Wi-Fi rather '
+           'than mobile data. When one device reconnects successfully, reopen the wireless menu and confirm '
+           'the saved name before updating the rest.')],
+ 'url': '/howto/wireless-settings-192-168-1-1/',
+ 'anchor_id': 'wireless-settings-192-168-1-1',
+ 'featured': False,
+ 'badge': 'Router Settings',
+ 'category': 'Login & Access',
+ 'category_key': 'login',
+ 'meta_title': 'How to Access Wireless Settings at 192.168.1.1',
+ 'meta_desc': 'Open wireless settings at 192.168.1.1. Find the Wi-Fi menu on NETGEAR, TP-Link or PLDT, match '
+              'the network name and see what to do if options are missing.',
+ 'headline': 'How to Access Wireless Settings at 192.168.1.1',
+ 'short_title': 'How to Access Wireless Settings at 192.168.1.1',
+ 'excerpt': 'Open wireless settings at 192.168.1.1. Find the Wi-Fi menu on NETGEAR, TP-Link or PLDT, match '
+            'the network name and see what to do if options are missing.',
+ 'date_published': '2026-12-29',
+ 'date_modified': '2026-12-29',
+ 'publish_timestamp': '2026-12-29T00:30:00+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['192.168.1.1', 'Wireless Settings', 'SSID', 'Wi-Fi Password'],
+ 'image': '/images/howto/wireless-settings-192-168-1-1-browser.webp',
+ 'image_alt': 'Browser displaying local Wireless Settings at 192.168.1.1, with network name and masked '
+              'password',
+ 'inline_hero': True,
+ 'image_width': 1200,
+ 'image_height': 675,
+ 'body_html': '<p>Join your own main Wi-Fi and open <a href="/ip/192-168-1-1/">192.168.1.1</a> in a browser '
+              'if that’s your router’s address. Sign in with the router’s admin credentials, then look for '
+              '<strong>Wireless</strong>, <strong>Wi-Fi</strong> or <strong>WLAN</strong>. Before changing '
+              'anything, match the network name on that screen to the one your devices use.</p>\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/wireless-settings-192-168-1-1-browser.webp" width="1200" height="675" '
+              'fetchpriority="high" decoding="async" alt="Browser displaying local Wireless Settings at '
+              '192.168.1.1, with network name and masked password">\n'
+              '<figcaption>Look for the network name in the wireless menu before editing it.</figcaption>\n'
+              '</figure>\n'
+              '\n'
+              '<h2 id="open-the-wi-fi-menu">Open the Wi-Fi menu</h2>\n'
+              '<ol type="1">\n'
+              '<li>Connect to your main network. If you plan to change the password, an Ethernet connection '
+              'to a LAN port can keep the settings page accessible while Wi-Fi reconnects, although the '
+              'router may restart when saving.</li>\n'
+              '<li><a href="/find-router-ip/">Check your current gateway</a>. On an iPhone, open '
+              '<strong>Settings → Wi-Fi</strong> and tap the information icon beside the connected network. '
+              'Read <strong>Router</strong>. On Windows, run <code>ipconfig</code> and read <strong>Default '
+              'Gateway</strong> under the active adapter.</li>\n'
+              '<li>Type the address into a new browser tab. If your gateway shows <a '
+              'href="/ip/192-168-0-1/">192.168.0.1</a>, use that number instead. Use the HTTP or HTTPS '
+              'address documented for your exact model. Check the router identity before entering the admin '
+              'password, and stop if an unexpected security warning or unfamiliar page opens.</li>\n'
+              '<li>Find the wireless menu. On a phone, you may need to expand the menu at the top of the '
+              'page first.</li>\n'
+              '</ol>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Interface</th>\n'
+              '<th>Where to look</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>NETGEAR Nighthawk with the BASIC home screen</td>\n'
+              '<td>Select <strong>Wireless</strong>.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>TP-Link with an Advanced tab</td>\n'
+              '<td>Open <strong>Advanced → Wireless → Wireless Settings</strong>. On newer Wi-Fi 8 models, '
+              'use <strong>Wi-Fi → Main Network</strong> instead.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>PLDT Home dashboard with a Basic tab</td>\n'
+              '<td>Choose <strong>Basic → Wireless LAN (WLAN) Settings</strong> on the documented fiber '
+              'dashboard.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>Menus vary by model. See the <a href="https://kb.netgear.com/24095/" rel="nofollow '
+              'noopener" target="_blank">NETGEAR wireless menu guide</a> or <a '
+              'href="https://www.tp-link.com/us/support/faq/3085/" rel="nofollow noopener" '
+              'target="_blank">TP-Link wireless settings guide</a> for those documented interfaces. If your '
+              'page shows a Wi-Fi summary, look for an edit control beside the network name. A table of '
+              'connected devices usually takes you to individual devices, so go back to the main menu to '
+              'change the network itself. If your model only supports app management, use its official app; '
+              'a gateway address is not a guarantee of web access.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/wireless-settings-router-lan-connection.webp" width="1200" '
+              'height="675" loading="lazy" decoding="async" alt="Blue Ethernet cable connected to the router '
+              'LAN 1 port">\n'
+              '<figcaption>Use a LAN connection if you need to stay connected while changing '
+              'Wi-Fi.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="which-field-should-you-edit">Which field should you edit?</h2>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you want to do</th>\n'
+              '<th>Field to look for</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Change the name that appears on phones</td>\n'
+              '<td>SSID or Network Name</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Change the password people use to join</td>\n'
+              '<td>Wi-Fi Password, Network Key or Pre-Shared Key</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Check whether a band is broadcasting</td>\n'
+              '<td>Enable Wireless Radio and the band name</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Make a separate network for visitors</td>\n'
+              '<td>Guest Network</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If you only need a new password, leave the radio, channel and security mode alone. Follow '
+              'the <a href="/howto/change-wifi-password/">Wi-Fi password change guide</a> for help updating '
+              'devices afterward.</p>\n'
+              '<h3 id="why-is-there-only-one-network-name">Why is there only one network name?</h3>\n'
+              '<p>A router can use one name for both 2.4 GHz and 5 GHz. On TP-Link models with Smart '
+              'Connect, one set of fields can apply to both bands. Check the band labels before you save. '
+              'You can keep a shared name if both bands are working.</p>\n'
+              '<h2 id="im-signed-in-but-the-network-i-use-is-missing">I’m signed in, but the network I use '
+              'is missing</h2>\n'
+              '<p>Suppose your phone is connected to <strong>MapleHouse</strong>, while the gateway lists '
+              '<strong>MapleHouse-Old</strong>. If you recently added a mesh system, you may be looking at '
+              'the Wi-Fi built into your provider’s gateway. Changing its password could leave every device '
+              'on MapleHouse untouched.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you see</th>\n'
+              '<th>Next check</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>The network name belongs to another box</td>\n'
+              '<td>Look in the mesh or access point’s own controls.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>A status page with no editing options</td>\n'
+              '<td>Check the <a href="/isp/">provider’s gateway instructions</a> for app-based '
+              'management.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>A guest network with a similar name</td>\n'
+              '<td>Return to the primary Wi-Fi section before saving.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/wireless-settings-ssid-mismatch.webp" width="1200" height="675" '
+              'loading="lazy" decoding="async" alt="Phone joined to MapleHouse while router browser shows '
+              'MapleHouse-Old">\n'
+              '<figcaption>Compare the connected Wi-Fi name with the network shown in the router’s '
+              'settings.</figcaption>\n'
+              '</figure>\n'
+              '<h3 id="what-if-the-browser-disconnects-when-i-save">What if the browser disconnects when I '
+              'save?</h3>\n'
+              '<p>Open your phone’s Wi-Fi list. If you changed the name, join the new one. If you kept the '
+              'name and changed the password, update the saved connection. Confirm your phone is on Wi-Fi '
+              'rather than mobile data. When one device reconnects successfully, reopen the wireless menu '
+              'and confirm the saved name before updating the rest.</p>\n'
+              '<p>Menu paths were checked against NETGEAR, TP-Link and PLDT documentation; the MapleHouse '
+              'network names are examples.</p>\n'
+              '<p>No hands-on hardware test results are claimed.</p>\n'},
     {'slug': 'access-tp-link-deco-without-app',
  'full_toc_labels': True,
  'reference_only': True,

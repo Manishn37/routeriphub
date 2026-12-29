@@ -200,3 +200,15 @@ LINKS += [('/howto/access-tp-link-deco-without-app/',
   'Look for that other device in the main router’s connected-device list or in the manufacturer’s app.',
   'Look for that other device in the main router’s connected-device list or in the manufacturer’s app. For a supported '
   'TP-Link mesh device, see <a href="/howto/access-tp-link-deco-without-app/">the Deco browser management checks</a>.')]
+
+LINKS += [('/howto/wireless-settings-192-168-1-1/',
+  '/howto/access-my-router-settings-page/',
+  'You don’t have to change anything to confirm that you’re on the right device.',
+  'You don’t have to change anything to confirm that you’re on the right device. Find the <a '
+  'href="/howto/wireless-settings-192-168-1-1/">wireless settings menu and match the network name</a> before '
+  'editing.'),
+ ('/howto/wireless-settings-192-168-1-1/',
+  '/howto/change-wifi-password/',
+  'Leave other settings alone unless you need to change them.',
+  'Leave other settings alone unless you need to change them. If you can’t find the menu, see <a '
+  'href="/howto/wireless-settings-192-168-1-1/">where wireless settings are on 192.168.1.1 routers</a>.')]

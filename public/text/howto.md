@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 74 guide posts
+Showing 75 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -51,6 +51,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Router login works on a phone but not a computer](https://routeriphub.com/howto/router-login-works-on-phone-not-computer/) | Compare browser results and the active connection on both devices before resetting network settings. |
 | [Choose between 192.168.0.1 and 192.168.1.1](https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/) | Use the actual gateway address shown on the connected device, not a guessed default. |
 | [Why the router IP changes](https://routeriphub.com/howto/router-ip-address-keeps-changing/) | Compare the address that changed with local gateway, WAN and public IP readings. |
+| [Open wireless settings at 192.168.1.1](https://routeriphub.com/howto/wireless-settings-192-168-1-1/) | Find the correct wireless menu and match the Wi-Fi name before changing settings. |
 
 ### Slow or dropped connections
 
@@ -138,6 +139,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Browser displaying local Wireless Settings at 192.168.1.1, with network name and masked password]](https://routeriphub.com/howto/wireless-settings-192-168-1-1/)
+
+Router Settings Login & Access • Dec 29, 2026 • 5 min read • RouterIPHub
+
+## [How to Access Wireless Settings at 192.168.1.1](https://routeriphub.com/howto/wireless-settings-192-168-1-1/)
+
+Open wireless settings at 192.168.1.1. Find the Wi-Fi menu on NETGEAR, TP-Link or PLDT, match the network name and see what to do if options are missing.
+
+192.168.1.1Wireless SettingsSSIDWi-Fi Password
+
+ [Read Full Guide →](https://routeriphub.com/howto/wireless-settings-192-168-1-1/)
 
 [[Image: Ethernet cable connected to a white Deco-style mesh unit beside a laptop]](https://routeriphub.com/howto/access-tp-link-deco-without-app/)
 
