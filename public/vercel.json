@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/192-168-1-1-admin-password-incorrect/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/192-168-1-1-admin-password-incorrect.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/wireless-settings-192-168-1-1/",
       "has": [
         {
@@ -6735,6 +6747,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/wireless-settings-192-168-1-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/192-168-1-1-admin-password-incorrect/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/192-168-1-1-admin-password-incorrect.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/>; rel=\"canonical\""
         }
       ]
     }

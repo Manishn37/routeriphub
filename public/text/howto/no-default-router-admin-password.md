@@ -40,11 +40,11 @@ On a new GL.iNet Beryl AX, for example, the label helps you join Wi-Fi. When you
 
 ## What do the other codes on the label mean?
 
+A sticker can have several strings of letters and numbers. Read the heading beside each one. Even a code that looks long enough to be a secure password might just be the device’s serial number.
+
 [Image: Router label with separate SSID, Wi-Fi Password and Admin Password headings.]
 
 On models that print an admin password, look for a separate label from the Wi-Fi password.
-
-A sticker can have several strings of letters and numbers. Read the heading beside each one. Even a code that looks long enough to be a secure password might just be the device’s serial number.
 
 | Label | What it’s for |
 | --- | --- |
@@ -58,11 +58,11 @@ If your phone connects automatically, it may only have the Wi-Fi password saved.
 
 ## How to get back in without resetting the router
 
+Start on the phone or computer you used during setup. Open its password manager and search for the router’s local address or the login name you used in the browser. Check that the saved entry belongs to this router, especially if you’ve replaced one that used the same address.
+
 [Image: Laptop password manager search for the router’s local address with no password visible.]
 
 Search your password manager for your router’s actual local address.
-
-Start on the phone or computer you used during setup. Open its password manager and search for the router’s local address or the login name you used in the browser. Check that the saved entry belongs to this router, especially if you’ve replaced one that used the same address.
 
 If someone else installed the router, ask whether they created a local login or linked the router to an account. For equipment supplied by your internet provider, check the provider’s app or ask support how owners manage that model.
 
@@ -84,7 +84,7 @@ If your router has no working recovery option, check how you’ll get online aga
 
 Write down the current network name and Wi-Fi password if you know them. Follow the [factory reset instructions for your model](https://routeriphub.com/howto/30-second-hard-factory-reset/) only when you’re ready to set it up again. A router that asked you to create a password the first time may ask you to create one again.
 
-Once you’re back in, save the admin login and Wi-Fi password as separate entries. Give each a distinct name in your password manager so you can tell them apart the next time you need to change a setting.
+Once you’re back in, save the admin login and Wi-Fi password as separate entries. Give each a distinct name in your password manager so you can tell them apart the next time you need to change a setting. For an existing router that rejects its password, follow the [saved login and recovery steps](https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/).
 
 ## Frequently asked questions
 

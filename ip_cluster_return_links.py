@@ -212,3 +212,23 @@ LINKS += [('/howto/wireless-settings-192-168-1-1/',
   'Leave other settings alone unless you need to change them.',
   'Leave other settings alone unless you need to change them. If you can’t find the menu, see <a '
   'href="/howto/wireless-settings-192-168-1-1/">where wireless settings are on 192.168.1.1 routers</a>.')]
+
+LINKS += [('/howto/192-168-1-1-admin-password-incorrect/',
+  '/ip/192-168-1-1/',
+  'If the password still fails, move to recovery instead of guessing.',
+  'If the password still fails, move to recovery instead of guessing. Follow the <a '
+  'href="/howto/192-168-1-1-admin-password-incorrect/">rejected admin password recovery checks</a>.'),
+ ('/howto/192-168-1-1-admin-password-incorrect/',
+  '/howto/no-default-router-admin-password/',
+  'Give each a distinct name in your password manager so you can tell them apart the next time you need to '
+  'change a setting.',
+  'Give each a distinct name in your password manager so you can tell them apart the next time you need to '
+  'change a setting. For an existing router that rejects its password, follow the <a '
+  'href="/howto/192-168-1-1-admin-password-incorrect/">saved login and recovery steps</a>.'),
+ ('/howto/192-168-1-1-admin-password-incorrect/',
+  '/howto/access-my-router-settings-page/',
+  'Trying a guessed credential doesn’t tell you whether you’re on the correct device or whether someone '
+  'changed its password.',
+  'Trying a guessed credential doesn’t tell you whether you’re on the correct device or whether someone '
+  'changed its password. See the <a href="/howto/192-168-1-1-admin-password-incorrect/">admin password '
+  'rejected troubleshooting guide</a>.')]

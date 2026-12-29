@@ -83,7 +83,7 @@ The label, setup record and manual have different jobs. The manual tells you wha
 | A new password during confirmed first-time setup | Create a unique admin password and save it in your password manager. If an already configured router unexpectedly asks for setup, verify the device before continuing. |
 | The provider’s app or a provider account | Follow the official instructions for that gateway. [Xfinity’s Admin Tool instructions](https://www.xfinity.com/support/articles/admin-tool-access) explain which models use an app setting. |
 
-If the expected screen rejects your password, skip the list of common defaults. Trying a guessed credential doesn’t tell you whether you’re on the correct device or whether someone changed its password.
+If the expected screen rejects your password, skip the list of common defaults. Trying a guessed credential doesn’t tell you whether you’re on the correct device or whether someone changed its password. See the [admin password rejected troubleshooting guide](https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/).
 
 ### 5. Open the setting you need
 

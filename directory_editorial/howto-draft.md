@@ -51,6 +51,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Choose between 192.168.0.1 and 192.168.1.1](https://routeriphub.com/howto/192-168-0-1-vs-192-168-1-1/) | Use the actual gateway address shown on the connected device, not a guessed default. |
 | [Why the router IP changes](https://routeriphub.com/howto/router-ip-address-keeps-changing/) | Compare the address that changed with local gateway, WAN and public IP readings. |
 | [Open wireless settings at 192.168.1.1](https://routeriphub.com/howto/wireless-settings-192-168-1-1/) | Find the correct wireless menu and match the Wi-Fi name before changing settings. |
+| [192.168.1.1 rejects the admin password](https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/) | Check a saved login against the current device, then try model-specific recovery. |
 
 ### Slow or dropped connections
 

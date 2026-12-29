@@ -1,5 +1,13 @@
 [
   {
+    "title": "192.168.1.1 Admin Password Incorrect? What to Try",
+    "category": "Setup Guide",
+    "badge": "Password Recovery",
+    "url": "/howto/192-168-1-1-admin-password-incorrect/",
+    "snippet": "If 192.168.1.1 rejects your admin password, check saved logins, identify the prompt and try the recovery options for your router before a factory reset.",
+    "keywords": "192.168.1.1 admin password incorrect? what to try 192 168 1 1 admin password incorrect 192.168.1.1 admin password password recovery router login"
+  },
+  {
     "title": "How to Access Wireless Settings at 192.168.1.1",
     "category": "Setup Guide",
     "badge": "Router Settings",
