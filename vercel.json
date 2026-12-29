@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/access-huawei-fiber-router-settings/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/access-huawei-fiber-router-settings.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/att-device-access-code-not-working/",
       "has": [
         {
@@ -6973,6 +6985,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/att-device-access-code-not-working/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/access-huawei-fiber-router-settings/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/access-huawei-fiber-router-settings.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/access-huawei-fiber-router-settings/>; rel=\"canonical\""
         }
       ]
     }

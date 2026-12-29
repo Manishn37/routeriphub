@@ -306,3 +306,16 @@ LINKS += [('/howto/att-device-access-code-not-working/',
   'Access codes are case-sensitive. For more recovery options, see <a '
   'href="/howto/att-device-access-code-not-working/">what to do if your AT&T Device Access Code is '
   'rejected</a>.</p>')]
+
+LINKS += [('/howto/access-huawei-fiber-router-settings/',
+  '/ip/192-168-100-1/',
+  'A standalone cable modem status page does not manage a separate Wi-Fi router.',
+  'A standalone cable modem status page does not manage a separate Wi-Fi router. For a Huawei optical '
+  'network terminal, see <a href="/howto/access-huawei-fiber-router-settings/">how to access '
+  'provider-supported Huawei fiber settings</a>.'),
+ ('/howto/access-huawei-fiber-router-settings/',
+  '/howto/fiber-ont-bridge-mode-setup/',
+  'Leave the optical connection alone.',
+  'Leave the optical connection alone. Before changing modes, <a '
+  'href="/howto/access-huawei-fiber-router-settings/">identify the Huawei ONT’s available local settings</a> '
+  'if that is your equipment.')]

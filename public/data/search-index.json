@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Access Huawei Fiber Router Settings",
+    "category": "Setup Guide",
+    "badge": "Huawei ONT",
+    "url": "/howto/access-huawei-fiber-router-settings/",
+    "snippet": "Find the right Huawei fiber router login address, check when to use 192.168.100.1 and locate Wi-Fi settings on a provider-supplied Huawei EG8145V5 ONT.",
+    "keywords": "how to access huawei fiber router settings access huawei fiber router settings huawei 192.168.100.1 eg8145v5 fiber ont"
+  },
+  {
     "title": "AT&T Device Access Code Not Working?",
     "category": "Setup Guide",
     "badge": "AT&T Login",

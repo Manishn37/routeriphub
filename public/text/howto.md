@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 82 guide posts
+Showing 83 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -131,6 +131,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Prepare for a factory reset](https://routeriphub.com/howto/30-second-hard-factory-reset/) | Work out what to save and how to restore service afterward. |
 | [Xfinity Wi-Fi settings grayed out](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/) | Check the gateway model and tell automatic Wi-Fi controls from missing Admin Tool access. |
 | [AT&T Device Access Code not working](https://routeriphub.com/howto/att-device-access-code-not-working/) | Check the installed gateway label, the correct credential prompt and recovery options before a reset. |
+| [Access Huawei fiber router settings](https://routeriphub.com/howto/access-huawei-fiber-router-settings/) | Identify the Huawei ONT, confirm its local web address and locate provider-supported WLAN controls. |
 
 ### DNS, IPv6 and gaming
 
@@ -146,6 +147,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: White optical network terminal and browser with local 192.168.100.1 login]](https://routeriphub.com/howto/access-huawei-fiber-router-settings/)
+
+Huawei ONT Login & Access • Dec 29, 2026 • 5 min read • RouterIPHub
+
+## [How to Access Huawei Fiber Router Settings](https://routeriphub.com/howto/access-huawei-fiber-router-settings/)
+
+Find the right Huawei fiber router login address, check when to use 192.168.100.1 and locate Wi-Fi settings on a provider-supplied Huawei EG8145V5 ONT.
+
+Huawei192.168.100.1EG8145V5Fiber ONT
+
+ [Read Full Guide →](https://routeriphub.com/howto/access-huawei-fiber-router-settings/)
 
 [[Image: Local gateway screen at 192.168.1.254 with invalid Device Access Code message]](https://routeriphub.com/howto/att-device-access-code-not-working/)
 
