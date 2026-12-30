@@ -414,6 +414,192 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'router-login-connection-not-private',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Google Chrome and ASUS browser-security support documentation',
+ 'body_only': True,
+ 'faqs': [('Should I switch to HTTP or click through?',
+           'Avoid sending an admin password over an unencrypted connection. Knowing the gateway number is '
+           "only one check; it doesn't establish that the certificate belongs to your router. If your router "
+           "has a documented method to establish trusted HTTPS, follow the exact model's official "
+           'instructions. Otherwise, use the official app or ask your provider to confirm the supported '
+           'login method. Keep your browser’s certificate checks enabled. Don’t install a certificate from '
+           'the warning page or turn off security software just to get past it.'),
+          ('What if there’s no warning and the page just times out?',
+           'The browser may never have reached the router. Follow the 192.168.1.1 connection checks before '
+           'changing any security settings.')],
+ 'url': '/howto/router-login-connection-not-private/',
+ 'anchor_id': 'router-login-connection-not-private',
+ 'featured': False,
+ 'badge': 'Browser Security',
+ 'category': 'Login & Access',
+ 'category_key': 'login',
+ 'meta_title': 'Router Login Page Shows “Your Connection Is Not Private”',
+ 'meta_desc': 'See why your router login says “Your connection is not private.” Check the correct gateway '
+              'and certificate error before choosing a safer way to sign in.',
+ 'headline': 'Router Login Page Shows “Your Connection Is Not Private”',
+ 'short_title': 'Router Login Page Shows “Your Connection Is Not Private”',
+ 'excerpt': 'See why your router login says “Your connection is not private.” Check the correct gateway and '
+            'certificate error before choosing a safer way to sign in.',
+ 'date_published': '2026-12-30',
+ 'date_modified': '2026-12-30',
+ 'publish_timestamp': '2026-12-30T14:30:00+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['HTTPS', 'Certificate Warning', 'Router Login', '192.168.1.1'],
+ 'image': '/images/howto/router-login-connection-not-private-warning.webp',
+ 'image_alt': 'Chrome privacy warning for https://192.168.1.1 with NET::ERR_CERT_AUTHORITY_INVALID',
+ 'inline_hero': True,
+ 'image_width': 1200,
+ 'image_height': 675,
+ 'body_html': '<p>If you see “Your connection is not private” when opening <a '
+              'href="/ip/192-168-1-1/">192.168.1.1</a>, stop before entering a password. Check the address '
+              'against your current gateway and read the browser’s error code. Some routers use a '
+              'self-signed certificate, but the warning alone can’t tell you which device answered.</p>\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/router-login-connection-not-private-warning.webp" width="1200" '
+              'height="675" fetchpriority="high" decoding="async" alt="Chrome privacy warning for '
+              'https://192.168.1.1 with NET::ERR_CERT_AUTHORITY_INVALID">\n'
+              '<figcaption>Stop before entering credentials when the browser cannot establish trusted '
+              'HTTPS.</figcaption>\n'
+              '</figure>\n'
+              '\n'
+              '<h2 id="is-this-the-same-as-the-http-not-secure-label">Is this the same as the HTTP “Not '
+              'secure” label?</h2>\n'
+              '<p>No. An ordinary HTTP page can load with a <strong>Not secure</strong> label because its '
+              'connection is unencrypted. A full-page HTTPS privacy error can mean the browser could not '
+              "verify the site's identity. Neither should be treated as proof that you reached your router. "
+              'A <a href="https://support.google.com/chrome/answer/95617" rel="nofollow noopener" '
+              'target="_blank">red unsafe-site warning</a> is another reason to leave immediately.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/router-login-privacy-check-iphone-gateway.webp" width="1200" '
+              'height="675" loading="lazy" decoding="async" alt="iPhone Wi-Fi details showing the Router '
+              'field 192.168.1.1">\n'
+              '<figcaption>Check the current gateway on the trusted home network; the address alone does not '
+              'verify the certificate.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="check-where-the-browser-took-you">Check where the browser took you</h2>\n'
+              '<p>Suppose you normally sign in at home using a bookmark. You take the same laptop to a '
+              'relative’s house, click the bookmark and get a certificate warning. Both routers can use the '
+              'same local IP. Your bookmark still points to the same number, but you’ve reached a different '
+              'network.</p>\n'
+              '<ol type="1">\n'
+              '<li>Close any login page you opened through a search result. Join your own main Wi-Fi network '
+              'or connect directly to your router by Ethernet.</li>\n'
+              '<li><a href="/find-router-ip/">Find the gateway on the active connection</a>. On an iPhone, '
+              'check <strong>Router</strong> in the current Wi-Fi network’s details. On Windows, look for '
+              '<strong>Default Gateway</strong> under the active adapter in <code>ipconfig</code>.</li>\n'
+              '<li>Check the local login instructions for your exact router model. Enter the documented '
+              'address directly and look at the address bar again once the page settles.</li>\n'
+              '</ol>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Where you land</th>\n'
+              '<th>What to do</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>An unrelated website or public Wi-Fi sign-in</td>\n'
+              '<td>Close it. Check which network you joined.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Your provider’s gateway when you expected a mesh router</td>\n'
+              '<td>Use the mesh system’s app or find its management address.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>The expected local address with a warning</td>\n'
+              '<td>Read the error details before deciding how to sign in.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<h2 id="what-the-certificate-error-means">What the certificate error means</h2>\n'
+              '<p><a href="https://support.google.com/chrome/answer/95669?hl=en" rel="nofollow noopener" '
+              'target="_blank">Chrome\'s help for certificate errors</a> explains that several problems can '
+              'produce the same headline. Expand the details to read the code. You can do that without '
+              'continuing to the login form.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Error contains</th>\n'
+              '<th>What to check first</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td><code>DATE_INVALID</code></td>\n'
+              '<td>Check your device’s clock. If it’s correct, the certificate may be expired or not yet '
+              'valid.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td><code>COMMON_NAME_INVALID</code></td>\n'
+              '<td>Compare the hostname in the manufacturer’s instructions with the address you '
+              'entered.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td><code>AUTHORITY_INVALID</code></td>\n'
+              '<td>The browser can’t establish trust in the issuer. A locally generated certificate is one '
+              'possible reason.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p><a href="https://www.asus.com/us/support/faq/1034294/" rel="nofollow noopener" '
+              'target="_blank">ASUS documents a self-signed certificate</a> on its routers and shows '
+              '<code>https://www.asusrouter.com:8443</code> in its HTTPS example. That port belongs to the '
+              'example. Adding it to an unrelated router’s address won’t fix a certificate error.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/router-login-privacy-warning-identify-model.webp" width="1200" '
+              'height="675" loading="lazy" decoding="async" alt="Person reading the router model label with '
+              'sensitive fields obscured">\n'
+              '<figcaption>Check the exact router model against its official support '
+              'instructions.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="when-the-warning-is-new">When the warning is new</h2>\n'
+              '<p>A warning that starts after replacing a gateway deserves a fresh check, even if you kept '
+              'the old Wi-Fi name. Open the manufacturer’s app if it was already paired. Compare the router '
+              'model it shows with the label on your equipment.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Where the warning appears</th>\n'
+              '<th>Next step</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>One work laptop, including on ordinary websites</td>\n'
+              '<td>Ask the IT administrator about the device’s certificate settings.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Only the router page, on two devices</td>\n'
+              '<td>Check the maker’s HTTPS instructions and <a '
+              'href="/howto/check-router-security-updates/">available router updates</a>.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>A page asking you to install a certificate from an unfamiliar source</td>\n'
+              '<td>Close it and contact the manufacturer through its official support site.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<h3 id="should-i-switch-to-http-or-click-through">Should I switch to HTTP or click '
+              'through?</h3>\n'
+              '<p>Avoid sending an admin password over an unencrypted connection. Knowing the gateway number '
+              "is only one check; it doesn't establish that the certificate belongs to your router. If your "
+              "router has a documented method to establish trusted HTTPS, follow the exact model's official "
+              'instructions. Otherwise, use the official app or ask your provider to confirm the supported '
+              'login method. Keep your browser’s certificate checks enabled. Don’t install a certificate '
+              'from the warning page or turn off security software just to get past it.</p>\n'
+              '<h3 id="what-if-theres-no-warning-and-the-page-just-times-out">What if there’s no warning and '
+              'the page just times out?</h3>\n'
+              '<p>The browser may never have reached the router. Follow the <a '
+              'href="/howto/why-is-192-168-1-1-not-working/">192.168.1.1 connection checks</a> before '
+              'changing any security settings.</p>\n'
+              '<p><em>RouterIPHub editorial guidance checked against browser and router manufacturer support '
+              'documentation; the scenarios are illustrative, not device test results.</em></p>\n'},
     {'slug': 'tp-link-deco-wifi-7-mlo-not-working',
  'full_toc_labels': True,
  'reference_only': True,

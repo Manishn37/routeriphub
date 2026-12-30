@@ -1,5 +1,13 @@
 [
   {
+    "title": "Router Login Page Shows \u201cYour Connection Is Not Private\u201d",
+    "category": "Setup Guide",
+    "badge": "Browser Security",
+    "url": "/howto/router-login-connection-not-private/",
+    "snippet": "See why your router login says \u201cYour connection is not private.\u201d Check the correct gateway and certificate error before choosing a safer way to sign in.",
+    "keywords": "router login page shows \u201cyour connection is not private\u201d router login connection not private https certificate warning router login 192.168.1.1"
+  },
+  {
     "title": "TP-Link Deco Wi-Fi 7 MLO Not Working? Fix Connection Drops",
     "category": "Setup Guide",
     "badge": "Deco Troubleshooting",

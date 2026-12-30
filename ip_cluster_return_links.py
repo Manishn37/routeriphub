@@ -458,3 +458,16 @@ LINKS += [('/howto/tp-link-deco-wifi-7-mlo-not-working/',
   'If the password is correct, check the security modes listed in the device manual.  For devices using '
   'Wi-Fi 7 MLO, <a href="/howto/tp-link-deco-wifi-7-mlo-not-working/">compare the regular and MLO '
   'networks</a>.')]
+
+LINKS += [('/howto/router-login-connection-not-private/',
+  '/howto/access-my-router-settings-page/',
+  'Recheck the network, the exact address and the model documentation.',
+  'Recheck the network, the exact address and the model documentation. Read the <a '
+  'href="/howto/router-login-connection-not-private/">router login privacy warning and certificate '
+  'checks</a> before entering credentials.'),
+ ('/howto/router-login-connection-not-private/',
+  '/howto/why-is-192-168-1-1-not-working/',
+  'stop and check the address, network and manufacturer’s instructions before entering credentials.',
+  'stop and check the address, network and manufacturer’s instructions before entering credentials. Use the '
+  '<a href="/howto/router-login-connection-not-private/">browser privacy warning guide</a> to distinguish '
+  'this from a local HTTP label.')]

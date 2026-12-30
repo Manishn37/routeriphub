@@ -70,7 +70,7 @@ Use Chrome, Firefox, Edge, or Safari. Open a new tab and find the address bar at
 
 Type your confirmed address in the top address bar and press Enter. Follow the model’s instructions for the hostname and whether to use HTTP or HTTPS. If you end up on a search results page, retype the address as a URL in the address bar.
 
-Confirm that the router login or status page you expect actually loads. If the brand is wrong, the address leads to a public website, or the browser presents an unexpected certificate warning, stop before entering a password. Recheck the network, the exact address and the model documentation.
+Confirm that the router login or status page you expect actually loads. If the brand is wrong, the address leads to a public website, or the browser presents an unexpected certificate warning, stop before entering a password. Recheck the network, the exact address and the model documentation. Read the [router login privacy warning and certificate checks](https://routeriphub.com/howto/router-login-connection-not-private/) before entering credentials.
 
 ### 4. Sign in
 

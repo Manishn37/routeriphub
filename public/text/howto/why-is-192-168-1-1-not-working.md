@@ -52,7 +52,7 @@ Common incorrect entries
 - `192.168.1.1 router login`
 - `192.168.1.1/admin` when you only need the main login page
 
-The lowercase letter `l` looks like the number `1`, so double-check the digits. Use the address and HTTP or HTTPS scheme your model documents. Some browsers try HTTPS automatically. If you see a certificate warning or land on an unexpected page, stop and check the address, network and manufacturer’s instructions before entering credentials.
+The lowercase letter `l` looks like the number `1`, so double-check the digits. Use the address and HTTP or HTTPS scheme your model documents. Some browsers try HTTPS automatically. If you see a certificate warning or land on an unexpected page, stop and check the address, network and manufacturer’s instructions before entering credentials. Use the [browser privacy warning guide](https://routeriphub.com/howto/router-login-connection-not-private/) to distinguish this from a local HTTP label.
 
 [Image: Browser UI comparison showing http://192.168.1.1 entered directly in the top address bar instead of typing 192.168.1.1.com into a web search box, with VPN and proxy turned off]
 

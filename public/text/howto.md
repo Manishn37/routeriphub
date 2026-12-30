@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 94 guide posts
+Showing 95 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -128,6 +128,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Linksys E5600 security advisory](https://routeriphub.com/howto/linksys-e5600-cve-2026-160180/) | Check firmware 1.1.0.26 and support status before replacing the router. |
 | [Four older GL.iNet router security alerts](https://routeriphub.com/howto/gl-inet-cve-2026-160464-160465/) | Identify affected GL.iNet 3.x hardware and check support status. |
 | [TP-Link MediaTek firmware lookup](https://routeriphub.com/howto/tp-link-mediatek-wifi-firmware-update/) | Match 27 advisory entries by hardware revision, region and full firmware build. |
+| [Router login shows a privacy warning](https://routeriphub.com/howto/router-login-connection-not-private/) | Distinguish an HTTP label from an HTTPS warning and verify the router before signing in. |
 
 ### Provider equipment and resets
 
@@ -158,6 +159,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Chrome privacy warning for https://192.168.1.1 with NET::ERR_CERT_AUTHORITY_INVALID]](https://routeriphub.com/howto/router-login-connection-not-private/)
+
+Browser Security Login & Access • Dec 30, 2026 • 5 min read • RouterIPHub
+
+## [Router Login Page Shows “Your Connection Is Not Private”](https://routeriphub.com/howto/router-login-connection-not-private/)
+
+See why your router login says “Your connection is not private.” Check the correct gateway and certificate error before choosing a safer way to sign in.
+
+HTTPSCertificate WarningRouter Login192.168.1.1
+
+ [Read Full Guide →](https://routeriphub.com/howto/router-login-connection-not-private/)
 
 [[Image: A white tower-style mesh router on a desk next to an open laptop.]](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/)
 

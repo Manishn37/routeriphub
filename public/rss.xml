@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:16:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:30:00 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Router Login Page Shows “Your Connection Is Not Private”</title>
+      <link>https://routeriphub.com/howto/router-login-connection-not-private/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/router-login-connection-not-private/</guid>
+      <description>See why your router login says “Your connection is not private.” Check the correct gateway and certificate error before choosing a safer way to sign in.</description>
+      <pubDate>Wed, 30 Dec 2026 14:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>TP-Link Deco Wi-Fi 7 MLO Not Working? Fix Connection Drops</title>
       <link>https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/</link>
