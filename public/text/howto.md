@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 86 guide posts
+Showing 87 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -106,6 +106,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Access a router in AP mode](https://routeriphub.com/howto/access-router-in-access-point-mode/) | Find the secondary device’s address after connecting it to your main router, including recovery after a subnet change. |
 | [Find an extender’s current IP after setup](https://routeriphub.com/howto/find-extender-ip-after-setup/) | Identify the correct mixed-brand extender from router entries before opening its management page. |
 | [Access TP-Link Deco without the app](https://routeriphub.com/howto/access-tp-link-deco-without-app/) | Check whether your configured Deco supports local browser management and export a system log. |
+| [Deco keeps disconnecting](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/) | Use a wired reference to isolate the main unit, satellite link or roaming issue. |
 
 ### Firmware and security
 
@@ -150,6 +151,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: White mesh Wi-Fi unit with a red status light on a hallway console]](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/)
+
+Deco Troubleshooting Wi-Fi & Mesh • Dec 30, 2026 • 12 min read • RouterIPHub
+
+## [TP-Link Deco Keeps Disconnecting? Find Which Unit Is Failing](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/)
+
+Find out why your TP-Link Deco keeps disconnecting. Test the main unit, check a satellite link and tell a Wi-Fi dropout from an app that shows it offline.
+
+TP-Link DecoMesh Wi-FiTroubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/)
 
 [[Image: Two home routers and a laptop connected with Ethernet cables]](https://routeriphub.com/howto/change-router-lan-ip-address/)
 

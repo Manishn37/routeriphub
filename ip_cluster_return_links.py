@@ -354,3 +354,19 @@ LINKS += [('/howto/change-router-lan-ip-address/',
   'identified the correct device.',
   'identified the correct device. For a planned change, follow the <a '
   'href="/howto/change-router-lan-ip-address/">LAN IP address guide</a>.')]
+
+LINKS += [('/howto/tp-link-deco-keeps-disconnecting/',
+  '/howto/tp-link-deco-red-light/',
+  'A unit that keeps restarting needs a power check first.',
+  'A unit that keeps restarting needs a power check first.  For intermittent dropouts, <a '
+  'href="/howto/tp-link-deco-keeps-disconnecting/">find which Deco is dropping the connection</a>.'),
+ ('/howto/tp-link-deco-keeps-disconnecting/',
+  '/howto/tp-link-deco-ethernet-backhaul/',
+  'The Wi-Fi icon on your phone doesn’t tell you how that second link works.',
+  'The Wi-Fi icon on your phone doesn’t tell you how that second link works.  If connections also drop, <a '
+  'href="/howto/tp-link-deco-keeps-disconnecting/">check which Deco unit is failing</a>.'),
+ ('/howto/tp-link-deco-keeps-disconnecting/',
+  '/ip/192-168-68-1/',
+  'if the app is unavailable.',
+  'if the app is unavailable.  If the mesh keeps dropping, <a '
+  'href="/howto/tp-link-deco-keeps-disconnecting/">isolate the affected Deco unit</a>.')]

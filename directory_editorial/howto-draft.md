@@ -105,6 +105,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Access a router in AP mode](https://routeriphub.com/howto/access-router-in-access-point-mode/) | Find the secondary device’s address after connecting it to your main router, including recovery after a subnet change. |
 | [Find an extender’s current IP after setup](https://routeriphub.com/howto/find-extender-ip-after-setup/) | Identify the correct mixed-brand extender from router entries before opening its management page. |
 | [Access TP-Link Deco without the app](https://routeriphub.com/howto/access-tp-link-deco-without-app/) | Check whether your configured Deco supports local browser management and export a system log. |
+| [Deco keeps disconnecting](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/) | Use a wired reference to isolate the main unit, satellite link or roaming issue. |
 
 ### Firmware and security
 

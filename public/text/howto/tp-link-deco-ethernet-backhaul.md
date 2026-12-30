@@ -15,7 +15,7 @@ If Wi-Fi works downstairs but crawls upstairs, open the Deco app’s network map
 
 Open the Deco app and select your network. Open its network map, then tap the satellite unit upstairs, not the main Deco. Look for the connection to the rest of the mesh. The exact label and layout may vary with your model and app version.
 
-This link between mesh units is called **backhaul**. Your phone can be connected to the upstairs Deco over Wi-Fi while the upstairs Deco itself connects back over Ethernet. The Wi-Fi icon on your phone doesn’t tell you how that second link works.
+This link between mesh units is called **backhaul**. Your phone can be connected to the upstairs Deco over Wi-Fi while the upstairs Deco itself connects back over Ethernet. The Wi-Fi icon on your phone doesn’t tell you how that second link works. If connections also drop, [check which Deco unit is failing](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/).
 
 | What the Deco app shows | What to do next |
 | --- | --- |
