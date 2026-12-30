@@ -400,3 +400,14 @@ LINKS += [('/howto/tp-link-deco-slow-speed/',
   'Use the same test server if you can.',
   'Use the same test server if you can.  For a full comparison, follow the <a '
   'href="/howto/tp-link-deco-slow-speed/">three-test Deco speed guide</a>.')]
+
+LINKS += [('/howto/connect-2-4-ghz-smart-devices-tp-link-deco/',
+  '/howto/smart-plug-wont-connect-2-4-ghz-wifi/',
+  'If they share one name, try normal setup before changing the router.',
+  'If they share one name, try normal setup before changing the router.  For Deco systems, see <a '
+  'href="/howto/connect-2-4-ghz-smart-devices-tp-link-deco/">how to connect 2.4 GHz smart devices</a>.'),
+ ('/howto/connect-2-4-ghz-smart-devices-tp-link-deco/',
+  '/howto/see-who-is-connected-to-wifi/',
+  'Start with a device you recognize.',
+  'Start with a device you recognize.  If a Deco smart device never joins, <a '
+  'href="/howto/connect-2-4-ghz-smart-devices-tp-link-deco/">check its 2.4 GHz setup</a>.')]

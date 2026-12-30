@@ -108,6 +108,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Deco keeps disconnecting](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/) | Use a wired reference to isolate the main unit, satellite link or roaming issue. |
 | [Fix the Deco app](https://routeriphub.com/howto/tp-link-deco-app-not-working/) | Separate account sign-in failures from new-device and working-mesh discovery. |
 | [Deco internet speed tests](https://routeriphub.com/howto/tp-link-deco-slow-speed/) | Compare wired, nearby Wi-Fi and far-room readings before upgrading. |
+| [Deco 2.4 GHz smart devices](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/) | Pair the device using a compatible protected network, then verify it works. |
 
 ### Firmware and security
 

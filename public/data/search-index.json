@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Connect 2.4 GHz Smart Devices to TP-Link Deco",
+    "category": "Setup Guide",
+    "badge": "Deco Troubleshooting",
+    "url": "/howto/connect-2-4-ghz-smart-devices-tp-link-deco/",
+    "snippet": "Connect a 2.4 GHz plug, camera or bulb to TP-Link Deco using the IoT network. See when to change Wi-Fi bands and what to restore after pairing succeeds.",
+    "keywords": "how to connect 2.4 ghz smart devices to tp-link deco connect 2 4 ghz smart devices tp link deco tp-link deco mesh wi-fi troubleshooting"
+  },
+  {
     "title": "TP-Link Deco Slow Speed? Find the Bottleneck First",
     "category": "Setup Guide",
     "badge": "Deco Troubleshooting",

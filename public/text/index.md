@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [How to Connect 2.4 GHz Smart Devices to TP-Link Deco](https://routeriphub.com/text/howto/connect-2-4-ghz-smart-devices-tp-link-deco.md) ([HTML](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/))
 - [TP-Link Deco Slow Speed? Find the Bottleneck First](https://routeriphub.com/text/howto/tp-link-deco-slow-speed.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-slow-speed/))
 - [TP-Link Deco App Not Working? Fix Login and Setup Errors](https://routeriphub.com/text/howto/tp-link-deco-app-not-working.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-app-not-working/))
 - [TP-Link Deco Keeps Disconnecting? Find Which Unit Is Failing](https://routeriphub.com/text/howto/tp-link-deco-keeps-disconnecting.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/))

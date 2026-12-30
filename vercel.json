@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/connect-2-4-ghz-smart-devices-tp-link-deco/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/connect-2-4-ghz-smart-devices-tp-link-deco.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/tp-link-deco-slow-speed/",
       "has": [
         {
@@ -7211,6 +7223,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/tp-link-deco-slow-speed/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/connect-2-4-ghz-smart-devices-tp-link-deco/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/connect-2-4-ghz-smart-devices-tp-link-deco.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/>; rel=\"canonical\""
         }
       ]
     }

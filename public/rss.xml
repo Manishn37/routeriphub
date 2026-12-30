@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:13:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:13:38 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>How to Connect 2.4 GHz Smart Devices to TP-Link Deco</title>
+      <link>https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/</guid>
+      <description>Connect a 2.4 GHz plug, camera or bulb to TP-Link Deco using the IoT network. See when to change Wi-Fi bands and what to restore after pairing succeeds.</description>
+      <pubDate>Wed, 30 Dec 2026 10:13:38 GMT</pubDate>
+    </item>
     <item>
       <title>TP-Link Deco Slow Speed? Find the Bottleneck First</title>
       <link>https://routeriphub.com/howto/tp-link-deco-slow-speed/</link>

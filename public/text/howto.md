@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 89 guide posts
+Showing 90 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -109,6 +109,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Deco keeps disconnecting](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/) | Use a wired reference to isolate the main unit, satellite link or roaming issue. |
 | [Fix the Deco app](https://routeriphub.com/howto/tp-link-deco-app-not-working/) | Separate account sign-in failures from new-device and working-mesh discovery. |
 | [Deco internet speed tests](https://routeriphub.com/howto/tp-link-deco-slow-speed/) | Compare wired, nearby Wi-Fi and far-room readings before upgrading. |
+| [Deco 2.4 GHz smart devices](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/) | Pair the device using a compatible protected network, then verify it works. |
 
 ### Firmware and security
 
@@ -153,6 +154,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: A phone, white mesh router and smart plug on a kitchen counter]](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/)
+
+Deco Troubleshooting Wi-Fi & Mesh • Dec 30, 2026 • 7 min read • RouterIPHub
+
+## [How to Connect 2.4 GHz Smart Devices to TP-Link Deco](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/)
+
+Connect a 2.4 GHz plug, camera or bulb to TP-Link Deco using the IoT network. See when to change Wi-Fi bands and what to restore after pairing succeeds.
+
+TP-Link DecoMesh Wi-FiTroubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/)
 
 [[Image: A white mesh node with a blue Ethernet lead connected to a laptop]](https://routeriphub.com/howto/tp-link-deco-slow-speed/)
 

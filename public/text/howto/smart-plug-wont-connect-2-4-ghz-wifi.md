@@ -30,7 +30,7 @@ Check your model for the button location and setup-light pattern. Photo-style ex
 
 ## The app finds the plug, but it won’t join 2.4 GHz
 
-Check the Wi-Fi name and password inside the app. A phone that’s already online may be using 5 or 6 GHz, so its connection doesn’t prove the plug can join. If the bands have separate names, pick the 2.4 GHz name. If they share one name, try normal setup before changing the router.
+Check the Wi-Fi name and password inside the app. A phone that’s already online may be using 5 or 6 GHz, so its connection doesn’t prove the plug can join. If the bands have separate names, pick the 2.4 GHz name. If they share one name, try normal setup before changing the router. For Deco systems, see [how to connect 2.4 GHz smart devices](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/).
 
 On eero, open **Settings → Troubleshooting → My device won’t connect → My device is 2.4 GHz only** and finish pairing while the higher bands are paused. [eero’s support guide](https://eero.zendesk.com/hc/en-us/articles/360049983772-How-do-I-temporarily-hide-the-5-and-6-GHz-bands) says they return after ten minutes, or sooner if you cancel. Once they’re back, send an on/off command from the app and confirm the plug still responds. You shouldn’t need to leave the higher bands paused.
 

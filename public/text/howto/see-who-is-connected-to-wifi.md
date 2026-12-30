@@ -29,7 +29,7 @@ If you use Google Nest Wifi, go to **Home → Wifi → Devices** in Google Home.
 
 ## Match one entry to your phone
 
-Start with a device you recognize. It’s easier to identify an unfamiliar name once you know how your router displays your own phone.
+Start with a device you recognize. If a Deco smart device never joins, [check its 2.4 GHz setup](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/). It’s easier to identify an unfamiliar name once you know how your router displays your own phone.
 
 On an iPhone, open **Settings → Wi-Fi** and tap the information icon beside your current network. Look for the IP address and Wi-Fi address shown there. On Android, open **Settings → Network & internet → Internet** and the settings for the connected network. Look for its IP or MAC address, including the randomized MAC address when shown. Labels vary by manufacturer.
 
