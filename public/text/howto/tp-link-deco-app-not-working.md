@@ -119,6 +119,8 @@ Browse factory default credentials, setup guides, and model databases by brand:
 
 [Auto-Detect Gateway →](https://routeriphub.com/tools/detect-gateway/)[Subnet Calculator →](https://routeriphub.com/tools/subnet-calculator/)[Wi-Fi QR Code Generator →](https://routeriphub.com/tools/wifi-qr-code/)[Find Router IP →](https://routeriphub.com/find-router-ip/)
 
+[Browse all TP-Link Deco fixes by symptom](https://routeriphub.com/howto/tp-link-deco-troubleshooting/)
+
 ### Table of Contents
 
 - [What does the app say?](https://routeriphub.com/howto/tp-link-deco-app-not-working/#what-does-the-app-say)

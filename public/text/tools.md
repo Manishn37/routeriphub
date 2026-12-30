@@ -5,7 +5,9 @@ Canonical HTML: https://routeriphub.com/tools/
 [Home](https://routeriphub.com/) › **Networking Tools**
 
 
-Instant, client-side networking utilities engineered for real-life utility. 100% private: no data or passwords ever leave your browser.
+[Fix router login](https://routeriphub.com/tools/router-login-troubleshooter/) · [Find a local gateway](https://routeriphub.com/find-router-ip/) · [Check a public IP](https://routeriphub.com/tools/ip-address-checker/)
+
+Choose a tool for your task. The address your router uses at home can differ from the public address a website sees.
 
 [Router Login Troubleshooter](https://routeriphub.com/tools/router-login-troubleshooter/) [IP Address Checker](https://routeriphub.com/tools/#ip-checker) [DNS Propagation](https://routeriphub.com/tools/#dns-prop) [Wi-Fi QR Generator](https://routeriphub.com/tools/#wifi-qr) [Subnet Calculator](https://routeriphub.com/tools/#subnet-calc) [WPA3 Password Generator](https://routeriphub.com/tools/#pass-gen) [Port Forwarding Directory](https://routeriphub.com/tools/#port-dir) [Gateway Probe](https://routeriphub.com/tools/#gw-probe) [CIDR Cheat-Sheet](https://routeriphub.com/tools/#subnet-cheat-sheet) [Open-Source Router Dataset (GitHub)](https://github.com/routeriphub/default-router-ip-database)
 

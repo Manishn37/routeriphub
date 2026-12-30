@@ -5,11 +5,13 @@ Canonical HTML: https://routeriphub.com/routers/
 Hardware Directory
 
 
-Model-specific setup sheets, factory default passwords, physical reset button durations, and LED diagnostic cheat-sheets.
+[First setup](https://routeriphub.com/howto/access-my-router-settings-page/) · [Find my gateway](https://routeriphub.com/find-router-ip/) · [Forgot admin password](https://routeriphub.com/howto/no-default-router-admin-password/)
+
+Read the model and hardware version on the label. Search below for setup, sign-in and recovery instructions.
 
 ## Instant Model Filter
 
-Showing all 252 verified router models
+Showing all 252 router models
 
 Filter router hardware models
 
@@ -219,7 +221,7 @@ TP-Link Dual-Band
 
 ## [Archer AX55 (AX3000)](https://routeriphub.com/routers/tp-link-archer-ax55/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin (created on setup)`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-ax55/)
 
@@ -227,7 +229,7 @@ TP-Link 6-Stream
 
 ## [Archer AX73 (AX5400)](https://routeriphub.com/routers/tp-link-archer-ax73/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin (created on setup)`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-ax73/)
 
@@ -235,7 +237,7 @@ TP-Link Dual-Band
 
 ## [Archer AX21 (AX1800)](https://routeriphub.com/routers/tp-link-archer-ax21/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin (created on setup)`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-ax21/)
 
@@ -243,7 +245,7 @@ TP-Link Wi-Fi
 
 ## [Archer AX10 (AX1500)](https://routeriphub.com/routers/tp-link-archer-ax10/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-ax10/)
 
@@ -251,7 +253,7 @@ TP-Link Dual-Band
 
 ## [Archer AX20 (AX1800)](https://routeriphub.com/routers/tp-link-archer-ax20/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-ax20/)
 
@@ -259,7 +261,7 @@ TP-Link Wi-Fi
 
 ## [Archer AX50 (AX3000)](https://routeriphub.com/routers/tp-link-archer-ax50/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-ax50/)
 
@@ -267,7 +269,7 @@ TP-Link Wi-Fi
 
 ## [Archer AX72 (AX5400)](https://routeriphub.com/routers/tp-link-archer-ax72/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-ax72/)
 
@@ -275,7 +277,7 @@ TP-Link Tri-Band
 
 ## [Archer AX90 (AX6600)](https://routeriphub.com/routers/tp-link-archer-ax90/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-ax90/)
 
@@ -283,7 +285,7 @@ TP-Link Tri-Band
 
 ## [Archer AX11000](https://routeriphub.com/routers/tp-link-archer-ax11000/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-ax11000/)
 
@@ -291,7 +293,7 @@ TP-Link Tri-Band
 
 ## [Archer GX90 (AX6600)](https://routeriphub.com/routers/tp-link-archer-gx90/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-gx90/)
 
@@ -299,7 +301,7 @@ TP-Link Tri-Band
 
 ## [Archer BE550 (BE9300)](https://routeriphub.com/routers/tp-link-archer-be550/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 7  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-be550/)
 
@@ -307,7 +309,7 @@ TP-Link Tri-Band
 
 ## [Archer BE800 (BE19000)](https://routeriphub.com/routers/tp-link-archer-be800/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 7  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-be800/)
 
@@ -315,7 +317,7 @@ TP-Link Quad-Band
 
 ## [Archer BE900 (BE24000)](https://routeriphub.com/routers/tp-link-archer-be900/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 7  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-be900/)
 
@@ -323,7 +325,7 @@ TP-Link Dual-Band
 
 ## [Archer C7 (AC1750)](https://routeriphub.com/routers/tp-link-archer-c7/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-c7/)
 
@@ -331,7 +333,7 @@ TP-Link Dual-Band
 
 ## [Archer A7 (AC1750)](https://routeriphub.com/routers/tp-link-archer-a7/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-a7/)
 
@@ -339,7 +341,7 @@ TP-Link MU-MIMO
 
 ## [Archer C6 (AC1200)](https://routeriphub.com/routers/tp-link-archer-c6/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-c6/)
 
@@ -347,7 +349,7 @@ TP-Link MU-MIMO
 
 ## [Archer A6 (AC1200)](https://routeriphub.com/routers/tp-link-archer-a6/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-a6/)
 
@@ -355,7 +357,7 @@ TP-Link MU-MIMO
 
 ## [Archer C80 (AC1900)](https://routeriphub.com/routers/tp-link-archer-c80/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-c80/)
 
@@ -363,7 +365,7 @@ TP-Link MU-MIMO
 
 ## [Archer C2300 (AC2300)](https://routeriphub.com/routers/tp-link-archer-c2300/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-c2300/)
 
@@ -371,7 +373,7 @@ TP-Link Tri-Band
 
 ## [Archer C5400X](https://routeriphub.com/routers/tp-link-archer-c5400x/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/tp-link-archer-c5400x/)
 
@@ -379,7 +381,7 @@ TP-Link Mesh
 
 ## [Deco X20 (AX1800)](https://routeriphub.com/routers/tp-link-deco-x20/)
 
-Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • Pass: `TP-Link ID`
+Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • [Deco app](https://routeriphub.com/brands/tp-link/#deco-app)
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-deco-x20/)
 
@@ -387,7 +389,7 @@ TP-Link Mesh
 
 ## [Deco X50 (AX3000)](https://routeriphub.com/routers/tp-link-deco-x50/)
 
-Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • Pass: `TP-Link ID`
+Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • [Deco app](https://routeriphub.com/brands/tp-link/#deco-app)
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-deco-x50/)
 
@@ -395,7 +397,7 @@ TP-Link Mesh
 
 ## [Deco X55 (AX3000)](https://routeriphub.com/routers/tp-link-deco-x55/)
 
-Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • Pass: `TP-Link ID`
+Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • [Deco app](https://routeriphub.com/brands/tp-link/#deco-app)
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-deco-x55/)
 
@@ -403,7 +405,7 @@ TP-Link Mesh
 
 ## [Deco X60 (AX5400)](https://routeriphub.com/routers/tp-link-deco-x60/)
 
-Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • Pass: `TP-Link ID`
+Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • [Deco app](https://routeriphub.com/brands/tp-link/#deco-app)
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/tp-link-deco-x60/)
 
@@ -411,7 +413,7 @@ TP-Link Tri-Band
 
 ## [Deco XE75 (AXE5400)](https://routeriphub.com/routers/tp-link-deco-xe75/)
 
-Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • Pass: `TP-Link ID`
+Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • [Deco app](https://routeriphub.com/brands/tp-link/#deco-app)
 
 Wi-Fi 6E  [View Sheet →](https://routeriphub.com/routers/tp-link-deco-xe75/)
 
@@ -419,7 +421,7 @@ TP-Link Tri-Band
 
 ## [Deco XE75 Pro (AXE5400)](https://routeriphub.com/routers/tp-link-deco-xe75-pro/)
 
-Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • Pass: `TP-Link ID`
+Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • [Deco app](https://routeriphub.com/brands/tp-link/#deco-app)
 
 Wi-Fi 6E  [View Sheet →](https://routeriphub.com/routers/tp-link-deco-xe75-pro/)
 
@@ -427,7 +429,7 @@ TP-Link Tri-Band
 
 ## [Deco BE85 (BE22000)](https://routeriphub.com/routers/tp-link-deco-be85/)
 
-Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • Pass: `TP-Link ID`
+Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • [Deco app](https://routeriphub.com/brands/tp-link/#deco-app)
 
 Wi-Fi 7  [View Sheet →](https://routeriphub.com/routers/tp-link-deco-be85/)
 
@@ -435,7 +437,7 @@ TP-Link Whole
 
 ## [Deco M4 (AC1200)](https://routeriphub.com/routers/tp-link-deco-m4/)
 
-Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • Pass: `TP-Link ID`
+Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • [Deco app](https://routeriphub.com/brands/tp-link/#deco-app)
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/tp-link-deco-m4/)
 
@@ -443,7 +445,7 @@ TP-Link Whole
 
 ## [Deco M5 (AC1300)](https://routeriphub.com/routers/tp-link-deco-m5/)
 
-Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • Pass: `TP-Link ID`
+Default Gateway: [**192.168.68.1**](https://routeriphub.com/ip/192-168-68-1/) • [Deco app](https://routeriphub.com/brands/tp-link/#deco-app)
 
 Wi-Fi 5  [View Sheet →](https://routeriphub.com/routers/tp-link-deco-m5/)
 
@@ -451,7 +453,7 @@ TP-Link Multi-WAN
 
 ## [Omada ER605 (TL-R605)](https://routeriphub.com/routers/tp-link-omada-er605/)
 
-Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Pass: `admin`
+Default Gateway: [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) • Use your configured account
 
 Gigabit Wired VPN Router [View Sheet →](https://routeriphub.com/routers/tp-link-omada-er605/)
 
@@ -459,7 +461,7 @@ ASUS Dual-Band
 
 ## [RT-AX88U (AX6000)](https://routeriphub.com/routers/asus-rt-ax88u/)
 
-Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Pass: `admin`
+Default Gateway: [**192.168.50.1**](https://routeriphub.com/ip/192-168-50-1/) • Use your configured account
 
 Wi-Fi 6  [View Sheet →](https://routeriphub.com/routers/asus-rt-ax88u/)
 
@@ -1291,7 +1293,7 @@ Cisco Cloud
 
 ## [Cisco Meraki Go GX20](https://routeriphub.com/routers/cisco-meraki-go-gx20/)
 
-Default Gateway: [**192.168.128.1**](https://routeriphub.com/ip/192-168-128-1/) • Pass: `admin`
+Find the hardware IP in the Meraki Go app.
 
 Cloud Managed Router Firewall [View Sheet →](https://routeriphub.com/routers/cisco-meraki-go-gx20/)
 
@@ -1299,7 +1301,7 @@ Cisco High-Throughput
 
 ## [Cisco Meraki Go GX50](https://routeriphub.com/routers/cisco-meraki-go-gx50/)
 
-Default Gateway: [**192.168.128.1**](https://routeriphub.com/ip/192-168-128-1/) • Pass: `admin`
+Find the hardware IP in the Meraki Go app.
 
 500Mbps Security Router Gateway [View Sheet →](https://routeriphub.com/routers/cisco-meraki-go-gx50/)
 

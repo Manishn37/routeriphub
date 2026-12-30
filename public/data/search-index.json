@@ -29,7 +29,7 @@
     "badge": "Deco Troubleshooting",
     "url": "/howto/tp-link-deco-wifi-7-mlo-not-working/",
     "snippet": "Check why TP-Link Deco Wi-Fi 7 MLO drops or shows only one band. Compare BE25 and BE85 capabilities, verify Windows 11 support and test your regular Wi-Fi.",
-    "keywords": "tp-link deco wi-fi 7 mlo not working? fix connection drops tp link deco wifi 7 mlo not working tp-link deco mesh wi-fi troubleshooting"
+    "keywords": "tp-link deco wi-fi 7 mlo not working? fix connection drops tp link deco wifi 7 mlo not working tp-link deco mesh wi-fi troubleshooting mlo multi link wifi 7 6 ghz"
   },
   {
     "title": "One Device Won\u2019t Connect to Deco Wi-Fi? Check These Settings",
@@ -37,7 +37,7 @@
     "badge": "Deco Troubleshooting",
     "url": "/howto/one-device-wont-connect-deco-wifi/",
     "snippet": "Fix one phone, printer or laptop that won\u2019t connect to Deco Wi-Fi. Check saved passwords, access rules, IP settings and roaming before resetting the mesh.",
-    "keywords": "one device won\u2019t connect to deco wi-fi? check these settings one device wont connect deco wifi tp-link deco mesh wi-fi troubleshooting"
+    "keywords": "one device won\u2019t connect to deco wi-fi? check these settings one device wont connect deco wifi tp-link deco mesh wi-fi troubleshooting phone laptop computer one device cant connect"
   },
   {
     "title": "TP-Link Deco Access Point Mode Setup Without Double NAT",
@@ -45,7 +45,7 @@
     "badge": "Deco Troubleshooting",
     "url": "/howto/tp-link-deco-access-point-mode/",
     "snippet": "Set up Deco Access Point mode behind your existing router, avoid double NAT, check the Ethernet wiring, and confirm the upstream router assigns addresses.",
-    "keywords": "tp-link deco access point mode setup without double nat tp link deco access point mode tp-link deco mesh wi-fi troubleshooting"
+    "keywords": "tp-link deco access point mode setup without double nat tp link deco access point mode tp-link deco mesh wi-fi troubleshooting double nat existing router gateway isp ap mode dhcp"
   },
   {
     "title": "TP-Link Deco Keeps Restarting? Check Power and Boot Loops",
@@ -53,7 +53,7 @@
     "badge": "Deco Troubleshooting",
     "url": "/howto/tp-link-deco-keeps-restarting/",
     "snippet": "Find out why TP-Link Deco keeps restarting, distinguish a reboot from a dropped mesh link, check its reboot schedule and power, and handle failed updates.",
-    "keywords": "tp-link deco keeps restarting? check power and boot loops tp link deco keeps restarting tp-link deco mesh wi-fi troubleshooting"
+    "keywords": "tp-link deco keeps restarting? check power and boot loops tp link deco keeps restarting tp-link deco mesh wi-fi troubleshooting reboot power supply loop resets"
   },
   {
     "title": "How to Connect 2.4 GHz Smart Devices to TP-Link Deco",
@@ -61,7 +61,7 @@
     "badge": "Deco Troubleshooting",
     "url": "/howto/connect-2-4-ghz-smart-devices-tp-link-deco/",
     "snippet": "Connect a 2.4 GHz plug, camera or bulb to TP-Link Deco using the IoT network. See when to change Wi-Fi bands and what to restore after pairing succeeds.",
-    "keywords": "how to connect 2.4 ghz smart devices to tp-link deco connect 2 4 ghz smart devices tp link deco tp-link deco mesh wi-fi troubleshooting"
+    "keywords": "how to connect 2.4 ghz smart devices to tp-link deco connect 2 4 ghz smart devices tp link deco tp-link deco mesh wi-fi troubleshooting 2.4ghz iot plug camera bulb 2g pairing smart home"
   },
   {
     "title": "TP-Link Deco Slow Speed? Find the Bottleneck First",
@@ -69,7 +69,7 @@
     "badge": "Deco Troubleshooting",
     "url": "/howto/tp-link-deco-slow-speed/",
     "snippet": "Compare wired and Wi-Fi speeds on TP-Link Deco, check the link to a slow room and identify a cable, device or provider limit before upgrading your mesh.",
-    "keywords": "tp-link deco slow speed? find the bottleneck first tp link deco slow speed tp-link deco mesh wi-fi troubleshooting"
+    "keywords": "tp-link deco slow speed? find the bottleneck first tp link deco slow speed tp-link deco mesh wi-fi troubleshooting slow speed internet throughput wireless"
   },
   {
     "title": "TP-Link Deco App Not Working? Fix Login and Setup Errors",
@@ -77,7 +77,7 @@
     "badge": "Deco Troubleshooting",
     "url": "/howto/tp-link-deco-app-not-working/",
     "snippet": "Fix TP-Link Deco app login and setup errors, find a missing network and check phone permissions without resetting a mesh that still has internet access.",
-    "keywords": "tp-link deco app not working? fix login and setup errors tp link deco app not working tp-link deco deco app mesh wi-fi"
+    "keywords": "tp-link deco app not working? fix login and setup errors tp link deco app not working tp-link deco deco app mesh wi-fi login app missing sign in no network owner unavailable"
   },
   {
     "title": "TP-Link Deco Keeps Disconnecting? Find Which Unit Is Failing",
@@ -85,7 +85,7 @@
     "badge": "Deco Troubleshooting",
     "url": "/howto/tp-link-deco-keeps-disconnecting/",
     "snippet": "Find out why your TP-Link Deco keeps disconnecting. Test the main unit, check a satellite link and tell a Wi-Fi dropout from an app that shows it offline.",
-    "keywords": "tp-link deco keeps disconnecting? find which unit is failing tp link deco keeps disconnecting tp-link deco mesh wi-fi troubleshooting"
+    "keywords": "tp-link deco keeps disconnecting? find which unit is failing tp link deco keeps disconnecting tp-link deco mesh wi-fi troubleshooting drops offline intermittent disconnects unstable roaming"
   },
   {
     "title": "How to Change Your Router\u2019s LAN IP Address Safely",
@@ -189,7 +189,7 @@
     "badge": "Router App Troubleshooting",
     "url": "/howto/access-tp-link-deco-without-app/",
     "snippet": "Open a supported TP-Link Deco without the app. Check the owner login, find the local web page and export a system log when your phone is unavailable.",
-    "keywords": "how to access tp-link deco without the app access tp link deco without app tp-link deco 192.168.68.1 web management system log"
+    "keywords": "how to access tp-link deco without the app access tp link deco without app tp-link deco 192.168.68.1 web management system log without app 192.168.68.1 tplinkdeco.net web login password"
   },
   {
     "title": "Why Does My Router\u2019s IP Address Keep Changing?",
@@ -672,243 +672,243 @@
     "keywords": "netgear ac1200 (r6220) 192.168.1.1 netgear-r6220 password reset smart wi-fi gigabit router"
   },
   {
-    "title": "TP-Link Archer AX55 (AX3000) Setup Sheet",
+    "title": "TP-Link Archer AX55 (AX3000) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-ax55/",
-    "snippet": "Default IP 192.168.0.1, username 'admin (created on setup)', password 'admin (created on setup)', Wi-Fi 6 (AX3000).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer AX55 (AX3000). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer ax55 (ax3000) 192.168.0.1 tp-link-archer-ax55 password reset dual-band wi-fi 6 router"
   },
   {
-    "title": "TP-Link Archer AX73 (AX5400) Setup Sheet",
+    "title": "TP-Link Archer AX73 (AX5400) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-ax73/",
-    "snippet": "Default IP 192.168.0.1, username 'admin (created on setup)', password 'admin (created on setup)', Wi-Fi 6 (AX5400).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer AX73 (AX5400). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer ax73 (ax5400) 192.168.0.1 tp-link-archer-ax73 password reset 6-stream wi-fi 6 router"
   },
   {
-    "title": "TP-Link Archer AX21 (AX1800) Setup Sheet",
+    "title": "TP-Link Archer AX21 (AX1800) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-ax21/",
-    "snippet": "Default IP 192.168.0.1, username 'admin (created on setup)', password 'admin (created on setup)', Wi-Fi 6 (AX1800).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer AX21 (AX1800). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer ax21 (ax1800) 192.168.0.1 tp-link-archer-ax21 password reset dual-band wi-fi 6 router"
   },
   {
-    "title": "TP-Link Archer AX10 (AX1500) Setup Sheet",
+    "title": "TP-Link Archer AX10 (AX1500) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-ax10/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 6 (AX1500).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer AX10 (AX1500). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer ax10 (ax1500) 192.168.0.1 tp-link-archer-ax10 password reset wi-fi 6 gigabit router"
   },
   {
-    "title": "TP-Link Archer AX20 (AX1800) Setup Sheet",
+    "title": "TP-Link Archer AX20 (AX1800) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-ax20/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 6 (AX1800).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer AX20 (AX1800). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer ax20 (ax1800) 192.168.0.1 tp-link-archer-ax20 password reset dual-band wi-fi 6 router"
   },
   {
-    "title": "TP-Link Archer AX50 (AX3000) Setup Sheet",
+    "title": "TP-Link Archer AX50 (AX3000) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-ax50/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 6 (AX3000).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer AX50 (AX3000). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer ax50 (ax3000) 192.168.0.1 tp-link-archer-ax50 password reset wi-fi 6 gigabit router"
   },
   {
-    "title": "TP-Link Archer AX72 (AX5400) Setup Sheet",
+    "title": "TP-Link Archer AX72 (AX5400) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-ax72/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 6 (AX5400).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer AX72 (AX5400). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer ax72 (ax5400) 192.168.0.1 tp-link-archer-ax72 password reset wi-fi 6 gigabit router"
   },
   {
-    "title": "TP-Link Archer AX90 (AX6600) Setup Sheet",
+    "title": "TP-Link Archer AX90 (AX6600) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-ax90/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 6 (AX6600 Tri-Band).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer AX90 (AX6600). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer ax90 (ax6600) 192.168.0.1 tp-link-archer-ax90 password reset tri-band wi-fi 6 router"
   },
   {
-    "title": "TP-Link Archer AX11000 Setup Sheet",
+    "title": "TP-Link Archer AX11000 Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-ax11000/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 6 (AX11000 Tri-Band).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer AX11000. Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer ax11000 192.168.0.1 tp-link-archer-ax11000 password reset tri-band gaming wi-fi 6"
   },
   {
-    "title": "TP-Link Archer GX90 (AX6600) Setup Sheet",
+    "title": "TP-Link Archer GX90 (AX6600) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-gx90/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 6 (AX6600 Gaming).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer GX90 (AX6600). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer gx90 (ax6600) 192.168.0.1 tp-link-archer-gx90 password reset tri-band gaming router"
   },
   {
-    "title": "TP-Link Archer BE550 (BE9300) Setup Sheet",
+    "title": "TP-Link Archer BE550 (BE9300) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-be550/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 7 (BE9300 Tri-Band).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer BE550 (BE9300). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer be550 (be9300) 192.168.0.1 tp-link-archer-be550 password reset tri-band wi-fi 7 router"
   },
   {
-    "title": "TP-Link Archer BE800 (BE19000) Setup Sheet",
+    "title": "TP-Link Archer BE800 (BE19000) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-be800/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 7 (BE19000).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer BE800 (BE19000). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer be800 (be19000) 192.168.0.1 tp-link-archer-be800 password reset tri-band wi-fi 7 router"
   },
   {
-    "title": "TP-Link Archer BE900 (BE24000) Setup Sheet",
+    "title": "TP-Link Archer BE900 (BE24000) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-be900/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 7 (BE24000 Quad-Band).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer BE900 (BE24000). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer be900 (be24000) 192.168.0.1 tp-link-archer-be900 password reset quad-band wi-fi 7 router"
   },
   {
-    "title": "TP-Link Archer C7 (AC1750) Setup Sheet",
+    "title": "TP-Link Archer C7 (AC1750) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-c7/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 5 (AC1750 Dual-Band).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer C7 (AC1750). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer c7 (ac1750) 192.168.0.1 tp-link-archer-c7 password reset dual-band gigabit router"
   },
   {
-    "title": "TP-Link Archer A7 (AC1750) Setup Sheet",
+    "title": "TP-Link Archer A7 (AC1750) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-a7/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 5 (AC1750 Dual-Band).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer A7 (AC1750). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer a7 (ac1750) 192.168.0.1 tp-link-archer-a7 password reset dual-band gigabit router"
   },
   {
-    "title": "TP-Link Archer C6 (AC1200) Setup Sheet",
+    "title": "TP-Link Archer C6 (AC1200) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-c6/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 5 (AC1200).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer C6 (AC1200). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer c6 (ac1200) 192.168.0.1 tp-link-archer-c6 password reset mu-mimo gigabit router"
   },
   {
-    "title": "TP-Link Archer A6 (AC1200) Setup Sheet",
+    "title": "TP-Link Archer A6 (AC1200) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-a6/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 5 (AC1200).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer A6 (AC1200). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer a6 (ac1200) 192.168.0.1 tp-link-archer-a6 password reset mu-mimo gigabit router"
   },
   {
-    "title": "TP-Link Archer C80 (AC1900) Setup Sheet",
+    "title": "TP-Link Archer C80 (AC1900) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-c80/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 5 (AC1900 3x3 MIMO).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer C80 (AC1900). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer c80 (ac1900) 192.168.0.1 tp-link-archer-c80 password reset mu-mimo wi-fi router"
   },
   {
-    "title": "TP-Link Archer C2300 (AC2300) Setup Sheet",
+    "title": "TP-Link Archer C2300 (AC2300) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-c2300/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 5 (AC2300).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer C2300 (AC2300). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer c2300 (ac2300) 192.168.0.1 tp-link-archer-c2300 password reset mu-mimo gigabit router"
   },
   {
-    "title": "TP-Link Archer C5400X Setup Sheet",
+    "title": "TP-Link Archer C5400X Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-archer-c5400x/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Wi-Fi 5 (AC5400 Tri-Band).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Archer C5400X. Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link archer c5400x 192.168.0.1 tp-link-archer-c5400x password reset tri-band gaming router"
   },
   {
-    "title": "TP-Link Deco X20 (AX1800) Setup Sheet",
+    "title": "TP-Link Deco X20 (AX1800) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-deco-x20/",
-    "snippet": "Default IP 192.168.68.1, username 'TP-Link ID', password 'TP-Link ID', Wi-Fi 6 (AX1800 Mesh).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Deco X20 (AX1800). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link deco x20 (ax1800) 192.168.68.1 tp-link-deco-x20 password reset mesh wi-fi 6 system"
   },
   {
-    "title": "TP-Link Deco X50 (AX3000) Setup Sheet",
+    "title": "TP-Link Deco X50 (AX3000) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-deco-x50/",
-    "snippet": "Default IP 192.168.68.1, username 'TP-Link ID', password 'TP-Link ID', Wi-Fi 6 (AX3000 Mesh).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Deco X50 (AX3000). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link deco x50 (ax3000) 192.168.68.1 tp-link-deco-x50 password reset mesh wi-fi 6 system"
   },
   {
-    "title": "TP-Link Deco X55 (AX3000) Setup Sheet",
+    "title": "TP-Link Deco X55 (AX3000) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-deco-x55/",
-    "snippet": "Default IP 192.168.68.1, username 'TP-Link ID', password 'TP-Link ID', Wi-Fi 6 (AX3000 Mesh).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Deco X55 (AX3000). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link deco x55 (ax3000) 192.168.68.1 tp-link-deco-x55 password reset mesh wi-fi 6 system"
   },
   {
-    "title": "TP-Link Deco X60 (AX5400) Setup Sheet",
+    "title": "TP-Link Deco X60 (AX5400) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-deco-x60/",
-    "snippet": "Default IP 192.168.68.1, username 'TP-Link ID', password 'TP-Link ID', Wi-Fi 6 (AX5400 6-Stream).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Deco X60 (AX5400). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link deco x60 (ax5400) 192.168.68.1 tp-link-deco-x60 password reset mesh wi-fi 6 system"
   },
   {
-    "title": "TP-Link Deco XE75 (AXE5400) Setup Sheet",
+    "title": "TP-Link Deco XE75 (AXE5400) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-deco-xe75/",
-    "snippet": "Default IP 192.168.68.1, username 'TP-Link ID', password 'TP-Link ID', Wi-Fi 6E (AXE5400 Tri-Band).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Deco XE75 (AXE5400). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link deco xe75 (axe5400) 192.168.68.1 tp-link-deco-xe75 password reset tri-band mesh wi-fi 6e"
   },
   {
-    "title": "TP-Link Deco XE75 Pro (AXE5400) Setup Sheet",
+    "title": "TP-Link Deco XE75 Pro (AXE5400) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-deco-xe75-pro/",
-    "snippet": "Default IP 192.168.68.1, username 'TP-Link ID', password 'TP-Link ID', Wi-Fi 6E (AXE5400 with 2.5G).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Deco XE75 Pro (AXE5400). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link deco xe75 pro (axe5400) 192.168.68.1 tp-link-deco-xe75-pro password reset tri-band mesh with 2.5g"
   },
   {
-    "title": "TP-Link Deco BE85 (BE22000) Setup Sheet",
+    "title": "TP-Link Deco BE85 (BE22000) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-deco-be85/",
-    "snippet": "Default IP 192.168.68.1, username 'TP-Link ID', password 'TP-Link ID', Wi-Fi 7 (BE22000 Mesh).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Deco BE85 (BE22000). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link deco be85 (be22000) 192.168.68.1 tp-link-deco-be85 password reset tri-band mesh wi-fi 7"
   },
   {
-    "title": "TP-Link Deco M4 (AC1200) Setup Sheet",
+    "title": "TP-Link Deco M4 (AC1200) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-deco-m4/",
-    "snippet": "Default IP 192.168.68.1, username 'TP-Link ID', password 'TP-Link ID', Wi-Fi 5 (AC1200).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Deco M4 (AC1200). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link deco m4 (ac1200) 192.168.68.1 tp-link-deco-m4 password reset whole home mesh wi-fi"
   },
   {
-    "title": "TP-Link Deco M5 (AC1300) Setup Sheet",
+    "title": "TP-Link Deco M5 (AC1300) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-deco-m5/",
-    "snippet": "Default IP 192.168.68.1, username 'TP-Link ID', password 'TP-Link ID', Wi-Fi 5 (AC1300).",
+    "snippet": "Find setup and sign-in instructions for TP-Link Deco M5 (AC1300). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link deco m5 (ac1300) 192.168.68.1 tp-link-deco-m5 password reset whole home mesh wi-fi"
   },
   {
-    "title": "TP-Link Omada ER605 (TL-R605) Setup Sheet",
+    "title": "TP-Link Omada ER605 (TL-R605) Setup and Sign-In",
     "category": "Router Model",
     "badge": "TP-Link",
     "url": "/routers/tp-link-omada-er605/",
-    "snippet": "Default IP 192.168.0.1, username 'admin', password 'admin', Gigabit Wired VPN Router.",
+    "snippet": "Find setup and sign-in instructions for TP-Link Omada ER605 (TL-R605). Check your hardware version, choose the right management method and troubleshoot access.",
     "keywords": "tp-link omada er605 (tl-r605) 192.168.0.1 tp-link-omada-er605 password reset multi-wan vpn router"
   },
   {
@@ -1744,20 +1744,20 @@
     "keywords": "cisco business rv042 192.168.1.1 cisco-business-rv042 password reset dual wan 4-port vpn router"
   },
   {
-    "title": "Cisco Meraki Go GX20 Setup Sheet",
+    "title": "Cisco Meraki Go GX20 Local Status and Address Help",
     "category": "Router Model",
     "badge": "Cisco",
     "url": "/routers/cisco-meraki-go-gx20/",
-    "snippet": "Default IP 192.168.128.1, username 'admin (Meraki Account)', password 'admin', Cloud Managed Router Firewall.",
-    "keywords": "cisco meraki go gx20 192.168.128.1 cisco-meraki-go-gx20 password reset cloud managed security gateway"
+    "snippet": "Find your Cisco Meraki Go GX20 in the Meraki Go app and open its local status page. Check the hardware address and local password before changing any settings.",
+    "keywords": "cisco meraki go gx20 local status cisco-meraki-go-gx20 password reset cloud managed security gateway"
   },
   {
-    "title": "Cisco Meraki Go GX50 Setup Sheet",
+    "title": "Cisco Meraki Go GX50 Local Status and Address Help",
     "category": "Router Model",
     "badge": "Cisco",
     "url": "/routers/cisco-meraki-go-gx50/",
-    "snippet": "Default IP 192.168.128.1, username 'admin (Meraki Account)', password 'admin', 500Mbps Security Router Gateway.",
-    "keywords": "cisco meraki go gx50 192.168.128.1 cisco-meraki-go-gx50 password reset high-throughput router firewall"
+    "snippet": "Find your Cisco Meraki Go GX50 in the Meraki Go app and open its local status page. Check the hardware address and local password before changing any settings.",
+    "keywords": "cisco meraki go gx50 local status cisco-meraki-go-gx50 password reset high-throughput router firewall"
   },
   {
     "title": "Cisco Catalyst 1000-8T-2G-L Setup Sheet",
@@ -2624,11 +2624,11 @@
     "keywords": "netgear netgear brand passwords 192.168.1.1 192.168.0.1"
   },
   {
-    "title": "TP-Link Brand Directory & Model Matrix",
+    "title": "TP-Link Router Login, Deco and Extender Setup",
     "category": "Brand Directory",
     "badge": "Brand",
     "url": "/brands/tp-link/",
-    "snippet": "Standard gateways: 192.168.0.1, 192.168.1.1, 192.168.68.1, credentials: admin / admin (or created on first setup).",
+    "snippet": "Choose TP-Link Deco, Archer or a range extender. Find the right app for iOS or Android, check browser support and open setup help for your exact model.",
     "keywords": "tp-link tp-link brand passwords 192.168.0.1 192.168.1.1 192.168.68.1"
   },
   {
@@ -2760,11 +2760,11 @@
     "keywords": "192.168.1.1 192-168-1-1 login admin gateway netgear, asus, linksys, cisco, verizon fios, ubiquiti"
   },
   {
-    "title": "192.168.0.1 Default Gateway Hub",
+    "title": "192.168.0.1: Router Login, Default Passwords & Setup Guide",
     "category": "Gateway IP",
     "badge": "192.168.0.1",
     "url": "/ip/192-168-0-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on TP-Link, D-Link, Arris, Sky Broadband, Virgin Media.",
+    "snippet": "Log in to 192.168.0.1 for TP-Link, D-Link, Netgear, and Tenda routers. Check default passwords, fix SSL or IP conflicts, and reset your router safely.",
     "keywords": "192.168.0.1 192-168-0-1 login admin gateway tp-link, d-link, arris, sky broadband, virgin media"
   },
   {
@@ -2772,7 +2772,7 @@
     "category": "Gateway IP",
     "badge": "10.0.0.1",
     "url": "/ip/10-0-0-1/",
-    "snippet": "Compare the Xfinity app and local Admin Tool, enable access where supported, and troubleshoot login and Bridge Mode.",
+    "snippet": "Open the Xfinity Admin Tool at 10.0.0.1, learn when to use the Xfinity app, and troubleshoot local login or Bridge Mode without guessing the gateway.",
     "keywords": "10.0.0.1 10-0-0-1 login admin gateway router setup troubleshooting xfinity comcast cisco"
   },
   {
@@ -2784,51 +2784,51 @@
     "keywords": "192.168.1.254 192-168-1-254 login admin gateway at&t fiber (bgw320), bt smart hub (uk), plusnet, 2wire"
   },
   {
-    "title": "192.168.2.1 Default Gateway Hub",
+    "title": "192.168.2.1 Login for Bell and Belkin Routers",
     "category": "Gateway IP",
     "badge": "192.168.2.1",
     "url": "/ip/192-168-2-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on Belkin, SMC, Bell Home Hub (Canada), Philips Hue Bridge.",
+    "snippet": "Find the 192.168.2.1 sign-in page for your Bell Home Hub, Giga Hub or Belkin router. Check the model to see where to look for the administrator password.",
     "keywords": "192.168.2.1 192-168-2-1 login admin gateway belkin, smc, bell home hub (canada), philips hue bridge"
   },
   {
-    "title": "192.168.8.1 Default Gateway Hub",
+    "title": "192.168.8.1 Login for GL.iNet or Huawei",
     "category": "Gateway IP",
     "badge": "192.168.8.1",
     "url": "/ip/192-168-8-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on Huawei, GL.iNet Travel Routers, 4G/5G Mobile Hotspots.",
+    "snippet": "Open 192.168.8.1 on a GL.iNet travel router or Huawei mobile gateway. Find the correct network, admin password and first check if hotel Wi-Fi gets in the way.",
     "keywords": "192.168.8.1 192-168-8-1 login admin gateway huawei, gl.inet travel routers, 4g/5g mobile hotspots"
   },
   {
-    "title": "192.168.10.1 Default Gateway Hub",
+    "title": "192.168.10.1 TRENDnet Login and Model Check",
     "category": "Gateway IP",
     "badge": "192.168.10.1",
     "url": "/ip/192-168-10-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on Trendnet, ZyXEL, Motorola Gateway combos.",
+    "snippet": "Check whether your TRENDnet TEW-827DRU or TEW-829DRU uses 192.168.10.1. Locate the admin password and confirm the gateway if a different device answers.",
     "keywords": "192.168.10.1 192-168-10-1 login admin gateway trendnet, zyxel, motorola gateway combos"
   },
   {
-    "title": "192.168.11.1 Default Gateway Hub",
+    "title": "192.168.11.1 Buffalo AirStation Login and AP Mode",
     "category": "Gateway IP",
     "badge": "192.168.11.1",
     "url": "/ip/192-168-11-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on Buffalo AirStation, DD-WRT Japanese releases.",
+    "snippet": "Find a Buffalo AirStation at 192.168.11.1 in router mode. If it works as an access point, find its assigned address and check the model\u2019s setup card.",
     "keywords": "192.168.11.1 192-168-11-1 login admin gateway buffalo airstation, dd-wrt japanese releases"
   },
   {
-    "title": "192.168.12.1 Default Gateway Hub",
+    "title": "192.168.12.1 T-Mobile Gateway Login and App Help",
     "category": "Gateway IP",
     "badge": "192.168.12.1",
     "url": "/ip/192-168-12-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on T-Mobile 5G Home Internet (KVD21, Arcadyan, Sagemcom).",
+    "snippet": "Check which T-Mobile gateway settings open at 192.168.12.1, how the Nokia 5G21 differs and where to change Wi-Fi settings when the browser only shows status.",
     "keywords": "192.168.12.1 192-168-12-1 login admin gateway t-mobile 5g home internet (kvd21, arcadyan, sagemcom)"
   },
   {
-    "title": "192.168.31.1 Default Gateway Hub",
+    "title": "192.168.31.1 Xiaomi Router Setup and Sign-In",
     "category": "Gateway IP",
     "badge": "192.168.31.1",
     "url": "/ip/192-168-31-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on Xiaomi Mi WiFi, Redmi Routers.",
+    "snippet": "Set up a Xiaomi router or sign back in at 192.168.31.1. Check when the AC1200 setup name works and which password to use on a configured network.",
     "keywords": "192.168.31.1 192-168-31-1 login admin gateway xiaomi mi wifi, redmi routers"
   },
   {
@@ -2840,11 +2840,11 @@
     "keywords": "192.168.68.1 192-168-68-1 tp-link deco whole home mesh series (x55, xe75, be85) app login wifi settings"
   },
   {
-    "title": "192.168.88.1 Default Gateway Hub",
+    "title": "192.168.88.1 MikroTik Login with WebFig or WinBox",
     "category": "Gateway IP",
     "badge": "192.168.88.1",
     "url": "/ip/192-168-88-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on MikroTik RouterBOARD & RouterOS (hAP, RB series).",
+    "snippet": "Find the right MikroTik LAN port, confirm whether your model uses 192.168.88.1 and choose WebFig or WinBox using the instructions for your hardware.",
     "keywords": "192.168.88.1 192-168-88-1 login admin gateway mikrotik routerboard & routeros (hap, rb series)"
   },
   {
@@ -2856,11 +2856,11 @@
     "keywords": "192.168.100.1 192-168-100-1 login admin gateway huawei ont, motorola & arris cable modems, virgin media modem mode"
   },
   {
-    "title": "192.168.178.1 Default Gateway Hub",
+    "title": "192.168.178.1 FRITZ!Box Login and Address Help",
     "category": "Gateway IP",
     "badge": "192.168.178.1",
     "url": "/ip/192-168-178-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on AVM FRITZ!Box (7590 AX, 6660 Cable, 5590 Fiber).",
+    "snippet": "Open your FRITZ!Box using fritz.box or 192.168.178.1 in router mode. Find the assigned address if another router manages your home network in IP client mode.",
     "keywords": "192.168.178.1 192-168-178-1 login admin gateway avm fritz!box (7590 ax, 6660 cable, 5590 fiber)"
   },
   {
@@ -2872,11 +2872,11 @@
     "keywords": "10.0.1.1 10-0-1-1 apple airport extreme, airport time capsule, cisco app login wifi settings"
   },
   {
-    "title": "10.0.0.138 Default Gateway Hub",
+    "title": "10.0.0.138 \u2013 Which Telstra Modem Address Works?",
     "category": "Gateway IP",
     "badge": "10.0.0.138",
     "url": "/ip/10-0-0-138/",
-    "snippet": "Class A Private (10.0.0.0/8) - Used on Telstra (Australia), Thomson / SpeedTouch, Technicolor.",
+    "snippet": "Check whether 10.0.0.138 still applies to your Telstra modem. Identify your Smart Modem generation and find its current login address before signing in.",
     "keywords": "10.0.0.138 10-0-0-138 login admin gateway telstra (australia), thomson / speedtouch, technicolor"
   },
   {
@@ -2920,11 +2920,11 @@
     "keywords": "192.168.86.1 192-168-86-1 google nest wifi, google wifi app login wifi settings"
   },
   {
-    "title": "192.168.3.1 Default Gateway Hub",
+    "title": "192.168.3.1 Huawei Home Router Login and Setup",
     "category": "Gateway IP",
     "badge": "192.168.3.1",
     "url": "/ip/192-168-3-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on Huawei (WiFi AX2, AX3, AX3 Pro, WiFi Mesh).",
+    "snippet": "Check if 192.168.3.1 is the address of your Huawei home router. Follow first setup or sign in again and find the separate route for a mobile hotspot.",
     "keywords": "192.168.3.1 192-168-3-1 login admin gateway huawei (wifi ax2, ax3, ax3 pro, wifi mesh)"
   },
   {
@@ -2936,12 +2936,12 @@
     "keywords": "192.168.112.1 192-168-112-1 ubiquiti amplifi (amplifi alien, hd, instant) app login wifi settings"
   },
   {
-    "title": "192.168.128.1 Default Gateway Hub",
+    "title": "192.168.128.1 \u2013 ZTE Hotspot or Meraki Go?",
     "category": "Gateway IP",
     "badge": "192.168.128.1",
     "url": "/ip/192-168-128-1/",
-    "snippet": "Class C Private (192.168.0.0/16) - Used on Cisco Meraki Go (GX20, GX50).",
-    "keywords": "192.168.128.1 192-168-128-1 login admin gateway cisco meraki go (gx20, gx50)"
+    "snippet": "Sign in to the Sprint ZTE MF975S Pocket Wi-Fi at 192.168.128.1. For Meraki Go, look up the actual address of your device before opening local status.",
+    "keywords": "192.168.128.1 192-168-128-1 sprint zte mf975s pocket wifi hotspot meraki go actual address"
   },
   {
     "title": "192.168.212.1 Default Gateway Hub",
@@ -3317,7 +3317,7 @@
     "badge": "Deco Troubleshooting",
     "url": "/howto/tp-link-deco-red-light/",
     "snippet": "Find out whether a red Deco points to the internet feed or a satellite link, and what to check before you reset anything.",
-    "keywords": "tp-link deco red light: what to check on each unit tp link deco red light tp-link deco mesh wi-fi troubleshooting"
+    "keywords": "tp-link deco red light: what to check on each unit tp link deco red light tp-link deco mesh wi-fi troubleshooting blinking flashing pulsing solid led satellite offline main modem internet"
   },
   {
     "title": "TP-Link Powerline Adapters Not Pairing? Try This Test",
@@ -3381,7 +3381,7 @@
     "badge": "Deco Troubleshooting",
     "url": "/howto/tp-link-deco-ethernet-backhaul/",
     "snippet": "If Wi-Fi works downstairs but crawls upstairs, open the Deco app\u2019s network map, tap the upstairs unit, and check whether it connects by Ethernet or Wi-Fi. If you\u2019ve already plugged in a cable but the app still shows Wi-Fi, test the wired path before changing settings or resetting anything.",
-    "keywords": "tp-link deco slow upstairs? check ethernet backhaul tp link deco ethernet backhaul tp-link deco mesh wi-fi ethernet backhaul"
+    "keywords": "tp-link deco slow upstairs? check ethernet backhaul tp link deco ethernet backhaul tp-link deco mesh wi-fi ethernet backhaul wired backhaul ethernet switch cable"
   },
   {
     "title": "Router Login Troubleshooter",
@@ -3390,5 +3390,13 @@
     "url": "/tools/router-login-troubleshooter/",
     "snippet": "Get the right next step when your router login page won't open, opens the wrong router, rejects your password or shows a security warning.",
     "keywords": "router login troubleshooter router-login-troubleshooter tool utility networking"
+  },
+  {
+    "url": "/howto/tp-link-deco-troubleshooting/",
+    "category": "Setup Guide",
+    "badge": "Deco Troubleshooting",
+    "keywords": "tp-link deco mesh troubleshoot by symptom",
+    "title": "TP-Link Deco Troubleshooting by Symptom",
+    "snippet": "Find the right TP-Link Deco guide for a red light, Wi-Fi drops, slow speeds, app access or a device that won\u2019t connect. Check which Deco is affected first."
   }
 ]

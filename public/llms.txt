@@ -32,6 +32,7 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [Interactive Networking Utilities](https://routeriphub.com/tools/): Browser-based networking tools including Subnet Calculator, Wi-Fi QR Code Generator, IP Address Checker, and DNS Propagation Tester.
 - [Router Login Troubleshooter](https://routeriphub.com/tools/router-login-troubleshooter/): Guided next steps for router login problems based on device type and symptom, without probing the local network.
 - [GL.iNet Beryl AX: 192.168.8.1 Won’t Open on Hotel Wi‑Fi](https://routeriphub.com/howto/gl-inet-beryl-ax-192-168-8-1-hotel-wifi/): Open the Beryl AX admin page on your own network first, then troubleshoot the hotel’s sign-in separately.
+- [TP-Link Deco Troubleshooting by Symptom](https://routeriphub.com/howto/tp-link-deco-troubleshooting/): Find the right TP-Link Deco guide for a red light, Wi-Fi drops, slow speeds, app access or a device that won’t connect. Check which Deco is affected first.
 - [TP-Link Deco Red Light: What to Check on Each Unit](https://routeriphub.com/howto/tp-link-deco-red-light/): Find out whether a red Deco points to the internet feed or a satellite link, and what to check before you reset anything.
 - [TP-Link Powerline Adapters Not Pairing? Try This Test](https://routeriphub.com/howto/tp-link-powerline-adapters-not-pairing/): Test two TP-Link Powerline adapters in the same room, then use the Powerline light to narrow down an outlet or Ethernet problem.
 - [Smart Plug Won’t Connect to 2.4 GHz Wi-Fi? Try These Checks](https://routeriphub.com/howto/smart-plug-wont-connect-2-4-ghz-wifi/): Check setup mode if the app can’t find your smart plug, or verify the 2.4 GHz network and password if the plug is found but won’t join.
@@ -105,9 +106,9 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [10.0.0.1 Setup Guide](https://routeriphub.com/ip/10-0-0-1/): Local gateway on some routers. On supported Xfinity models, use the Admin Tool password set in the Xfinity app.
 - [192.168.1.254 Setup Guide](https://routeriphub.com/ip/192-168-1-254/): Default gateway for AT&T Fiber BGW gateways and BT Smart Hub. Uses printed Device Access Code.
 - [192.168.100.1 Setup & Status Guide](https://routeriphub.com/ip/192-168-100-1/): Cable modem status page and gateway login for Arris SURFboard, Motorola, Netgear, and Huawei ONTs. Downstream/upstream signal diagnostic levels and default passwords.
-- [192.168.2.1 Setup Guide](https://routeriphub.com/ip/192-168-2-1/): Default gateway for Belkin routers and Bell Canada Home Hub. Factory credentials: admin / [blank].
-- [192.168.88.1 Setup Guide](https://routeriphub.com/ip/192-168-88-1/): Default gateway for MikroTik RouterOS devices. Default login: admin / [blank].
-- [192.168.178.1 Setup Guide](https://routeriphub.com/ip/192-168-178-1/): Default gateway for AVM FRITZ!Box European routers. Login via printed device password.
+- [192.168.2.1 Login for Bell and Belkin Routers](https://routeriphub.com/ip/192-168-2-1/): Find the 192.168.2.1 sign-in page for your Bell Home Hub, Giga Hub or Belkin router. Check the model to see where to look for the administrator password.
+- [192.168.88.1 MikroTik Login with WebFig or WinBox](https://routeriphub.com/ip/192-168-88-1/): Find the right MikroTik LAN port, confirm whether your model uses 192.168.88.1 and choose WebFig or WinBox using the instructions for your hardware.
+- [192.168.178.1 FRITZ!Box Login and Address Help](https://routeriphub.com/ip/192-168-178-1/): Open your FRITZ!Box using fritz.box or 192.168.178.1 in router mode. Find the assigned address if another router manages your home network in IP client mode.
 
 ## Optional
 - [Developer API Reference](https://routeriphub.com/developers/): Documentation for integrating RouterIPHub JSON/CSV data feeds into third-party network scanners.

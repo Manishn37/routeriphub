@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/tp-link-deco-troubleshooting/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/tp-link-deco-troubleshooting.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/reserve-ip-address-on-router/",
       "has": [
         {
@@ -3229,6 +3241,28 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/tp-link-deco-troubleshooting/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/tp-link-deco-troubleshooting.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/tp-link-deco-troubleshooting/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/tapo-camera-wifi-not-mobile-data/",
       "headers": [

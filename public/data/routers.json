@@ -1308,8 +1308,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin (created on setup)",
-    "default_password": "admin (created on setup)",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX / TP-Link_XXXX_5G",
     "wifi_standard": "Wi-Fi 6 (AX3000)",
@@ -1346,8 +1346,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-ax55/",
     "notes": "Qualcomm dual-core CPU with 160MHz channel support and HomeShield security."
   },
@@ -1360,8 +1360,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin (created on setup)",
-    "default_password": "admin (created on setup)",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX / TP-Link_XXXX_5G",
     "wifi_standard": "Wi-Fi 6 (AX5400)",
@@ -1398,8 +1398,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-ax73/",
     "notes": "6 high-gain antennas with 4T4R architecture and USB 3.0 sharing."
   },
@@ -1412,8 +1412,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin (created on setup)",
-    "default_password": "admin (created on setup)",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX1800)",
@@ -1450,8 +1450,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-ax21/",
     "notes": "Quad-core 1.5GHz processor with OneMesh support and 4 Gigabit LAN ports."
   },
@@ -1464,8 +1464,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX1500)",
@@ -1502,8 +1502,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-ax10/",
     "notes": "Affordable entry into Wi-Fi 6 with triple-core 1.5GHz CPU."
   },
@@ -1516,8 +1516,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX1800)",
@@ -1554,8 +1554,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-ax20/",
     "notes": "Equipped with quad-core processing and USB port for media servers."
   },
@@ -1568,8 +1568,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX3000)",
@@ -1606,8 +1606,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-ax50/",
     "notes": "Intel Home Wi-Fi WAV654 chipset delivering ultra-low latency gaming."
   },
@@ -1620,8 +1620,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX5400)",
@@ -1658,8 +1658,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-ax72/",
     "notes": "Contemporary slanted geometric grille for enhanced cooling and 6 antennas."
   },
@@ -1672,8 +1672,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX6600 Tri-Band)",
@@ -1710,8 +1710,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-ax90/",
     "notes": "Features a 2.5Gbps WAN/LAN port and 8 high-performance antennas."
   },
@@ -1724,8 +1724,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX11000 Tri-Band)",
@@ -1762,8 +1762,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-ax11000/",
     "notes": "1.8GHz 64-bit quad-core CPU, 2.5G WAN port, 8 Gigabit LAN ports, and Game Accelerator."
   },
@@ -1776,8 +1776,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX6600 Gaming)",
@@ -1814,8 +1814,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-gx90/",
     "notes": "Dedicated 4.8Gbps Game Band with Game Center UI and 2.5G port."
   },
@@ -1828,8 +1828,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": true,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 7 (BE9300 Tri-Band)",
@@ -1866,8 +1866,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-be550/",
     "notes": "Five 2.5G Ethernet ports with Multi-Link Operation (MLO) and 320MHz channels."
   },
@@ -1880,8 +1880,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": true,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 7 (BE19000)",
@@ -1918,8 +1918,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-be800/",
     "notes": "Dual 10G ports (1x 10G SFP+ / RJ45 combo + 1x 10G RJ45) and LED screen."
   },
@@ -1932,8 +1932,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": true,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 7 (BE24000 Quad-Band)",
@@ -1970,8 +1970,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-be900/",
     "notes": "16-stream quad-band router with customizable interactive touchscreen."
   },
@@ -1984,8 +1984,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 5 (AC1750 Dual-Band)",
@@ -2022,8 +2022,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-c7/",
     "notes": "Legendary budget router with 3 external dual-band antennas and Qualcomm chipset."
   },
@@ -2036,8 +2036,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 5 (AC1750 Dual-Band)",
@@ -2074,8 +2074,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-a7/",
     "notes": "Amazon Choice router with Alexa voice control and OneMesh compatibility."
   },
@@ -2088,8 +2088,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 5 (AC1200)",
@@ -2126,8 +2126,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-c6/",
     "notes": "Compact dual-band router with 4 external antennas and Access Point mode."
   },
@@ -2140,8 +2140,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 5 (AC1200)",
@@ -2178,8 +2178,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-a6/",
     "notes": "Cost-effective gigabit router supporting simultaneous 2.4GHz 300Mbps + 5GHz 867Mbps."
   },
@@ -2192,8 +2192,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 5 (AC1900 3x3 MIMO)",
@@ -2230,8 +2230,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-c80/",
     "notes": "3x3 MIMO technology allows transmitting and receiving data across three streams."
   },
@@ -2244,8 +2244,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 5 (AC2300)",
@@ -2282,8 +2282,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-c2300/",
     "notes": "Broadcom 1.8GHz dual-core 64-bit CPU with RangeBoost and Smart Connect."
   },
@@ -2296,8 +2296,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "http://tplinkwifi.net",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "TP-Link_XXXX",
     "wifi_standard": "Wi-Fi 5 (AC5400 Tri-Band)",
@@ -2334,8 +2334,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Tether",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-tether/id599496594",
     "official_manual_url": "https://www.tp-link.com/support/download/archer-c5400x/",
     "notes": "Aggressive red-and-black 8-antenna chassis with 8 Gigabit LAN ports."
   },
@@ -2347,47 +2347,23 @@
     "hardware_type": "Mesh Wi-Fi 6 System",
     "default_ip": "192.168.68.1",
     "web_domain": "http://tplinkdeco.net",
-    "fallback_ip": "192.168.0.1",
-    "default_username": "TP-Link ID",
-    "default_password": "TP-Link ID",
-    "password_on_sticker": true,
+    "fallback_ip": "Check assigned address",
+    "default_username": "Owner TP-Link ID",
+    "default_password": "Owner account password",
+    "password_on_sticker": false,
     "default_ssid_pattern": "Deco_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX1800 Mesh)",
-    "reset_instructions": "With the unit powered ON, use a pin to press and hold the Reset button on the bottom/rear panel for 10 seconds until the System LED blinks rapidly. Release and wait 90 seconds for reboot.",
+    "reset_instructions": "A reset erases setup. Check your revision first. TP-Link\u2019s Deco instructions specify pressing Reset for one second on the unit you intend to reset.",
     "led_indicators": [
       {
-        "name": "Power / Status",
-        "normal": "Solid Green/White",
-        "error": "Blinking Amber (Resetting/Booting) / Off",
-        "desc": "Device power and initialization."
-      },
-      {
-        "name": "Internet",
-        "normal": "Solid Green",
-        "error": "Solid Amber (No WAN IP) / Off (No physical link)",
-        "desc": "Ethernet link to Internet modem."
-      },
-      {
-        "name": "2.4 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "2.4 GHz wireless broadcast."
-      },
-      {
-        "name": "5 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "5 GHz wireless broadcast."
-      },
-      {
-        "name": "WPS",
-        "normal": "Flashing slowly (Negotiating)",
-        "error": "Solid Amber (Session timeout)",
-        "desc": "Wi-Fi Protected Setup."
+        "name": "Status",
+        "normal": "Check the exact model guide",
+        "error": "Check whether the light is solid or pulsing",
+        "desc": "Identify the main unit or satellite in the Deco app."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Deco",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-deco/id1186159417",
     "official_manual_url": "https://www.tp-link.com/support/download/deco-x20/",
     "notes": "Clean cylindrical mesh units with seamless AI-driven roaming."
   },
@@ -2399,47 +2375,23 @@
     "hardware_type": "Mesh Wi-Fi 6 System",
     "default_ip": "192.168.68.1",
     "web_domain": "http://tplinkdeco.net",
-    "fallback_ip": "192.168.0.1",
-    "default_username": "TP-Link ID",
-    "default_password": "TP-Link ID",
-    "password_on_sticker": true,
+    "fallback_ip": "Check assigned address",
+    "default_username": "Owner TP-Link ID",
+    "default_password": "Owner account password",
+    "password_on_sticker": false,
     "default_ssid_pattern": "Deco_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX3000 Mesh)",
-    "reset_instructions": "With the unit powered ON, use a pin to press and hold the Reset button on the bottom/rear panel for 10 seconds until the System LED blinks rapidly. Release and wait 90 seconds for reboot.",
+    "reset_instructions": "A reset erases setup. Check your revision first. TP-Link\u2019s Deco instructions specify pressing Reset for one second on the unit you intend to reset.",
     "led_indicators": [
       {
-        "name": "Power / Status",
-        "normal": "Solid Green/White",
-        "error": "Blinking Amber (Resetting/Booting) / Off",
-        "desc": "Device power and initialization."
-      },
-      {
-        "name": "Internet",
-        "normal": "Solid Green",
-        "error": "Solid Amber (No WAN IP) / Off (No physical link)",
-        "desc": "Ethernet link to Internet modem."
-      },
-      {
-        "name": "2.4 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "2.4 GHz wireless broadcast."
-      },
-      {
-        "name": "5 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "5 GHz wireless broadcast."
-      },
-      {
-        "name": "WPS",
-        "normal": "Flashing slowly (Negotiating)",
-        "error": "Solid Amber (Session timeout)",
-        "desc": "Wi-Fi Protected Setup."
+        "name": "Status",
+        "normal": "Check the exact model guide",
+        "error": "Check whether the light is solid or pulsing",
+        "desc": "Identify the main unit or satellite in the Deco app."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Deco",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-deco/id1186159417",
     "official_manual_url": "https://www.tp-link.com/support/download/deco-x50/",
     "notes": "3 Gigabit Ethernet ports per unit with wired Ethernet backhaul support."
   },
@@ -2451,47 +2403,23 @@
     "hardware_type": "Mesh Wi-Fi 6 System",
     "default_ip": "192.168.68.1",
     "web_domain": "http://tplinkdeco.net",
-    "fallback_ip": "192.168.0.1",
-    "default_username": "TP-Link ID",
-    "default_password": "TP-Link ID",
-    "password_on_sticker": true,
+    "fallback_ip": "Check assigned address",
+    "default_username": "Owner TP-Link ID",
+    "default_password": "Owner account password",
+    "password_on_sticker": false,
     "default_ssid_pattern": "Deco_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX3000 Mesh)",
-    "reset_instructions": "With the unit powered ON, use a pin to press and hold the Reset button on the bottom/rear panel for 10 seconds until the System LED blinks rapidly. Release and wait 90 seconds for reboot.",
+    "reset_instructions": "A reset erases setup. Check your revision first. TP-Link\u2019s Deco instructions specify pressing Reset for one second on the unit you intend to reset.",
     "led_indicators": [
       {
-        "name": "Power / Status",
-        "normal": "Solid Green/White",
-        "error": "Blinking Amber (Resetting/Booting) / Off",
-        "desc": "Device power and initialization."
-      },
-      {
-        "name": "Internet",
-        "normal": "Solid Green",
-        "error": "Solid Amber (No WAN IP) / Off (No physical link)",
-        "desc": "Ethernet link to Internet modem."
-      },
-      {
-        "name": "2.4 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "2.4 GHz wireless broadcast."
-      },
-      {
-        "name": "5 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "5 GHz wireless broadcast."
-      },
-      {
-        "name": "WPS",
-        "normal": "Flashing slowly (Negotiating)",
-        "error": "Solid Amber (Session timeout)",
-        "desc": "Wi-Fi Protected Setup."
+        "name": "Status",
+        "normal": "Check the exact model guide",
+        "error": "Check whether the light is solid or pulsing",
+        "desc": "Identify the main unit or satellite in the Deco app."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Deco",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-deco/id1186159417",
     "official_manual_url": "https://www.tp-link.com/support/download/deco-x55/",
     "notes": "Best-selling whole-home mesh pack with 160MHz channels and AI roaming."
   },
@@ -2503,47 +2431,23 @@
     "hardware_type": "Mesh Wi-Fi 6 System",
     "default_ip": "192.168.68.1",
     "web_domain": "http://tplinkdeco.net",
-    "fallback_ip": "192.168.0.1",
-    "default_username": "TP-Link ID",
-    "default_password": "TP-Link ID",
-    "password_on_sticker": true,
+    "fallback_ip": "Check assigned address",
+    "default_username": "Owner TP-Link ID",
+    "default_password": "Owner account password",
+    "password_on_sticker": false,
     "default_ssid_pattern": "Deco_XXXX",
     "wifi_standard": "Wi-Fi 6 (AX5400 6-Stream)",
-    "reset_instructions": "With the unit powered ON, use a pin to press and hold the Reset button on the bottom/rear panel for 10 seconds until the System LED blinks rapidly. Release and wait 90 seconds for reboot.",
+    "reset_instructions": "A reset erases setup. Check your revision first. TP-Link\u2019s Deco instructions specify pressing Reset for one second on the unit you intend to reset.",
     "led_indicators": [
       {
-        "name": "Power / Status",
-        "normal": "Solid Green/White",
-        "error": "Blinking Amber (Resetting/Booting) / Off",
-        "desc": "Device power and initialization."
-      },
-      {
-        "name": "Internet",
-        "normal": "Solid Green",
-        "error": "Solid Amber (No WAN IP) / Off (No physical link)",
-        "desc": "Ethernet link to Internet modem."
-      },
-      {
-        "name": "2.4 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "2.4 GHz wireless broadcast."
-      },
-      {
-        "name": "5 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "5 GHz wireless broadcast."
-      },
-      {
-        "name": "WPS",
-        "normal": "Flashing slowly (Negotiating)",
-        "error": "Solid Amber (Session timeout)",
-        "desc": "Wi-Fi Protected Setup."
+        "name": "Status",
+        "normal": "Check the exact model guide",
+        "error": "Check whether the light is solid or pulsing",
+        "desc": "Identify the main unit or satellite in the Deco app."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Deco",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-deco/id1186159417",
     "official_manual_url": "https://www.tp-link.com/support/download/deco-x60/",
     "notes": "High-capacity mesh supporting up to 150 connected devices without congestion."
   },
@@ -2555,47 +2459,23 @@
     "hardware_type": "Tri-Band Mesh Wi-Fi 6E",
     "default_ip": "192.168.68.1",
     "web_domain": "http://tplinkdeco.net",
-    "fallback_ip": "192.168.0.1",
-    "default_username": "TP-Link ID",
-    "default_password": "TP-Link ID",
-    "password_on_sticker": true,
+    "fallback_ip": "Check assigned address",
+    "default_username": "Owner TP-Link ID",
+    "default_password": "Owner account password",
+    "password_on_sticker": false,
     "default_ssid_pattern": "Deco_XXXX",
     "wifi_standard": "Wi-Fi 6E (AXE5400 Tri-Band)",
-    "reset_instructions": "With the unit powered ON, use a pin to press and hold the Reset button on the bottom/rear panel for 10 seconds until the System LED blinks rapidly. Release and wait 90 seconds for reboot.",
+    "reset_instructions": "A reset erases setup. Check your revision first. TP-Link\u2019s Deco instructions specify pressing Reset for one second on the unit you intend to reset.",
     "led_indicators": [
       {
-        "name": "Power / Status",
-        "normal": "Solid Green/White",
-        "error": "Blinking Amber (Resetting/Booting) / Off",
-        "desc": "Device power and initialization."
-      },
-      {
-        "name": "Internet",
-        "normal": "Solid Green",
-        "error": "Solid Amber (No WAN IP) / Off (No physical link)",
-        "desc": "Ethernet link to Internet modem."
-      },
-      {
-        "name": "2.4 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "2.4 GHz wireless broadcast."
-      },
-      {
-        "name": "5 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "5 GHz wireless broadcast."
-      },
-      {
-        "name": "WPS",
-        "normal": "Flashing slowly (Negotiating)",
-        "error": "Solid Amber (Session timeout)",
-        "desc": "Wi-Fi Protected Setup."
+        "name": "Status",
+        "normal": "Check the exact model guide",
+        "error": "Check whether the light is solid or pulsing",
+        "desc": "Identify the main unit or satellite in the Deco app."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Deco",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-deco/id1186159417",
     "official_manual_url": "https://www.tp-link.com/support/download/deco-xe75/",
     "notes": "Utilizes the uncluttered 6GHz spectrum for high-speed inter-node backhaul."
   },
@@ -2607,47 +2487,23 @@
     "hardware_type": "Tri-Band Mesh with 2.5G",
     "default_ip": "192.168.68.1",
     "web_domain": "http://tplinkdeco.net",
-    "fallback_ip": "192.168.0.1",
-    "default_username": "TP-Link ID",
-    "default_password": "TP-Link ID",
-    "password_on_sticker": true,
+    "fallback_ip": "Check assigned address",
+    "default_username": "Owner TP-Link ID",
+    "default_password": "Owner account password",
+    "password_on_sticker": false,
     "default_ssid_pattern": "Deco_XXXX",
     "wifi_standard": "Wi-Fi 6E (AXE5400 with 2.5G)",
-    "reset_instructions": "With the unit powered ON, use a pin to press and hold the Reset button on the bottom/rear panel for 10 seconds until the System LED blinks rapidly. Release and wait 90 seconds for reboot.",
+    "reset_instructions": "A reset erases setup. Check your revision first. TP-Link\u2019s Deco instructions specify pressing Reset for one second on the unit you intend to reset.",
     "led_indicators": [
       {
-        "name": "Power / Status",
-        "normal": "Solid Green/White",
-        "error": "Blinking Amber (Resetting/Booting) / Off",
-        "desc": "Device power and initialization."
-      },
-      {
-        "name": "Internet",
-        "normal": "Solid Green",
-        "error": "Solid Amber (No WAN IP) / Off (No physical link)",
-        "desc": "Ethernet link to Internet modem."
-      },
-      {
-        "name": "2.4 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "2.4 GHz wireless broadcast."
-      },
-      {
-        "name": "5 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "5 GHz wireless broadcast."
-      },
-      {
-        "name": "WPS",
-        "normal": "Flashing slowly (Negotiating)",
-        "error": "Solid Amber (Session timeout)",
-        "desc": "Wi-Fi Protected Setup."
+        "name": "Status",
+        "normal": "Check the exact model guide",
+        "error": "Check whether the light is solid or pulsing",
+        "desc": "Identify the main unit or satellite in the Deco app."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Deco",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-deco/id1186159417",
     "official_manual_url": "https://www.tp-link.com/support/download/deco-xe75-pro/",
     "notes": "Includes a 2.5Gbps WAN/LAN port on each node for multi-gigabit fiber connections."
   },
@@ -2659,47 +2515,23 @@
     "hardware_type": "Tri-Band Mesh Wi-Fi 7",
     "default_ip": "192.168.68.1",
     "web_domain": "http://tplinkdeco.net",
-    "fallback_ip": "192.168.0.1",
-    "default_username": "TP-Link ID",
-    "default_password": "TP-Link ID",
-    "password_on_sticker": true,
+    "fallback_ip": "Check assigned address",
+    "default_username": "Owner TP-Link ID",
+    "default_password": "Owner account password",
+    "password_on_sticker": false,
     "default_ssid_pattern": "Deco_XXXX",
     "wifi_standard": "Wi-Fi 7 (BE22000 Mesh)",
-    "reset_instructions": "With the unit powered ON, use a pin to press and hold the Reset button on the bottom/rear panel for 10 seconds until the System LED blinks rapidly. Release and wait 90 seconds for reboot.",
+    "reset_instructions": "A reset erases setup. Check your revision first. TP-Link\u2019s Deco instructions specify pressing Reset for one second on the unit you intend to reset.",
     "led_indicators": [
       {
-        "name": "Power / Status",
-        "normal": "Solid Green/White",
-        "error": "Blinking Amber (Resetting/Booting) / Off",
-        "desc": "Device power and initialization."
-      },
-      {
-        "name": "Internet",
-        "normal": "Solid Green",
-        "error": "Solid Amber (No WAN IP) / Off (No physical link)",
-        "desc": "Ethernet link to Internet modem."
-      },
-      {
-        "name": "2.4 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "2.4 GHz wireless broadcast."
-      },
-      {
-        "name": "5 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "5 GHz wireless broadcast."
-      },
-      {
-        "name": "WPS",
-        "normal": "Flashing slowly (Negotiating)",
-        "error": "Solid Amber (Session timeout)",
-        "desc": "Wi-Fi Protected Setup."
+        "name": "Status",
+        "normal": "Check the exact model guide",
+        "error": "Check whether the light is solid or pulsing",
+        "desc": "Identify the main unit or satellite in the Deco app."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Deco",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-deco/id1186159417",
     "official_manual_url": "https://www.tp-link.com/support/download/deco-be85/",
     "notes": "Flagship Wi-Fi 7 mesh with dual 10G ports and dual 2.5G ports."
   },
@@ -2711,47 +2543,23 @@
     "hardware_type": "Whole Home Mesh Wi-Fi",
     "default_ip": "192.168.68.1",
     "web_domain": "http://tplinkdeco.net",
-    "fallback_ip": "192.168.0.1",
-    "default_username": "TP-Link ID",
-    "default_password": "TP-Link ID",
-    "password_on_sticker": true,
+    "fallback_ip": "Check assigned address",
+    "default_username": "Owner TP-Link ID",
+    "default_password": "Owner account password",
+    "password_on_sticker": false,
     "default_ssid_pattern": "Deco_XXXX",
     "wifi_standard": "Wi-Fi 5 (AC1200)",
-    "reset_instructions": "With the unit powered ON, use a pin to press and hold the Reset button on the bottom/rear panel for 10 seconds until the System LED blinks rapidly. Release and wait 90 seconds for reboot.",
+    "reset_instructions": "A reset erases setup. Check your revision first. TP-Link\u2019s Deco instructions specify pressing Reset for one second on the unit you intend to reset.",
     "led_indicators": [
       {
-        "name": "Power / Status",
-        "normal": "Solid Green/White",
-        "error": "Blinking Amber (Resetting/Booting) / Off",
-        "desc": "Device power and initialization."
-      },
-      {
-        "name": "Internet",
-        "normal": "Solid Green",
-        "error": "Solid Amber (No WAN IP) / Off (No physical link)",
-        "desc": "Ethernet link to Internet modem."
-      },
-      {
-        "name": "2.4 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "2.4 GHz wireless broadcast."
-      },
-      {
-        "name": "5 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "5 GHz wireless broadcast."
-      },
-      {
-        "name": "WPS",
-        "normal": "Flashing slowly (Negotiating)",
-        "error": "Solid Amber (Session timeout)",
-        "desc": "Wi-Fi Protected Setup."
+        "name": "Status",
+        "normal": "Check the exact model guide",
+        "error": "Check whether the light is solid or pulsing",
+        "desc": "Identify the main unit or satellite in the Deco app."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Deco",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-deco/id1186159417",
     "official_manual_url": "https://www.tp-link.com/support/download/deco-m4/",
     "notes": "Cost-effective AC1200 mesh system covering up to 4,000 square feet."
   },
@@ -2763,47 +2571,23 @@
     "hardware_type": "Whole Home Mesh Wi-Fi",
     "default_ip": "192.168.68.1",
     "web_domain": "http://tplinkdeco.net",
-    "fallback_ip": "192.168.0.1",
-    "default_username": "TP-Link ID",
-    "default_password": "TP-Link ID",
-    "password_on_sticker": true,
+    "fallback_ip": "Check assigned address",
+    "default_username": "Owner TP-Link ID",
+    "default_password": "Owner account password",
+    "password_on_sticker": false,
     "default_ssid_pattern": "Deco_XXXX",
     "wifi_standard": "Wi-Fi 5 (AC1300)",
-    "reset_instructions": "With the unit powered ON, use a pin to press and hold the Reset button on the bottom/rear panel for 10 seconds until the System LED blinks rapidly. Release and wait 90 seconds for reboot.",
+    "reset_instructions": "A reset erases setup. Check your revision first. TP-Link\u2019s Deco instructions specify pressing Reset for one second on the unit you intend to reset.",
     "led_indicators": [
       {
-        "name": "Power / Status",
-        "normal": "Solid Green/White",
-        "error": "Blinking Amber (Resetting/Booting) / Off",
-        "desc": "Device power and initialization."
-      },
-      {
-        "name": "Internet",
-        "normal": "Solid Green",
-        "error": "Solid Amber (No WAN IP) / Off (No physical link)",
-        "desc": "Ethernet link to Internet modem."
-      },
-      {
-        "name": "2.4 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "2.4 GHz wireless broadcast."
-      },
-      {
-        "name": "5 GHz",
-        "normal": "Solid Green",
-        "error": "Off (Radio disabled)",
-        "desc": "5 GHz wireless broadcast."
-      },
-      {
-        "name": "WPS",
-        "normal": "Flashing slowly (Negotiating)",
-        "error": "Solid Amber (Session timeout)",
-        "desc": "Wi-Fi Protected Setup."
+        "name": "Status",
+        "normal": "Check the exact model guide",
+        "error": "Check whether the light is solid or pulsing",
+        "desc": "Identify the main unit or satellite in the Deco app."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "TP-Link Deco",
+    "companion_app_store_url": "https://apps.apple.com/us/app/tp-link-deco/id1186159417",
     "official_manual_url": "https://www.tp-link.com/support/download/deco-m5/",
     "notes": "Low-profile puck design with built-in Trend Micro antivirus protection."
   },
@@ -2816,8 +2600,8 @@
     "default_ip": "192.168.0.1",
     "web_domain": "N/A (Web GUI)",
     "fallback_ip": "192.168.1.1",
-    "default_username": "admin",
-    "default_password": "admin",
+    "default_username": "Check model instructions",
+    "default_password": "Configured admin password",
     "password_on_sticker": false,
     "default_ssid_pattern": "N/A (Wired)",
     "wifi_standard": "Gigabit Wired VPN Router",
@@ -2854,8 +2638,8 @@
         "desc": "Wi-Fi Protected Setup."
       }
     ],
-    "mobile_app": "TP-Link Tether & Deco App",
-    "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+    "mobile_app": "Omada support",
+    "companion_app_store_url": "https://www.tp-link.com/us/support/download/er605/",
     "official_manual_url": "https://www.tp-link.com/support/download/omada-er605/",
     "notes": "Enterprise Multi-WAN router supporting up to 3 WAN ports with IPsec/OpenVPN/WireGuard."
   },
@@ -7349,15 +7133,15 @@
     "brand_slug": "cisco",
     "model_name": "Cisco Meraki Go GX20",
     "hardware_type": "Cloud Managed Security Gateway",
-    "default_ip": "192.168.128.1",
-    "web_domain": "https://meraki-go.com",
-    "fallback_ip": "192.168.1.1",
-    "default_username": "admin (Meraki Account)",
-    "default_password": "admin",
+    "default_ip": "",
+    "web_domain": "my.meraki.com",
+    "fallback_ip": "",
+    "default_username": "Check local settings",
+    "default_password": "Check local settings",
     "password_on_sticker": false,
     "default_ssid_pattern": "N/A (Managed via Meraki Go App)",
     "wifi_standard": "Cloud Managed Router Firewall",
-    "reset_instructions": "Press and hold the Reset button with a paperclip for 10 seconds until the DIAG LED flashes. The unit will wipe all NVRAM startup configurations and restore factory defaults.",
+    "reset_instructions": "Check the model guide first. A reset is unnecessary for an address lookup.",
     "led_indicators": [
       {
         "name": "Power / System",
@@ -7378,8 +7162,8 @@
         "desc": "Hardware IPsec/SSL VPN state."
       }
     ],
-    "mobile_app": "Cisco Business Dashboard / Meraki Go App",
-    "companion_app_store_url": "https://apps.apple.com/app/cisco-business-dashboard/id1453229871",
+    "mobile_app": "Meraki Go",
+    "companion_app_store_url": "https://documentation.meraki.com/Go",
     "official_manual_url": "https://www.cisco.com/c/en/us/support/",
     "notes": "Cloud-managed security gateway with stateful firewall and automated DNS security by Cisco Umbrella."
   },
@@ -7389,15 +7173,15 @@
     "brand_slug": "cisco",
     "model_name": "Cisco Meraki Go GX50",
     "hardware_type": "High-Throughput Router Firewall",
-    "default_ip": "192.168.128.1",
-    "web_domain": "https://meraki-go.com",
-    "fallback_ip": "192.168.1.1",
-    "default_username": "admin (Meraki Account)",
-    "default_password": "admin",
+    "default_ip": "",
+    "web_domain": "my.meraki.com",
+    "fallback_ip": "",
+    "default_username": "Check local settings",
+    "default_password": "Check local settings",
     "password_on_sticker": false,
     "default_ssid_pattern": "N/A (Managed via Meraki Go App)",
     "wifi_standard": "500Mbps Security Router Gateway",
-    "reset_instructions": "Press and hold the Reset button with a paperclip for 10 seconds until the DIAG LED flashes. The unit will wipe all NVRAM startup configurations and restore factory defaults.",
+    "reset_instructions": "Check the model guide first. A reset is unnecessary for an address lookup.",
     "led_indicators": [
       {
         "name": "Power / System",
@@ -7418,8 +7202,8 @@
         "desc": "Hardware IPsec/SSL VPN state."
       }
     ],
-    "mobile_app": "Cisco Business Dashboard / Meraki Go App",
-    "companion_app_store_url": "https://apps.apple.com/app/cisco-business-dashboard/id1453229871",
+    "mobile_app": "Meraki Go",
+    "companion_app_store_url": "https://documentation.meraki.com/Go",
     "official_manual_url": "https://www.cisco.com/c/en/us/support/",
     "notes": "500+ Mbps stateful firewall throughput with client VPN and USB cellular failover."
   },

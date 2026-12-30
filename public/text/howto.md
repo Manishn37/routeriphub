@@ -11,6 +11,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 | What’s happening | Start here |
 | --- | --- |
+| My Deco shows a red light, drops Wi-Fi or won’t pair. | [Choose a Deco symptom](https://routeriphub.com/howto/tp-link-deco-troubleshooting/) |
 | I want to change a Wi-Fi password. | [Open the Wi-Fi settings](https://routeriphub.com/howto/change-wifi-password/) and check which devices will need the new password. |
 | I’m stuck at the router login. | [Find the current gateway](https://routeriphub.com/find-router-ip/) if the page won’t open. If it opens but rejects your password, [check what the sign-in screen is asking for](https://routeriphub.com/howto/no-default-router-admin-password/). |
 | I have Wi-Fi but no internet. | Start with [Windows 11](https://routeriphub.com/howto/wifi-connected-no-internet-windows/) or [iPhone and Android](https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/). On a phone, turn mobile data off for this test, then turn it back on. |
@@ -95,6 +96,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 
 | Guide | What to check |
 | --- | --- |
+| [TP-Link Deco troubleshooting](https://routeriphub.com/howto/tp-link-deco-troubleshooting/) | Choose a guide by symptom and affected unit. |
 | [Install a Wi-Fi extender](https://routeriphub.com/howto/install-wifi-extender/) | Pair it near the router, then check the signal at the outlet you want to use. |
 | [A TP-Link extender stopped working](https://routeriphub.com/howto/tp-link-extender-not-working/) | Check the current address before using the factory setup IP. |
 | [fritz.repeater won’t open](https://routeriphub.com/extenders/fritz-repeater-not-working/) | Locate the paired FRITZ!Repeater in your home network. |
@@ -924,7 +926,7 @@ Deco Troubleshooting Wi-Fi & Mesh • Dec 16, 2026 • 4 min read • RouterIPHu
 
 ## [TP-Link Deco Red Light: What to Check on Each Unit](https://routeriphub.com/howto/tp-link-deco-red-light/)
 
-Find out whether a red Deco points to the internet feed or a satellite link, and what to check before you reset anything.
+Is your Deco blinking red or staying solid red? Check the main unit and each satellite before you consider a reset.
 
 TP-Link DecoMesh Wi-FiTroubleshooting
 

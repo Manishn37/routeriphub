@@ -5,6 +5,8 @@ Canonical HTML: https://routeriphub.com/isp/
 Broadband Gateway Directory
 
 
+[Find the local gateway](https://routeriphub.com/find-router-ip/) · [No internet access](https://routeriphub.com/howto/access-router-settings-without-internet/) · [Can’t sign in](https://routeriphub.com/tools/router-login-troubleshooter/)
+
 Choose your internet provider and match the model on your equipment. For a local login, connect to the gateway’s own Wi-Fi or a LAN port. If the browser shows signal strength but no Wi-Fi settings, check whether your provider puts those controls in its app.
 
 Common ISP Subnets: [10.0.0.1 (Xfinity)](https://routeriphub.com/ip/10-0-0-1/) [192.168.1.254 (AT&T, BT)](https://routeriphub.com/ip/192-168-1-254/) [192.168.1.1 (Verizon, Spectrum)](https://routeriphub.com/ip/192-168-1-1/) [192.168.0.1 (Virgin, Sky, CenturyLink)](https://routeriphub.com/ip/192-168-0-1/) [192.168.12.1 (T-Mobile 5G)](https://routeriphub.com/ip/192-168-12-1/)

@@ -219,10 +219,10 @@ BRAND_PROFILES = [
         "name": "TP-Link",
         "hq": "Irvine, California / Singapore",
         "default_ips": ["192.168.0.1", "192.168.1.1", "192.168.68.1"],
-        "default_creds": "admin / admin (or created on first setup)",
+        "default_creds": "Check the product family and setup instructions",
         "web_domains": ["tplinkwifi.net", "tplinkdeco.net", "tplogin.cn"],
-        "app_name": "TP-Link Tether & Deco App",
-        "app_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+        "app_name": "the app for your TP-Link product",
+        "app_url": "/brands/tp-link/#tether-app",
         "support_domain": "https://www.tp-link.com/support/",
         "models_count": 24,
         "description": "TP-Link manufactures the high-value Archer series and Deco mesh networks, utilizing 192.168.0.1 and 192.168.68.1 subnets."
@@ -659,11 +659,11 @@ IP_GATEWAYS = [
         "ip": "192.168.128.1",
         "slug": "192-168-128-1",
         "class_type": "Class C Private (192.168.0.0/16)",
-        "brands": "Cisco Meraki Go (GX20, GX50)",
-        "default_creds": "Managed via Cisco Meraki Go Cloud App",
+        "brands": "Sprint ZTE MF975S Pocket Wi-Fi",
+        "default_creds": "Use the hotspot Web UI password",
         "subnet_mask": "255.255.255.0 (/24)",
         "usable_range": "192.168.128.2 - 192.168.128.254",
-        "summary": "192.168.128.1 is the default LAN subnet for Cisco Meraki Go cloud-managed security gateways and small business firewalls."
+        "summary": "192.168.128.1 opens the Sprint ZTE MF975S Web UI. For Meraki Go, find the actual IP in the app."
     },
     {
         "ip": "192.168.212.1",

@@ -108,6 +108,11 @@ def render(n, canonical):
         after = ' ' if content[-1].isspace() else ''
         if tag == 'a':
             url = destination(n.attrs.get('href'), canonical)
+            if n.attrs.get('data-topic') and url:
+                name = next(nodes(n,'strong'),None)
+                details = [tidy(raw(x)) for x in nodes(n,'span') if 'class' not in x.attrs and 'aria-hidden' not in x.attrs]
+                if name and details:
+                    return '\n- [' + tidy(raw(name)) + '](' + url + ') — ' + details[0] + '\n'
             label = tidy(s)
             return before + (f'[{label}]({url})' if url else label) + after
         m = '**' if tag in {'strong','b'} else '*'
@@ -192,6 +197,11 @@ def add_text_version_links(public, paths):
                     if not h1:
                         raise ValueError('No title found in eligible guide: '+path)
                     p = main.start() + h1.end()
+                    marker = '<!-- rh-after-answer -->'
+                    if marker in main[0]:
+                        p = clean.index(marker, p, main.end()) + len(marker)
+                        if clean[p:p+1] == '\n':
+                            p += 1
                     clean = (clean[:p].rstrip(' \t') + ('' if clean[:p].endswith('\n') else '\n')
                              + f'        <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="{href}">Text version</a></p>\n'
                              + clean[p:])

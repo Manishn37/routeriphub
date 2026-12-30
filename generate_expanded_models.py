@@ -91,20 +91,30 @@ def create_models_catalog():
         ("tp-link-archer-c80", "Archer C80 (AC1900)", "MU-MIMO Wi-Fi Router", "192.168.0.1", "http://tplinkwifi.net", "192.168.1.1", "admin", "admin", False, "TP-Link_XXXX", "Wi-Fi 5 (AC1900 3x3 MIMO)", 8, "3x3 MIMO technology allows transmitting and receiving data across three streams."),
         ("tp-link-archer-c2300", "Archer C2300 (AC2300)", "MU-MIMO Gigabit Router", "192.168.0.1", "http://tplinkwifi.net", "192.168.1.1", "admin", "admin", False, "TP-Link_XXXX", "Wi-Fi 5 (AC2300)", 8, "Broadcom 1.8GHz dual-core 64-bit CPU with RangeBoost and Smart Connect."),
         ("tp-link-archer-c5400x", "Archer C5400X", "Tri-Band Gaming Router", "192.168.0.1", "http://tplinkwifi.net", "192.168.1.1", "admin", "admin", False, "TP-Link_XXXX", "Wi-Fi 5 (AC5400 Tri-Band)", 8, "Aggressive red-and-black 8-antenna chassis with 8 Gigabit LAN ports."),
-        ("tp-link-deco-x20", "Deco X20 (AX1800)", "Mesh Wi-Fi 6 System", "192.168.68.1", "http://tplinkdeco.net", "192.168.0.1", "TP-Link ID", "TP-Link ID", True, "Deco_XXXX", "Wi-Fi 6 (AX1800 Mesh)", 10, "Clean cylindrical mesh units with seamless AI-driven roaming."),
-        ("tp-link-deco-x50", "Deco X50 (AX3000)", "Mesh Wi-Fi 6 System", "192.168.68.1", "http://tplinkdeco.net", "192.168.0.1", "TP-Link ID", "TP-Link ID", True, "Deco_XXXX", "Wi-Fi 6 (AX3000 Mesh)", 10, "3 Gigabit Ethernet ports per unit with wired Ethernet backhaul support."),
-        ("tp-link-deco-x55", "Deco X55 (AX3000)", "Mesh Wi-Fi 6 System", "192.168.68.1", "http://tplinkdeco.net", "192.168.0.1", "TP-Link ID", "TP-Link ID", True, "Deco_XXXX", "Wi-Fi 6 (AX3000 Mesh)", 10, "Best-selling whole-home mesh pack with 160MHz channels and AI roaming."),
-        ("tp-link-deco-x60", "Deco X60 (AX5400)", "Mesh Wi-Fi 6 System", "192.168.68.1", "http://tplinkdeco.net", "192.168.0.1", "TP-Link ID", "TP-Link ID", True, "Deco_XXXX", "Wi-Fi 6 (AX5400 6-Stream)", 10, "High-capacity mesh supporting up to 150 connected devices without congestion."),
-        ("tp-link-deco-xe75", "Deco XE75 (AXE5400)", "Tri-Band Mesh Wi-Fi 6E", "192.168.68.1", "http://tplinkdeco.net", "192.168.0.1", "TP-Link ID", "TP-Link ID", True, "Deco_XXXX", "Wi-Fi 6E (AXE5400 Tri-Band)", 10, "Utilizes the uncluttered 6GHz spectrum for high-speed inter-node backhaul."),
-        ("tp-link-deco-xe75-pro", "Deco XE75 Pro (AXE5400)", "Tri-Band Mesh with 2.5G", "192.168.68.1", "http://tplinkdeco.net", "192.168.0.1", "TP-Link ID", "TP-Link ID", True, "Deco_XXXX", "Wi-Fi 6E (AXE5400 with 2.5G)", 10, "Includes a 2.5Gbps WAN/LAN port on each node for multi-gigabit fiber connections."),
-        ("tp-link-deco-be85", "Deco BE85 (BE22000)", "Tri-Band Mesh Wi-Fi 7", "192.168.68.1", "http://tplinkdeco.net", "192.168.0.1", "TP-Link ID", "TP-Link ID", True, "Deco_XXXX", "Wi-Fi 7 (BE22000 Mesh)", 10, "Flagship Wi-Fi 7 mesh with dual 10G ports and dual 2.5G ports."),
-        ("tp-link-deco-m4", "Deco M4 (AC1200)", "Whole Home Mesh Wi-Fi", "192.168.68.1", "http://tplinkdeco.net", "192.168.0.1", "TP-Link ID", "TP-Link ID", True, "Deco_XXXX", "Wi-Fi 5 (AC1200)", 10, "Cost-effective AC1200 mesh system covering up to 4,000 square feet."),
-        ("tp-link-deco-m5", "Deco M5 (AC1300)", "Whole Home Mesh Wi-Fi", "192.168.68.1", "http://tplinkdeco.net", "192.168.0.1", "TP-Link ID", "TP-Link ID", True, "Deco_XXXX", "Wi-Fi 5 (AC1300)", 10, "Low-profile puck design with built-in Trend Micro antivirus protection."),
+        ("tp-link-deco-x20", "Deco X20 (AX1800)", "Mesh Wi-Fi 6 System", "192.168.68.1", "http://tplinkdeco.net", "Check assigned address", "Owner TP-Link ID", "Owner account password", False, "Deco_XXXX", "Wi-Fi 6 (AX1800 Mesh)", 1, "Clean cylindrical mesh units with seamless AI-driven roaming."),
+        ("tp-link-deco-x50", "Deco X50 (AX3000)", "Mesh Wi-Fi 6 System", "192.168.68.1", "http://tplinkdeco.net", "Check assigned address", "Owner TP-Link ID", "Owner account password", False, "Deco_XXXX", "Wi-Fi 6 (AX3000 Mesh)", 1, "3 Gigabit Ethernet ports per unit with wired Ethernet backhaul support."),
+        ("tp-link-deco-x55", "Deco X55 (AX3000)", "Mesh Wi-Fi 6 System", "192.168.68.1", "http://tplinkdeco.net", "Check assigned address", "Owner TP-Link ID", "Owner account password", False, "Deco_XXXX", "Wi-Fi 6 (AX3000 Mesh)", 1, "Best-selling whole-home mesh pack with 160MHz channels and AI roaming."),
+        ("tp-link-deco-x60", "Deco X60 (AX5400)", "Mesh Wi-Fi 6 System", "192.168.68.1", "http://tplinkdeco.net", "Check assigned address", "Owner TP-Link ID", "Owner account password", False, "Deco_XXXX", "Wi-Fi 6 (AX5400 6-Stream)", 1, "High-capacity mesh supporting up to 150 connected devices without congestion."),
+        ("tp-link-deco-xe75", "Deco XE75 (AXE5400)", "Tri-Band Mesh Wi-Fi 6E", "192.168.68.1", "http://tplinkdeco.net", "Check assigned address", "Owner TP-Link ID", "Owner account password", False, "Deco_XXXX", "Wi-Fi 6E (AXE5400 Tri-Band)", 1, "Utilizes the uncluttered 6GHz spectrum for high-speed inter-node backhaul."),
+        ("tp-link-deco-xe75-pro", "Deco XE75 Pro (AXE5400)", "Tri-Band Mesh with 2.5G", "192.168.68.1", "http://tplinkdeco.net", "Check assigned address", "Owner TP-Link ID", "Owner account password", False, "Deco_XXXX", "Wi-Fi 6E (AXE5400 with 2.5G)", 1, "Includes a 2.5Gbps WAN/LAN port on each node for multi-gigabit fiber connections."),
+        ("tp-link-deco-be85", "Deco BE85 (BE22000)", "Tri-Band Mesh Wi-Fi 7", "192.168.68.1", "http://tplinkdeco.net", "Check assigned address", "Owner TP-Link ID", "Owner account password", False, "Deco_XXXX", "Wi-Fi 7 (BE22000 Mesh)", 1, "Flagship Wi-Fi 7 mesh with dual 10G ports and dual 2.5G ports."),
+        ("tp-link-deco-m4", "Deco M4 (AC1200)", "Whole Home Mesh Wi-Fi", "192.168.68.1", "http://tplinkdeco.net", "Check assigned address", "Owner TP-Link ID", "Owner account password", False, "Deco_XXXX", "Wi-Fi 5 (AC1200)", 1, "Cost-effective AC1200 mesh system covering up to 4,000 square feet."),
+        ("tp-link-deco-m5", "Deco M5 (AC1300)", "Whole Home Mesh Wi-Fi", "192.168.68.1", "http://tplinkdeco.net", "Check assigned address", "Owner TP-Link ID", "Owner account password", False, "Deco_XXXX", "Wi-Fi 5 (AC1300)", 1, "Low-profile puck design with built-in Trend Micro antivirus protection."),
         ("tp-link-omada-er605", "Omada ER605 (TL-R605)", "Multi-WAN VPN Router", "192.168.0.1", "N/A (Web GUI)", "192.168.1.1", "admin", "admin", False, "N/A (Wired)", "Gigabit Wired VPN Router", 10, "Enterprise Multi-WAN router supporting up to 3 WAN ports with IPsec/OpenVPN/WireGuard.")
     ]
 
     for item in tplink_specs:
         slug, name, hw_type, def_ip, web, fallback, user, pwd, sticker, ssid, standard, reset_sec, note = item
+        deco = slug.startswith("tp-link-deco-")
+        omada = slug.startswith("tp-link-omada-")
+        if not deco:
+            user, pwd = "Check model instructions", "Configured admin password"
+        if omada:
+            app, store = "Omada support", "https://www.tp-link.com/us/support/download/er605/"
+        elif deco:
+            app, store = "TP-Link Deco", "https://apps.apple.com/us/app/tp-link-deco/id1186159417"
+        else:
+            app, store = "TP-Link Tether", "https://apps.apple.com/us/app/tp-link-tether/id599496594"
         models.append({
             "slug": slug,
             "brand": "TP-Link",
@@ -127,11 +137,19 @@ def create_models_catalog():
                 {"name": "5 GHz", "normal": "Solid Green", "error": "Off (Radio disabled)", "desc": "5 GHz wireless broadcast."},
                 {"name": "WPS", "normal": "Flashing slowly (Negotiating)", "error": "Solid Amber (Session timeout)", "desc": "Wi-Fi Protected Setup."}
             ],
-            "mobile_app": "TP-Link Tether & Deco App",
-            "companion_app_store_url": "https://apps.apple.com/app/tp-link-tether/id599496594",
+            "mobile_app": app,
+            "companion_app_store_url": store,
             "official_manual_url": f"https://www.tp-link.com/support/download/{slug.replace('tp-link-', '')}/",
             "notes": note
         })
+
+        if deco:
+            models[-1].update(
+                reset_instructions="A reset erases setup. Check your revision first. TP-Link’s Deco instructions specify pressing Reset for one second on the unit you intend to reset.",
+                led_indicators=[{"name": "Status", "normal": "Check the exact model guide",
+                                 "error": "Check whether the light is solid or pulsing",
+                                 "desc": "Identify the main unit or satellite in the Deco app."}]
+            )
 
     # --------------------------------------------------------------------------
     # 3. ASUS (28 Models)
@@ -425,8 +443,8 @@ def create_models_catalog():
         ("cisco-business-rv160", "Cisco Business RV160", "Gigabit VPN Security Router", "192.168.1.1", "https://192.168.1.1", "192.168.1.254", "cisco", "cisco", False, "N/A (Wired)", "Gigabit VPN Small Business Router", 15, "4 Gigabit LAN ports with IPsec/PPTP/OpenVPN client-to-gateway remote worker tunnels."),
         ("cisco-business-rv130", "Cisco Business RV130", "Multifunction VPN Router", "192.168.1.1", "https://192.168.1.1", "192.168.1.254", "cisco", "cisco", False, "N/A (Wired)", "Gigabit Small Business VPN Router", 15, "Built-in 4-port Gigabit switch with Stateful Packet Inspection (SPI) firewall."),
         ("cisco-business-rv042", "Cisco Business RV042", "Dual WAN 4-Port VPN Router", "192.168.1.1", "http://192.168.1.1", "10.0.0.1", "admin", "admin", False, "N/A (Wired)", "10/100 Dual WAN Business Router", 30, "The classic enterprise branch router supporting 50 IPsec QuickVPN tunnels."),
-        ("cisco-meraki-go-gx20", "Cisco Meraki Go GX20", "Cloud Managed Security Gateway", "192.168.128.1", "https://meraki-go.com", "192.168.1.1", "admin (Meraki Account)", "admin", False, "N/A (Managed via Meraki Go App)", "Cloud Managed Router Firewall", 10, "Cloud-managed security gateway with stateful firewall and automated DNS security by Cisco Umbrella."),
-        ("cisco-meraki-go-gx50", "Cisco Meraki Go GX50", "High-Throughput Router Firewall", "192.168.128.1", "https://meraki-go.com", "192.168.1.1", "admin (Meraki Account)", "admin", False, "N/A (Managed via Meraki Go App)", "500Mbps Security Router Gateway", 10, "500+ Mbps stateful firewall throughput with client VPN and USB cellular failover."),
+        ("cisco-meraki-go-gx20", "Cisco Meraki Go GX20", "Cloud Managed Security Gateway", "", "my.meraki.com", "", "Check local settings", "Check local settings", False, "N/A (Managed via Meraki Go App)", "Cloud Managed Router Firewall", 10, "Cloud-managed security gateway with stateful firewall and automated DNS security by Cisco Umbrella."),
+        ("cisco-meraki-go-gx50", "Cisco Meraki Go GX50", "High-Throughput Router Firewall", "", "my.meraki.com", "", "Check local settings", "Check local settings", False, "N/A (Managed via Meraki Go App)", "500Mbps Security Router Gateway", 10, "500+ Mbps stateful firewall throughput with client VPN and USB cellular failover."),
         ("cisco-catalyst-1000", "Cisco Catalyst 1000-8T-2G-L", "Enterprise Switch Router", "192.168.1.254", "http://192.168.1.254", "10.0.0.1", "cisco", "cisco", False, "N/A (Wired)", "Enterprise Managed Layer 2/3 Switch", 10, "Classic Cisco IOS managed hardware with intuitive on-box web UI for small networks."),
         ("cisco-isr-1100", "Cisco ISR 1100 (C1111-8P)", "Integrated Services Router", "192.168.1.1", "https://192.168.1.1", "10.0.0.1", "cisco", "cisco", False, "N/A (Wired)", "Cisco IOS XE Enterprise Router", 15, "Combines WAN, security, and 8-port PoE LAN in a compact fanless platform."),
         ("cisco-isr-4331", "Cisco ISR 4331", "Enterprise Modular Router", "10.0.0.1", "https://10.0.0.1", "192.168.1.1", "cisco", "cisco", False, "N/A (Wired)", "Enterprise ISR 4000 Modular Router", 15, "100Mbps to 300Mbps aggregate throughput with internal service module slots."),
@@ -460,6 +478,13 @@ def create_models_catalog():
             "official_manual_url": "https://www.cisco.com/c/en/us/support/",
             "notes": note
         })
+
+        if slug.startswith("cisco-meraki-go-gx"):
+            models[-1].update(
+                mobile_app="Meraki Go",
+                companion_app_store_url="https://documentation.meraki.com/Go",
+                reset_instructions="Check the model guide first. A reset is unnecessary for an address lookup."
+            )
 
     # --------------------------------------------------------------------------
     # 9. SYNOLOGY (6 Models)

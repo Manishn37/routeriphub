@@ -7,7 +7,7 @@ Router IP addresses & login help
 
 Join your main Wi-Fi network or connect to the router by Ethernet. In your network details, look for **Router**, **Gateway** or **Default Gateway**. If your router has a web login, type that address into your browser’s address bar.
 
-[Find my router IP](https://routeriphub.com/#where-to-find-your-routers-ip-address) [Look up my model](https://routeriphub.com/routers/)
+[Find my router IP](https://routeriphub.com/#where-to-find-your-routers-ip-address) [Look up my model](https://routeriphub.com/routers/) [Fix a connection problem](https://routeriphub.com/howto/) [Troubleshoot Deco](https://routeriphub.com/howto/tp-link-deco-troubleshooting/)
 
 Pick the matching guide. Only enter your admin password on your router’s own page or in the official app.
 

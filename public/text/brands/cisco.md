@@ -25,8 +25,8 @@ Web Domains: N/A (IP access or Cisco Business Dashboard)
 | [**Cisco Business RV160**](https://routeriphub.com/routers/cisco-business-rv160/) | 192.168.1.1 | cisco | cisco | [Setup Sheet →](https://routeriphub.com/routers/cisco-business-rv160/) |
 | [**Cisco Business RV130**](https://routeriphub.com/routers/cisco-business-rv130/) | 192.168.1.1 | cisco | cisco | [Setup Sheet →](https://routeriphub.com/routers/cisco-business-rv130/) |
 | [**Cisco Business RV042**](https://routeriphub.com/routers/cisco-business-rv042/) | 192.168.1.1 | admin | admin | [Setup Sheet →](https://routeriphub.com/routers/cisco-business-rv042/) |
-| [**Cisco Meraki Go GX20**](https://routeriphub.com/routers/cisco-meraki-go-gx20/) | [192.168.128.1](https://routeriphub.com/ip/192-168-128-1/) | admin (Meraki Account) | admin | [Setup Sheet →](https://routeriphub.com/routers/cisco-meraki-go-gx20/) |
-| [**Cisco Meraki Go GX50**](https://routeriphub.com/routers/cisco-meraki-go-gx50/) | 192.168.128.1 | admin (Meraki Account) | admin | [Setup Sheet →](https://routeriphub.com/routers/cisco-meraki-go-gx50/) |
+| [**Cisco Meraki Go GX20**](https://routeriphub.com/routers/cisco-meraki-go-gx20/) | See app | Local status | Check local password | [Setup Sheet →](https://routeriphub.com/routers/cisco-meraki-go-gx20/) |
+| [**Cisco Meraki Go GX50**](https://routeriphub.com/routers/cisco-meraki-go-gx50/) | See app | Local status | Check local password | [Setup Sheet →](https://routeriphub.com/routers/cisco-meraki-go-gx50/) |
 | [**Cisco Catalyst 1000-8T-2G-L**](https://routeriphub.com/routers/cisco-catalyst-1000/) | 192.168.1.254 | cisco | cisco | [Setup Sheet →](https://routeriphub.com/routers/cisco-catalyst-1000/) |
 | [**Cisco ISR 1100 (C1111-8P)**](https://routeriphub.com/routers/cisco-isr-1100/) | 192.168.1.1 | cisco | cisco | [Setup Sheet →](https://routeriphub.com/routers/cisco-isr-1100/) |
 | [**Cisco ISR 4331**](https://routeriphub.com/routers/cisco-isr-4331/) | 10.0.0.1 | cisco | cisco | [Setup Sheet →](https://routeriphub.com/routers/cisco-isr-4331/) |

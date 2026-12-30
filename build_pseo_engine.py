@@ -24289,6 +24289,8 @@ def main():
     update_search_index()
     update_vercel_config()
     update_llm_manifests()
+    from task_first import apply as apply_task_first
+    apply_task_first(Path(ROOT_DIR), get_header, get_footer)
     from generate_text_editions import generate as generate_text_editions
     generate_text_editions(Path(ROOT_DIR))
 
