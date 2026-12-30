@@ -52,6 +52,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Why the router IP changes](https://routeriphub.com/howto/router-ip-address-keeps-changing/) | Compare the address that changed with local gateway, WAN and public IP readings. |
 | [Open wireless settings at 192.168.1.1](https://routeriphub.com/howto/wireless-settings-192-168-1-1/) | Find the correct wireless menu and match the Wi-Fi name before changing settings. |
 | [192.168.1.1 rejects the admin password](https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/) | Check a saved login against the current device, then try model-specific recovery. |
+| [Change a router’s LAN IP safely](https://routeriphub.com/howto/change-router-lan-ip-address/) | Plan a non-overlapping subnet, reconnect after saving and check local dependencies. |
 
 ### Slow or dropped connections
 

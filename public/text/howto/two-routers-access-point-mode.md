@@ -34,7 +34,7 @@ Start with a client on the second router’s Wi-Fi. In the client’s network de
 | The client still lists Router 2 as gateway on a different subnet | Recheck the operating mode, the selected uplink port and, for manual conversion, whether Router 2’s DHCP server is disabled. Reconnect the client before reading the address again. |
 | Internet works, but the old Router 2 login address no longer opens | Look up the AP in Router 1’s connected devices if it uses automatic addressing. For manual setup, use the address you assigned. The gateway field normally points to Router 1, not to the AP. |
 
-If your mask is different from the example, use the [subnet calculator](https://routeriphub.com/tools/subnet-calculator/) to check the address range. Local printing and casting can still depend on guest-network isolation or device settings. This check tells you whether the second box is acting as a separate router. It does not prove that an upstream ISP gateway or carrier network isn’t using NAT.
+If your mask is different from the example, use the [subnet calculator](https://routeriphub.com/tools/subnet-calculator/) to check the address range. Local printing and casting can still depend on guest-network isolation or device settings. This check tells you whether the second box is acting as a separate router. It does not prove that an upstream ISP gateway or carrier network isn’t using NAT. If you intentionally need a separate routing subnet, follow the [LAN address change and rollback steps](https://routeriphub.com/howto/change-router-lan-ip-address/).
 
 ## FAQs
 

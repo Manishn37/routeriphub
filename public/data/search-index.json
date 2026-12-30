@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Change Your Router\u2019s LAN IP Address Safely",
+    "category": "Setup Guide",
+    "badge": "LAN IP Settings",
+    "url": "/howto/change-router-lan-ip-address/",
+    "snippet": "Change your router\u2019s LAN IP address safely. Plan a new DHCP range, reconnect after saving and check printers and devices that still use the old network.",
+    "keywords": "how to change your router\u2019s lan ip address safely change router lan ip address lan ip default gateway subnet dhcp"
+  },
+  {
     "title": "PLDT Home Wi-Fi Settings Missing After Login?",
     "category": "Setup Guide",
     "badge": "PLDT Wi-Fi",

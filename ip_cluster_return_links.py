@@ -342,3 +342,15 @@ LINKS += [('/howto/pldt-home-wifi-settings-missing/',
   'where wireless settings are on 192.168.1.1 routers</a>.',
   'where wireless settings are on 192.168.1.1 routers</a>. On PLDT equipment, see <a '
   'href="/howto/pldt-home-wifi-settings-missing/">missing Wi-Fi controls after login</a>.')]
+
+LINKS += [('/howto/change-router-lan-ip-address/',
+  '/howto/two-routers-access-point-mode/',
+  'It does not prove that an upstream ISP gateway or carrier network isn’t using NAT.',
+  'It does not prove that an upstream ISP gateway or carrier network isn’t using NAT. If you intentionally '
+  'need a separate routing subnet, follow the <a href="/howto/change-router-lan-ip-address/">LAN address '
+  'change and rollback steps</a>.'),
+ ('/howto/change-router-lan-ip-address/',
+  '/howto/router-ip-address-keeps-changing/',
+  'identified the correct device.',
+  'identified the correct device. For a planned change, follow the <a '
+  'href="/howto/change-router-lan-ip-address/">LAN IP address guide</a>.')]

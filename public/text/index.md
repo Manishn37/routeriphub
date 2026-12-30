@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [How to Change Your Router’s LAN IP Address Safely](https://routeriphub.com/text/howto/change-router-lan-ip-address.md) ([HTML](https://routeriphub.com/howto/change-router-lan-ip-address/))
 - [PLDT Home Wi-Fi Settings Missing After Login?](https://routeriphub.com/text/howto/pldt-home-wifi-settings-missing.md) ([HTML](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/))
 - [How to Run a Bell Home Hub Speed Test](https://routeriphub.com/text/howto/bell-home-hub-speed-test.md) ([HTML](https://routeriphub.com/howto/bell-home-hub-speed-test/))
 - [How to Access Huawei Fiber Router Settings](https://routeriphub.com/text/howto/access-huawei-fiber-router-settings.md) ([HTML](https://routeriphub.com/howto/access-huawei-fiber-router-settings/))

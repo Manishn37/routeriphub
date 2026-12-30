@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 85 guide posts
+Showing 86 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -53,6 +53,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Why the router IP changes](https://routeriphub.com/howto/router-ip-address-keeps-changing/) | Compare the address that changed with local gateway, WAN and public IP readings. |
 | [Open wireless settings at 192.168.1.1](https://routeriphub.com/howto/wireless-settings-192-168-1-1/) | Find the correct wireless menu and match the Wi-Fi name before changing settings. |
 | [192.168.1.1 rejects the admin password](https://routeriphub.com/howto/192-168-1-1-admin-password-incorrect/) | Check a saved login against the current device, then try model-specific recovery. |
+| [Change a router’s LAN IP safely](https://routeriphub.com/howto/change-router-lan-ip-address/) | Plan a non-overlapping subnet, reconnect after saving and check local dependencies. |
 
 ### Slow or dropped connections
 
@@ -149,6 +150,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Two home routers and a laptop connected with Ethernet cables]](https://routeriphub.com/howto/change-router-lan-ip-address/)
+
+LAN IP Settings Login & Access • Dec 30, 2026 • 6 min read • RouterIPHub
+
+## [How to Change Your Router’s LAN IP Address Safely](https://routeriphub.com/howto/change-router-lan-ip-address/)
+
+Change your router’s LAN IP address safely. Plan a new DHCP range, reconnect after saving and check printers and devices that still use the old network.
+
+LAN IPDefault GatewaySubnetDHCP
+
+ [Read Full Guide →](https://routeriphub.com/howto/change-router-lan-ip-address/)
 
 [[Image: Person viewing a PLDT Fiber gateway dashboard on a laptop]](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/)
 
