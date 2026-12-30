@@ -305,6 +305,7 @@ Website: https://routeriphub.com
 - [PLDT Default Router Login (Home WiFi & Fiber)](https://routeriphub.com/routers/pldt/): Gateway 192.168.1.1 (https://192.168.1.1). Credentials: admin / 1234. Reset: Check your exact model recovery procedure before resetting. Hold the rear recessed reset button for 10-15 seconds until the status LEDs blink. Release and wait 3-5 minutes for the gateway to restore factory defaults.
 
 ## 3. Network Setup & Troubleshooting Guides
+- [TP-Link Deco App Not Working? Fix Login and Setup Errors](https://routeriphub.com/howto/tp-link-deco-app-not-working/): Fix TP-Link Deco app login and setup errors, find a missing network and check phone permissions without resetting a mesh that still has internet access.
 - [TP-Link Deco Keeps Disconnecting? Find Which Unit Is Failing](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/): Find out why your TP-Link Deco keeps disconnecting. Test the main unit, check a satellite link and tell a Wi-Fi dropout from an app that shows it offline.
 - [How to Change Your Router’s LAN IP Address Safely](https://routeriphub.com/howto/change-router-lan-ip-address/): Change your router’s LAN IP address safely. Plan a new DHCP range, reconnect after saving and check printers and devices that still use the old network.
 - [PLDT Home Wi-Fi Settings Missing After Login?](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/): Can’t find PLDT Wi-Fi settings after login? Check the WLAN menu, first-time setup fields and whether a separate mesh system controls the network you use.

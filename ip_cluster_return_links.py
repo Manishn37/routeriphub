@@ -370,3 +370,22 @@ LINKS += [('/howto/tp-link-deco-keeps-disconnecting/',
   'if the app is unavailable.',
   'if the app is unavailable.  If the mesh keeps dropping, <a '
   'href="/howto/tp-link-deco-keeps-disconnecting/">isolate the affected Deco unit</a>.')]
+
+LINKS += [('/howto/tp-link-deco-app-not-working/',
+  '/howto/access-tp-link-deco-without-app/',
+  'setup requires the Deco app, and available browser controls vary by\nmodel.',
+  'setup requires the Deco app, and available browser controls vary by\n'
+  'model.  If the phone app is the problem, <a href="/howto/tp-link-deco-app-not-working/">check Deco login '
+  'and app discovery</a>.'),
+ ('/howto/tp-link-deco-app-not-working/',
+  '/howto/tp-link-deco-keeps-disconnecting/',
+  'If your app doesn’t show the linked unit, record the test by room. You can still narrow down the problem, '
+  'but hold off on blaming a particular Deco.',
+  'If your app doesn’t show the linked unit, record the test by room. You can still narrow down the problem, '
+  'but hold off on blaming a particular Deco.  See <a href="/howto/tp-link-deco-app-not-working/">Deco app '
+  'login and discovery troubleshooting</a>.'),
+ ('/howto/tp-link-deco-app-not-working/',
+  '/ip/192-168-68-1/',
+  'Use the account that manages the network. Reconnect devices when you save a changed password.',
+  'Use the account that manages the network. Reconnect devices when you save a changed password.  If you '
+  'can’t sign in, see <a href="/howto/tp-link-deco-app-not-working/">how to fix the Deco app</a>.')]

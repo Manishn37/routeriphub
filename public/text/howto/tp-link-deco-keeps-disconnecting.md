@@ -32,7 +32,7 @@ Standing next to the bedroom Deco doesn’t mean your phone has switched to it. 
 3. In the Deco app, tap **Online Clients**, select the device and look for **Linked Deco** or **Connected to**. You can also open the network map and check each unit’s client list. [TP-Link shows both methods](https://www.tp-link.com/us/support/faq/3036/) on supported models.
 4. Turn off mobile data on your test phone so it can’t switch to cellular. When the connection drops, open two unrelated websites on both devices. Turn mobile data and the laptop’s Wi-Fi back on afterward.
 
-If your app doesn’t show the linked unit, record the test by room. You can still narrow down the problem, but hold off on blaming a particular Deco.
+If your app doesn’t show the linked unit, record the test by room. You can still narrow down the problem, but hold off on blaming a particular Deco. See [Deco app login and discovery troubleshooting](https://routeriphub.com/howto/tp-link-deco-app-not-working/).
 
 [Image: Ethernet cable connected between a laptop and white mesh Wi-Fi unit]
 

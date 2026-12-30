@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 87 guide posts
+Showing 88 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -107,6 +107,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Find an extender’s current IP after setup](https://routeriphub.com/howto/find-extender-ip-after-setup/) | Identify the correct mixed-brand extender from router entries before opening its management page. |
 | [Access TP-Link Deco without the app](https://routeriphub.com/howto/access-tp-link-deco-without-app/) | Check whether your configured Deco supports local browser management and export a system log. |
 | [Deco keeps disconnecting](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/) | Use a wired reference to isolate the main unit, satellite link or roaming issue. |
+| [Fix the Deco app](https://routeriphub.com/howto/tp-link-deco-app-not-working/) | Separate account sign-in failures from new-device and working-mesh discovery. |
 
 ### Firmware and security
 
@@ -151,6 +152,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Phone showing a generic sign-in error next to a white mesh Wi-Fi unit]](https://routeriphub.com/howto/tp-link-deco-app-not-working/)
+
+Deco Troubleshooting Wi-Fi & Mesh • Dec 30, 2026 • 8 min read • RouterIPHub
+
+## [TP-Link Deco App Not Working? Fix Login and Setup Errors](https://routeriphub.com/howto/tp-link-deco-app-not-working/)
+
+Fix TP-Link Deco app login and setup errors, find a missing network and check phone permissions without resetting a mesh that still has internet access.
+
+TP-Link DecoDeco appMesh Wi-Fi
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-deco-app-not-working/)
 
 [[Image: White mesh Wi-Fi unit with a red status light on a hallway console]](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/)
 

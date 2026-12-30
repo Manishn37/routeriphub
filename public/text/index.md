@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [TP-Link Deco App Not Working? Fix Login and Setup Errors](https://routeriphub.com/text/howto/tp-link-deco-app-not-working.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-app-not-working/))
 - [TP-Link Deco Keeps Disconnecting? Find Which Unit Is Failing](https://routeriphub.com/text/howto/tp-link-deco-keeps-disconnecting.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/))
 - [How to Change Your Router’s LAN IP Address Safely](https://routeriphub.com/text/howto/change-router-lan-ip-address.md) ([HTML](https://routeriphub.com/howto/change-router-lan-ip-address/))
 - [PLDT Home Wi-Fi Settings Missing After Login?](https://routeriphub.com/text/howto/pldt-home-wifi-settings-missing.md) ([HTML](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/))

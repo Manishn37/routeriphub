@@ -5,7 +5,7 @@ Canonical HTML: https://routeriphub.com/howto/access-tp-link-deco-without-app/
 Wi-Fi & Mesh 6 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
-If your Deco network is already set up and supports web management, connect to its Wi-Fi or Ethernet and open `tplinkdeco.net` or [192.168.68.1](https://routeriphub.com/ip/192-168-68-1/) in a browser. Use the **owner's TP-Link ID password**. Initial setup requires the Deco app, and available browser controls vary by model.
+If your Deco network is already set up and supports web management, connect to its Wi-Fi or Ethernet and open `tplinkdeco.net` or [192.168.68.1](https://routeriphub.com/ip/192-168-68-1/) in a browser. Use the **owner's TP-Link ID password**. Initial setup requires the Deco app, and available browser controls vary by model. If the phone app is the problem, [check Deco login and app discovery](https://routeriphub.com/howto/tp-link-deco-app-not-working/).
 
 [Image: Ethernet cable connected to a white Deco-style mesh unit beside a laptop]
 

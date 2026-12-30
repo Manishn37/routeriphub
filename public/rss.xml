@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:02:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:08:08 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>TP-Link Deco App Not Working? Fix Login and Setup Errors</title>
+      <link>https://routeriphub.com/howto/tp-link-deco-app-not-working/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/tp-link-deco-app-not-working/</guid>
+      <description>Fix TP-Link Deco app login and setup errors, find a missing network and check phone permissions without resetting a mesh that still has internet access.</description>
+      <pubDate>Wed, 30 Dec 2026 10:08:08 GMT</pubDate>
+    </item>
     <item>
       <title>TP-Link Deco Keeps Disconnecting? Find Which Unit Is Failing</title>
       <link>https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/</link>
