@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [How to Run a Bell Home Hub Speed Test](https://routeriphub.com/text/howto/bell-home-hub-speed-test.md) ([HTML](https://routeriphub.com/howto/bell-home-hub-speed-test/))
 - [How to Access Huawei Fiber Router Settings](https://routeriphub.com/text/howto/access-huawei-fiber-router-settings.md) ([HTML](https://routeriphub.com/howto/access-huawei-fiber-router-settings/))
 - [AT&T Device Access Code Not Working?](https://routeriphub.com/text/howto/att-device-access-code-not-working.md) ([HTML](https://routeriphub.com/howto/att-device-access-code-not-working/))
 - [Xfinity Wi-Fi Settings Grayed Out at 10.0.0.1?](https://routeriphub.com/text/howto/xfinity-wifi-settings-grayed-out.md) ([HTML](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/))

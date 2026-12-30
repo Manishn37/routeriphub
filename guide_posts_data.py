@@ -414,6 +414,193 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'bell-home-hub-speed-test',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Bell modem and device-speed support documentation',
+ 'body_only': True,
+ 'faqs': [('Where do I find the Bell administrator password?',
+           'Use the administrator password you set if you changed it. For an unchanged modem, Bell’s current '
+           'modem management guide lists these places to check.'),
+          ('Should I restart the modem before testing?',
+           'Take the first reading while the slowdown is happening. A restart can temporarily change the '
+           'symptoms. If Bell asks you to restart, keep both results and record when you restarted so '
+           'support can compare the two.')],
+ 'url': '/howto/bell-home-hub-speed-test/',
+ 'anchor_id': 'bell-home-hub-speed-test',
+ 'featured': False,
+ 'badge': 'Bell Home Hub',
+ 'category': 'Troubleshooting',
+ 'category_key': 'troubleshooting',
+ 'meta_title': 'How to Run a Bell Home Hub Speed Test',
+ 'meta_desc': 'Run a Bell Home Hub speed test at 192.168.2.1, check when it can interrupt internet, phone '
+              'and TV service, then compare the result with your device.',
+ 'headline': 'How to Run a Bell Home Hub Speed Test',
+ 'short_title': 'How to Run a Bell Home Hub Speed Test',
+ 'excerpt': 'Run a Bell Home Hub speed test at 192.168.2.1, check when it can interrupt internet, phone and '
+            'TV service, then compare the result with your device.',
+ 'date_published': '2026-12-30',
+ 'date_modified': '2026-12-30',
+ 'publish_timestamp': '2026-12-30T00:30:00+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['Bell', '192.168.2.1', 'Speed Test', 'Home Hub'],
+ 'image': '/images/howto/bell-home-hub-speed-test-dashboard.webp',
+ 'image_alt': 'Bell-style modem beside a laptop showing the Speed test option at 192.168.2.1',
+ 'inline_hero': True,
+ 'image_width': 1200,
+ 'image_height': 675,
+ 'body_html': '<p>Open <a href="/ip/192-168-2-1/">192.168.2.1</a> from your Bell home network, select '
+              '<strong>Speed test</strong> and enter the modem administrator password if prompted. The '
+              'built-in test measures the connection reaching your modem. Compare it with a separate test on '
+              'your phone or computer to see where speed drops.</p>\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/bell-home-hub-speed-test-dashboard.webp" width="1200" height="675" '
+              'fetchpriority="high" decoding="async" alt="Bell-style modem beside a laptop showing the Speed '
+              'test option at 192.168.2.1">\n'
+              '<figcaption>Find Speed test in the modem dashboard; screen layout varies by '
+              'model.</figcaption>\n'
+              '</figure>\n'
+              '\n'
+              '<p><strong>Before you start</strong>, let everyone in the home know. Bell warns that '
+              'selecting <strong>Block all local network activity</strong> and confirming the test can '
+              'interrupt Internet, home phone and TV service, including shows being recorded. Wait until '
+              'calls, recordings, uploads and other sessions can safely pause.</p>\n'
+              '<h2 id="run-the-test-from-the-modem">Run the test from the modem</h2>\n'
+              '<ol type="1">\n'
+              '<li>Connect a phone or computer to the Bell modem’s main Wi-Fi or a LAN port. If a separate '
+              'router supplies Wi-Fi, connect directly to the Bell unit for this check.</li>\n'
+              '<li>In the browser’s address bar, enter <code>bell.ca/mymodem</code> or the modem’s '
+              'documented local address, <code>192.168.2.1</code>. Confirm the Bell dashboard before '
+              'entering your password.</li>\n'
+              '<li>On the Bell dashboard, choose <strong>Speed test</strong>. Enter the modem administrator '
+              'password if asked.</li>\n'
+              '<li>For a test with other household traffic paused, select <strong>Block all local network '
+              'activity</strong> when offered. Select <strong>Start test</strong>, read the interruption '
+              'notice and choose <strong>Continue</strong> when ready.</li>\n'
+              '<li>Wait for the result. Save the download and upload readings with the time. Confirm that '
+              'normal internet access resumes before running a second test.</li>\n'
+              '</ol>\n'
+              '<h3 id="where-do-i-find-the-bell-administrator-password">Where do I find the Bell '
+              'administrator password?</h3>\n'
+              '<p>Use the administrator password you set if you changed it. For an unchanged modem, <a '
+              'href="https://support.bell.ca/internet/connection-help/how_to_use_modem_gui" rel="nofollow '
+              'noopener" target="_blank">Bell’s current modem management guide</a> lists these places to '
+              'check.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Bell equipment</th>\n'
+              '<th>Where to look</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Home Hub 3000</td>\n'
+              '<td>Serial number on the back label</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Home Hub 4000, Giga Hub or Giga Hub 2.0</td>\n'
+              '<td>Use the arrows on the modem display, select <strong>Modem Management</strong> and press '
+              '<strong>OK</strong>.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If another router appears in your browser, <a href="/find-router-ip/">check which gateway '
+              'you’re using</a>. Opening the local dashboard is possible during some outages, but the modem '
+              'still needs a working connection to Bell to complete an internet speed test.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/bell-home-hub-display-test-internet-speed.webp" width="1200" '
+              'height="675" loading="lazy" decoding="async" alt="Modem display showing Test Internet speed '
+              'with arrow and OK buttons">\n'
+              '<figcaption>Supported models can start the test from the front display. Check the service '
+              'interruption warning first.</figcaption>\n'
+              '</figure>\n'
+              '<h3 id="run-the-test-without-opening-the-dashboard">Run the test without opening the '
+              'dashboard</h3>\n'
+              '<p>On the Home Hub 4000, Giga Hub and Giga Hub 2.0, you can also start from the modem '
+              'display. At a time when service can safely pause, use the down arrow to find <strong>Test '
+              'Internet speed</strong>, press <strong>OK</strong> and wait until the results appear. Note '
+              'the readings before you leave the screen.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/bell-modem-wired-device-speed-test.webp" width="1200" height="675" '
+              'loading="lazy" decoding="async" alt="Laptop connected to a modem by Ethernet with a '
+              'speed-test gauge ready to start">\n'
+              '<figcaption>The separate device test includes the cable and computer, rather than just the '
+              'connection to the modem.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="compare-the-modem-result-with-one-device">Compare the modem result with one '
+              'device</h2>\n'
+              '<p>Run the next tests one at a time. Start near the modem, then take the same device to the '
+              'room where you notice the problem. Use the same test service in both locations and record the '
+              'units in Mbps.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Test</th>\n'
+              '<th>What it measures</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Home Hub built-in test</td>\n'
+              '<td>Service reaching the modem</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Computer connected by Ethernet</td>\n'
+              '<td>Service through the cable, port and computer</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Phone beside the modem</td>\n'
+              '<td>Wi-Fi performance at short range</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Same phone in the problem room</td>\n'
+              '<td>What changes with distance, walls or a different mesh connection</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>A fast modem result and a slower phone result can both be accurate. Your phone’s test '
+              'includes the wireless connection between the phone and the network. Bell’s <a '
+              'href="https://support.bell.ca/internet/connection-help/optimize_device_speeds" rel="nofollow '
+              'noopener" target="_blank">device speed guidance</a> explains how to check performance on the '
+              'affected device separately.</p>\n'
+              '<h2 id="what-the-comparison-tells-you">What the comparison tells you</h2>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Pattern</th>\n'
+              '<th>Next step</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Modem result is close to your plan, but one room is slow</td>\n'
+              '<td>Run the <a href="/howto/wifi-slow-in-one-room/">two-location Wi-Fi check</a> and check '
+              'which access point serves that room.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Wired results repeatedly stop near 100 Mbps on a faster plan</td>\n'
+              '<td><a href="/howto/ethernet-stuck-at-100-mbps/">Check Ethernet link speed</a> and try '
+              'another cable or port.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Modem and device results both fall at night</td>\n'
+              '<td>Repeat the modem test at a quieter time. Keep the <a '
+              'href="/howto/why-is-my-internet-slow-at-night/">evening slowdown comparison</a> for Bell '
+              'support.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<h3 id="should-i-restart-the-modem-before-testing">Should I restart the modem before '
+              'testing?</h3>\n'
+              '<p>Take the first reading while the slowdown is happening. A restart can temporarily change '
+              'the symptoms. If Bell asks you to restart, keep both results and record when you restarted so '
+              'support can compare the two.</p>\n'
+              '<p>Menu paths were checked against Bell’s published modem instructions. No hands-on '
+              'speed-test results are reported here.</p>\n'},
     {'slug': 'access-huawei-fiber-router-settings',
  'full_toc_labels': True,
  'reference_only': True,

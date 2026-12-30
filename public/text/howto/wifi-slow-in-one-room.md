@@ -7,7 +7,7 @@ Wi-Fi & Mesh 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 [Image: A Wi-Fi router on a shelf with a person using a phone farther down a hallway.]
 
-If Wi-Fi is fast near the router but slow in one room, test both spots with the same device on the same home network. Then return to the router and test once more. A repeatable drop in that room points to the Wi-Fi path or the mesh node serving it, not necessarily a slow internet plan.
+If Wi-Fi is fast near the router but slow in one room, test both spots with the same device on the same home network. Then return to the router and test once more. A repeatable drop in that room points to the Wi-Fi path or the mesh node serving it, not necessarily a slow internet plan. On supported Bell equipment, you can [compare the built-in modem test with your device](https://routeriphub.com/howto/bell-home-hub-speed-test/).
 
 ## Set up one fair comparison
 

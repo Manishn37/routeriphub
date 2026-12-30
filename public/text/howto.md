@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 83 guide posts
+Showing 84 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -66,6 +66,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [ASUS Speedtest results look wrong](https://routeriphub.com/howto/asus-router-speedtest-not-working/) | Compare a test run on the router with one run on a connected device. |
 | [Check cable modem signal levels](https://routeriphub.com/howto/check-modem-signal-levels/) | Compare downstream power, SNR and upstream readings with the limits for your exact modem. |
 | [Access router settings without internet](https://routeriphub.com/howto/access-router-settings-without-internet/) | Compare local access and WAN status during an outage before restarting or resetting equipment. |
+| [Run a Bell Home Hub speed test](https://routeriphub.com/howto/bell-home-hub-speed-test/) | Measure the modem’s connection, then compare a wired or Wi-Fi device result. |
 
 ### Phones, computers and connected devices
 
@@ -147,6 +148,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Bell-style modem beside a laptop showing the Speed test option at 192.168.2.1]](https://routeriphub.com/howto/bell-home-hub-speed-test/)
+
+Bell Home Hub Troubleshooting • Dec 30, 2026 • 5 min read • RouterIPHub
+
+## [How to Run a Bell Home Hub Speed Test](https://routeriphub.com/howto/bell-home-hub-speed-test/)
+
+Run a Bell Home Hub speed test at 192.168.2.1, check when it can interrupt internet, phone and TV service, then compare the result with your device.
+
+Bell192.168.2.1Speed TestHome Hub
+
+ [Read Full Guide →](https://routeriphub.com/howto/bell-home-hub-speed-test/)
 
 [[Image: White optical network terminal and browser with local 192.168.100.1 login]](https://routeriphub.com/howto/access-huawei-fiber-router-settings/)
 

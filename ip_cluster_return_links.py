@@ -319,3 +319,14 @@ LINKS += [('/howto/access-huawei-fiber-router-settings/',
   'Leave the optical connection alone. Before changing modes, <a '
   'href="/howto/access-huawei-fiber-router-settings/">identify the Huawei ONT’s available local settings</a> '
   'if that is your equipment.')]
+
+LINKS += [('/howto/bell-home-hub-speed-test/',
+  '/ip/192-168-2-1/',
+  'find the password under Modem Management on the front display.',
+  'find the password under Modem Management on the front display. For connection performance, see <a '
+  'href="/howto/bell-home-hub-speed-test/">the Bell Home Hub speed-test guide</a>.'),
+ ('/howto/bell-home-hub-speed-test/',
+  '/howto/wifi-slow-in-one-room/',
+  'not necessarily a slow internet plan.',
+  'not necessarily a slow internet plan. On supported Bell equipment, you can <a '
+  'href="/howto/bell-home-hub-speed-test/">compare the built-in modem test with your device</a>.')]

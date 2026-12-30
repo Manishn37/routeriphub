@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/bell-home-hub-speed-test/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/bell-home-hub-speed-test.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/access-huawei-fiber-router-settings/",
       "has": [
         {
@@ -7007,6 +7019,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/access-huawei-fiber-router-settings/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/bell-home-hub-speed-test/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/bell-home-hub-speed-test.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/bell-home-hub-speed-test/>; rel=\"canonical\""
         }
       ]
     }

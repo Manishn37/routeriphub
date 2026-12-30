@@ -65,6 +65,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [ASUS Speedtest results look wrong](https://routeriphub.com/howto/asus-router-speedtest-not-working/) | Compare a test run on the router with one run on a connected device. |
 | [Check cable modem signal levels](https://routeriphub.com/howto/check-modem-signal-levels/) | Compare downstream power, SNR and upstream readings with the limits for your exact modem. |
 | [Access router settings without internet](https://routeriphub.com/howto/access-router-settings-without-internet/) | Compare local access and WAN status during an outage before restarting or resetting equipment. |
+| [Run a Bell Home Hub speed test](https://routeriphub.com/howto/bell-home-hub-speed-test/) | Measure the modem’s connection, then compare a wired or Wi-Fi device result. |
 
 ### Phones, computers and connected devices
 

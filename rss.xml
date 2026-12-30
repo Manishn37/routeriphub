@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:30:00 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>How to Run a Bell Home Hub Speed Test</title>
+      <link>https://routeriphub.com/howto/bell-home-hub-speed-test/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/bell-home-hub-speed-test/</guid>
+      <description>Run a Bell Home Hub speed test at 192.168.2.1, check when it can interrupt internet, phone and TV service, then compare the result with your device.</description>
+      <pubDate>Wed, 30 Dec 2026 00:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>How to Access Huawei Fiber Router Settings</title>
       <link>https://routeriphub.com/howto/access-huawei-fiber-router-settings/</link>

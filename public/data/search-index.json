@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Run a Bell Home Hub Speed Test",
+    "category": "Setup Guide",
+    "badge": "Bell Home Hub",
+    "url": "/howto/bell-home-hub-speed-test/",
+    "snippet": "Run a Bell Home Hub speed test at 192.168.2.1, check when it can interrupt internet, phone and TV service, then compare the result with your device.",
+    "keywords": "how to run a bell home hub speed test bell home hub speed test bell 192.168.2.1 speed test home hub"
+  },
+  {
     "title": "How to Access Huawei Fiber Router Settings",
     "category": "Setup Guide",
     "badge": "Huawei ONT",
