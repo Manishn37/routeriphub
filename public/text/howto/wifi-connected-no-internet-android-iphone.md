@@ -13,7 +13,7 @@ Test another device on the same Wi-Fi before changing router settings.
 
 ## Quick Diagnostic Table
 
-The Wi-Fi symbol tells you the phone joined a network. It doesn’t prove the network can reach the internet. Use the results below to decide whether to work on the phone, the Wi-Fi, or the internet connection.
+The Wi-Fi symbol tells you the phone joined a network. It doesn’t prove the network can reach the internet. Use the results below to decide whether to work on the phone, the Wi-Fi, or the internet connection. Deco owners can also [compare the working and failing devices](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/).
 
 | What happens | What it narrows down | Try this next |
 | --- | --- | --- |

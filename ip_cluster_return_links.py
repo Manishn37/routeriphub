@@ -433,3 +433,16 @@ LINKS += [('/howto/tp-link-deco-access-point-mode/',
   'do not assume the remembered Deco address is still the current one.',
   'do not assume the remembered Deco address is still the current one.  See <a '
   'href="/howto/tp-link-deco-access-point-mode/">how to set Deco up in Access Point mode</a>.')]
+
+LINKS += [('/howto/one-device-wont-connect-deco-wifi/',
+  '/howto/wifi-connected-no-internet-windows/',
+  'Leave the router’s reset button alone, and save Windows Network reset for last.',
+  'Leave the router’s reset button alone, and save Windows Network reset for last.  If only one client fails '
+  'on a Deco system, check <a href="/howto/one-device-wont-connect-deco-wifi/">Deco device-specific Wi-Fi '
+  'settings</a>.'),
+ ('/howto/one-device-wont-connect-deco-wifi/',
+  '/howto/wifi-connected-no-internet-android-iphone/',
+  'Use the results below to decide whether to work on the phone, the Wi-Fi, or the internet connection.',
+  'Use the results below to decide whether to work on the phone, the Wi-Fi, or the internet connection.  '
+  'Deco owners can also <a href="/howto/one-device-wont-connect-deco-wifi/">compare the working and failing '
+  'devices</a>.')]

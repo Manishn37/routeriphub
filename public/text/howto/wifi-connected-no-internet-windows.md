@@ -9,7 +9,7 @@ Wi-Fi & Mesh 7 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 **Quick answer:** Try two unrelated websites on a phone connected to the same Wi-Fi, with mobile data off. If they load on the phone but not on your Windows 11 PC, check the PC’s gateway, then test a public IP and DNS. If neither device can browse, try Ethernet before changing Windows settings.
 
-Start with the checks below. Leave the router’s reset button alone, and save Windows Network reset for last.
+Start with the checks below. Leave the router’s reset button alone, and save Windows Network reset for last. If only one client fails on a Deco system, check [Deco device-specific Wi-Fi settings](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/).
 
 ## What does “No internet, secured” mean?
 

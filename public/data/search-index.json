@@ -1,5 +1,13 @@
 [
   {
+    "title": "One Device Won\u2019t Connect to Deco Wi-Fi? Check These Settings",
+    "category": "Setup Guide",
+    "badge": "Deco Troubleshooting",
+    "url": "/howto/one-device-wont-connect-deco-wifi/",
+    "snippet": "Fix one phone, printer or laptop that won\u2019t connect to Deco Wi-Fi. Check saved passwords, access rules, IP settings and roaming before resetting the mesh.",
+    "keywords": "one device won\u2019t connect to deco wi-fi? check these settings one device wont connect deco wifi tp-link deco mesh wi-fi troubleshooting"
+  },
+  {
     "title": "TP-Link Deco Access Point Mode Setup Without Double NAT",
     "category": "Setup Guide",
     "badge": "Deco Troubleshooting",

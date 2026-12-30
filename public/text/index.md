@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [One Device Won’t Connect to Deco Wi-Fi? Check These Settings](https://routeriphub.com/text/howto/one-device-wont-connect-deco-wifi.md) ([HTML](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/))
 - [TP-Link Deco Access Point Mode Setup Without Double NAT](https://routeriphub.com/text/howto/tp-link-deco-access-point-mode.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-access-point-mode/))
 - [TP-Link Deco Keeps Restarting? Check Power and Boot Loops](https://routeriphub.com/text/howto/tp-link-deco-keeps-restarting.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-keeps-restarting/))
 - [How to Connect 2.4 GHz Smart Devices to TP-Link Deco](https://routeriphub.com/text/howto/connect-2-4-ghz-smart-devices-tp-link-deco.md) ([HTML](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/))

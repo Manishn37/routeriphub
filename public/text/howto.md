@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 92 guide posts
+Showing 93 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -112,6 +112,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Deco 2.4 GHz smart devices](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/) | Pair the device using a compatible protected network, then verify it works. |
 | [Deco keeps restarting](https://routeriphub.com/howto/tp-link-deco-keeps-restarting/) | Distinguish a system restart from a satellite reconnect and check power. |
 | [Deco Access Point mode](https://routeriphub.com/howto/tp-link-deco-access-point-mode/) | Keep the existing router in charge and verify the client gateway. |
+| [One device won’t connect to Deco](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/) | Check one client’s Wi-Fi settings before changing the mesh. |
 
 ### Firmware and security
 
@@ -156,6 +157,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: A person comparing a smartphone and laptop beside a white cylindrical mesh router.]](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/)
+
+Deco Troubleshooting Wi-Fi & Mesh • Dec 30, 2026 • 8 min read • RouterIPHub
+
+## [One Device Won’t Connect to Deco Wi-Fi? Check These Settings](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/)
+
+Fix one phone, printer or laptop that won’t connect to Deco Wi-Fi. Check saved passwords, access rules, IP settings and roaming before resetting the mesh.
+
+TP-Link DecoMesh Wi-FiTroubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/)
 
 [[Image: Black existing home gateway and a white Deco-style mesh unit on a shelf, with an Ethernet cable from the existing gateway]](https://routeriphub.com/howto/tp-link-deco-access-point-mode/)
 
