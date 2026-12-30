@@ -414,6 +414,331 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'tp-link-deco-slow-speed',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'TP-Link support documentation',
+ 'body_only': True,
+ 'faqs': [('Why does Deco slow down only at night?',
+           'Repeat A and C during a busy evening and again when the house is quiet. If A also falls, check '
+           'household uploads and the provider connection. If A holds steady while C drops, investigate '
+           'activity and interference around the satellite.'),
+          ('Can a speed test miss the reason my calls freeze?',
+           'Yes. A short download test can look fine between interruptions. Note whether anyone else loses '
+           'internet at the same time and whether your device switches units. A brief dropout during a call '
+           'deserves a connection check even when the next speed test looks good.')],
+ 'url': '/howto/tp-link-deco-slow-speed/',
+ 'anchor_id': 'tp-link-deco-slow-speed',
+ 'featured': False,
+ 'badge': 'Deco Troubleshooting',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'TP-Link Deco Slow Speed? Find the Bottleneck First',
+ 'meta_desc': 'Compare wired and Wi-Fi speeds on TP-Link Deco, check the link to a slow room and identify a '
+              'cable, device or provider limit before upgrading your mesh.',
+ 'headline': 'TP-Link Deco Slow Speed? Find the Bottleneck First',
+ 'short_title': 'TP-Link Deco Slow Speed? Find the Bottleneck First',
+ 'excerpt': 'Compare wired and Wi-Fi speeds on TP-Link Deco, check the link to a slow room and identify a '
+            'cable, device or provider limit before upgrading your mesh.',
+ 'date_published': '2026-12-30',
+ 'date_modified': '2026-12-30',
+ 'publish_timestamp': '2026-12-30T10:13:37+00:00',
+ 'read_time': '8 min read',
+ 'tags': ['TP-Link Deco', 'Mesh Wi-Fi', 'Troubleshooting'],
+ 'image': '/images/howto/deco-slow-speed-main-wired.webp',
+ 'image_alt': 'A white mesh node with a blue Ethernet lead connected to a laptop',
+ 'inline_hero': True,
+ 'image_width': 1200,
+ 'image_height': 675,
+ 'body_html': '<p>To find out why your TP-Link Deco is slow, compare a wired test at the main Deco with '
+              'Wi-Fi tests beside it and in the slow room. Keep the test device and server the same where '
+              'possible. The first consistent drop points to the link worth checking before buying new '
+              'equipment.</p>\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/deco-slow-speed-main-wired.webp" width="1200" height="675" '
+              'fetchpriority="high" decoding="async" alt="A white mesh node with a blue Ethernet lead '
+              'connected to a laptop">\n'
+              '<figcaption>Start with a wired test at the main Deco. The illustration shows the test '
+              'connection, not a particular speed result.</figcaption>\n'
+              '</figure>\n'
+              '\n'
+              '<h2 id="why-does-the-deco-app-say-900-mbps-when-my-phone-gets-90">Why does the Deco app say '
+              '900 Mbps when my phone gets 90?</h2>\n'
+              '<p>On supported models and main-unit hardware/firmware versions, <strong>Test Internet '
+              'Speed</strong> in the Deco app measures the internet connection reaching the main unit. Your '
+              'phone has another link to cross. If you’re upstairs, the connection between the main unit and '
+              'the satellite is part of the trip too.</p>\n'
+              '<p><a href="https://www.tp-link.com/us/support/faq/1462/" rel="nofollow noopener" '
+              'target="_blank">TP-Link explains what its built-in test measures</a>. If your model doesn’t '
+              'have that button, a laptop plugged into the main unit gives you a useful starting point. The '
+              'app’s built-in tool uses a third-party speed test that may collect your IP address, as '
+              'described in the app’s privacy notice.</p>\n'
+              '<h2 id="run-three-speed-tests-in-the-same-session">Run three speed tests in the same '
+              'session</h2>\n'
+              '<p>Pause cloud backups and large downloads. Pick one speed test service and, if possible, one '
+              'server. Run each test twice, one at a time. Record upload as well as download if your problem '
+              'is a frozen video call.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Test</th>\n'
+              '<th>How to run it</th>\n'
+              '<th>What it checks</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>A. Main Deco, wired</td>\n'
+              '<td>Plug into a spare LAN port and switch off the laptop’s Wi-Fi.</td>\n'
+              '<td>The internet connection through the main unit, cable and laptop adapter.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>B. Main Deco, wireless</td>\n'
+              '<td>Unplug Ethernet, turn Wi-Fi back on and test beside the main unit.</td>\n'
+              '<td>How much changes when you use Wi-Fi on that device.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>C. Slow room</td>\n'
+              '<td>Take the same device there. Check which Deco it joins, then repeat.</td>\n'
+              '<td>What changes with location and the route through the mesh.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If you only have a phone, use it for B and C with mobile data off. Leave A blank in the '
+              'worksheet if you have no wired test. The supported app’s internet test is a useful separate '
+              'baseline, but its server or test device can differ. Two Wi-Fi readings alone can’t tell you '
+              'how much speed your provider delivered. Turn mobile data back on after testing.</p>\n'
+              '<p><strong>Speed worksheet</strong><br />\n'
+              'Use Mbps throughout. Compare A with B, then B with C. The larger drop tells you where to '
+              'repeat the test. If you have only a phone, compare B with C.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Location</th>\n'
+              '<th>First reading</th>\n'
+              '<th>Second reading</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>A · Wired, if available</td>\n'
+              '<td>______</td>\n'
+              '<td>______</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>B · Wi-Fi by the main Deco</td>\n'
+              '<td>______</td>\n'
+              '<td>______</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>C · Wi-Fi in the far room</td>\n'
+              '<td>______</td>\n'
+              '<td>______</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<style>#deco-speed-comparison{padding:1rem;border:1px solid '
+              'var(--border-color,#ccc);border-radius:.5rem;text-align:left}#deco-speed-comparison[hidden]{display:none}#deco-speed-comparison '
+              '.deco-speed-meter{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.85rem}#deco-speed-comparison '
+              'label{display:flex;flex-direction:column;gap:.3rem}#deco-speed-comparison '
+              'input{max-width:100%;padding:.65rem;border:1px solid '
+              '#aaa;border-radius:.3rem;font:inherit}#deco-speed-comparison '
+              '.deco-speed-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem '
+              '0}#deco-speed-comparison button{padding:.6rem '
+              '.8rem;border-radius:.4rem;font:inherit;cursor:pointer}#deco-speed-comparison '
+              'output{display:block;margin-top:.5rem;line-height:1.5}</style><div class="guide-figure" '
+              'id="deco-speed-comparison" hidden>\n'
+              '<strong>Compare your readings</strong>\n'
+              '<p>Use Mbps for all three readings. Compare downloads or uploads in one round. Your entries '
+              'stay on this page.</p>\n'
+              '<div class="deco-speed-meter">\n'
+              '<label>A · Wired (optional)<input id="deco-speed-wired" type="number" autocomplete="off" '
+              'step="any" min="0" inputmode="decimal" placeholder="Mbps"></label>\n'
+              '<label>B · Nearby Wi-Fi<input id="deco-speed-nearby" type="number" autocomplete="off" '
+              'step="any" min="0" inputmode="decimal" placeholder="Mbps" required></label>\n'
+              '<label>C · Far room<input id="deco-speed-far" type="number" autocomplete="off" step="any" '
+              'min="0" inputmode="decimal" placeholder="Mbps" required></label>\n'
+              '</div>\n'
+              '<div class="deco-speed-actions"><button type="button" id="deco-speed-compare">Compare '
+              'speeds</button><button type="button" class="reset" '
+              'id="deco-speed-clear">Clear</button></div>\n'
+              '<output id="deco-speed-comparison-result" for="deco-speed-wired deco-speed-nearby '
+              'deco-speed-far" aria-live="polite"></output>\n'
+              '</div>\n'
+              '\n'
+              '<script>(function () {\n'
+              ' const get = id => document.getElementById(id);\n'
+              " const fields = ['deco-speed-wired','deco-speed-nearby','deco-speed-far'].map(get), result = "
+              "get('deco-speed-comparison-result');\n"
+              " const fmt = n => n.toLocaleString('en-US',{maximumFractionDigits:2});\n"
+              ' function compareReadings(a,b,c) {\n'
+              "   if (b === 0) return 'The nearby test shows zero. Check that this device can open a new "
+              "page beside the main Deco and repeat B before comparing rooms.';\n"
+              "   if (a === 0) return 'The wired test shows zero while nearby Wi-Fi works. Recheck the "
+              "Ethernet connection or clear A to compare the two Wi-Fi readings alone.';\n"
+              "   const change = (x,y) => x===y ? 'unchanged' : (Math.abs(x-y)<0.01?'less than "
+              "0.01':fmt(Math.abs(x-y))) + ' Mbps ' + (x>y?'lower':'higher');\n"
+              "   let msg = (a === null ? '' : 'Wired to nearby Wi-Fi was '+change(a,b)+'. ')+'Nearby Wi-Fi "
+              "to the far room was '+change(b,c)+'. ';\n"
+              "   if (c===0) return msg+'Confirm the test device joined the intended Wi-Fi in the far room "
+              "and check the satellite link.';\n"
+              "   if (a!==null && Math.min(a,b,c)>=0.9*Math.max(a,b,c)) return msg+'All three readings are "
+              'within 10% of the fastest result. If even the wired result is low for your plan, check the '
+              "Ethernet links and the connection feeding the main Deco first.';\n"
+              "   if (a===null) return msg+(b>c ? 'Repeat the two Wi-Fi tests. If the gap persists, check "
+              "which Deco serves the far room.' : 'There was no slowdown in the far room on this run. Add A "
+              "to check the wired connection.');\n"
+              '   const first = a-b, second = b-c;\n'
+              "   if (first<=0 && second<=0) return msg+'There was no slowdown between tests. If all three "
+              "are low for your plan, check the connection feeding the main Deco.';\n"
+              "   if (Math.abs(first-second)<0.01) return msg+'Both drops were similar. Repeat the tests, "
+              "then compare another device beside the main Deco.';\n"
+              "   return msg+(first>second?'The larger drop was beside the main Deco. Compare a second "
+              "device there.':'The larger drop was in the far room. Check the linked Deco and its connection "
+              "back to the main unit.')+' Repeat the tests to see whether the difference holds.';\n"
+              ' }\n'
+              ' function run(){\n'
+              "   const invalid = fields.find(f=>!f.validity.valid || (f.value!=='' && "
+              '(!Number.isFinite(f.valueAsNumber)||f.valueAsNumber<0)));\n'
+              "   if(invalid){result.textContent='Enter zero or a positive number for both Wi-Fi tests. The "
+              "wired test can be blank.'; invalid.focus(); return;}\n"
+              "   result.textContent=compareReadings(...fields.map(f=>f.value==='' ? null : "
+              'f.valueAsNumber));\n'
+              ' }\n'
+              " get('deco-speed-compare').addEventListener('click',run);\n"
+              " fields.forEach(f=>{f.addEventListener('input',()=>{result.textContent='';}); "
+              "f.addEventListener('keydown',e=>{if(e.key==='Enter')run();});});\n"
+              ' '
+              "get('deco-speed-clear').addEventListener('click',()=>{fields.forEach(f=>{f.value='';});result.textContent='';fields[0].focus();});\n"
+              " get('deco-speed-comparison').hidden=false;\n"
+              '})();\n'
+              '</script>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/deco-slow-speed-nearby-wifi-test.webp" width="1200" height="675" '
+              'loading="lazy" decoding="async" alt="A person using a laptop beside a mesh node, with the '
+              'Ethernet lead disconnected">\n'
+              '<figcaption>Repeat the test near the main Deco with Wi-Fi enabled and the Ethernet lead '
+              'unplugged.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="read-your-results-like-a-connection-map">Read your results like a connection '
+              'map</h2>\n'
+              '<p>Imagine a home with a 500 Mbps download plan. These example readings show how slow Wi-Fi '
+              'in a back bedroom can have different causes.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>A · Wired</th>\n'
+              '<th>B · Nearby</th>\n'
+              '<th>C · Far room</th>\n'
+              '<th>Where to start</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>94</td>\n'
+              '<td>91</td>\n'
+              '<td>86</td>\n'
+              '<td>Check for a 100 Mbps Ethernet link in the shared path.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>475</td>\n'
+              '<td>86</td>\n'
+              '<td>79</td>\n'
+              '<td>Compare a second Wi-Fi device beside the main Deco.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>475</td>\n'
+              '<td>408</td>\n'
+              '<td>47</td>\n'
+              '<td>Check the far room’s satellite and its connection back to the main unit.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<h3 id="all-three-tests-stop-near-90-to-95-mbps">All three tests stop near 90 to 95 '
+              'Mbps</h3>\n'
+              '<p>If every device stops just under 100 Mbps on a faster plan, look at the Ethernet path '
+              'before moving satellites. A 100 Mbps link in the shared path can limit everything downstream. '
+              'Read the negotiated link speed before blaming the cable; the readings are a clue, not '
+              'proof.</p>\n'
+              '<p>Check the laptop’s <a href="/howto/ethernet-stuck-at-100-mbps/">Ethernet link speed</a>. '
+              'If that link is already gigabit, inspect the other cable between the provider’s box and the '
+              'main Deco; if the hardware offers Ethernet link status, verify its negotiated rate too. '
+              'Replace one cable at a time with a known-good Cat 5e or better cable and repeat A.</p>\n'
+              '<p>Check the exact model on the bottom label, too. For example, the <a '
+              'href="https://static.tp-link.com/upload/product-overview/2026/202612/20261210/Deco%20X55%28US%291.30%261.32_Datasheet.pdf#page=4" '
+              'rel="nofollow noopener" target="_blank">Deco X55 U.S. hardware 1.30 and 1.32 '
+              'specifications</a> list gigabit Ethernet ports. A computer connected through one of those '
+              'ports can’t verify the full speed of a 2 Gbps plan.</p>\n'
+              '<h3 id="ethernet-is-fast-but-wi-fi-is-slow-beside-the-main-unit">Ethernet is fast, but Wi-Fi '
+              'is slow beside the main unit</h3>\n'
+              '<p>Open the Deco app’s client list and tap the test device. Check the band and the linked '
+              'Deco where available. A laptop that’s still using a distant satellite makes B a poor test of '
+              'the main unit.</p>\n'
+              '<p>Compare a second device in the same spot. If only the laptop is slow, look at its Wi-Fi '
+              'adapter, driver and any VPN. Leave work-managed security settings alone. If both are slow, '
+              'check <strong>More → QoS</strong> where available. If the app has a QoS bandwidth setting '
+              'that still lists the speed of an older plan, it may limit the new connection.</p>\n'
+              '<p>Save your current priorities before testing a temporary QoS change. Repeat the same test '
+              'and restore the settings if nothing improves. <a '
+              'href="https://www.tp-link.com/us/support/faq/3670/" rel="nofollow noopener" '
+              'target="_blank">TP-Link’s main Deco speed guide</a> covers other causes.</p>\n'
+              '<h3 id="only-the-far-room-is-slow">Only the far room is slow</h3>\n'
+              '<p>Start with the <a href="/howto/wifi-slow-in-one-room/">two-location Wi-Fi test</a> if the '
+              'device stays on the main Deco. If it joins a satellite, tap that satellite on the map. Check '
+              'whether the connection back to the main unit is wireless or Ethernet.</p>\n'
+              '<p>For a wireless link, move the satellite toward the main unit and test again from the '
+              'original seat. For a wired link, use the <a '
+              'href="/howto/tp-link-deco-ethernet-backhaul/">Deco Ethernet backhaul guide</a> if the app '
+              'still shows Wi-Fi.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/deco-slow-speed-far-room-test.webp" width="1200" height="675" '
+              'loading="lazy" decoding="async" alt="A white mesh node on a shelf just outside a bedroom with '
+              'a laptop on the desk">\n'
+              '<figcaption>Compare the same device in the slow room and check which Deco it connects '
+              'to.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="is-upgrading-the-mesh-likely-to-help">Is upgrading the mesh likely to help?</h2>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Before spending money</th>\n'
+              '<th>What would justify a change?</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>A stays slow even with suitable cables and ports.</td>\n'
+              '<td>Confirm the speed at your provider’s gateway first, using a spare LAN port if available '
+              'and the provider’s supported test method. Don’t unplug a fiber line or disturb settings on a '
+              'modem or ONT. A new satellite can’t increase the speed arriving there.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Only one old device is slow.</td>\n'
+              '<td>Check its adapter limits. A faster mesh can still be held back by that device.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>C improves dramatically with a temporary wired link.</td>\n'
+              '<td>Consider running Ethernet to the satellite before replacing the mesh.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<h2 id="frequently-asked-questions">Frequently asked questions</h2>\n'
+              '<h3 id="why-does-deco-slow-down-only-at-night">Why does Deco slow down only at night?</h3>\n'
+              '<p>Repeat A and C during a busy evening and again when the house is quiet. If A also falls, '
+              'check household uploads and the provider connection. If A holds steady while C drops, '
+              'investigate activity and interference around the satellite.</p>\n'
+              '<h3 id="can-a-speed-test-miss-the-reason-my-calls-freeze">Can a speed test miss the reason my '
+              'calls freeze?</h3>\n'
+              '<p>Yes. A short download test can look fine between interruptions. Note whether anyone else '
+              'loses internet at the same time and whether your device switches units. A brief dropout '
+              'during a call deserves a connection check even when the next speed test looks good.</p>\n'
+              '<hr />\n'
+              '<p><strong>How we checked this guide</strong></p>\n'
+              '<p>We compared TP-Link’s explanation of its speed test with the listed ports on the X55. The '
+              'numbers are worked examples. We didn’t perform hands-on hardware tests.</p>\n'},
     {'slug': 'tp-link-deco-app-not-working',
  'full_toc_labels': True,
  'reference_only': True,

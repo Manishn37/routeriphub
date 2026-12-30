@@ -27,7 +27,7 @@ On a phone, temporarily turn off cellular data while testing so a weak Wi-Fi con
 
 If your mesh system shows which node a device is connected to, record that too. One Wi-Fi name can cover several nodes, so seeing the same name in both rooms doesn't mean your device was talking to the same unit.
 
-If your router or mesh app shows the device’s connected band, record that in each spot. A device can use **5 GHz** near the router and switch to **2.4 GHz** farther away without changing the network name. That can explain a lower result without proving the router is faulty. Leave the band settings unchanged while you compare.
+If your router or mesh app shows the device’s connected band, record that in each spot. A device can use **5 GHz** near the router and switch to **2.4 GHz** farther away without changing the network name. That can explain a lower result without proving the router is faulty. Leave the band settings unchanged while you compare. For a Deco mesh, [compare wired and nearby Wi-Fi speeds first](https://routeriphub.com/howto/tp-link-deco-slow-speed/).
 
 ## What your results tell you
 

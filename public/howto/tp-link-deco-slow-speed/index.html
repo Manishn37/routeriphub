@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TP-Link Deco Slow Speed? Find the Bottleneck First</title>
+  <meta name="description" content="Compare wired and Wi-Fi speeds on TP-Link Deco, check the link to a slow room and identify a cable, device or provider limit before upgrading your mesh.">
+  <link rel="canonical" href="https://routeriphub.com/howto/tp-link-deco-slow-speed/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+
+  <!-- LLM / AI Manifest Discovery -->
+  <link rel="describedby" type="text/markdown" href="/llms.txt">
+  <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full LLM Context">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://routeriphub.com/howto/tp-link-deco-slow-speed/">
+  <meta property="og:title" content="TP-Link Deco Slow Speed? Find the Bottleneck First">
+  <meta property="og:description" content="Compare wired and Wi-Fi speeds on TP-Link Deco, check the link to a slow room and identify a cable, device or provider limit before upgrading your mesh.">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:image" content="https://routeriphub.com/images/howto/deco-slow-speed-main-wired.webp">
+  <meta property="og:image:secure_url" content="https://routeriphub.com/images/howto/deco-slow-speed-main-wired.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:alt" content="A white mesh node with a blue Ethernet lead connected to a laptop">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@RouterIPHub">
+  <meta name="twitter:creator" content="@RouterIPHub">
+  <meta name="twitter:title" content="TP-Link Deco Slow Speed? Find the Bottleneck First">
+  <meta name="twitter:description" content="Compare wired and Wi-Fi speeds on TP-Link Deco, check the link to a slow room and identify a cable, device or provider limit before upgrading your mesh.">
+  <meta name="twitter:image" content="https://routeriphub.com/images/howto/deco-slow-speed-main-wired.webp">
+  <meta name="twitter:image:alt" content="A white mesh node with a blue Ethernet lead connected to a laptop">
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=ac3c09f9">
+  <script src="/js/app.js?v=7c9ce322" defer></script>
+
+  <script type="speculationrules">
+  {
+    "prefetch": [
+      {
+        "where": {
+          "and": [
+            {"href_matches": "/*"},
+            {"not": {"href_matches": "/data/*"}}
+          ]
+        },
+        "eagerness": "moderate"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Structured Data / JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://routeriphub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How-To Guides",
+          "item": "https://routeriphub.com/howto/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TP-Link Deco Slow Speed? Find the Bottleneck First",
+          "item": "https://routeriphub.com/howto/tp-link-deco-slow-speed/"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "TP-Link Deco Slow Speed? Find the Bottleneck First",
+      "description": "Compare wired and Wi-Fi speeds on TP-Link Deco, check the link to a slow room and identify a cable, device or provider limit before upgrading your mesh.",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://routeriphub.com/howto/tp-link-deco-slow-speed/",
+      "datePublished": "2026-12-30T10:13:37+00:00",
+      "dateModified": "2026-12-30T10:13:37+00:00",
+      "author": {
+        "@type": "Organization",
+        "name": "RouterIPHub",
+        "url": "https://routeriphub.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://routeriphub.com/android-chrome-512x512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://www.trustpilot.com/review/routeriphub.com"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "RouterIPHub",
+        "url": "https://routeriphub.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://routeriphub.com/android-chrome-512x512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://www.trustpilot.com/review/routeriphub.com"
+        ]
+      },
+      "image": "https://routeriphub.com/images/howto/deco-slow-speed-main-wired.webp"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does Deco slow down only at night?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Repeat A and C during a busy evening and again when the house is quiet. If A also falls, check household uploads and the provider connection. If A holds steady while C drops, investigate activity and interference around the satellite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a speed test miss the reason my calls freeze?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A short download test can look fine between interruptions. Note whether anyone else loses internet at the same time and whether your device switches units. A brief dropout during a call deserves a connection check even when the next speed test looks good."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <!-- Canonical Vercel Preview Redirect (Bounces *.vercel.app visits to production domain) -->
+  <script>
+    if (location.hostname.indexOf('vercel.app') !== -1) {
+      location.replace('https://routeriphub.com' + location.pathname + location.search + location.hash);
+    }
+  </script>
+
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+  <link data-text-version rel="alternate" type="text/markdown" href="/text/howto/tp-link-deco-slow-speed.md" title="Text version">
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="RouterIPHub Home">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Main Navigation" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Router Brands">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Hardware Brand Categories</span>
+                <a href="/routers/" class="dropdown-all-link">All 252 Models &rarr;</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Explore all 20 Brand Directories</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">ISP Gateways</a></li>
+          <li><a href="/extenders/" class="">Extenders</a></li>
+          <li><a href="/tools/" class="">Tools</a></li>
+          <li><a href="/brands/" class="">Brands</a></li>
+          <li><a href="/ip/" class="">IP Directory</a></li>
+          <li><a href="/howto/" class="active">How to Guide</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Search entire website" title="Search site (Press / or Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Search site...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Mobile Navigation" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Search 252+ models, IPs, tools...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Toggle brand categories list">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Hardware Brand Categories</span>
+                <a class="mobile-router-all-link" href="/routers/">All 252 Models &rarr;</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Explore all 20 Brand Directories &rarr;</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>ISP Gateways</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Extenders</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Tools</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Brands</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/ip/" class=""><span>IP Directory</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/howto/" class="active"><span>How to Guide</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Switch Theme</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Toggle</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumbs Bar -->
+  <div class="breadcrumbs-bar">
+    <div class="container">
+      <nav aria-label="Breadcrumb" class="breadcrumbs">
+        <a href="/">Home</a> <span class="sep">&rsaquo;</span> <a href="/howto/">How-To Guides</a> <span class="sep">&rsaquo;</span> <span aria-current="page">TP-Link Deco Slow Speed? Find the Bottleneck First</span>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container" style="padding-top: 2.25rem; padding-bottom: 4rem;">
+    <div class="post-layout">
+      <article class="prose post-main-content">
+        <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.75rem;">
+          <span class="guide-category-badge">Wi-Fi &amp; Mesh</span>
+          <span style="font-size: 0.85rem; color: var(--text-muted);">8 min read &bull; <a href="/howto/">All Setup Guides</a></span>
+        </div>
+
+        <h1>TP-Link Deco Slow Speed? Find the Bottleneck First</h1>
+        <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="/text/howto/tp-link-deco-slow-speed.md">Text version</a></p>
+
+
+        <p>To find out why your TP-Link Deco is slow, compare a wired test at the main Deco with Wi-Fi tests beside it and in the slow room. Keep the test device and server the same where possible. The first consistent drop points to the link worth checking before buying new equipment.</p>
+<figure class="guide-figure">
+<img src="/images/howto/deco-slow-speed-main-wired.webp" width="1200" height="675" fetchpriority="high" decoding="async" alt="A white mesh node with a blue Ethernet lead connected to a laptop">
+<figcaption>Start with a wired test at the main Deco. The illustration shows the test connection, not a particular speed result.</figcaption>
+</figure>
+
+<h2  id="why-does-the-deco-app-say-900-mbps-when-my-phone-gets-90">Why does the Deco app say 900 Mbps when my phone gets 90?</h2>
+<p>On supported models and main-unit hardware/firmware versions, <strong>Test Internet Speed</strong> in the Deco app measures the internet connection reaching the main unit. Your phone has another link to cross. If you’re upstairs, the connection between the main unit and the satellite is part of the trip too.</p>
+<p><a href="https://www.tp-link.com/us/support/faq/1462/" rel="nofollow noopener" target="_blank">TP-Link explains what its built-in test measures</a>. If your model doesn’t have that button, a laptop plugged into the main unit gives you a useful starting point. The app’s built-in tool uses a third-party speed test that may collect your IP address, as described in the app’s privacy notice.</p>
+<h2  id="run-three-speed-tests-in-the-same-session">Run three speed tests in the same session</h2>
+<p>Pause cloud backups and large downloads. Pick one speed test service and, if possible, one server. Run each test twice, one at a time. Record upload as well as download if your problem is a frozen video call.</p>
+<div class="table-responsive"><table class="data-table">
+<thead>
+<tr class="header">
+<th>Test</th>
+<th>How to run it</th>
+<th>What it checks</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A. Main Deco, wired</td>
+<td>Plug into a spare LAN port and switch off the laptop’s Wi-Fi.</td>
+<td>The internet connection through the main unit, cable and laptop adapter.</td>
+</tr>
+<tr class="even">
+<td>B. Main Deco, wireless</td>
+<td>Unplug Ethernet, turn Wi-Fi back on and test beside the main unit.</td>
+<td>How much changes when you use Wi-Fi on that device.</td>
+</tr>
+<tr class="odd">
+<td>C. Slow room</td>
+<td>Take the same device there. Check which Deco it joins, then repeat.</td>
+<td>What changes with location and the route through the mesh.</td>
+</tr>
+</tbody>
+</table></div>
+<p>If you only have a phone, use it for B and C with mobile data off. Leave A blank in the worksheet if you have no wired test. The supported app’s internet test is a useful separate baseline, but its server or test device can differ. Two Wi-Fi readings alone can’t tell you how much speed your provider delivered. Turn mobile data back on after testing.</p>
+<p><strong>Speed worksheet</strong><br />
+Use Mbps throughout. Compare A with B, then B with C. The larger drop tells you where to repeat the test. If you have only a phone, compare B with C.</p>
+<div class="table-responsive"><table class="data-table">
+<thead>
+<tr class="header">
+<th>Location</th>
+<th>First reading</th>
+<th>Second reading</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A · Wired, if available</td>
+<td>______</td>
+<td>______</td>
+</tr>
+<tr class="even">
+<td>B · Wi-Fi by the main Deco</td>
+<td>______</td>
+<td>______</td>
+</tr>
+<tr class="odd">
+<td>C · Wi-Fi in the far room</td>
+<td>______</td>
+<td>______</td>
+</tr>
+</tbody>
+</table></div>
+<style>#deco-speed-comparison{padding:1rem;border:1px solid var(--border-color,#ccc);border-radius:.5rem;text-align:left}#deco-speed-comparison[hidden]{display:none}#deco-speed-comparison .deco-speed-meter{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.85rem}#deco-speed-comparison label{display:flex;flex-direction:column;gap:.3rem}#deco-speed-comparison input{max-width:100%;padding:.65rem;border:1px solid #aaa;border-radius:.3rem;font:inherit}#deco-speed-comparison .deco-speed-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0}#deco-speed-comparison button{padding:.6rem .8rem;border-radius:.4rem;font:inherit;cursor:pointer}#deco-speed-comparison output{display:block;margin-top:.5rem;line-height:1.5}</style><div class="guide-figure" id="deco-speed-comparison" hidden>
+<strong>Compare your readings</strong>
+<p>Use Mbps for all three readings. Compare downloads or uploads in one round. Your entries stay on this page.</p>
+<div class="deco-speed-meter">
+<label>A · Wired (optional)<input id="deco-speed-wired" type="number" autocomplete="off" step="any" min="0" inputmode="decimal" placeholder="Mbps"></label>
+<label>B · Nearby Wi-Fi<input id="deco-speed-nearby" type="number" autocomplete="off" step="any" min="0" inputmode="decimal" placeholder="Mbps" required></label>
+<label>C · Far room<input id="deco-speed-far" type="number" autocomplete="off" step="any" min="0" inputmode="decimal" placeholder="Mbps" required></label>
+</div>
+<div class="deco-speed-actions"><button type="button" id="deco-speed-compare">Compare speeds</button><button type="button" class="reset" id="deco-speed-clear">Clear</button></div>
+<output id="deco-speed-comparison-result" for="deco-speed-wired deco-speed-nearby deco-speed-far" aria-live="polite"></output>
+</div>
+
+<script>(function () {
+ const get = id => document.getElementById(id);
+ const fields = ['deco-speed-wired','deco-speed-nearby','deco-speed-far'].map(get), result = get('deco-speed-comparison-result');
+ const fmt = n => n.toLocaleString('en-US',{maximumFractionDigits:2});
+ function compareReadings(a,b,c) {
+   if (b === 0) return 'The nearby test shows zero. Check that this device can open a new page beside the main Deco and repeat B before comparing rooms.';
+   if (a === 0) return 'The wired test shows zero while nearby Wi-Fi works. Recheck the Ethernet connection or clear A to compare the two Wi-Fi readings alone.';
+   const change = (x,y) => x===y ? 'unchanged' : (Math.abs(x-y)<0.01?'less than 0.01':fmt(Math.abs(x-y))) + ' Mbps ' + (x>y?'lower':'higher');
+   let msg = (a === null ? '' : 'Wired to nearby Wi-Fi was '+change(a,b)+'. ')+'Nearby Wi-Fi to the far room was '+change(b,c)+'. ';
+   if (c===0) return msg+'Confirm the test device joined the intended Wi-Fi in the far room and check the satellite link.';
+   if (a!==null && Math.min(a,b,c)>=0.9*Math.max(a,b,c)) return msg+'All three readings are within 10% of the fastest result. If even the wired result is low for your plan, check the Ethernet links and the connection feeding the main Deco first.';
+   if (a===null) return msg+(b>c ? 'Repeat the two Wi-Fi tests. If the gap persists, check which Deco serves the far room.' : 'There was no slowdown in the far room on this run. Add A to check the wired connection.');
+   const first = a-b, second = b-c;
+   if (first<=0 && second<=0) return msg+'There was no slowdown between tests. If all three are low for your plan, check the connection feeding the main Deco.';
+   if (Math.abs(first-second)<0.01) return msg+'Both drops were similar. Repeat the tests, then compare another device beside the main Deco.';
+   return msg+(first>second?'The larger drop was beside the main Deco. Compare a second device there.':'The larger drop was in the far room. Check the linked Deco and its connection back to the main unit.')+' Repeat the tests to see whether the difference holds.';
+ }
+ function run(){
+   const invalid = fields.find(f=>!f.validity.valid || (f.value!=='' && (!Number.isFinite(f.valueAsNumber)||f.valueAsNumber<0)));
+   if(invalid){result.textContent='Enter zero or a positive number for both Wi-Fi tests. The wired test can be blank.'; invalid.focus(); return;}
+   result.textContent=compareReadings(...fields.map(f=>f.value==='' ? null : f.valueAsNumber));
+ }
+ get('deco-speed-compare').addEventListener('click',run);
+ fields.forEach(f=>{f.addEventListener('input',()=>{result.textContent='';}); f.addEventListener('keydown',e=>{if(e.key==='Enter')run();});});
+ get('deco-speed-clear').addEventListener('click',()=>{fields.forEach(f=>{f.value='';});result.textContent='';fields[0].focus();});
+ get('deco-speed-comparison').hidden=false;
+})();
+</script>
+
+<figure class="guide-figure">
+<img src="/images/howto/deco-slow-speed-nearby-wifi-test.webp" width="1200" height="675" loading="lazy" decoding="async" alt="A person using a laptop beside a mesh node, with the Ethernet lead disconnected">
+<figcaption>Repeat the test near the main Deco with Wi-Fi enabled and the Ethernet lead unplugged.</figcaption>
+</figure>
+<h2  id="read-your-results-like-a-connection-map">Read your results like a connection map</h2>
+<p>Imagine a home with a 500 Mbps download plan. These example readings show how slow Wi-Fi in a back bedroom can have different causes.</p>
+<div class="table-responsive"><table class="data-table">
+<thead>
+<tr class="header">
+<th>A · Wired</th>
+<th>B · Nearby</th>
+<th>C · Far room</th>
+<th>Where to start</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>94</td>
+<td>91</td>
+<td>86</td>
+<td>Check for a 100 Mbps Ethernet link in the shared path.</td>
+</tr>
+<tr class="even">
+<td>475</td>
+<td>86</td>
+<td>79</td>
+<td>Compare a second Wi-Fi device beside the main Deco.</td>
+</tr>
+<tr class="odd">
+<td>475</td>
+<td>408</td>
+<td>47</td>
+<td>Check the far room’s satellite and its connection back to the main unit.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="all-three-tests-stop-near-90-to-95-mbps">All three tests stop near 90 to 95 Mbps</h3>
+<p>If every device stops just under 100 Mbps on a faster plan, look at the Ethernet path before moving satellites. A 100 Mbps link in the shared path can limit everything downstream. Read the negotiated link speed before blaming the cable; the readings are a clue, not proof.</p>
+<p>Check the laptop’s <a href="/howto/ethernet-stuck-at-100-mbps/">Ethernet link speed</a>. If that link is already gigabit, inspect the other cable between the provider’s box and the main Deco; if the hardware offers Ethernet link status, verify its negotiated rate too. Replace one cable at a time with a known-good Cat 5e or better cable and repeat A.</p>
+<p>Check the exact model on the bottom label, too. For example, the <a href="https://static.tp-link.com/upload/product-overview/2026/202612/20261210/Deco%20X55%28US%291.30%261.32_Datasheet.pdf#page=4" rel="nofollow noopener" target="_blank">Deco X55 U.S. hardware 1.30 and 1.32 specifications</a> list gigabit Ethernet ports. A computer connected through one of those ports can’t verify the full speed of a 2 Gbps plan.</p>
+<h3 id="ethernet-is-fast-but-wi-fi-is-slow-beside-the-main-unit">Ethernet is fast, but Wi-Fi is slow beside the main unit</h3>
+<p>Open the Deco app’s client list and tap the test device. Check the band and the linked Deco where available. A laptop that’s still using a distant satellite makes B a poor test of the main unit.</p>
+<p>Compare a second device in the same spot. If only the laptop is slow, look at its Wi-Fi adapter, driver and any VPN. Leave work-managed security settings alone. If both are slow, check <strong>More → QoS</strong> where available. If the app has a QoS bandwidth setting that still lists the speed of an older plan, it may limit the new connection.</p>
+<p>Save your current priorities before testing a temporary QoS change. Repeat the same test and restore the settings if nothing improves. <a href="https://www.tp-link.com/us/support/faq/3670/" rel="nofollow noopener" target="_blank">TP-Link’s main Deco speed guide</a> covers other causes.</p>
+<h3 id="only-the-far-room-is-slow">Only the far room is slow</h3>
+<p>Start with the <a href="/howto/wifi-slow-in-one-room/">two-location Wi-Fi test</a> if the device stays on the main Deco. If it joins a satellite, tap that satellite on the map. Check whether the connection back to the main unit is wireless or Ethernet.</p>
+<p>For a wireless link, move the satellite toward the main unit and test again from the original seat. For a wired link, use the <a href="/howto/tp-link-deco-ethernet-backhaul/">Deco Ethernet backhaul guide</a> if the app still shows Wi-Fi.</p>
+
+<figure class="guide-figure">
+<img src="/images/howto/deco-slow-speed-far-room-test.webp" width="1200" height="675" loading="lazy" decoding="async" alt="A white mesh node on a shelf just outside a bedroom with a laptop on the desk">
+<figcaption>Compare the same device in the slow room and check which Deco it connects to.</figcaption>
+</figure>
+<h2  id="is-upgrading-the-mesh-likely-to-help">Is upgrading the mesh likely to help?</h2>
+<div class="table-responsive"><table class="data-table">
+<thead>
+<tr class="header">
+<th>Before spending money</th>
+<th>What would justify a change?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A stays slow even with suitable cables and ports.</td>
+<td>Confirm the speed at your provider’s gateway first, using a spare LAN port if available and the provider’s supported test method. Don’t unplug a fiber line or disturb settings on a modem or ONT. A new satellite can’t increase the speed arriving there.</td>
+</tr>
+<tr class="even">
+<td>Only one old device is slow.</td>
+<td>Check its adapter limits. A faster mesh can still be held back by that device.</td>
+</tr>
+<tr class="odd">
+<td>C improves dramatically with a temporary wired link.</td>
+<td>Consider running Ethernet to the satellite before replacing the mesh.</td>
+</tr>
+</tbody>
+</table></div>
+<h2  id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="why-does-deco-slow-down-only-at-night">Why does Deco slow down only at night?</h3>
+<p>Repeat A and C during a busy evening and again when the house is quiet. If A also falls, check household uploads and the provider connection. If A holds steady while C drops, investigate activity and interference around the satellite.</p>
+<h3 id="can-a-speed-test-miss-the-reason-my-calls-freeze">Can a speed test miss the reason my calls freeze?</h3>
+<p>Yes. A short download test can look fine between interruptions. Note whether anyone else loses internet at the same time and whether your device switches units. A brief dropout during a call deserves a connection check even when the next speed test looks good.</p>
+<hr />
+<p><strong>How we checked this guide</strong></p>
+<p>We compared TP-Link’s explanation of its speed test with the listed ports on the X55. The numbers are worked examples. We didn’t perform hands-on hardware tests.</p>
+
+
+        <div class="byline-meta-card">
+          <div class="byline-author-group">
+            <div class="byline-avatar">VB</div>
+            <div class="byline-text">
+              <div class="byline-line-1">
+                <span class="byline-role">Site Owner</span>
+                <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
+                <span class="byline-badge">12+ Yrs Exp</span>
+              </div>
+              <div class="byline-line-2">Senior Technical Support &amp; Network Engineer</div>
+            </div>
+          </div>
+          <div class="byline-divider"></div>
+          <div class="byline-review-group">
+            <span class="byline-role">Sources</span>
+            <span class="byline-name">TP-Link support documentation</span>
+          </div>
+          <div class="byline-divider"></div>
+          <div class="byline-date-group">
+            <span class="byline-role">Updated</span>
+            <time datetime="2026-12-30" class="byline-date">Dec 30, 2026</time>
+          </div>
+        </div>
+
+        <nav class="guide-post-nav" aria-label="Guide Post Navigation">
+
+
+        <a href="/howto/tp-link-deco-app-not-working/" class="guide-nav-card" style="text-align: right;">
+          <span class="guide-nav-label">Next Guide &rarr;</span>
+          <span class="guide-nav-title">TP-Link Deco App Not Working? Fix Login and Setup Errors</span>
+        </a>
+        </nav>
+
+
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      <div style="margin-top: 3rem; padding-top: 1.75rem; border-top: 1px solid var(--border-color);">
+        <div style="margin-bottom: 1.5rem;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem;">
+            Default Gateway Directories &amp; Subnets
+          </h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+            Access login sheets and diagnostic consoles for major RFC 1918 private gateway subnets:
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a href="/ip/192-168-1-1/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.1.1 Gateway Hub &rarr;</a><a href="/ip/192-168-0-1/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.0.1 Gateway Hub &rarr;</a><a href="/ip/10-0-0-1/" class="btn btn-secondary" style="font-size: 0.85rem;">10.0.0.1 Gateway Hub &rarr;</a><a href="/ip/192-168-1-254/" class="btn btn-secondary" style="font-size: 0.85rem;">192.168.1.254 Gateway Hub &rarr;</a><a href="/ip/" class="btn btn-secondary" style="font-size: 0.85rem;">All Gateway IPs Directory &rarr;</a>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 1.5rem;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem;">
+            Router Manufacturer Portals
+          </h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+            Browse factory default credentials, setup guides, and model databases by brand:
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a href="/brands/netgear/" class="btn btn-secondary" style="font-size: 0.85rem;">Netgear Routers &rarr;</a><a href="/brands/tp-link/" class="btn btn-secondary" style="font-size: 0.85rem;">TP-Link Routers &rarr;</a><a href="/brands/asus/" class="btn btn-secondary" style="font-size: 0.85rem;">ASUS Routers &rarr;</a><a href="/brands/linksys/" class="btn btn-secondary" style="font-size: 0.85rem;">Linksys Routers &rarr;</a><a href="/brands/cisco/" class="btn btn-secondary" style="font-size: 0.85rem;">Cisco Routers &rarr;</a><a href="/brands/d-link/" class="btn btn-secondary" style="font-size: 0.85rem;">D-Link Routers &rarr;</a><a href="/brands/" class="btn btn-secondary" style="font-size: 0.85rem;">All Brand Hubs &rarr;</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem;">
+            Free Networking Diagnostics &amp; Tools
+          </h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a href="/tools/detect-gateway/" class="btn btn-secondary" style="font-size: 0.85rem;">Auto-Detect Gateway &rarr;</a><a href="/tools/subnet-calculator/" class="btn btn-secondary" style="font-size: 0.85rem;">Subnet Calculator &rarr;</a><a href="/tools/wifi-qr-code/" class="btn btn-secondary" style="font-size: 0.85rem;">Wi-Fi QR Code Generator &rarr;</a><a href="/find-router-ip/" class="btn btn-secondary" style="font-size: 0.85rem;">Find Router IP &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      </article>
+
+      <aside class="post-sidebar" aria-label="Article Sidebar and Quick Navigation">
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h7"/></svg>
+            Table of Contents
+          </h3>
+          <ul class="sidebar-toc-list">
+            <li><a href="#why-does-the-deco-app-say-900-mbps-when-my-phone-gets-90">Why does the Deco app say 900 Mbps when my phone gets 90?</a></li><li><a href="#run-three-speed-tests-in-the-same-session">Run three speed tests in the same session</a></li><li><a href="#read-your-results-like-a-connection-map">Read your results like a connection map</a></li><li><a href="#is-upgrading-the-mesh-likely-to-help">Is upgrading the mesh likely to help?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+            Top Gateway Logins
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/ip/192-168-1-1/"><span>Netgear / Asus / Linksys</span> <span class="sidebar-gateway-pill">192.168.1.1</span></a></li>
+            <li><a href="/ip/192-168-0-1/"><span>TP-Link / D-Link</span> <span class="sidebar-gateway-pill">192.168.0.1</span></a></li>
+            <li><a href="/ip/10-0-0-1/"><span>Xfinity xFi / Comcast</span> <span class="sidebar-gateway-pill">10.0.0.1</span></a></li>
+            <li><a href="/ip/192-168-1-254/"><span>AT&amp;T Fiber (BGW)</span> <span class="sidebar-gateway-pill">192.168.1.254</span></a></li>
+            <li><a href="/ip/192-168-2-1/"><span>Sagemcom / Bell</span> <span class="sidebar-gateway-pill">192.168.2.1</span></a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            Diagnostic Tools
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/tools/wifi-qr-code/"><span>Wi-Fi QR Code Generator</span> &rarr;</a></li>
+            <li><a href="/tools/subnet-calculator/"><span>CIDR Subnet Calculator</span> &rarr;</a></li>
+            <li><a href="/find-router-ip/"><span>Find My Router Gateway IP</span> &rarr;</a></li>
+            <li><a href="/tools/dns-propagation/"><span>DNS Propagation Checker</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            Related Guides
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/howto/tp-link-deco-app-not-working/"><span>TP-Link Deco App Not Working? Fix Login and Setup Errors</span> &rarr;</a></li><li><a href="/howto/tp-link-deco-keeps-disconnecting/"><span>TP-Link Deco Keeps Disconnecting? Find Which Unit Is Failing</span> &rarr;</a></li><li><a href="/howto/pldt-home-wifi-settings-missing/"><span>PLDT Home Wi-Fi Settings Missing After Login?</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+
+
+      </aside>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="RouterIPHub Home">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Open reference platform for router default gateway IPs, factory credentials, LED diagnostics, and networking utilities.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Router Directory (252 Models)</a></li>
+          <li><a href="/extenders/">Wi-Fi Extenders &amp; Repeaters</a></li>
+          <li><a href="/brands/">Hardware Brands (20)</a></li>
+          <li><a href="/isp/">ISP Gateway Portals</a></li>
+          <li><a href="/tools/">Interactive Tools</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Review RouterIPHub on Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Review us on <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Popular Gateway IPs</p>
+        <ul class="footer-links">
+          <li><a href="/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/ip/192-168-1-250/">192.168.1.250 (Netgear Extenders)</a></li>
+          <li><a href="/ip/">All Gateway IPs &rarr;</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnostics &amp; Guides</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Find Router IP on Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Find Router IP on macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Find Router IP on Mobile</a></li>
+          <li><a href="/howto/">How-To Setup Guides</a></li>
+          <li><a href="/tools/subnet-calculator/">Subnet Calculator</a></li>
+          <li><a href="/tools/router-password-generator/">Password Generator</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Open Data &amp; Developers</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Open-Source Router Dataset (GitHub)</a></li>
+          <li><a href="/developers/">Developer API &amp; Datasets</a></li>
+          <li><a href="/data/routers.json" download>routers.json (REST API)</a></li>
+          <li><a href="/llms.txt">llms.txt (AI Directory)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (Direct Dataset)</a></li>
+          <li><a href="/sitemap.xml">XML Sitemap Index</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">About &amp; Test Lab</a>
+      <a href="/authors/">Editorial Team</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Editorial Policy</a>
+      <a href="/contact/">Contact &amp; Corrections</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Trustpilot Reviews
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 RouterIPHub. All rights reserved. Open data licensed under CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Independent technical reference. All trademarks belong to their respective owners.</div>
+    </div>
+  </footer>
+
+  <!-- Interaction-Deferred Support Chat Widget (Zero Initial CORS/TBT Impact) -->
+  <script type="text/javascript">
+  (function(){
+    var loaded = false;
+    function loadTawk() {
+      if (loaded) return;
+      loaded = true;
+      window.Tawk_API = window.Tawk_API || {};
+      window.Tawk_LoadStart = new Date();
+      var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+      s1.async = true;
+      s1.src = 'https://embed.tawk.to/6af46cbb33168a3c42864ac2/1k75chg69';
+      s1.charset = 'UTF-8';
+      s0.parentNode.insertBefore(s1, s0);
+    }
+    ['pointerdown', 'keydown', 'scroll'].forEach(function(evt) {
+      window.addEventListener(evt, loadTawk, { once: true, passive: true });
+    });
+  })();
+  </script>
+</body>
+</html>

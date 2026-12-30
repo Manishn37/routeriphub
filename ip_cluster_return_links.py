@@ -389,3 +389,14 @@ LINKS += [('/howto/tp-link-deco-app-not-working/',
   'Use the account that manages the network. Reconnect devices when you save a changed password.',
   'Use the account that manages the network. Reconnect devices when you save a changed password.  If you '
   'can’t sign in, see <a href="/howto/tp-link-deco-app-not-working/">how to fix the Deco app</a>.')]
+
+LINKS += [('/howto/tp-link-deco-slow-speed/',
+  '/howto/wifi-slow-in-one-room/',
+  'Leave the band settings unchanged while you compare.',
+  'Leave the band settings unchanged while you compare.  For a Deco mesh, <a '
+  'href="/howto/tp-link-deco-slow-speed/">compare wired and nearby Wi-Fi speeds first</a>.'),
+ ('/howto/tp-link-deco-slow-speed/',
+  '/howto/tp-link-deco-ethernet-backhaul/',
+  'Use the same test server if you can.',
+  'Use the same test server if you can.  For a full comparison, follow the <a '
+  'href="/howto/tp-link-deco-slow-speed/">three-test Deco speed guide</a>.')]

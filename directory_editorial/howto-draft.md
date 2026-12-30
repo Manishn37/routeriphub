@@ -107,6 +107,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Access TP-Link Deco without the app](https://routeriphub.com/howto/access-tp-link-deco-without-app/) | Check whether your configured Deco supports local browser management and export a system log. |
 | [Deco keeps disconnecting](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/) | Use a wired reference to isolate the main unit, satellite link or roaming issue. |
 | [Fix the Deco app](https://routeriphub.com/howto/tp-link-deco-app-not-working/) | Separate account sign-in failures from new-device and working-mesh discovery. |
+| [Deco internet speed tests](https://routeriphub.com/howto/tp-link-deco-slow-speed/) | Compare wired, nearby Wi-Fi and far-room readings before upgrading. |
 
 ### Firmware and security
 

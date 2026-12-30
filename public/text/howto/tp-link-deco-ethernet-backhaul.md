@@ -45,7 +45,7 @@ If the satellite stays on Ethernet with the short cable but drops back to Wi-Fi 
 
 ## If it already shows Ethernet but upstairs is still slow
 
-Run the same speed test on the same device beside the main Deco and beside the upstairs unit. Use the same test server if you can. If the app shows which node your test device is connected to, verify that it has switched upstairs before comparing results.
+Run the same speed test on the same device beside the main Deco and beside the upstairs unit. Use the same test server if you can. For a full comparison, follow the [three-test Deco speed guide](https://routeriphub.com/howto/tp-link-deco-slow-speed/). If the app shows which node your test device is connected to, verify that it has switched upstairs before comparing results.
 
 If upstairs Wi-Fi is still slower and you have a laptop with Ethernet plus a free port on the satellite, run one more test by cable. Turn the laptop’s Wi-Fi off briefly to confirm it’s using the cable. If the wired test is faster, focus on the wireless link to your device. If the wired test is slow too, compare the wired result at the main Deco before blaming upstairs coverage.
 
