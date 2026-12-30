@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 95 guide posts
+Showing 96 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -114,6 +114,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Deco Access Point mode](https://routeriphub.com/howto/tp-link-deco-access-point-mode/) | Keep the existing router in charge and verify the client gateway. |
 | [One device won’t connect to Deco](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/) | Check one client’s Wi-Fi settings before changing the mesh. |
 | [Deco Wi-Fi 7 MLO troubleshooting](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/) | Verify model/client support and compare regular and MLO Wi-Fi. |
+| [Separate 2.4 GHz and 5 GHz Wi-Fi](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/) | Choose which band retains the old name, then check both names after saving. |
 
 ### Firmware and security
 
@@ -159,6 +160,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Phone Wi-Fi list showing MapleHome and MapleHome-5 beside a home router]](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/)
+
+Wi-Fi Bands Wi-Fi & Mesh • Dec 30, 2026 • 5 min read • RouterIPHub
+
+## [How to Separate 2.4 GHz and 5 GHz Wi-Fi Networks](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/)
+
+Separate 2.4 GHz and 5 GHz Wi-Fi on your router. Learn which band should keep the old name and what to check if you still see one network after saving.
+
+2.4 GHz5 GHzSmart ConnectSSID
+
+ [Read Full Guide →](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/)
 
 [[Image: Chrome privacy warning for https://192.168.1.1 with NET::ERR_CERT_AUTHORITY_INVALID]](https://routeriphub.com/howto/router-login-connection-not-private/)
 

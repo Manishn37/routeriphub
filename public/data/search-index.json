@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Separate 2.4 GHz and 5 GHz Wi-Fi Networks",
+    "category": "Setup Guide",
+    "badge": "Wi-Fi Bands",
+    "url": "/howto/separate-2-4-ghz-and-5-ghz-wifi/",
+    "snippet": "Separate 2.4 GHz and 5 GHz Wi-Fi on your router. Learn which band should keep the old name and what to check if you still see one network after saving.",
+    "keywords": "how to separate 2.4 ghz and 5 ghz wi-fi networks separate 2 4 ghz and 5 ghz wifi 2.4 ghz 5 ghz smart connect ssid"
+  },
+  {
     "title": "Router Login Page Shows \u201cYour Connection Is Not Private\u201d",
     "category": "Setup Guide",
     "badge": "Browser Security",

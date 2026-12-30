@@ -39,7 +39,7 @@ Use a LAN connection if you need to stay connected while changing Wi-Fi.
 | Check whether a band is broadcasting | Enable Wireless Radio and the band name |
 | Make a separate network for visitors | Guest Network |
 
-If you only need a new password, leave the radio, channel and security mode alone. Follow the [Wi-Fi password change guide](https://routeriphub.com/howto/change-wifi-password/) for help updating devices afterward.
+If you only need a new password, leave the radio, channel and security mode alone. If the goal is separate names, follow the dedicated [2.4 GHz and 5 GHz Wi-Fi guide](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/). Follow the [Wi-Fi password change guide](https://routeriphub.com/howto/change-wifi-password/) for help updating devices afterward.
 
 ### Why is there only one network name?
 

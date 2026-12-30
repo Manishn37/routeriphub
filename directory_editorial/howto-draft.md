@@ -113,6 +113,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Deco Access Point mode](https://routeriphub.com/howto/tp-link-deco-access-point-mode/) | Keep the existing router in charge and verify the client gateway. |
 | [One device won’t connect to Deco](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/) | Check one client’s Wi-Fi settings before changing the mesh. |
 | [Deco Wi-Fi 7 MLO troubleshooting](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/) | Verify model/client support and compare regular and MLO Wi-Fi. |
+| [Separate 2.4 GHz and 5 GHz Wi-Fi](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/) | Choose which band retains the old name, then check both names after saving. |
 
 ### Firmware and security
 

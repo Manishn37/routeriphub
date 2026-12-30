@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/separate-2-4-ghz-and-5-ghz-wifi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/separate-2-4-ghz-and-5-ghz-wifi.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/router-login-connection-not-private/",
       "has": [
         {
@@ -7415,6 +7427,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/router-login-connection-not-private/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/separate-2-4-ghz-and-5-ghz-wifi/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/separate-2-4-ghz-and-5-ghz-wifi.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/>; rel=\"canonical\""
         }
       ]
     }

@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [How to Separate 2.4 GHz and 5 GHz Wi-Fi Networks](https://routeriphub.com/text/howto/separate-2-4-ghz-and-5-ghz-wifi.md) ([HTML](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/))
 - [Router Login Page Shows “Your Connection Is Not Private”](https://routeriphub.com/text/howto/router-login-connection-not-private.md) ([HTML](https://routeriphub.com/howto/router-login-connection-not-private/))
 - [TP-Link Deco Wi-Fi 7 MLO Not Working? Fix Connection Drops](https://routeriphub.com/text/howto/tp-link-deco-wifi-7-mlo-not-working.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/))
 - [One Device Won’t Connect to Deco Wi-Fi? Check These Settings](https://routeriphub.com/text/howto/one-device-wont-connect-deco-wifi.md) ([HTML](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/))

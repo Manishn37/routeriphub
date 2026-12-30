@@ -414,6 +414,187 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'separate-2-4-ghz-and-5-ghz-wifi',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'TP-Link and Apple wireless support documentation',
+ 'body_only': True,
+ 'faqs': [('Do different Wi-Fi names keep devices apart?',
+           'Two names can still lead to the same home network. For visitors, use a guest network with local '
+           'access restricted and test whether a guest device can reach your printer.'),
+          ('Can I combine the bands again?',
+           'Yes, if your router supports it. Restore the original name and security settings and turn Smart '
+           'Connect back on. Devices that saved only the temporary name may need to rejoin. With a '
+           'compatible 6 GHz network, restoring the shared name can also restore the full compatibility '
+           'described in Apple’s guidance above.')],
+ 'url': '/howto/separate-2-4-ghz-and-5-ghz-wifi/',
+ 'anchor_id': 'separate-2-4-ghz-and-5-ghz-wifi',
+ 'featured': False,
+ 'badge': 'Wi-Fi Bands',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'How to Separate 2.4 GHz and 5 GHz Wi-Fi Networks',
+ 'meta_desc': 'Separate 2.4 GHz and 5 GHz Wi-Fi on your router. Learn which band should keep the old name '
+              'and what to check if you still see one network after saving.',
+ 'headline': 'How to Separate 2.4 GHz and 5 GHz Wi-Fi Networks',
+ 'short_title': 'How to Separate 2.4 GHz and 5 GHz Wi-Fi Networks',
+ 'excerpt': 'Separate 2.4 GHz and 5 GHz Wi-Fi on your router. Learn which band should keep the old name and '
+            'what to check if you still see one network after saving.',
+ 'date_published': '2026-12-30',
+ 'date_modified': '2026-12-30',
+ 'publish_timestamp': '2026-12-30T14:30:00+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['2.4 GHz', '5 GHz', 'Smart Connect', 'SSID'],
+ 'image': '/images/howto/separate-wifi-bands-phone-ssid-list.webp',
+ 'image_alt': 'Phone Wi-Fi list showing MapleHome and MapleHome-5 beside a home router',
+ 'inline_hero': True,
+ 'image_width': 1200,
+ 'image_height': 675,
+ 'body_html': '<p>Turn off <strong>Smart Connect</strong> or the setting that combines Wi-Fi bands, then '
+              'give 2.4 GHz and 5 GHz different network names. Save both names and check them on a dual-band '
+              'phone. Some routers keep the same name on both bands even after you turn Smart Connect '
+              'off.</p>\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/separate-wifi-bands-phone-ssid-list.webp" width="1200" height="675" '
+              'fetchpriority="high" decoding="async" alt="Phone Wi-Fi list showing MapleHome and MapleHome-5 '
+              'beside a home router">\n'
+              '<figcaption>Check whether both Wi-Fi names appear after saving.</figcaption>\n'
+              '</figure>\n'
+              '\n'
+              '<p>Before splitting, check whether you use Wi-Fi 6E or Wi-Fi 7 with the 6 GHz band. <a '
+              'href="https://support.apple.com/en-us/102285" rel="nofollow noopener" target="_blank">Apple’s '
+              'compatibility guidance</a> recommends a shared name on all three bands. Separate names can '
+              'limit compatibility on supported Apple devices; try the temporary setup option first if you '
+              'only need to connect one accessory.</p>\n'
+              '<h2 id="which-band-should-keep-the-old-name">Which band should keep the old name?</h2>\n'
+              '<p>If you already have a dozen smart plugs on <code>MapleHome</code>, keep that name and '
+              'password on 2.4 GHz. Rename only the 5 GHz band to <code>MapleHome-5</code>. You can move a '
+              'handful of laptops and phones without setting up every plug again, provided the 2.4 GHz '
+              'security and password stay compatible.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you want to keep connected</th>\n'
+              '<th>Name to leave alone</th>\n'
+              '<th>Change this one</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Existing 2.4 GHz lights and plugs</td>\n'
+              '<td>2.4 GHz</td>\n'
+              '<td>Give 5 GHz a new name</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Laptops that should stay on 5 GHz</td>\n'
+              '<td>5 GHz</td>\n'
+              '<td>Give 2.4 GHz a new name and reconnect older devices</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>A single new accessory during setup</td>\n'
+              '<td>Both, if possible</td>\n'
+              '<td>Try a temporary 2.4 GHz setup option first</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If you only need to <a href="/howto/smart-plug-wont-connect-2-4-ghz-wifi/">pair one smart '
+              'plug</a>, try its setup instructions on the combined network first. A 2.4 GHz device can join '
+              'a compatible 2.4 GHz radio even when your phone uses 5 GHz.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/router-smart-connect-disabled-separate-ssid.webp" width="1200" '
+              'height="675" loading="lazy" decoding="async" alt="Router wireless settings showing Smart '
+              'Connect off and separate MapleHome and MapleHome-5 names">\n'
+              '<figcaption>Keep the original name for the devices that need it. The pictured settings are '
+              'for orientation.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="change-the-names-on-a-tp-link-router">Change the names on a TP-Link router</h2>\n'
+              '<ol type="1">\n'
+              '<li>Save a private copy of your existing Wi-Fi settings. Use Ethernet if you can, since '
+              'saving may disconnect your phone.</li>\n'
+              '<li><a href="/howto/access-my-router-settings-page/">Open your router’s settings</a>. If a '
+              'mesh system supplies the Wi-Fi, use its controls.</li>\n'
+              '<li>Find the wireless menu that matches your screen using <a '
+              'href="https://www.tp-link.com/us/support/faq/3085/" rel="nofollow noopener" '
+              'target="_blank">TP-Link’s model-specific paths</a>. Turn off <strong>Smart Connect</strong> '
+              'and leave both bands enabled.</li>\n'
+              '<li>Edit the <strong>Network Name</strong> or <strong>SSID</strong> for the band you chose. '
+              'Keep strong security and passwords on both bands. Don’t downgrade security just to split the '
+              'names.</li>\n'
+              '<li>Save and reopen the Wi-Fi list near the router. Join the new name and load a '
+              'webpage.</li>\n'
+              '</ol>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>TP-Link web interface</th>\n'
+              '<th>Where to look</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>A Wi-Fi section in the main menu</td>\n'
+              '<td><strong>Wi-Fi → Main Network</strong></td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>An Advanced tab with wireless controls</td>\n'
+              '<td><strong>Advanced → Wireless → Wireless Settings</strong></td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>One name with no separate fields</td>\n'
+              '<td>Check whether your model or provider supports a split; on <a '
+              'href="/howto/xfinity-wifi-settings-grayed-out/">some Xfinity gateways</a>, controls may be '
+              'unavailable.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/smart-plug-laptop-separate-wifi-bands.webp" width="1200" height="675" '
+              'loading="lazy" decoding="async" alt="Wall smart plug and person using a laptop near a home '
+              'router">\n'
+              '<figcaption>Keeping the 2.4 GHz name can avoid re-pairing compatible '
+              'accessories.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="only-one-name-appears-after-saving">Only one name appears after saving</h2>\n'
+              '<p>First read the two SSID fields again. A disabled Smart Connect switch and two identical '
+              'names can still produce a single entry in your phone’s list. Confirm both radios are enabled '
+              'and neither SSID is hidden.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you see</th>\n'
+              '<th>What to check</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Both names on a laptop, one on a plug</td>\n'
+              '<td>A 2.4 GHz-only plug won’t list 5 GHz.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>The second name appears only near the router</td>\n'
+              '<td>Test the same phone in both rooms before changing anything else.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>The original name remains on an extender</td>\n'
+              '<td>Check the <a href="/howto/install-wifi-extender/">extender’s wireless settings</a> '
+              'separately.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<h3 id="do-different-wi-fi-names-keep-devices-apart">Do different Wi-Fi names keep devices '
+              'apart?</h3>\n'
+              '<p>Two names can still lead to the same home network. For visitors, use a <a '
+              'href="/howto/guest-wifi-network-setup/">guest network with local access restricted</a> and '
+              'test whether a guest device can reach your printer.</p>\n'
+              '<h3 id="can-i-combine-the-bands-again">Can I combine the bands again?</h3>\n'
+              '<p>Yes, if your router supports it. Restore the original name and security settings and turn '
+              'Smart Connect back on. Devices that saved only the temporary name may need to rejoin. With a '
+              'compatible 6 GHz network, restoring the shared name can also restore the full compatibility '
+              'described in Apple’s guidance above.</p>\n'
+              '<p>No hands-on hardware test results are claimed.</p>\n'},
     {'slug': 'router-login-connection-not-private',
  'full_toc_labels': True,
  'reference_only': True,

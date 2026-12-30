@@ -471,3 +471,14 @@ LINKS += [('/howto/router-login-connection-not-private/',
   'stop and check the address, network and manufacturer’s instructions before entering credentials. Use the '
   '<a href="/howto/router-login-connection-not-private/">browser privacy warning guide</a> to distinguish '
   'this from a local HTTP label.')]
+
+LINKS += [('/howto/separate-2-4-ghz-and-5-ghz-wifi/',
+  '/howto/smart-plug-wont-connect-2-4-ghz-wifi/',
+  'If they share one name, try normal setup before changing the router.',
+  'If they share one name, try normal setup before changing the router. If separate names are necessary, use '
+  'the <a href="/howto/separate-2-4-ghz-and-5-ghz-wifi/">Wi-Fi band-splitting steps</a>.'),
+ ('/howto/separate-2-4-ghz-and-5-ghz-wifi/',
+  '/howto/wireless-settings-192-168-1-1/',
+  'leave the radio, channel and security mode alone.',
+  'leave the radio, channel and security mode alone. If the goal is separate names, follow the dedicated <a '
+  'href="/howto/separate-2-4-ghz-and-5-ghz-wifi/">2.4 GHz and 5 GHz Wi-Fi guide</a>.')]
