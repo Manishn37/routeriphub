@@ -482,3 +482,15 @@ LINKS += [('/howto/separate-2-4-ghz-and-5-ghz-wifi/',
   'leave the radio, channel and security mode alone.',
   'leave the radio, channel and security mode alone. If the goal is separate names, follow the dedicated <a '
   'href="/howto/separate-2-4-ghz-and-5-ghz-wifi/">2.4 GHz and 5 GHz Wi-Fi guide</a>.')]
+
+LINKS += [('/howto/reserve-ip-address-on-router/',
+  '/howto/router-ip-address-keeps-changing/',
+  'lease. Reserving an address there will not give you a fixed public\nIP.',
+  'lease. Reserving an address there will not give you a fixed public\n'
+  'IP. Follow the <a href="/howto/reserve-ip-address-on-router/">device IP reservation and '
+  'lease-verification steps</a>.'),
+ ('/howto/reserve-ip-address-on-router/',
+  '/howto/hp-printer-offline-after-router-change/',
+  'remove the old printer entry</a>.',
+  'remove the old printer entry</a>. Once printing works, consider <a '
+  'href="/howto/reserve-ip-address-on-router/">reserving the printer’s current IP</a> on the router.')]

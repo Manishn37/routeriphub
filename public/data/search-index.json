@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Reserve an IP Address for a Device on Your Router",
+    "category": "Setup Guide",
+    "badge": "DHCP Reservation",
+    "url": "/howto/reserve-ip-address-on-router/",
+    "snippet": "Reserve a local IP address for a printer or another device. Match the right MAC address, save a DHCP reservation and check the address after reconnecting.",
+    "keywords": "how to reserve an ip address for a device on your router reserve ip address on router dhcp address reservation mac address printer"
+  },
+  {
     "title": "How to Separate 2.4 GHz and 5 GHz Wi-Fi Networks",
     "category": "Setup Guide",
     "badge": "Wi-Fi Bands",

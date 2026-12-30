@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [How to Reserve an IP Address for a Device on Your Router](https://routeriphub.com/text/howto/reserve-ip-address-on-router.md) ([HTML](https://routeriphub.com/howto/reserve-ip-address-on-router/))
 - [How to Separate 2.4 GHz and 5 GHz Wi-Fi Networks](https://routeriphub.com/text/howto/separate-2-4-ghz-and-5-ghz-wifi.md) ([HTML](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/))
 - [Router Login Page Shows “Your Connection Is Not Private”](https://routeriphub.com/text/howto/router-login-connection-not-private.md) ([HTML](https://routeriphub.com/howto/router-login-connection-not-private/))
 - [TP-Link Deco Wi-Fi 7 MLO Not Working? Fix Connection Drops](https://routeriphub.com/text/howto/tp-link-deco-wifi-7-mlo-not-working.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/))

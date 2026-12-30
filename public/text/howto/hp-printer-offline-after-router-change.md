@@ -75,7 +75,7 @@ Select your printer, then choose Open print queue. Menu details vary by Windows 
 2. Look for a stalled document. Cancel only your own stuck job if you no longer need it. Check for older copies before sending another.
 3. If the queue stays offline, run the printer troubleshooter in **Get Help**. Under **Printers & scanners**, use **Add device** to look for the printer at its current address.
 
-A printer added manually by IP can keep its old address in Windows after a router swap. If Windows finds a working entry for the same model, print from it before deciding whether to [remove the old printer entry](https://support.microsoft.com/en-us/windows/hardware/printer/troubleshooting-offline-printer-problems-in-windows).
+A printer added manually by IP can keep its old address in Windows after a router swap. If Windows finds a working entry for the same model, print from it before deciding whether to [remove the old printer entry](https://support.microsoft.com/en-us/windows/hardware/printer/troubleshooting-offline-printer-problems-in-windows). Once printing works, consider [reserving the printer’s current IP](https://routeriphub.com/howto/reserve-ip-address-on-router/) on the router.
 
 ### On a Mac
 

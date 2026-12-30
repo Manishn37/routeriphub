@@ -57,7 +57,7 @@ If the gateway alternates on one wired connection with no changes to the network
 | A public IPv4 address required by a work allowlist | Ask the ISP whether it provides a static public IPv4 address. |
 | A bookmark for the main router | Confirm the router's current LAN address and save it once you have identified the correct device. For a planned change, follow the [LAN IP address guide](https://routeriphub.com/howto/change-router-lan-ip-address/). |
 
-A DHCP reservation is for a device on your local network. On supported NETGEAR routers, for instance, the [address reservation settings](https://kb.netgear.com/25722/What-is-address-reservation-and-how-do-I-set-it-up-on-my-NETGEAR-router) are under **ADVANCED → Setup → LAN Setup**; the exact label can vary by model. After saving a reservation, check the device's address the next time it requests a lease. Reserving an address there will not give you a fixed public IP.
+A DHCP reservation is for a device on your local network. On supported NETGEAR routers, for instance, the [address reservation settings](https://kb.netgear.com/25722/What-is-address-reservation-and-how-do-I-set-it-up-on-my-NETGEAR-router) are under **ADVANCED → Setup → LAN Setup**; the exact label can vary by model. After saving a reservation, check the device's address the next time it requests a lease. Reserving an address there will not give you a fixed public IP. Follow the [device IP reservation and lease-verification steps](https://routeriphub.com/howto/reserve-ip-address-on-router/).
 
 ## Frequently asked questions
 

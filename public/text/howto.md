@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 96 guide posts
+Showing 97 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -89,6 +89,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Travel eSIM shows signal but no data](https://routeriphub.com/howto/travel-esim-connected-no-internet/) | Check the active data line and provider’s roaming requirements. |
 | [Roku won’t connect to hotel Wi-Fi](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/) | Complete Hotel & Dorm Connect and verify internet access. |
 | [See who is connected to your Wi-Fi](https://routeriphub.com/howto/see-who-is-connected-to-wifi/) | Distinguish active wireless devices from old entries and compare the address with your device. |
+| [Reserve a device’s IP address](https://routeriphub.com/howto/reserve-ip-address-on-router/) | Identify the DHCP server and current client MAC, save the reservation and verify the next lease. |
 
 ### Wi-Fi, mesh and extenders
 
@@ -160,6 +161,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Home office with printer, laptop and Wi-Fi router]](https://routeriphub.com/howto/reserve-ip-address-on-router/)
+
+DHCP Reservation Login & Access • Dec 30, 2026 • 5 min read • RouterIPHub
+
+## [How to Reserve an IP Address for a Device on Your Router](https://routeriphub.com/howto/reserve-ip-address-on-router/)
+
+Reserve a local IP address for a printer or another device. Match the right MAC address, save a DHCP reservation and check the address after reconnecting.
+
+DHCPAddress ReservationMAC AddressPrinter
+
+ [Read Full Guide →](https://routeriphub.com/howto/reserve-ip-address-on-router/)
 
 [[Image: Phone Wi-Fi list showing MapleHome and MapleHome-5 beside a home router]](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/)
 

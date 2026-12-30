@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/reserve-ip-address-on-router/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/reserve-ip-address-on-router.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/separate-2-4-ghz-and-5-ghz-wifi/",
       "has": [
         {
@@ -7449,6 +7461,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/reserve-ip-address-on-router/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/reserve-ip-address-on-router.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/reserve-ip-address-on-router/>; rel=\"canonical\""
         }
       ]
     }
