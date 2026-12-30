@@ -5,6 +5,8 @@ Canonical HTML: https://routeriphub.com/howto/tp-link-deco-access-point-mode/
 Wi-Fi & Mesh 7 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
+Quick Answer
+
 Use TP-Link Deco in Access Point mode if your existing router will keep managing the home network. Connect the main Deco to that router by Ethernet, confirm the router assigns IP addresses, then choose **More → Advanced → Operation Mode → Access Point**. Save and let Deco restart.
 
 [Image: Black existing home gateway and a white Deco-style mesh unit on a shelf, with an Ethernet cable from the existing gateway]

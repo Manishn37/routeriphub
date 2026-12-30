@@ -452,10 +452,10 @@ GUIDE_POSTS = [
  'inline_hero': True,
  'image_width': 1200,
  'image_height': 675,
- 'body_html': '<p>If TP-Link Deco MLO keeps dropping, test the same Wi-Fi 7 device beside a Wi-Fi 7 Deco on '
+ 'body_html': '<div class="answer-box"><div class="answer-box-title">Quick Answer</div><p>If TP-Link Deco MLO keeps dropping, test the same Wi-Fi 7 device beside a Wi-Fi 7 Deco on '
               'both the regular and MLO networks. Check which Deco serves the device. If only the MLO '
               'connection fails, compare the client’s supported bands, software and driver before changing '
-              'the whole mesh.</p>\n'
+              'the whole mesh.</p></div>\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/deco-wifi7-mlo-laptop.webp" width="1200" height="675" '
               'fetchpriority="high" decoding="async" alt="A white tower-style mesh router on a desk next to '
@@ -683,9 +683,9 @@ GUIDE_POSTS = [
  'inline_hero': True,
  'image_width': 1200,
  'image_height': 675,
- 'body_html': '<p>When one device won’t connect to Deco Wi-Fi, try a second device on the same network in '
+ 'body_html': '<div class="answer-box"><div class="answer-box-title">Quick Answer</div><p>When one device won’t connect to Deco Wi-Fi, try a second device on the same network in '
               'the same room. If it works, check where the first device stops. A missing Wi-Fi name, a '
-              'rejected password and a connection with no internet each call for a different fix.</p>\n'
+              'rejected password and a connection with no internet each call for a different fix.</p></div>\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/deco-one-device-wifi-comparison.webp" width="1200" height="675" '
               'fetchpriority="high" decoding="async" alt="A person comparing a smartphone and laptop beside '
@@ -925,10 +925,10 @@ GUIDE_POSTS = [
  'inline_hero': True,
  'image_width': 1200,
  'image_height': 675,
- 'body_html': '<p>Use TP-Link Deco in Access Point mode if your existing router will keep managing the home '
+ 'body_html': '<div class="answer-box"><div class="answer-box-title">Quick Answer</div><p>Use TP-Link Deco in Access Point mode if your existing router will keep managing the home '
               'network. Connect the main Deco to that router by Ethernet, confirm the router assigns IP '
               'addresses, then choose <strong>More → Advanced → Operation Mode → Access Point</strong>. Save '
-              'and let Deco restart.</p>\n'
+              'and let Deco restart.</p></div>\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/tp-link-deco-access-point-mode.webp" width="1200" height="675" '
               'fetchpriority="high" decoding="async" alt="Black existing home gateway and a white Deco-style '
@@ -1147,10 +1147,10 @@ GUIDE_POSTS = [
  'inline_hero': True,
  'image_width': 1200,
  'image_height': 675,
- 'body_html': '<p>If your TP-Link Deco keeps restarting, watch the light on the same unit through one '
+ 'body_html': '<div class="answer-box"><div class="answer-box-title">Quick Answer</div><p>If your TP-Link Deco keeps restarting, watch the light on the same unit through one '
               'outage. A return to a solid yellow startup light suggests a reboot. A satellite that stays '
               'powered and pulses red on supported models may have lost its link. Check the reboot schedule '
-              'and power supply before resetting anything.</p>\n'
+              'and power supply before resetting anything.</p></div>\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/tp-link-deco-keeps-restarting.webp" width="1200" height="675" '
               'fetchpriority="high" decoding="async" alt="White cylindrical Deco-style mesh unit with a '
@@ -1373,10 +1373,10 @@ GUIDE_POSTS = [
  'inline_hero': True,
  'image_width': 1200,
  'image_height': 675,
- 'body_html': '<p>Try pairing your 2.4 GHz plug, bulb or camera on your usual Deco Wi-Fi first. If your '
+ 'body_html': '<div class="answer-box"><div class="answer-box-title">Quick Answer</div><p>Try pairing your 2.4 GHz plug, bulb or camera on your usual Deco Wi-Fi first. If your '
               'setup app requires your phone to use 2.4 GHz and pairing fails, open <strong>More → IoT '
               'Network</strong> where available. Create a password-protected 2.4 GHz network, join it on '
-              'your phone and retry pairing.</p>\n'
+              'your phone and retry pairing.</p></div>\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/deco-smart-devices-iot-setup.webp" width="1200" height="675" '
               'fetchpriority="high" decoding="async" alt="A phone, white mesh router and smart plug on a '
@@ -1584,10 +1584,10 @@ GUIDE_POSTS = [
  'inline_hero': True,
  'image_width': 1200,
  'image_height': 675,
- 'body_html': '<p>To find out why your TP-Link Deco is slow, compare a wired test at the main Deco with '
+ 'body_html': '<div class="answer-box"><div class="answer-box-title">Quick Answer</div><p>To find out why your TP-Link Deco is slow, compare a wired test at the main Deco with '
               'Wi-Fi tests beside it and in the slow room. Keep the test device and server the same where '
               'possible. The first consistent drop points to the link worth checking before buying new '
-              'equipment.</p>\n'
+              'equipment.</p></div>\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/deco-slow-speed-main-wired.webp" width="1200" height="675" '
               'fetchpriority="high" decoding="async" alt="A white mesh node with a blue Ethernet lead '
@@ -1910,9 +1910,9 @@ GUIDE_POSTS = [
  'inline_hero': True,
  'image_width': 1200,
  'image_height': 675,
- 'body_html': '<p>If the TP-Link Deco app isn’t working, open a website on a second device using Deco Wi-Fi. '
+ 'body_html': '<div class="answer-box"><div class="answer-box-title">Quick Answer</div><p>If the TP-Link Deco app isn’t working, open a website on a second device using Deco Wi-Fi. '
               'If the website loads, leave the mesh running. Check whether you’re stuck at sign-in, missing '
-              'an existing network or trying to find a new Deco during setup.</p>\n'
+              'an existing network or trying to find a new Deco during setup.</p></div>\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/deco-app-login-error-phone.webp" width="1200" height="675" '
               'fetchpriority="high" decoding="async" alt="Phone showing a generic sign-in error next to a '
@@ -2141,9 +2141,9 @@ GUIDE_POSTS = [
  'inline_hero': True,
  'image_width': 1200,
  'image_height': 675,
- 'body_html': '<p>If your TP-Link Deco keeps disconnecting, leave one device connected to the main Deco and '
+ 'body_html': '<div class="answer-box"><div class="answer-box-title">Quick Answer</div><p>If your TP-Link Deco keeps disconnecting, leave one device connected to the main Deco and '
               'check a second device in the room where Wi-Fi drops. When it happens again, try loading a new '
-              'page on both. Which device stays online tells you where to look first.</p>\n'
+              'page on both. Which device stays online tells you where to look first.</p></div>\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/deco-offline-red-light-hallway.webp" width="1200" height="675" '
               'fetchpriority="high" decoding="async" alt="White mesh Wi-Fi unit with a red status light on a '

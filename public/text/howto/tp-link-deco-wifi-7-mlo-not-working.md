@@ -5,6 +5,8 @@ Canonical HTML: https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-workin
 Wi-Fi & Mesh 7 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
+Quick Answer
+
 If TP-Link Deco MLO keeps dropping, test the same Wi-Fi 7 device beside a Wi-Fi 7 Deco on both the regular and MLO networks. Check which Deco serves the device. If only the MLO connection fails, compare the client’s supported bands, software and driver before changing the whole mesh.
 
 [Image: A white tower-style mesh router on a desk next to an open laptop.]

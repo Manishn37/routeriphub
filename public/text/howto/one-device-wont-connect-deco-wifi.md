@@ -5,6 +5,8 @@ Canonical HTML: https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/
 Wi-Fi & Mesh 8 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
+Quick Answer
+
 When one device won’t connect to Deco Wi-Fi, try a second device on the same network in the same room. If it works, check where the first device stops. A missing Wi-Fi name, a rejected password and a connection with no internet each call for a different fix.
 
 [Image: A person comparing a smartphone and laptop beside a white cylindrical mesh router.]

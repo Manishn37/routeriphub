@@ -5,6 +5,8 @@ Canonical HTML: https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/
 Wi-Fi & Mesh 12 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
+Quick Answer
+
 If your TP-Link Deco keeps disconnecting, leave one device connected to the main Deco and check a second device in the room where Wi-Fi drops. When it happens again, try loading a new page on both. Which device stays online tells you where to look first.
 
 [Image: White mesh Wi-Fi unit with a red status light on a hallway console]

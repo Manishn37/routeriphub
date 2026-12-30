@@ -5,6 +5,8 @@ Canonical HTML: https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-l
 Wi-Fi & Mesh 7 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
+Quick Answer
+
 Try pairing your 2.4 GHz plug, bulb or camera on your usual Deco Wi-Fi first. If your setup app requires your phone to use 2.4 GHz and pairing fails, open **More → IoT Network** where available. Create a password-protected 2.4 GHz network, join it on your phone and retry pairing.
 
 [Image: A phone, white mesh router and smart plug on a kitchen counter]

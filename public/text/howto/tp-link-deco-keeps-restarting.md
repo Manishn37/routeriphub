@@ -5,6 +5,8 @@ Canonical HTML: https://routeriphub.com/howto/tp-link-deco-keeps-restarting/
 Wi-Fi & Mesh 7 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
+Quick Answer
+
 If your TP-Link Deco keeps restarting, watch the light on the same unit through one outage. A return to a solid yellow startup light suggests a reboot. A satellite that stays powered and pulses red on supported models may have lost its link. Check the reboot schedule and power supply before resetting anything.
 
 [Image: White cylindrical Deco-style mesh unit with a small yellow startup indicator at its lower front edge]

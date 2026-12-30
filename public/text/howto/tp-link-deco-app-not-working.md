@@ -5,6 +5,8 @@ Canonical HTML: https://routeriphub.com/howto/tp-link-deco-app-not-working/
 Wi-Fi & Mesh 8 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 
+Quick Answer
+
 If the TP-Link Deco app isn’t working, open a website on a second device using Deco Wi-Fi. If the website loads, leave the mesh running. Check whether you’re stuck at sign-in, missing an existing network or trying to find a new Deco during setup.
 
 [Image: Phone showing a generic sign-in error next to a white mesh Wi-Fi unit]
