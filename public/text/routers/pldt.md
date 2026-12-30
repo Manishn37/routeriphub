@@ -93,7 +93,7 @@ After signing in:
 4. Enter your new Wi-Fi password.
 5. Apply and save the changes.
 
-**Important:** Make sure you are editing the wireless-network password, not the administrator-account password.
+**Important:** Make sure you are editing the wireless-network password, not the administrator-account password. If the option is absent, check [why PLDT Wi-Fi settings can be missing after login](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/).
 
 ## How to Change the Administrator Login
 

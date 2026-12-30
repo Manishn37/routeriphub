@@ -132,6 +132,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Xfinity Wi-Fi settings grayed out](https://routeriphub.com/howto/xfinity-wifi-settings-grayed-out/) | Check the gateway model and tell automatic Wi-Fi controls from missing Admin Tool access. |
 | [AT&T Device Access Code not working](https://routeriphub.com/howto/att-device-access-code-not-working/) | Check the installed gateway label, the correct credential prompt and recovery options before a reset. |
 | [Access Huawei fiber router settings](https://routeriphub.com/howto/access-huawei-fiber-router-settings/) | Identify the Huawei ONT, confirm its local web address and locate provider-supported WLAN controls. |
+| [Find missing PLDT Wi-Fi settings](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/) | Determine whether the Fiber gateway, a mesh system or a wireless Home WiFi device manages the network. |
 
 ### DNS, IPv6 and gaming
 

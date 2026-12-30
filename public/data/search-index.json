@@ -1,5 +1,13 @@
 [
   {
+    "title": "PLDT Home Wi-Fi Settings Missing After Login?",
+    "category": "Setup Guide",
+    "badge": "PLDT Wi-Fi",
+    "url": "/howto/pldt-home-wifi-settings-missing/",
+    "snippet": "Can\u2019t find PLDT Wi-Fi settings after login? Check the WLAN menu, first-time setup fields and whether a separate mesh system controls the network you use.",
+    "keywords": "pldt home wi-fi settings missing after login? pldt home wifi settings missing pldt 192.168.1.1 wlan settings mesh wi-fi"
+  },
+  {
     "title": "How to Run a Bell Home Hub Speed Test",
     "category": "Setup Guide",
     "badge": "Bell Home Hub",

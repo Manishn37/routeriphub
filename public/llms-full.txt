@@ -305,6 +305,7 @@ Website: https://routeriphub.com
 - [PLDT Default Router Login (Home WiFi & Fiber)](https://routeriphub.com/routers/pldt/): Gateway 192.168.1.1 (https://192.168.1.1). Credentials: admin / 1234. Reset: Check your exact model recovery procedure before resetting. Hold the rear recessed reset button for 10-15 seconds until the status LEDs blink. Release and wait 3-5 minutes for the gateway to restore factory defaults.
 
 ## 3. Network Setup & Troubleshooting Guides
+- [PLDT Home Wi-Fi Settings Missing After Login?](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/): Can’t find PLDT Wi-Fi settings after login? Check the WLAN menu, first-time setup fields and whether a separate mesh system controls the network you use.
 - [How to Run a Bell Home Hub Speed Test](https://routeriphub.com/howto/bell-home-hub-speed-test/): Run a Bell Home Hub speed test at 192.168.2.1, check when it can interrupt internet, phone and TV service, then compare the result with your device.
 - [How to Access Huawei Fiber Router Settings](https://routeriphub.com/howto/access-huawei-fiber-router-settings/): Find the right Huawei fiber router login address, check when to use 192.168.100.1 and locate Wi-Fi settings on a provider-supplied Huawei EG8145V5 ONT.
 - [AT&T Device Access Code Not Working?](https://routeriphub.com/howto/att-device-access-code-not-working/): Fix a rejected AT&T Device Access Code at 192.168.1.254. Check the current gateway label, rule out an old code and see what to do before a factory reset.

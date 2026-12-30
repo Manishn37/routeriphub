@@ -330,3 +330,15 @@ LINKS += [('/howto/bell-home-hub-speed-test/',
   'not necessarily a slow internet plan.',
   'not necessarily a slow internet plan. On supported Bell equipment, you can <a '
   'href="/howto/bell-home-hub-speed-test/">compare the built-in modem test with your device</a>.')]
+
+LINKS += [('/howto/pldt-home-wifi-settings-missing/',
+  '/routers/pldt/',
+  'Make sure you are editing the wireless-network password, not the administrator-account password.',
+  'Make sure you are editing the wireless-network password, not the administrator-account password. If the '
+  'option is absent, check <a href="/howto/pldt-home-wifi-settings-missing/">why PLDT Wi-Fi settings can be '
+  'missing after login</a>.'),
+ ('/howto/pldt-home-wifi-settings-missing/',
+  '/howto/change-wifi-password/',
+  'where wireless settings are on 192.168.1.1 routers</a>.',
+  'where wireless settings are on 192.168.1.1 routers</a>. On PLDT equipment, see <a '
+  'href="/howto/pldt-home-wifi-settings-missing/">missing Wi-Fi controls after login</a>.')]
