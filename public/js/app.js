@@ -4,6 +4,9 @@
  */
 
 // Global state
+const searchIndexVersion = document.currentScript?.dataset.searchVersion;
+const searchIndexUrl = '/data/search-index.json' + (searchIndexVersion ? '?v=' + encodeURIComponent(searchIndexVersion) : '');
+let searchIndexRequest = null;
 let siteSearchIndex = [];
 let isSearchIndexLoaded = false;
 let activeSearchFilter = 'all';
@@ -177,19 +180,25 @@ function initMobileNav() {
    4. Global Site Search Engine (CmdK / Search Bar Modal)
    ========================================================================== */
 async function loadSearchIndex() {
-  if (isSearchIndexLoaded && siteSearchIndex.length > 0) return siteSearchIndex;
-  try {
-    const res = await fetch('/data/search-index.json');
-    if (res.ok) {
-      siteSearchIndex = await res.json();
+  if (isSearchIndexLoaded && siteSearchIndex.length) return siteSearchIndex;
+  if (searchIndexRequest) return searchIndexRequest;
+  // Share one request between idle preloading, opening the modal and typing.
+  searchIndexRequest = fetch(searchIndexUrl, { cache: searchIndexVersion ? 'default' : 'no-cache' })
+    .then(res => {
+      if (!res.ok) throw new Error('Search index unavailable');
+      return res.json();
+    })
+    .then(items => {
+      if (!Array.isArray(items) || !items.length) throw new Error('Empty index');
+      siteSearchIndex = items;
       isSearchIndexLoaded = true;
       const countEl = document.getElementById('search-match-count');
-      if (countEl) countEl.textContent = `${siteSearchIndex.length} topics indexed`;
-    }
-  } catch (err) {
-    console.warn('Failed to load search index:', err);
-  }
-  return siteSearchIndex;
+      if (countEl) countEl.textContent = items.length + ' topics indexed';
+      return items;
+    })
+    .catch(() => [])
+    .finally(() => { searchIndexRequest = null; });
+  return searchIndexRequest;
 }
 
 function initGlobalSiteSearch() {
@@ -428,7 +437,12 @@ function performSearch(query) {
         <div class="search-empty-title">Loading search database...</div>
       </div>
     `;
-    loadSearchIndex().then(() => performSearch(query));
+    loadSearchIndex().then(items => {
+      const input = document.getElementById('modal-search-input');
+      if (input && input.value.trim() !== query.trim()) return;
+      if (items.length) performSearch(query);
+      else container.innerHTML = '<p class="search-empty-state">Search is unavailable. <a href="/howto/">Browse guides</a> or <a href="/ip/">find your router IP</a>.</p>';
+    });
     return;
   }
 

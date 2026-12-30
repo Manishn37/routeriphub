@@ -659,6 +659,17 @@ def ip_path(ip):
 REWRITTEN = {ip_path(ip) for ip in [*REWRITES,'192.168.128.1']}
 
 
+def version_search(public, paths):
+    # The browser caches app.js for a year. Tie both URLs to their actual files.
+    script = sha256((public/'js/app.js').read_bytes()).hexdigest()[:12]
+    index = sha256((public/'data/search-index.json').read_bytes()).hexdigest()[:12]
+    for path in paths:
+        f = public/path.strip('/')/'index.html'
+        text = f.read_text(encoding='utf-8')
+        write(f,re.sub(r'<script src="/js/app\.js[^"]*"(?: data-search-version="[^"]*")? defer></script>',
+                       f'<script src="/js/app.js?v={script}" data-search-version="{index}" defer></script>',text,count=1))
+
+
 def apply(root, header, footer):
     public = root/'public'
     pages = {}
@@ -695,6 +706,7 @@ def apply(root, header, footer):
     for path,s in pages.items():
         write(public/path.strip('/')/'index.html',s)
     indexes(root,pages)
+    version_search(public,pages)
 
 
 if __name__ == '__main__':
