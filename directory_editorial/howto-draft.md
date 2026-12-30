@@ -112,6 +112,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Deco keeps restarting](https://routeriphub.com/howto/tp-link-deco-keeps-restarting/) | Distinguish a system restart from a satellite reconnect and check power. |
 | [Deco Access Point mode](https://routeriphub.com/howto/tp-link-deco-access-point-mode/) | Keep the existing router in charge and verify the client gateway. |
 | [One device won’t connect to Deco](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/) | Check one client’s Wi-Fi settings before changing the mesh. |
+| [Deco Wi-Fi 7 MLO troubleshooting](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/) | Verify model/client support and compare regular and MLO Wi-Fi. |
 
 ### Firmware and security
 

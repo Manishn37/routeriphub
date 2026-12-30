@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [TP-Link Deco Wi-Fi 7 MLO Not Working? Fix Connection Drops](https://routeriphub.com/text/howto/tp-link-deco-wifi-7-mlo-not-working.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/))
 - [One Device Won’t Connect to Deco Wi-Fi? Check These Settings](https://routeriphub.com/text/howto/one-device-wont-connect-deco-wifi.md) ([HTML](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/))
 - [TP-Link Deco Access Point Mode Setup Without Double NAT](https://routeriphub.com/text/howto/tp-link-deco-access-point-mode.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-access-point-mode/))
 - [TP-Link Deco Keeps Restarting? Check Power and Boot Loops](https://routeriphub.com/text/howto/tp-link-deco-keeps-restarting.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-keeps-restarting/))

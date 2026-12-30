@@ -1,5 +1,13 @@
 [
   {
+    "title": "TP-Link Deco Wi-Fi 7 MLO Not Working? Fix Connection Drops",
+    "category": "Setup Guide",
+    "badge": "Deco Troubleshooting",
+    "url": "/howto/tp-link-deco-wifi-7-mlo-not-working/",
+    "snippet": "Check why TP-Link Deco Wi-Fi 7 MLO drops or shows only one band. Compare BE25 and BE85 capabilities, verify Windows 11 support and test your regular Wi-Fi.",
+    "keywords": "tp-link deco wi-fi 7 mlo not working? fix connection drops tp link deco wifi 7 mlo not working tp-link deco mesh wi-fi troubleshooting"
+  },
+  {
     "title": "One Device Won\u2019t Connect to Deco Wi-Fi? Check These Settings",
     "category": "Setup Guide",
     "badge": "Deco Troubleshooting",

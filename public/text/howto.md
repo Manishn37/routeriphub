@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 93 guide posts
+Showing 94 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -113,6 +113,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Deco keeps restarting](https://routeriphub.com/howto/tp-link-deco-keeps-restarting/) | Distinguish a system restart from a satellite reconnect and check power. |
 | [Deco Access Point mode](https://routeriphub.com/howto/tp-link-deco-access-point-mode/) | Keep the existing router in charge and verify the client gateway. |
 | [One device won’t connect to Deco](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/) | Check one client’s Wi-Fi settings before changing the mesh. |
+| [Deco Wi-Fi 7 MLO troubleshooting](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/) | Verify model/client support and compare regular and MLO Wi-Fi. |
 
 ### Firmware and security
 
@@ -157,6 +158,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: A white tower-style mesh router on a desk next to an open laptop.]](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/)
+
+Deco Troubleshooting Wi-Fi & Mesh • Dec 30, 2026 • 7 min read • RouterIPHub
+
+## [TP-Link Deco Wi-Fi 7 MLO Not Working? Fix Connection Drops](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/)
+
+Check why TP-Link Deco Wi-Fi 7 MLO drops or shows only one band. Compare BE25 and BE85 capabilities, verify Windows 11 support and test your regular Wi-Fi.
+
+TP-Link DecoMesh Wi-FiTroubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/)
 
 [[Image: A person comparing a smartphone and laptop beside a white cylindrical mesh router.]](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/)
 

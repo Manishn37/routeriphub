@@ -446,3 +446,15 @@ LINKS += [('/howto/one-device-wont-connect-deco-wifi/',
   'Use the results below to decide whether to work on the phone, the Wi-Fi, or the internet connection.  '
   'Deco owners can also <a href="/howto/one-device-wont-connect-deco-wifi/">compare the working and failing '
   'devices</a>.')]
+
+LINKS += [('/howto/tp-link-deco-wifi-7-mlo-not-working/',
+  '/howto/wifi-7-6ghz-setup-guide/',
+  'The band has to be available for that device and region.',
+  'The band has to be available for that device and region.  For Wi-Fi 7 Deco models, <a '
+  'href="/howto/tp-link-deco-wifi-7-mlo-not-working/">check MLO compatibility separately</a>.'),
+ ('/howto/tp-link-deco-wifi-7-mlo-not-working/',
+  '/howto/one-device-wont-connect-deco-wifi/',
+  'If the password is correct, check the security modes listed in the device manual.',
+  'If the password is correct, check the security modes listed in the device manual.  For devices using '
+  'Wi-Fi 7 MLO, <a href="/howto/tp-link-deco-wifi-7-mlo-not-working/">compare the regular and MLO '
+  'networks</a>.')]

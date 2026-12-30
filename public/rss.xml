@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:15:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:16:25 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>TP-Link Deco Wi-Fi 7 MLO Not Working? Fix Connection Drops</title>
+      <link>https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/</guid>
+      <description>Check why TP-Link Deco Wi-Fi 7 MLO drops or shows only one band. Compare BE25 and BE85 capabilities, verify Windows 11 support and test your regular Wi-Fi.</description>
+      <pubDate>Wed, 30 Dec 2026 10:16:25 GMT</pubDate>
+    </item>
     <item>
       <title>One Device Won’t Connect to Deco Wi-Fi? Check These Settings</title>
       <link>https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/</link>

@@ -9,7 +9,7 @@ To set up 6 GHz Wi-Fi, check that both your router and the device you’re conne
 
 ## Essential Wi-Fi 7 Configuration Steps
 
-**Check the specifications, not just the box label.** Wi-Fi 6E adds 6 GHz to Wi-Fi 6. Wi-Fi 7 can also use 6 GHz, but a particular Wi-Fi 7 router may have only 2.4 GHz and 5 GHz radios. Look for 6 GHz in the specifications for both your router and client, and check the client’s operating system and driver. The band has to be available for that device and region.
+**Check the specifications, not just the box label.** Wi-Fi 6E adds 6 GHz to Wi-Fi 6. Wi-Fi 7 can also use 6 GHz, but a particular Wi-Fi 7 router may have only 2.4 GHz and 5 GHz radios. Look for 6 GHz in the specifications for both your router and client, and check the client’s operating system and driver. The band has to be available for that device and region. For Wi-Fi 7 Deco models, [check MLO compatibility separately](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/).
 
 | Router and client combination | What to test first |
 | --- | --- |
