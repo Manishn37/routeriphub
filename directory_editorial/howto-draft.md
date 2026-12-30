@@ -110,6 +110,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Deco internet speed tests](https://routeriphub.com/howto/tp-link-deco-slow-speed/) | Compare wired, nearby Wi-Fi and far-room readings before upgrading. |
 | [Deco 2.4 GHz smart devices](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/) | Pair the device using a compatible protected network, then verify it works. |
 | [Deco keeps restarting](https://routeriphub.com/howto/tp-link-deco-keeps-restarting/) | Distinguish a system restart from a satellite reconnect and check power. |
+| [Deco Access Point mode](https://routeriphub.com/howto/tp-link-deco-access-point-mode/) | Keep the existing router in charge and verify the client gateway. |
 
 ### Firmware and security
 

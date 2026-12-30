@@ -1,5 +1,13 @@
 [
   {
+    "title": "TP-Link Deco Access Point Mode Setup Without Double NAT",
+    "category": "Setup Guide",
+    "badge": "Deco Troubleshooting",
+    "url": "/howto/tp-link-deco-access-point-mode/",
+    "snippet": "Set up Deco Access Point mode behind your existing router, avoid double NAT, check the Ethernet wiring, and confirm the upstream router assigns addresses.",
+    "keywords": "tp-link deco access point mode setup without double nat tp link deco access point mode tp-link deco mesh wi-fi troubleshooting"
+  },
+  {
     "title": "TP-Link Deco Keeps Restarting? Check Power and Boot Loops",
     "category": "Setup Guide",
     "badge": "Deco Troubleshooting",

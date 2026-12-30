@@ -422,3 +422,14 @@ LINKS += [('/howto/tp-link-deco-keeps-restarting/',
   'A unit that keeps restarting needs a power check first.',
   'A unit that keeps restarting needs a power check first.  See <a '
   'href="/howto/tp-link-deco-keeps-restarting/">Deco power and boot-loop troubleshooting</a>.')]
+
+LINKS += [('/howto/tp-link-deco-access-point-mode/',
+  '/howto/two-routers-access-point-mode/',
+  'Check the mode setting before moving cables.',
+  'Check the mode setting before moving cables.  For TP-Link mesh equipment, use the <a '
+  'href="/howto/tp-link-deco-access-point-mode/">Deco access point mode guide</a>.'),
+ ('/howto/tp-link-deco-access-point-mode/',
+  '/ip/192-168-68-1/',
+  'do not assume the remembered Deco address is still the current one.',
+  'do not assume the remembered Deco address is still the current one.  See <a '
+  'href="/howto/tp-link-deco-access-point-mode/">how to set Deco up in Access Point mode</a>.')]

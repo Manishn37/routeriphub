@@ -7,7 +7,7 @@ Wi-Fi & Mesh 5 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 Use the second router’s built-in **Access Point (AP) Mode** if it has one, and connect the Ethernet cable to the port its manual specifies. If there’s no AP mode, use a manual LAN-to-LAN setup only if the second router lets you change its LAN address and turn off its DHCP server. Leave the main router in charge.
 
-The cable alone doesn’t determine how the second box behaves. A WAN port in **router mode** normally puts clients behind a second router; the same port can be the correct uplink on a model that repurposes it in **AP mode**. Check the mode setting before moving cables.
+The cable alone doesn’t determine how the second box behaves. A WAN port in **router mode** normally puts clients behind a second router; the same port can be the correct uplink on a model that repurposes it in **AP mode**. Check the mode setting before moving cables. For TP-Link mesh equipment, use the [Deco access point mode guide](https://routeriphub.com/howto/tp-link-deco-access-point-mode/).
 
 ## Access Point Configuration Steps
 

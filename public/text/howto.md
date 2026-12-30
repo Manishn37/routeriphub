@@ -19,7 +19,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 91 guide posts
+Showing 92 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -111,6 +111,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Deco internet speed tests](https://routeriphub.com/howto/tp-link-deco-slow-speed/) | Compare wired, nearby Wi-Fi and far-room readings before upgrading. |
 | [Deco 2.4 GHz smart devices](https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/) | Pair the device using a compatible protected network, then verify it works. |
 | [Deco keeps restarting](https://routeriphub.com/howto/tp-link-deco-keeps-restarting/) | Distinguish a system restart from a satellite reconnect and check power. |
+| [Deco Access Point mode](https://routeriphub.com/howto/tp-link-deco-access-point-mode/) | Keep the existing router in charge and verify the client gateway. |
 
 ### Firmware and security
 
@@ -155,6 +156,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Black existing home gateway and a white Deco-style mesh unit on a shelf, with an Ethernet cable from the existing gateway]](https://routeriphub.com/howto/tp-link-deco-access-point-mode/)
+
+Deco Troubleshooting Wi-Fi & Mesh • Dec 30, 2026 • 7 min read • RouterIPHub
+
+## [TP-Link Deco Access Point Mode Setup Without Double NAT](https://routeriphub.com/howto/tp-link-deco-access-point-mode/)
+
+Set up Deco Access Point mode behind your existing router, avoid double NAT, check the Ethernet wiring, and confirm the upstream router assigns addresses.
+
+TP-Link DecoMesh Wi-FiTroubleshooting
+
+ [Read Full Guide →](https://routeriphub.com/howto/tp-link-deco-access-point-mode/)
 
 [[Image: White cylindrical Deco-style mesh unit with a small yellow startup indicator at its lower front edge]](https://routeriphub.com/howto/tp-link-deco-keeps-restarting/)
 

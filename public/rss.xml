@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:15:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:15:12 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>TP-Link Deco Access Point Mode Setup Without Double NAT</title>
+      <link>https://routeriphub.com/howto/tp-link-deco-access-point-mode/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/tp-link-deco-access-point-mode/</guid>
+      <description>Set up Deco Access Point mode behind your existing router, avoid double NAT, check the Ethernet wiring, and confirm the upstream router assigns addresses.</description>
+      <pubDate>Wed, 30 Dec 2026 10:15:12 GMT</pubDate>
+    </item>
     <item>
       <title>TP-Link Deco Keeps Restarting? Check Power and Boot Loops</title>
       <link>https://routeriphub.com/howto/tp-link-deco-keeps-restarting/</link>
