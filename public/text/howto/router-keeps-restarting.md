@@ -13,7 +13,7 @@ The next time the internet comes back, check your router’s system uptime befor
 
 ## Catch the next dropout
 
-Note the time on your phone when the connection drops. Check a second device if you can. Has it lost Wi-Fi, or is it still connected but unable to load a website? A wired computer is an especially useful comparison if one is already connected. Don’t reboot the router just to get a reading. Your own restart will reset the timer.
+Note the time on your phone when the connection drops. Check a second device if you can. Has it lost Wi-Fi, or is it still connected but unable to load a website? A wired computer is an especially useful comparison if one is already connected. Don’t reboot the router just to get a reading. Your own restart will reset the timer. For TP-Link mesh systems, [check whether a Deco is actually restarting](https://routeriphub.com/howto/tp-link-deco-keeps-restarting/).
 
 When the network comes back, open the router’s settings from your home network. If you don’t know the address, [find your router’s settings page](https://routeriphub.com/howto/access-my-router-settings-page/). Look for System Uptime, Uptime, or a similar label under Status, Administration, or the system log. Use the main router for a whole-home outage. If only one mesh node dropped, check that node separately if your system shows its status.
 

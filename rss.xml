@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:13:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:15:11 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>TP-Link Deco Keeps Restarting? Check Power and Boot Loops</title>
+      <link>https://routeriphub.com/howto/tp-link-deco-keeps-restarting/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/tp-link-deco-keeps-restarting/</guid>
+      <description>Find out why TP-Link Deco keeps restarting, distinguish a reboot from a dropped mesh link, check its reboot schedule and power, and handle failed updates.</description>
+      <pubDate>Wed, 30 Dec 2026 10:15:11 GMT</pubDate>
+    </item>
     <item>
       <title>How to Connect 2.4 GHz Smart Devices to TP-Link Deco</title>
       <link>https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/</link>

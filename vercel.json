@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/tp-link-deco-keeps-restarting/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/tp-link-deco-keeps-restarting.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/connect-2-4-ghz-smart-devices-tp-link-deco/",
       "has": [
         {
@@ -7245,6 +7257,28 @@
         {
           "key": "Link",
           "value": "<https://routeriphub.com/howto/connect-2-4-ghz-smart-devices-tp-link-deco/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/tp-link-deco-keeps-restarting/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/tp-link-deco-keeps-restarting.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/tp-link-deco-keeps-restarting/>; rel=\"canonical\""
         }
       ]
     }

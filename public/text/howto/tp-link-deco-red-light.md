@@ -9,7 +9,7 @@ Wi-Fi & Mesh 4 min read • [All Setup Guides](https://routeriphub.com/howto/)
 
 Check which unit is red before changing anything. Generated example; LED position varies by model.
 
-**Quick answer:** Check which Deco is red and try getting online beside the main unit. If two devices fail there, check the modem or gateway and its Ethernet connection to Deco. If the main unit works but one satellite is red, check that link. A unit that keeps restarting needs a power check first. For intermittent dropouts, [find which Deco is dropping the connection](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/).
+**Quick answer:** Check which Deco is red and try getting online beside the main unit. If two devices fail there, check the modem or gateway and its Ethernet connection to Deco. If the main unit works but one satellite is red, check that link. A unit that keeps restarting needs a power check first. See [Deco power and boot-loop troubleshooting](https://routeriphub.com/howto/tp-link-deco-keeps-restarting/). For intermittent dropouts, [find which Deco is dropping the connection](https://routeriphub.com/howto/tp-link-deco-keeps-disconnecting/).
 
 | What you see | What to check first |
 | --- | --- |

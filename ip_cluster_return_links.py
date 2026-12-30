@@ -411,3 +411,14 @@ LINKS += [('/howto/connect-2-4-ghz-smart-devices-tp-link-deco/',
   'Start with a device you recognize.',
   'Start with a device you recognize.  If a Deco smart device never joins, <a '
   'href="/howto/connect-2-4-ghz-smart-devices-tp-link-deco/">check its 2.4 GHz setup</a>.')]
+
+LINKS += [('/howto/tp-link-deco-keeps-restarting/',
+  '/howto/router-keeps-restarting/',
+  'Your own restart will reset the timer.',
+  'Your own restart will reset the timer.  For TP-Link mesh systems, <a '
+  'href="/howto/tp-link-deco-keeps-restarting/">check whether a Deco is actually restarting</a>.'),
+ ('/howto/tp-link-deco-keeps-restarting/',
+  '/howto/tp-link-deco-red-light/',
+  'A unit that keeps restarting needs a power check first.',
+  'A unit that keeps restarting needs a power check first.  See <a '
+  'href="/howto/tp-link-deco-keeps-restarting/">Deco power and boot-loop troubleshooting</a>.')]

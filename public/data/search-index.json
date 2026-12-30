@@ -1,5 +1,13 @@
 [
   {
+    "title": "TP-Link Deco Keeps Restarting? Check Power and Boot Loops",
+    "category": "Setup Guide",
+    "badge": "Deco Troubleshooting",
+    "url": "/howto/tp-link-deco-keeps-restarting/",
+    "snippet": "Find out why TP-Link Deco keeps restarting, distinguish a reboot from a dropped mesh link, check its reboot schedule and power, and handle failed updates.",
+    "keywords": "tp-link deco keeps restarting? check power and boot loops tp link deco keeps restarting tp-link deco mesh wi-fi troubleshooting"
+  },
+  {
     "title": "How to Connect 2.4 GHz Smart Devices to TP-Link Deco",
     "category": "Setup Guide",
     "badge": "Deco Troubleshooting",
