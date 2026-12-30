@@ -9,7 +9,7 @@ Quick Answer
 
 To find out why your TP-Link Deco is slow, compare a wired test at the main Deco with Wi-Fi tests beside it and in the slow room. Keep the test device and server the same where possible. The first consistent drop points to the link worth checking before buying new equipment.
 
-[Image: A white mesh node with a blue Ethernet lead connected to a laptop]
+[Image: A white mesh node with a yellow Ethernet lead connected to a laptop]
 
 Start with a wired test at the main Deco. The illustration shows the test connection, not a particular speed result.
 

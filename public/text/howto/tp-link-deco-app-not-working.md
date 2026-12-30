@@ -55,7 +55,7 @@ Use these steps during initial setup. If your Wi-Fi already works, skip to the n
 
 [Apple explains local network access](https://support.apple.com/en-us/102229), and [TP-Link’s initial setup instructions](https://www.tp-link.com/us/support/faq/3661/) cover the connection checks. If the app finds the unit but can’t get online, check the Ethernet connection to the modem or gateway and your provider’s required internet settings.
 
-[Image: Person checking phone Wi-Fi settings beside a mesh unit and modem wired together]
+[Image: Phone showing Wi-Fi settings beside a mesh unit and modem wired together]
 
 During initial setup, keep your phone close to the Deco and follow your model’s discovery instructions.
 

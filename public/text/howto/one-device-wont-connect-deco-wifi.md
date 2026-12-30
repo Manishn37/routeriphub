@@ -9,7 +9,7 @@ Quick Answer
 
 When one device won’t connect to Deco Wi-Fi, try a second device on the same network in the same room. If it works, check where the first device stops. A missing Wi-Fi name, a rejected password and a connection with no internet each call for a different fix.
 
-[Image: A person comparing a smartphone and laptop beside a white cylindrical mesh router.]
+[Image: A smartphone and laptop showing Wi-Fi settings beside a white cylindrical mesh router.]
 
 Compare another device in the same room before changing mesh settings.
 

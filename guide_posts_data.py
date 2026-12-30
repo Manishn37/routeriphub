@@ -1146,7 +1146,7 @@ GUIDE_POSTS = [
               '\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/deco-wifi7-mlo-windows-network.webp" width="1200" height="675" '
-              'loading="lazy" decoding="async" alt="A person using a laptop with a Windows-style settings '
+              'loading="lazy" decoding="async" alt="A laptop with a Windows 11 network properties '
               'panel visible.">\n'
               '<figcaption>On Windows 11, check the network band field in the connected Wi-Fi network’s '
               'properties.</figcaption>\n'
@@ -1241,7 +1241,7 @@ GUIDE_POSTS = [
  'read_time': '8 min read',
  'tags': ['TP-Link Deco', 'Mesh Wi-Fi', 'Troubleshooting'],
  'image': '/images/howto/deco-one-device-wifi-comparison.webp',
- 'image_alt': 'A person comparing a smartphone and laptop beside a white cylindrical mesh router.',
+ 'image_alt': 'A smartphone and laptop showing Wi-Fi settings beside a white cylindrical mesh router.',
  'inline_hero': True,
  'image_width': 1200,
  'image_height': 675,
@@ -1250,7 +1250,7 @@ GUIDE_POSTS = [
               'rejected password and a connection with no internet each call for a different fix.</p></div>\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/deco-one-device-wifi-comparison.webp" width="1200" height="675" '
-              'fetchpriority="high" decoding="async" alt="A person comparing a smartphone and laptop beside '
+              'fetchpriority="high" decoding="async" alt="A smartphone and laptop showing Wi-Fi settings beside '
               'a white cylindrical mesh router.">\n'
               '<figcaption>Compare another device in the same room before changing mesh '
               'settings.</figcaption>\n'
@@ -2142,7 +2142,7 @@ GUIDE_POSTS = [
  'read_time': '8 min read',
  'tags': ['TP-Link Deco', 'Mesh Wi-Fi', 'Troubleshooting'],
  'image': '/images/howto/deco-slow-speed-main-wired.webp',
- 'image_alt': 'A white mesh node with a blue Ethernet lead connected to a laptop',
+ 'image_alt': 'A white mesh node with a yellow Ethernet lead connected to a laptop',
  'inline_hero': True,
  'image_width': 1200,
  'image_height': 675,
@@ -2152,7 +2152,7 @@ GUIDE_POSTS = [
               'equipment.</p></div>\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/deco-slow-speed-main-wired.webp" width="1200" height="675" '
-              'fetchpriority="high" decoding="async" alt="A white mesh node with a blue Ethernet lead '
+              'fetchpriority="high" decoding="async" alt="A white mesh node with a yellow Ethernet lead '
               'connected to a laptop">\n'
               '<figcaption>Start with a wired test at the main Deco. The illustration shows the test '
               'connection, not a particular speed result.</figcaption>\n'
@@ -2585,7 +2585,7 @@ GUIDE_POSTS = [
               '\n'
               '<figure class="guide-figure">\n'
               '<img src="/images/howto/deco-app-initial-setup-phone-modem.webp" width="1200" height="675" '
-              'loading="lazy" decoding="async" alt="Person checking phone Wi-Fi settings beside a mesh unit '
+              'loading="lazy" decoding="async" alt="Phone showing Wi-Fi settings beside a mesh unit '
               'and modem wired together">\n'
               '<figcaption>During initial setup, keep your phone close to the Deco and follow your model’s '
               'discovery instructions.</figcaption>\n'

@@ -54,7 +54,7 @@ There are two different questions here. Can the adapter use Wi-Fi 7? And what do
 | 802.11be is listed, but only one band appears | Recheck the network name and the linked Deco. Compare again near the Wi-Fi 7 unit. On a BE25, 6 GHz will never be available; on a BE85, check whether the client supports the band. |
 | Two bands appear, but the call still drops | Run the comparison below. A speed test alone can miss a brief interruption. |
 
-[Image: A person using a laptop with a Windows-style settings panel visible.]
+[Image: A laptop with a Windows 11 network properties panel visible.]
 
 On Windows 11, check the network band field in the connected Wi-Fi network’s properties.
 
