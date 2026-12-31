@@ -506,3 +506,15 @@ LINKS += [('/howto/unknown-devices-on-router/',
   'rather than handing out the main password.',
   'rather than handing out the main password. If a new name prompted the change, <a '
   'href="/howto/unknown-devices-on-router/">identify the unfamiliar device</a> first.')]
+
+LINKS += [('/howto/block-device-from-wifi/',
+  '/howto/see-who-is-connected-to-wifi/',
+  'Afterward, check the active list again before drawing conclusions from old saved entries.',
+  'Afterward, check the active list again before drawing conclusions from old saved entries. To pause a '
+  'known device or deny its network access, see <a href="/howto/block-device-from-wifi/">how to block a '
+  'device</a>.'),
+ ('/howto/block-device-from-wifi/',
+  '/howto/unknown-devices-on-router/',
+  'Check shared passwords and temporarily pause that entry if safe to do so.',
+  'Check shared passwords and temporarily pause that entry if safe to do so. See <a '
+  'href="/howto/block-device-from-wifi/">how to choose a device control</a>.')]

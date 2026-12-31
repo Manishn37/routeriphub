@@ -414,6 +414,184 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'block-device-from-wifi',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'TP-Link and Google Nest device control guidance',
+ 'body_only': True,
+ 'faqs': [('Is blocking enough if someone knows my password?',
+           'A rule tied to one address won’t cover a different device using that password. Replace the '
+           'shared password and reconnect the people and equipment you trust. Keep the router’s admin '
+           'password separate.')],
+ 'url': '/howto/block-device-from-wifi/',
+ 'anchor_id': 'block-device-from-wifi',
+ 'featured': False,
+ 'badge': 'Device Access',
+ 'category': 'Security',
+ 'category_key': 'security',
+ 'meta_title': 'How to Block a Device From Your Home Wi-Fi',
+ 'meta_desc': 'Block a device from your home Wi-Fi or pause its internet access. Find TP-Link and Google '
+              'Nest controls, verify the result and undo a block if needed.',
+ 'headline': 'How to Block a Device From Your Home Wi-Fi',
+ 'short_title': 'How to Block a Device From Your Home Wi-Fi',
+ 'excerpt': 'Block a device from your home Wi-Fi or pause its internet access. Find TP-Link and Google Nest '
+            'controls, verify the result and undo a block if needed.',
+ 'date_published': '2026-12-31',
+ 'date_modified': '2026-12-31',
+ 'publish_timestamp': '2026-12-31T00:30:00+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['Block Device', 'Access Control', 'Deny List', 'Pause Internet'],
+ 'image': '/images/howto/router-device-pause-internet-block-control.webp',
+ 'image_alt': 'Phone showing distinct Pause internet and Block device controls beside a home router',
+ 'inline_hero': True,
+ 'image_width': 1200,
+ 'image_height': 675,
+ 'body_html': '<p>On a router that supports a network access <strong>Deny List</strong>, open <strong>Access '
+              'Control</strong> and add the device’s current MAC address to that list. If you only need to '
+              'stop internet access for a while, look for <strong>Pause</strong> in the router app. The '
+              'Wi-Fi icon may stay visible during a pause.</p>\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/router-device-pause-internet-block-control.webp" width="1200" '
+              'height="675" fetchpriority="high" decoding="async" alt="Phone showing distinct Pause internet '
+              'and Block device controls beside a home router">\n'
+              '<figcaption>A pause and a network block can have different effects; check your router’s '
+              'control description.</figcaption>\n'
+              '</figure>\n'
+              '\n'
+              '<h2 id="choose-what-you-want-to-stop">Choose what you want to stop</h2>\n'
+              '<p>A tablet can stay connected to the router and still lose internet access. That’s a useful '
+              'result at bedtime. It’s a poor way to tell whether a former guest can still reach equipment '
+              'inside your home.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Your goal</th>\n'
+              '<th>Control to look for</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Take a break from streaming</td>\n'
+              '<td>Pause internet for that device or set a schedule</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Stop a particular device joining the network</td>\n'
+              '<td>A network access rule that explicitly denies connections</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Retire a password you shared</td>\n'
+              '<td><a href="/howto/change-wifi-password/">Change the password</a> on the network you '
+              'shared</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Remove an old offline listing</td>\n'
+              '<td>Forget or remove the saved record</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>Read the control’s description before you save. Some apps use <strong>Block</strong> for '
+              'internet access only. A deleted history entry won’t revoke a saved password.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/router-access-control-deny-list.webp" width="1200" height="675" '
+              'loading="lazy" decoding="async" alt="Laptop displaying a generic router Access Control and '
+              'Deny List page">\n'
+              '<figcaption>A supported router’s deny list matches a particular device; menu labels '
+              'vary.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="block-one-device-on-a-supported-tp-link-router">Block one device on a supported '
+              'TP-Link router</h2>\n'
+              '<p>Use another phone or computer to manage the router. Check the selected device’s MAC '
+              'address against its current network details. If the name looks unfamiliar, <a '
+              'href="/howto/unknown-devices-on-router/">identify the device first</a>. Avoid selecting an '
+              'extender or a smart home hub, since multiple devices may depend on it.</p>\n'
+              '<ol type="1">\n'
+              '<li><a href="/howto/access-my-router-settings-page/">Sign in to the router</a> that manages '
+              'your home network. Open <strong>Advanced → Security → Access Control</strong>.</li>\n'
+              '<li>Check whether rules already exist. If the router uses an allow list, review that policy '
+              'before changing its mode. Switching modes can affect everyone.</li>\n'
+              '<li>For a new policy, enable <strong>Access Control</strong>, choose <strong>Change Mode → '
+              'Deny List</strong> and save.</li>\n'
+              '<li>Select <strong>Add</strong> and choose the matching device from the online list. If '
+              'necessary, enter its name and current MAC address manually.</li>\n'
+              '<li>Select <strong>OK</strong>. Confirm the address appears in the deny list and a second '
+              'trusted device still works.</li>\n'
+              '</ol>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>TP-Link mode</th>\n'
+              '<th>Effect on other devices</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Deny List</td>\n'
+              '<td>Devices outside the list can still connect if they meet the usual login '
+              'requirements.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Allow List</td>\n'
+              '<td>Devices missing from the list can lose access.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>On the TP-Link interface described here, access rules can affect wired devices too. Check '
+              'which connection you selected before assuming the Ethernet port will still work.</p>\n'
+              '<h2 id="pause-a-device-on-google-nest-wifi">Pause a device on Google Nest Wifi</h2>\n'
+              '<p>In Google Home, open <strong>Home → Wi-Fi → Devices</strong>, select the device and tap '
+              '<strong>Pause device</strong>. Select the time period, then tap <strong>Save</strong>. To '
+              'reverse it, return to the same device and tap <strong>Paused device</strong>.</p>\n'
+              '<p>Google warns that Family Wi-Fi controls may fail on devices using private or randomized '
+              'MAC addresses. If a rule stops working, compare the current address with the saved entry '
+              'before adding more rules.</p>\n'
+              '<h3 id="how-do-i-check-whether-it-worked">How do I check whether it worked?</h3>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What you see</th>\n'
+              '<th>How to interpret it</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>A paused phone still plays video</td>\n'
+              '<td>It may be using buffered content or cellular data. Turn cellular data off briefly, open a '
+              'fresh site and restore cellular data.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>The device connects on another Wi-Fi name</td>\n'
+              '<td>Check whether it knows the <a href="/howto/guest-wifi-network-setup/">guest network</a> '
+              'password.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>The wrong device went offline</td>\n'
+              '<td>Remove that deny entry or undo the pause immediately, then verify the address.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/family-reconnect-wifi-after-password-change.webp" width="1200" '
+              'height="675" loading="lazy" decoding="async" alt="Family reconnecting phones and laptops to '
+              'home Wi-Fi">\n'
+              '<figcaption>When changing a shared password, reconnect only authorized devices in small '
+              'groups.</figcaption>\n'
+              '</figure>\n'
+              '<h3 id="is-blocking-enough-if-someone-knows-my-password">Is blocking enough if someone knows '
+              'my password?</h3>\n'
+              '<p>A rule tied to one address won’t cover a different device using that password. Replace the '
+              'shared password and reconnect the people and equipment you trust. Keep the router’s admin '
+              'password separate.</p>\n'
+              '<h2 id="sources">Sources</h2>\n'
+              '<p><a href="https://www.tp-link.com/us/support/faq/1535/" rel="nofollow noopener" '
+              'target="_blank">TP-Link access control</a> · <a '
+              'href="https://support.google.com/googlehome/answer/7535858?hl=en" rel="nofollow noopener" '
+              'target="_blank">Google Home device pause</a> · <a '
+              'href="https://www.xfinity.com/support/articles/xfinity-xfi-faqs" rel="nofollow noopener" '
+              'target="_blank">Xfinity device controls</a></p>\n'
+              '<p>No hands-on hardware test results are claimed.</p>\n'},
     {'slug': 'unknown-devices-on-router',
  'full_toc_labels': True,
  'reference_only': True,

@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Block a Device From Your Home Wi-Fi",
+    "category": "Setup Guide",
+    "badge": "Device Access",
+    "url": "/howto/block-device-from-wifi/",
+    "snippet": "Block a device from your home Wi-Fi or pause its internet access. Find TP-Link and Google Nest controls, verify the result and undo a block if needed.",
+    "keywords": "how to block a device from your home wi-fi block device from wifi block device access control deny list pause internet"
+  },
+  {
     "title": "Why Is My Router Showing Unknown Connected Devices?",
     "category": "Setup Guide",
     "badge": "Device Identity",

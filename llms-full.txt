@@ -305,6 +305,7 @@ Website: https://routeriphub.com
 - [PLDT Default Router Login (Home WiFi & Fiber)](https://routeriphub.com/routers/pldt/): Gateway 192.168.1.1 (https://192.168.1.1). Credentials: admin / 1234. Reset: Check your exact model recovery procedure before resetting. Hold the rear recessed reset button for 10-15 seconds until the status LEDs blink. Release and wait 3-5 minutes for the gateway to restore factory defaults.
 
 ## 3. Network Setup & Troubleshooting Guides
+- [How to Block a Device From Your Home Wi-Fi](https://routeriphub.com/howto/block-device-from-wifi/): Block a device from your home Wi-Fi or pause its internet access. Find TP-Link and Google Nest controls, verify the result and undo a block if needed.
 - [Why Is My Router Showing Unknown Connected Devices?](https://routeriphub.com/howto/unknown-devices-on-router/): An unknown device on your router may be an old entry or a phone with a private address. Check when it connected and match it to a device in your home.
 - [How to Reserve an IP Address for a Device on Your Router](https://routeriphub.com/howto/reserve-ip-address-on-router/): Reserve a local IP address for a printer or another device. Match the right MAC address, save a DHCP reservation and check the address after reconnecting.
 - [How to Separate 2.4 GHz and 5 GHz Wi-Fi Networks](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/): Separate 2.4 GHz and 5 GHz Wi-Fi on your router. Learn which band should keep the old name and what to check if you still see one network after saving.

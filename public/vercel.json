@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/block-device-from-wifi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/block-device-from-wifi.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/unknown-devices-on-router/",
       "has": [
         {
@@ -3253,6 +3265,28 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/block-device-from-wifi/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/block-device-from-wifi.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/block-device-from-wifi/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/unknown-devices-on-router/",
       "headers": [

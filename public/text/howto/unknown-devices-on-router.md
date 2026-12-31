@@ -60,7 +60,7 @@ Check known nonessential devices one at a time without switching off critical eq
 | --- | --- |
 | It appeared after a new [Wi-Fi extender installation](https://routeriphub.com/howto/install-wifi-extender/). | Compare the extender’s own client list with the router’s view. |
 | It appears only when a visitor arrives. | Ask which network the visitor joined and compare the current address together. |
-| Nobody recognizes an active wireless connection. | Check shared passwords and temporarily pause that entry if safe to do so. |
+| Nobody recognizes an active wireless connection. | Check shared passwords and temporarily pause that entry if safe to do so. See [how to choose a device control](https://routeriphub.com/howto/block-device-from-wifi/). |
 
 If you confirm someone has access without permission, [change the Wi-Fi password](https://routeriphub.com/howto/change-wifi-password/) on the affected network. Reconnect trusted devices in small groups. Label each as it returns so you can tell which entry belongs to which device the next time an alert arrives.
 

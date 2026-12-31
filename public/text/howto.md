@@ -20,7 +20,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 98 guide posts
+Showing 99 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -92,6 +92,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [See who is connected to your Wi-Fi](https://routeriphub.com/howto/see-who-is-connected-to-wifi/) | Distinguish active wireless devices from old entries and compare the address with your device. |
 | [Reserve a device’s IP address](https://routeriphub.com/howto/reserve-ip-address-on-router/) | Identify the DHCP server and current client MAC, save the reservation and verify the next lease. |
 | [Identify an unknown connected device](https://routeriphub.com/howto/unknown-devices-on-router/) | Check active status, last seen and the device’s current Wi-Fi address. |
+| [Block or pause a device](https://routeriphub.com/howto/block-device-from-wifi/) | Distinguish stopping internet access from denying a connection. |
 
 ### Wi-Fi, mesh and extenders
 
@@ -164,6 +165,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Phone showing distinct Pause internet and Block device controls beside a home router]](https://routeriphub.com/howto/block-device-from-wifi/)
+
+Device Access Security • Dec 31, 2026 • 5 min read • RouterIPHub
+
+## [How to Block a Device From Your Home Wi-Fi](https://routeriphub.com/howto/block-device-from-wifi/)
+
+Block a device from your home Wi-Fi or pause its internet access. Find TP-Link and Google Nest controls, verify the result and undo a block if needed.
+
+Block DeviceAccess ControlDeny ListPause Internet
+
+ [Read Full Guide →](https://routeriphub.com/howto/block-device-from-wifi/)
 
 [[Image: Person viewing online and last-seen entries in a router device list]](https://routeriphub.com/howto/unknown-devices-on-router/)
 

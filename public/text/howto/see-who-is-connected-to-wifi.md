@@ -67,7 +67,7 @@ Check the connected appliances around your home before assuming an unfamiliar en
 
 Check household TVs, speakers, cameras and printers. A product may show the name of its network chip manufacturer. If your app allows nicknames, label the entries you confirm by room.
 
-If someone has access without permission, plan a [Wi-Fi password change](https://routeriphub.com/howto/change-wifi-password/) when you can reconnect trusted devices. Keep the admin password separate. Afterward, check the active list again before drawing conclusions from old saved entries.
+If someone has access without permission, plan a [Wi-Fi password change](https://routeriphub.com/howto/change-wifi-password/) when you can reconnect trusted devices. Keep the admin password separate. Afterward, check the active list again before drawing conclusions from old saved entries. To pause a known device or deny its network access, see [how to block a device](https://routeriphub.com/howto/block-device-from-wifi/).
 
 The menu paths and address behavior are based on NETGEAR, Google and Apple documentation. The matching addresses shown above are a worked example, not a device test.
 
