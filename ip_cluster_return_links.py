@@ -518,3 +518,15 @@ LINKS += [('/howto/block-device-from-wifi/',
   'Check shared passwords and temporarily pause that entry if safe to do so.',
   'Check shared passwords and temporarily pause that entry if safe to do so. See <a '
   'href="/howto/block-device-from-wifi/">how to choose a device control</a>.')]
+
+LINKS += [('/howto/fix-ip-address-conflict/',
+  '/howto/reserve-ip-address-on-router/',
+  'Make sure the router can reserve that address without a conflict before switching the printer to DHCP.',
+  'Make sure the router can reserve that address without a conflict before switching the printer to DHCP. If '
+  'two devices already claim the same number, <a href="/howto/fix-ip-address-conflict/">resolve the IP '
+  'address conflict first</a>.'),
+ ('/howto/fix-ip-address-conflict/',
+  '/howto/router-ip-address-keeps-changing/',
+  'rely on just to test this theory.',
+  'rely on just to test this theory. If two devices report the same address simultaneously, use the <a '
+  'href="/howto/fix-ip-address-conflict/">IP conflict troubleshooting guide</a> instead.')]

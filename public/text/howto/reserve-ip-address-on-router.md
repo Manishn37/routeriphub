@@ -40,7 +40,7 @@ Record the active connection’s address and MAC from your own device; the value
 | LAN IP | The router’s own local address |
 | Internet or WAN IP | The router’s upstream connection |
 
-Leave the LAN and WAN addresses alone for this job. If your printer has a manual address, record it before changing anything. Make sure the router can reserve that address without a conflict before switching the printer to DHCP.
+Leave the LAN and WAN addresses alone for this job. If your printer has a manual address, record it before changing anything. Make sure the router can reserve that address without a conflict before switching the printer to DHCP. If two devices already claim the same number, [resolve the IP address conflict first](https://routeriphub.com/howto/fix-ip-address-conflict/).
 
 ## Add the reservation
 

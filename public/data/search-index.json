@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Fix an IP Address Conflict on Your Home Network",
+    "category": "Setup Guide",
+    "badge": "IP Conflict",
+    "url": "/howto/fix-ip-address-conflict/",
+    "snippet": "Fix an IP address conflict on your home network. Find the device with a manual IP, check Windows or Mac settings and test both devices together afterward.",
+    "keywords": "how to fix an ip address conflict on your home network fix ip address conflict ipv4 ip conflict dhcp printer"
+  },
+  {
     "title": "How to Block a Device From Your Home Wi-Fi",
     "category": "Setup Guide",
     "badge": "Device Access",

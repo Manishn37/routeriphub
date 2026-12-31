@@ -20,7 +20,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 99 guide posts
+Showing 100 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -93,6 +93,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Reserve a device’s IP address](https://routeriphub.com/howto/reserve-ip-address-on-router/) | Identify the DHCP server and current client MAC, save the reservation and verify the next lease. |
 | [Identify an unknown connected device](https://routeriphub.com/howto/unknown-devices-on-router/) | Check active status, last seen and the device’s current Wi-Fi address. |
 | [Block or pause a device](https://routeriphub.com/howto/block-device-from-wifi/) | Distinguish stopping internet access from denying a connection. |
+| [Resolve a local IP conflict](https://routeriphub.com/howto/fix-ip-address-conflict/) | Identify the manual address and verify both clients stay online. |
 
 ### Wi-Fi, mesh and extenders
 
@@ -165,6 +166,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Home office with printer, laptop and router and person reading a network report]](https://routeriphub.com/howto/fix-ip-address-conflict/)
+
+IP Conflict Troubleshooting • Dec 31, 2026 • 5 min read • RouterIPHub
+
+## [How to Fix an IP Address Conflict on Your Home Network](https://routeriphub.com/howto/fix-ip-address-conflict/)
+
+Fix an IP address conflict on your home network. Find the device with a manual IP, check Windows or Mac settings and test both devices together afterward.
+
+IPv4IP ConflictDHCPPrinter
+
+ [Read Full Guide →](https://routeriphub.com/howto/fix-ip-address-conflict/)
 
 [[Image: Phone showing distinct Pause internet and Block device controls beside a home router]](https://routeriphub.com/howto/block-device-from-wifi/)
 

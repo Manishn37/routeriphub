@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [How to Fix an IP Address Conflict on Your Home Network](https://routeriphub.com/text/howto/fix-ip-address-conflict.md) ([HTML](https://routeriphub.com/howto/fix-ip-address-conflict/))
 - [How to Block a Device From Your Home Wi-Fi](https://routeriphub.com/text/howto/block-device-from-wifi.md) ([HTML](https://routeriphub.com/howto/block-device-from-wifi/))
 - [Why Is My Router Showing Unknown Connected Devices?](https://routeriphub.com/text/howto/unknown-devices-on-router.md) ([HTML](https://routeriphub.com/howto/unknown-devices-on-router/))
 - [TP-Link Deco Troubleshooting by Symptom](https://routeriphub.com/text/howto/tp-link-deco-troubleshooting.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-troubleshooting/))

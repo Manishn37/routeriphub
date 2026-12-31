@@ -91,6 +91,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Reserve a device’s IP address](https://routeriphub.com/howto/reserve-ip-address-on-router/) | Identify the DHCP server and current client MAC, save the reservation and verify the next lease. |
 | [Identify an unknown connected device](https://routeriphub.com/howto/unknown-devices-on-router/) | Check active status, last seen and the device’s current Wi-Fi address. |
 | [Block or pause a device](https://routeriphub.com/howto/block-device-from-wifi/) | Distinguish stopping internet access from denying a connection. |
+| [Resolve a local IP conflict](https://routeriphub.com/howto/fix-ip-address-conflict/) | Identify the manual address and verify both clients stay online. |
 
 ### Wi-Fi, mesh and extenders
 

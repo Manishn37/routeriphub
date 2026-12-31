@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/fix-ip-address-conflict/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/fix-ip-address-conflict.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/block-device-from-wifi/",
       "has": [
         {
@@ -3265,6 +3277,28 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/fix-ip-address-conflict/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/fix-ip-address-conflict.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/fix-ip-address-conflict/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/block-device-from-wifi/",
       "headers": [

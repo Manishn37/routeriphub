@@ -45,7 +45,7 @@ Check the gateway near the main router, then again in the room where the bookmar
 
 In a home set up as one network, moving between access points usually leaves the main gateway unchanged. If the second unit's own settings page moves, look for its current lease on the main router. The [two-router setup guide](https://routeriphub.com/howto/two-routers-access-point-mode/) explains the difference.
 
-If the gateway alternates on one wired connection with no changes to the network, check for a second DHCP server. Record which gateway appears each time and confirm the network layout before turning off DHCP anywhere. In particular, do not disable the server your working devices rely on just to test this theory.
+If the gateway alternates on one wired connection with no changes to the network, check for a second DHCP server. Record which gateway appears each time and confirm the network layout before turning off DHCP anywhere. In particular, do not disable the server your working devices rely on just to test this theory. If two devices report the same address simultaneously, use the [IP conflict troubleshooting guide](https://routeriphub.com/howto/fix-ip-address-conflict/) instead.
 
 [Image: Two separate routers in nearby rooms where a device may join different networks]
 
