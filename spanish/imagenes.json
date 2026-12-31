@@ -94,5 +94,12 @@
       "alt": "Estación base AirPort y computadora Mac con ventana de ajustes de red",
       "caption": "Usa Utilidad AirPort para editar la estación base y verifica la conexión activa. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.212.1": {
+    "primary": {
+      "filename": "192-168-212-1-localizar-router-zyxel-multy.webp",
+      "alt": "Equipo Zyxel Multy conectado a la red y portátil con configuración de red",
+      "caption": "Confirma el modelo y el modo de funcionamiento para localizar la dirección actual de Multy. La interfaz puede variar según el modelo."
+    }
   }
 }
