@@ -256,7 +256,7 @@ def rewrite(s, ip):
     if ip == '192.168.128.1':
         return updated(metadata(s,*HOTSPOT))
     title,desc,label,lead = REWRITES[ip]
-    if 'data-rh-decision' in s:
+    if 'data-rh-decision' in s or 'data-rh-actions' in s:
         return s
     s = metadata(s,title,desc)
     # Keep model-specific documentation, sources and recovery instructions below the lead.
@@ -596,7 +596,9 @@ def indexes(root, pages):
         entries.append(dict(url=HUB,category='Setup Guide',badge='Deco Troubleshooting',keywords='tp-link deco mesh troubleshoot by symptom'))
     for e in entries:
         path = e['url']
-        if path in names and (path==HUB or path.startswith(('/ip/','/routers/tp-link-','/brands/tp-link/'))):
+        # Layout-only changes keep the original search labels and descriptions.
+        if path in names and (path in REWRITTEN or path in (HUB, '/ip/', '/ip/192-168-0-1/', '/ip/10-0-0-1/', '/ip/192-168-68-1/')
+                              or path.startswith(('/routers/tp-link-','/brands/tp-link/'))):
             e['title'],e['snippet'] = names[path]
         if path.startswith('/routers/cisco-meraki-go-gx'):
             e['title'],e['snippet'] = names[path]
@@ -696,6 +698,10 @@ def apply(root, header, footer):
         pages[path] = back(get(path))
         if HUB not in pages[path]:
             raise ValueError('Missing Deco return link on '+path)
+    from ip_first_actions import GUIDES as action_guides, render as first_actions
+    for ip in action_guides:
+        path = ip_path(ip)
+        pages[path] = first_actions(ip, pages[path] if path in pages else get(path), public)
     for row in rows:
         if row['slug'].startswith('tp-link-'):
             path = '/routers/'+row['slug']+'/'

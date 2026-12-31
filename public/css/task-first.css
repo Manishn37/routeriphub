@@ -61,3 +61,10 @@
   .post-header:has(.rh-access) .post-title {font-size:1.78rem!important}
   .post-main-content:has(.rh-access) {min-width:0}
 }
+/* Keep the destination of an in-page shortcut clear of the sticky navigation. */
+main:has([data-rh-actions]) [id] {scroll-margin-top:5rem}
+main:has([data-rh-actions]) .content-layout > article {min-width:0}
+@media(max-width:600px) {
+  main:has([data-rh-actions]) h1 {font-size:1.78rem!important;line-height:1.24;overflow-wrap:anywhere}
+  main:has([data-rh-actions]) .content-layout {grid-template-columns:minmax(0,1fr)!important}
+}

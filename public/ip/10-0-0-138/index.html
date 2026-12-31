@@ -274,6 +274,8 @@
       })(window, document, "clarity", "script", "zbfhxripke");
     }
   </script>
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
   <link data-text-version rel="alternate" type="text/markdown" href="/text/ip/10-0-0-138.md" title="Text version">
 </head>
 <body>
@@ -470,29 +472,25 @@
 
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 4rem;">
     <div class="content-container">
-      <div class="silo-badge silo-badge-ip">Technical Reference</div>
-      
       <!-- Contrarian / Problem H1 -->
       <h1 style="font-size: 2.15rem; font-weight: 800; margin-bottom: 0.75rem; letter-spacing: -0.02em;">10.0.0.138 – Which Telstra Modem Address Works?</h1>
-      
-      <p data-rh-decision style="font-size:1.08rem;line-height:1.65;margin:.7rem 0">An older guide may point to <strong>10.0.0.138</strong>. If the label says Smart Modem, <a href="/isp/telstra-smart-modem-login-admin-access/">identify your Telstra model</a> before trying a legacy address.</p>
-      <!-- rh-after-answer -->
+        <div class="rh-paths rh-access" data-rh-actions data-ip-quick-actions="10.0.0.138" role="group" aria-label="Start here">
+          <p>An older guide may point to <strong>10.0.0.138</strong>. If the label says Smart Modem, identify your Telstra model before trying a legacy address.</p>
+          <div class="rh-row"><a href="/isp/telstra-smart-modem-login-admin-access/" class="rh-primary">Find my Telstra modem</a> <button type="button" class="copy-btn" hidden data-rh-event="copy" data-copy="10.0.0.138" aria-label="Copy IP 10.0.0.138">Copy IP</button> <a href="/find-router-ip/" data-rh-event="gateway">Find my gateway</a></div>
+          <p class="rh-hint">Use the address in your own modem’s instructions. Your Smart Modem may use a different local address.</p>
+          <div class="rh-row rh-next"><a href="#model-sign-in">Older modem address</a> <a href="#match-my-setup">Check my setup</a> <a href="#access-help">Page won’t open</a></div>
+        </div>
+        <!-- rh-after-answer -->
         <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="/text/ip/10-0-0-138.md">Text version</a></p>
-      <!-- Quick Answer Box with Bold Verdict -->
+        <p style="font-size:.9rem;color:var(--text-secondary);margin:0 0 1rem">By <a href="/authors/vikas-behl/">Vikas Behl</a> · Updated <time datetime="2026-12-31">December 31, 2026</time></p>
+        <!-- Quick Answer Box with Bold Verdict -->
       
-        <div class="verdict-box">
+        <div class="verdict-box" id="model-sign-in">
           <div class="verdict-tag">Match your modem generation</div>
           <p style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem; line-height: 1.6;">
             Some older Telstra configurations use 10.0.0.138 or http://telstra.gateway. For current Smart Modem login and settings, Telstra documents http://mymodem or http://192.168.0.1. Confirm your exact modem and its active gateway first.
           </p>
           <p style="color: var(--text-secondary); margin-bottom: 0.75rem; line-height: 1.6;">Telstra documents username admin. Gen 3 and Gen 4 use the Wi-Fi password printed on the modem; Gen 2 and 1.1 use Telstra when unchanged. Arcadyan LH1000 and Technicolor DJA0231 are Gen 2. Other providers and older Thomson modems can differ.</p>
-          <p style="color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.6;">
-            Confirm your model’s management address and scheme or official app before signing in. Never bypass an unexpected security warning or enter credentials on an unverified page. Start with the documented sign-in or password recovery method.
-          </p>
-          <div class="action-btn-group">
-            <button class="btn btn-secondary copy-btn" data-copy="10.0.0.138">Copy Gateway IP (10.0.0.138)</button>
-            <a href="/find-router-ip/" class="btn btn-secondary">How to Check Your Gateway</a>
-          </div>
         </div>
             
 
@@ -554,7 +552,7 @@
 
       <!-- Decision Table -->
       
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
+      <h2 id="match-my-setup" style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
         Decision Table: Match Your Situation to the Immediate Resolution
       </h2>
       <p style="color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6;">
@@ -663,7 +661,7 @@
       </div>
 
       <!-- Numbered How-To Guide (Safest to Destructive) -->
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
+      <h2 id="access-help" style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
         Step-by-Step Troubleshooting: Safest to Destructive Actions
       </h2>
       <ol style="margin-left: 1.5rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.75;">

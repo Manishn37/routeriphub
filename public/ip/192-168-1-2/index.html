@@ -56,7 +56,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/css/style.css?v=ac3c09f9">
-  <script src="/js/app.js?v=7c9ce322" defer></script>
+  <script src="/js/app.js?v=d456bfc7c2f1" data-search-version="2e4dd3a1b361" defer></script>
 
   <script type="speculationrules">
   {
@@ -108,7 +108,7 @@
       "description": "Find out which device owns 192.168.1.2 on your network, log in to secondary routers or access points, fix DHCP IP conflicts, and set up AP mode cleanly.",
       "mainEntityOfPage": "https://routeriphub.com/ip/192-168-1-2/",
       "datePublished": "2026-01-15T08:00:00+00:00",
-      "dateModified": "2026-12-25",
+      "dateModified": "2026-12-31",
       "author": {
         "@type": "Person",
         "name": "Vikas Behl",
@@ -258,6 +258,8 @@
       })(window, document, "clarity", "script", "zbfhxripke");
     }
   </script>
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
   <link data-text-version rel="alternate" type="text/markdown" href="/text/ip/192-168-1-2.md" title="Text version">
 </head>
 <body>
@@ -457,51 +459,17 @@
       <!-- Main Content Column -->
       <article class="post-main-content">
         <header class="post-header">
-          <div class="post-meta-top" style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
-            <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">Secondary AP &amp; LAN IP</span>
-            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; Reference guide</span>
-          </div>
           <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.1.2: Secondary Router, AP Login &amp; Setup Guide</h1>
+        <div class="rh-paths rh-access" data-rh-actions data-ip-quick-actions="192.168.1.2" role="group" aria-label="Start here">
+          <p>Find 192.168.1.2 in your main router’s connected-device list. Match its name or hardware address to a device you own before trying to sign in.</p>
+          <div class="rh-row"><a href="/howto/see-who-is-connected-to-wifi/" class="rh-primary" data-rh-event="gateway">Identify the device</a> <button type="button" class="copy-btn" hidden data-rh-event="copy" data-copy="192.168.1.2" aria-label="Copy IP 192.168.1.2">Copy IP</button> <a href="#check-real-gateway" data-rh-event="gateway">Find my gateway</a></div>
+          <p class="rh-hint">A phone or printer can have this address too. Only use a management page documented for your device.</p>
+          <div class="rh-row rh-next"><a href="#logging-in">Confirmed device</a> <a href="/howto/access-router-in-access-point-mode/">Access point mode</a> <a href="/howto/router-ip-address-keeps-changing/">Address changed</a></div>
+        </div>
+        <!-- rh-after-answer -->
         <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="/text/ip/192-168-1-2.md">Text version</a></p>
-          
-      <div class="byline-meta-card">
-        <div class="byline-author-group">
-          <div class="byline-avatar">VB</div>
-          <div class="byline-text">
-            <div class="byline-line-1">
-              <span class="byline-role">Site Owner</span>
-              <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
-              <span class="byline-badge">12+ Yrs Exp</span>
-            </div>
-            <div class="byline-line-2">Senior Technical Support &amp; Network Engineer</div>
-          </div>
-        </div>
-        <div class="byline-divider"></div>
-        <div class="byline-review-group">
-          <span class="byline-role">Guide type</span>
-          <span class="byline-status">Documentation reference</span>
-        </div>
-        <div class="byline-divider"></div>
-        <div class="byline-date-group">
-          <span class="byline-role">Last Updated</span>
-          <time datetime="2026-12-25" class="byline-date">December 25, 2026</time>
-        </div>
-      </div>
-
+        <p style="font-size:.9rem;color:var(--text-secondary);margin:0 0 1rem">By <a href="/authors/vikas-behl/">Vikas Behl</a> · Updated <time datetime="2026-12-31">December 31, 2026</time></p>
         </header>
-
-        <aside aria-label="Quick Summary" style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid var(--accent); padding: 1.1rem 1.25rem; border-radius: 0 8px 8px 0; margin-bottom: 2rem;">
-          <h2 style="margin: 0 0 0.5rem;">Identify the device before you sign in</h2>
-          <p style="margin: 0;">Open your router’s <strong>Connected Devices</strong> list and look for <code>192.168.1.2</code>. Match the name or hardware address to the device label. For example, if the list shows <strong>Office AP</strong> at <code>192.168.1.2</code>, verify its label before opening the address. The IP does not tell you which device it is or what password to use.</p>
-        <div data-ip-quick-actions="192.168.1.2" role="group" aria-label="Local IP actions" style="margin:1rem 0; padding:0.85rem; border:1px solid var(--border-color); border-radius:8px; background:var(--bg-card);">
-          <p style="margin:0 0 0.65rem; line-height:1.55;">This address is not a universal gateway. Open it only if you have confirmed that it belongs to your own secondary router, access point or other management device and HTTP access is documented.</p>
-          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
-            <a href="http://192.168.1.2/" class="btn-primary" rel="nofollow noopener noreferrer" target="_blank" aria-label="Open IP: assigned device 192.168.1.2 (opens a new tab)" style="max-width:100%;min-height:44px;white-space:normal;text-align:center;">Open IP: assigned device</a>
-            <button type="button" class="btn-secondary copy-btn" data-copy="192.168.1.2" aria-label="Copy IP 192.168.1.2" style="border:1px solid var(--border-color);padding:0.6rem 1rem;color:var(--text-primary);border-radius:var(--radius-md);min-height:44px;max-width:100%;font:inherit;font-weight:600;justify-content:center;">Copy IP</button>
-          </div>
-          <p style="margin:0.65rem 0 0; font-size:0.9rem; line-height:1.5;"><a href="/find-router-ip/">Find your main gateway</a></p>
-        </div>
-        </aside>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
           <img src="/images/ip/192-168-1-2-secondary-router-ap-setup.webp" alt="Illustration showing how to check the default gateway and match a connected device before signing in at 192.168.1.2." width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 14px rgba(0,0,0,0.06);">
@@ -538,6 +506,7 @@
 
         <section id="logging-in" style="margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Logging In at 192.168.1.2</h2>
+<p style="margin:.65rem 0 1rem">If you have confirmed your own device uses 192.168.1.2 for HTTP management, <a href="http://192.168.1.2/" target="_blank" rel="nofollow noopener noreferrer" aria-label="open the device page (opens a new tab)" data-rh-event="open">open the device page</a>. Stop at an unexpected security warning.</p>
           <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
             If <code>192.168.1.2</code> belongs to an access point, range extender, NAS, or secondary router, join the main Wi-Fi network or plug into an Ethernet switch port on the same LAN. Stay off Guest Wi-Fi; guest isolation blocks local LAN-to-LAN access by design.
           </p>
@@ -710,6 +679,29 @@
             </div>
           </div>
         </section>
+      <div class="byline-meta-card">
+        <div class="byline-author-group">
+          <div class="byline-avatar">VB</div>
+          <div class="byline-text">
+            <div class="byline-line-1">
+              <span class="byline-role">Site Owner</span>
+              <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
+              <span class="byline-badge">12+ Yrs Exp</span>
+            </div>
+            <div class="byline-line-2">Senior Technical Support &amp; Network Engineer</div>
+          </div>
+        </div>
+        <div class="byline-divider"></div>
+        <div class="byline-review-group">
+          <span class="byline-role">Guide type</span>
+          <span class="byline-status">Documentation reference</span>
+        </div>
+        <div class="byline-divider"></div>
+        <div class="byline-date-group">
+          <span class="byline-role">Last Updated</span>
+          <time datetime="2026-12-31" class="byline-date">December 31, 2026</time>
+        </div>
+      </div>
       </article>
 
       <!-- Sticky Sidebar -->

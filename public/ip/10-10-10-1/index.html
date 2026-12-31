@@ -56,7 +56,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/css/style.css?v=ac3c09f9">
-  <script src="/js/app.js?v=42ecab06" defer></script>
+  <script src="/js/app.js?v=d456bfc7c2f1" data-search-version="2e4dd3a1b361" defer></script>
 
   <script type="speculationrules">
   {
@@ -108,7 +108,7 @@
       "description": "10.10.10.1 is the private default gateway for select ISP modems, business gateways, and custom subnets. Access admin login, configure Wi-Fi, change LAN IPs, and troubleshoot connections.",
       "mainEntityOfPage": "https://routeriphub.com/ip/10-10-10-1/",
       "datePublished": "2026-01-15T08:00:00+00:00",
-      "dateModified": "2026-12-12T02:00:00+00:00",
+      "dateModified": "2026-12-31",
       "author": {
         "@type": "Person",
         "name": "Vikas Behl",
@@ -274,6 +274,8 @@
       })(window, document, "clarity", "script", "zbfhxripke");
     }
   </script>
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
   <link data-text-version rel="alternate" type="text/markdown" href="/text/ip/10-10-10-1.md" title="Text version">
 </head>
 <body>
@@ -473,38 +475,16 @@
       <!-- Main Content Column -->
       <article class="post-main-content">
         <header class="post-header">
-          <div class="post-meta-top" style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
-            <span class="badge" style="background: rgba(2, 132, 199, 0.12); color: var(--accent); font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.25rem 0.65rem; border-radius: 4px;">Class A Gateway IP</span>
-            <span style="font-size: 0.82rem; color: var(--text-muted);">&bull; 10–15 Min Setup</span>
-          </div>
           <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">10.10.10.1: Login Admin, Router, Modem &amp; Gateway Setup Guide</h1>
+        <div class="rh-paths rh-access" data-rh-actions data-ip-quick-actions="10.10.10.1" role="group" aria-label="Start here">
+          <p>Check your device’s current gateway before trying 10.10.10.1. If you manage the router, compare that address with the login instructions for its model.</p>
+          <div class="rh-row"><a href="#find-real-gateway" class="rh-primary" data-rh-event="gateway">Check my gateway</a> <button type="button" class="copy-btn" hidden data-rh-event="copy" data-copy="10.10.10.1" aria-label="Copy IP 10.10.10.1">Copy IP</button> <a href="/routers/">Identify my model</a></div>
+          <p class="rh-hint">On a workplace, hotel or school network, ask the network administrator for help.</p>
+          <div class="rh-row rh-next"><a href="#how-to-login">Confirmed address</a> <a href="#default-credentials">Sign-in help</a> <a href="#troubleshooting">Page won’t open</a></div>
+        </div>
+        <!-- rh-after-answer -->
         <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="/text/ip/10-10-10-1.md">Text version</a></p>
-          
-      <div class="byline-meta-card">
-        <div class="byline-author-group">
-          <div class="byline-avatar">VB</div>
-          <div class="byline-text">
-            <div class="byline-line-1">
-              <span class="byline-role">Written &amp; Tested by</span>
-              <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
-              <span class="byline-badge">12+ Yrs Exp</span>
-            </div>
-            <div class="byline-line-2">Senior Technical Support &amp; Network Engineer</div>
-          </div>
-        </div>
-        <div class="byline-divider"></div>
-        <div class="byline-review-group">
-          <span class="byline-role">Reviewed by</span>
-          <a href="/about/" class="byline-name">RouterIPHub Technical Lab</a>
-          <span class="byline-status">&#10003; Hardware Verified</span>
-        </div>
-        <div class="byline-divider"></div>
-        <div class="byline-date-group">
-          <span class="byline-role">Last Updated</span>
-          <time datetime="2026-12-12" class="byline-date">December 2026</time>
-        </div>
-      </div>
-
+        <p style="font-size:.9rem;color:var(--text-secondary);margin:0 0 1rem">By <a href="/authors/vikas-behl/">Vikas Behl</a> · Updated <time datetime="2026-12-31">December 31, 2026</time></p>
         </header>
 
         <figure style="margin: 1.5rem 0 2rem 0;">
@@ -521,7 +501,7 @@
           <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Quick Answer</h2>
           <ol style="margin: 1rem 0 1.5rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
             <li>Connect to your own router or modem by Wi-Fi or Ethernet.</li>
-            <li>Type <code>10.10.10.1</code> into the <strong>address bar</strong>, not the search bar.</li>
+            <li>Confirm the management address in your model’s guide. Only enter <code>10.10.10.1</code> if it matches.</li>
             <li>Sign in with the username and password from the device label, or the ones you set.</li>
             <li>Change the admin password and Wi-Fi password straight away.</li>
           </ol>
@@ -884,6 +864,30 @@
             <strong>Fastest diagnostic step:</strong> Run <code>ipconfig</code> on Windows, or check Wi-Fi details on your phone, and read the <strong>Default Gateway</strong>. If it is not <code>10.10.10.1</code>, use that address instead.
           </div>
         </section>
+      <div class="byline-meta-card">
+        <div class="byline-author-group">
+          <div class="byline-avatar">VB</div>
+          <div class="byline-text">
+            <div class="byline-line-1">
+              <span class="byline-role">Written &amp; Tested by</span>
+              <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
+              <span class="byline-badge">12+ Yrs Exp</span>
+            </div>
+            <div class="byline-line-2">Senior Technical Support &amp; Network Engineer</div>
+          </div>
+        </div>
+        <div class="byline-divider"></div>
+        <div class="byline-review-group">
+          <span class="byline-role">Reviewed by</span>
+          <a href="/about/" class="byline-name">RouterIPHub Technical Lab</a>
+          <span class="byline-status">&#10003; Hardware Verified</span>
+        </div>
+        <div class="byline-divider"></div>
+        <div class="byline-date-group">
+          <span class="byline-role">Last Updated</span>
+          <time datetime="2026-12-31" class="byline-date">December 31, 2026</time>
+        </div>
+      </div>
       </article>
 
       <!-- Sidebar Column -->

@@ -274,6 +274,8 @@
       })(window, document, "clarity", "script", "zbfhxripke");
     }
   </script>
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
   <link data-text-version rel="alternate" type="text/markdown" href="/text/ip/192-168-88-1.md" title="Text version">
 </head>
 <body>
@@ -470,29 +472,25 @@
 
   <main class="container" style="padding-top: 1.5rem; padding-bottom: 4rem;">
     <div class="content-container">
-      <div class="silo-badge silo-badge-ip">Technical Reference</div>
-      
       <!-- Contrarian / Problem H1 -->
       <h1 style="font-size: 2.15rem; font-weight: 800; margin-bottom: 0.75rem; letter-spacing: -0.02em;">192.168.88.1 MikroTik Login with WebFig or WinBox</h1>
-      
-      <p data-rh-decision style="font-size:1.08rem;line-height:1.65;margin:.7rem 0">Check the quick guide for the LAN port before plugging in. <strong>WebFig</strong> runs in your browser. If the guide specifies <strong>WinBox</strong>, use that application to connect as directed.</p>
-      <!-- rh-after-answer -->
+        <div class="rh-paths rh-access" data-rh-actions data-ip-quick-actions="192.168.88.1" role="group" aria-label="Start here">
+          <p>Check the quick guide for the LAN port before plugging in. <strong>WebFig</strong> runs in your browser. If the guide specifies <strong>WinBox</strong>, use that application to connect as directed.</p>
+          <div class="rh-row"><a href="http://192.168.88.1/" class="rh-primary" target="_blank" rel="nofollow noopener noreferrer" aria-label="Open WebFig (opens a new tab)" data-rh-event="open">Open WebFig</a> <button type="button" class="copy-btn" hidden data-rh-event="copy" data-copy="192.168.88.1" aria-label="Copy IP 192.168.88.1">Copy IP</button> <a href="/find-router-ip/" data-rh-event="gateway">Find my gateway</a></div>
+          <p class="rh-hint">Use the port marked for local management in your model’s quick guide. Open this address only on your own network if your device supports local HTTP. Use HTTPS or the official app if required. Stop at an unexpected security warning.</p>
+          <div class="rh-row rh-next"><a href="#model-sign-in">Check the login method</a> <a href="#match-my-setup">Check my setup</a> <a href="#access-help">Page won’t open</a></div>
+        </div>
+        <!-- rh-after-answer -->
         <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="/text/ip/192-168-88-1.md">Text version</a></p>
-      <!-- Quick Answer Box with Bold Verdict -->
+        <p style="font-size:.9rem;color:var(--text-secondary);margin:0 0 1rem">By <a href="/authors/vikas-behl/">Vikas Behl</a> · Updated <time datetime="2026-12-31">December 31, 2026</time></p>
+        <!-- Quick Answer Box with Bold Verdict -->
       
-        <div class="verdict-box">
+        <div class="verdict-box" id="model-sign-in">
           <div class="verdict-tag">Choose a MikroTik access method</div>
           <p style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.75rem; line-height: 1.6;">
             Many MikroTik home-router profiles use 192.168.88.1 on the LAN. Use the port and WebFig or WinBox method listed in your model’s quick guide.
           </p>
           <p style="color: var(--text-secondary); margin-bottom: 0.75rem; line-height: 1.6;">Use the factory login on the device, packaging or quick guide if supplied. Leave the password blank only when the model guide says to, and set a password when prompted.</p>
-          <p style="color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.6;">
-            Confirm your model’s management address and scheme or official app before signing in. Never bypass an unexpected security warning or enter credentials on an unverified page. Start with the documented sign-in or password recovery method.
-          </p>
-          <div class="action-btn-group">
-            <button class="btn btn-secondary copy-btn" data-copy="192.168.88.1">Copy Gateway IP (192.168.88.1)</button>
-            <a href="/find-router-ip/" class="btn btn-secondary">How to Check Your Gateway</a>
-          </div>
         </div>
             
 
@@ -554,7 +552,7 @@
 
       <!-- Decision Table -->
       
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
+      <h2 id="match-my-setup" style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
         Decision Table: Match Your Situation to the Immediate Resolution
       </h2>
       <p style="color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6;">
@@ -669,7 +667,7 @@
       </div>
 
       <!-- Numbered How-To Guide (Safest to Destructive) -->
-      <h2 style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
+      <h2 id="access-help" style="font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem;">
         Step-by-Step Troubleshooting: Safest to Destructive Actions
       </h2>
       <ol style="margin-left: 1.5rem; margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.75;">
