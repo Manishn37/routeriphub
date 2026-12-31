@@ -24,5 +24,12 @@
       "alt": "Gateway Xfinity blanco y teléfono con los ajustes de Wi-Fi en español",
       "caption": "Comprueba la red Wi-Fi de casa y activa el acceso a Admin Tool en la aplicación si tu modelo lo requiere. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.1.254": {
+    "primary": {
+      "filename": "192-168-1-254-acceso-gateway-att-bt.webp",
+      "alt": "Gateway de AT&T con portátil que muestra el estado de conexión en español",
+      "caption": "Identifica el proveedor y el tipo de contraseña que solicita el equipo antes de modificar los ajustes. La interfaz puede variar según el modelo."
+    }
   }
 }
