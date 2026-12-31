@@ -89,6 +89,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Roku won’t connect to hotel Wi-Fi](https://routeriphub.com/howto/roku-wont-connect-hotel-wifi/) | Complete Hotel & Dorm Connect and verify internet access. |
 | [See who is connected to your Wi-Fi](https://routeriphub.com/howto/see-who-is-connected-to-wifi/) | Distinguish active wireless devices from old entries and compare the address with your device. |
 | [Reserve a device’s IP address](https://routeriphub.com/howto/reserve-ip-address-on-router/) | Identify the DHCP server and current client MAC, save the reservation and verify the next lease. |
+| [Identify an unknown connected device](https://routeriphub.com/howto/unknown-devices-on-router/) | Check active status, last seen and the device’s current Wi-Fi address. |
 
 ### Wi-Fi, mesh and extenders
 

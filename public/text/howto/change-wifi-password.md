@@ -42,7 +42,7 @@ No. The Wi-Fi password lets devices join a network. The router login controls wh
 
 ## The Bottom Line
 
-Change the passphrase under the intended network’s Wi-Fi settings, save it securely and reconnect one device before updating the rest. Leave other settings alone unless you need to change them. If you can’t find the menu, see [where wireless settings are on 192.168.1.1 routers](https://routeriphub.com/howto/wireless-settings-192-168-1-1/). On PLDT equipment, see [missing Wi-Fi controls after login](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/). If your goal is to give visitors access, change or create a guest network rather than handing out the main password.
+Change the passphrase under the intended network’s Wi-Fi settings, save it securely and reconnect one device before updating the rest. Leave other settings alone unless you need to change them. If you can’t find the menu, see [where wireless settings are on 192.168.1.1 routers](https://routeriphub.com/howto/wireless-settings-192-168-1-1/). On PLDT equipment, see [missing Wi-Fi controls after login](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/). If your goal is to give visitors access, change or create a guest network rather than handing out the main password. If a new name prompted the change, [identify the unfamiliar device](https://routeriphub.com/howto/unknown-devices-on-router/) first.
 
 VB
 

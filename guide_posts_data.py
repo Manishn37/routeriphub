@@ -414,6 +414,181 @@ LPB_PISO_WIFI_BODY = """
 """
 
 GUIDE_POSTS = [
+    {'slug': 'unknown-devices-on-router',
+ 'full_toc_labels': True,
+ 'reference_only': True,
+ 'owner_credit': True,
+ 'owner_credit_sources': 'Apple and Xfinity connected-device guidance',
+ 'body_only': True,
+ 'faqs': [('Why does the manufacturer name look wrong?',
+           'You might recognize the brand of your light bulbs but have no idea who made their bridge. A hub '
+           'can appear as a single device for several accessories. Look at the hub’s network information '
+           'before treating an unfamiliar name as evidence of a stranger.')],
+ 'url': '/howto/unknown-devices-on-router/',
+ 'anchor_id': 'unknown-devices-on-router',
+ 'featured': False,
+ 'badge': 'Device Identity',
+ 'category': 'Wi-Fi & Mesh',
+ 'category_key': 'wifi',
+ 'meta_title': 'Why Is My Router Showing Unknown Connected Devices?',
+ 'meta_desc': 'An unknown device on your router may be an old entry or a phone with a private address. Check '
+              'when it connected and match it to a device in your home.',
+ 'headline': 'Why Is My Router Showing Unknown Connected Devices?',
+ 'short_title': 'Why Is My Router Showing Unknown Connected Devices?',
+ 'excerpt': 'An unknown device on your router may be an old entry or a phone with a private address. Check '
+            'when it connected and match it to a device in your home.',
+ 'date_published': '2026-12-31',
+ 'date_modified': '2026-12-31',
+ 'publish_timestamp': '2026-12-31T00:30:00+00:00',
+ 'read_time': '5 min read',
+ 'tags': ['Unknown Device', 'Wi-Fi Address', 'MAC Address', 'Connected Devices'],
+ 'image': '/images/howto/unknown-router-device-list-online-history.webp',
+ 'image_alt': 'Person viewing online and last-seen entries in a router device list',
+ 'inline_hero': True,
+ 'image_width': 1200,
+ 'image_height': 675,
+ 'body_html': '<p>“Unknown” usually means the router has no useful name for a device. Check whether the '
+              'entry is online, when it last connected and which network it joined. A phone using a private '
+              'Wi-Fi address can appear under a new entry while its old name stays in the list.</p>\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/unknown-router-device-list-online-history.webp" width="1200" '
+              'height="675" fetchpriority="high" decoding="async" alt="Person viewing online and last-seen '
+              'entries in a router device list">\n'
+              '<figcaption>Check whether an unfamiliar entry is currently online or only a saved '
+              'record.</figcaption>\n'
+              '</figure>\n'
+              '\n'
+              '<h2 id="read-the-timestamp-before-you-block-anything">Read the timestamp before you block '
+              'anything</h2>\n'
+              '<p>If you haven’t opened the client list yet, <a '
+              'href="/howto/see-who-is-connected-to-wifi/">find the connected devices on your router</a> '
+              'first.</p>\n'
+              '<p>Imagine an alert arrives at 7 AM, just as the family leaves home. By the time you open it '
+              'at lunch, the device shows <strong>Last seen 7 AM</strong>. Blocking that entry now won’t '
+              'tell you who connected. Look for another device that came online at the same time the first '
+              'one disappeared.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>What the app shows</th>\n'
+              '<th>What it tells you</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Unknown, offline</td>\n'
+              '<td>The router remembers a device. It may have left days ago.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Unknown, online, Ethernet</td>\n'
+              '<td>Start with cabled equipment, including hubs and mesh units.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>A familiar name offline and a new name online</td>\n'
+              '<td>Check whether a device changed its Wi-Fi address or switched connections.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>On Xfinity, open <strong>WiFi → Devices Not Connected</strong> to check old entries. '
+              'Xfinity says a disconnected device can remain there for six months. <strong>Forget '
+              'Device</strong> permanently removes that entry’s history. Leave that history intact while you '
+              'investigate.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/compare-phone-current-wifi-address.webp" width="1200" height="675" '
+              'loading="lazy" decoding="async" alt="Hand holding a phone showing its current network Wi-Fi '
+              'address beside a laptop">\n'
+              '<figcaption>Compare the current network-specific address with the entry from that network; '
+              'this screen is for orientation.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="match-the-hardware-address-to-the-right-connection">Match the hardware address to the '
+              'right connection</h2>\n'
+              '<ol type="1">\n'
+              '<li>On a device you own, open the details for the Wi-Fi network it’s using now. On an iPhone, '
+              'go to <strong>Settings → Wi-Fi</strong> and tap the information button beside the '
+              'network.</li>\n'
+              '<li>Compare the full Wi-Fi address with the MAC address in the router’s device details. Use '
+              'the address for this particular network.</li>\n'
+              '<li>If you still have two candidates, watch the router list from a second screen. Turn Wi-Fi '
+              'off briefly on the phone you’re checking, refresh the list, then reconnect it.</li>\n'
+              '<li>If the entry follows that phone and the addresses match, give it a useful name such as '
+              '<strong>Kitchen tablet</strong>.</li>\n'
+              '</ol>\n'
+              '<p>Allow for a delay in the router’s status display. Leave alarms, medical devices and '
+              'security cameras connected.</p>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>On an Apple device with current software</th>\n'
+              '<th>Why the router entry may look unfamiliar</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>Fixed private address</td>\n'
+              '<td>The phone uses a network-specific address that can differ from the hardware '
+              'address.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>Rotating private address</td>\n'
+              '<td>The same phone can return with a different address over time.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>A different Wi-Fi network</td>\n'
+              '<td>The phone can present another address on your <a '
+              'href="/howto/guest-wifi-network-setup/">guest Wi-Fi</a>.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>The Fixed and Rotating settings are available on iOS 18 or later. Leave private addressing '
+              'enabled while you compare the current value.</p>\n'
+              '<h3 id="why-does-the-manufacturer-name-look-wrong">Why does the manufacturer name look '
+              'wrong?</h3>\n'
+              '<p>You might recognize the brand of your light bulbs but have no idea who made their bridge. '
+              'A hub can appear as a single device for several accessories. Look at the hub’s network '
+              'information before treating an unfamiliar name as evidence of a stranger.</p>\n'
+              '\n'
+              '<figure class="guide-figure">\n'
+              '<img src="/images/howto/identify-home-smart-speaker-router-list.webp" width="1200" '
+              'height="675" loading="lazy" decoding="async" alt="Person checking a smart speaker beside a '
+              'router and phone">\n'
+              '<figcaption>Check known nonessential devices one at a time without switching off critical '
+              'equipment.</figcaption>\n'
+              '</figure>\n'
+              '<h2 id="what-if-the-device-is-still-online">What if the device is still online?</h2>\n'
+              '<div class="table-responsive"><table class="data-table">\n'
+              '<thead>\n'
+              '<tr class="header">\n'
+              '<th>Clue</th>\n'
+              '<th>A useful next step</th>\n'
+              '</tr>\n'
+              '</thead>\n'
+              '<tbody>\n'
+              '<tr class="odd">\n'
+              '<td>It appeared after a new <a href="/howto/install-wifi-extender/">Wi-Fi extender '
+              'installation</a>.</td>\n'
+              '<td>Compare the extender’s own client list with the router’s view.</td>\n'
+              '</tr>\n'
+              '<tr class="even">\n'
+              '<td>It appears only when a visitor arrives.</td>\n'
+              '<td>Ask which network the visitor joined and compare the current address together.</td>\n'
+              '</tr>\n'
+              '<tr class="odd">\n'
+              '<td>Nobody recognizes an active wireless connection.</td>\n'
+              '<td>Check shared passwords and temporarily pause that entry if safe to do so.</td>\n'
+              '</tr>\n'
+              '</tbody>\n'
+              '</table></div>\n'
+              '<p>If you confirm someone has access without permission, <a '
+              'href="/howto/change-wifi-password/">change the Wi-Fi password</a> on the affected network. '
+              'Reconnect trusted devices in small groups. Label each as it returns so you can tell which '
+              'entry belongs to which device the next time an alert arrives.</p>\n'
+              '<h2 id="sources">Sources</h2>\n'
+              '<p><a href="https://support.apple.com/en-us/102509" rel="nofollow noopener" '
+              'target="_blank">Apple private Wi-Fi addresses</a> · <a '
+              'href="https://www.xfinity.com/support/articles/xfinity-xfi-faqs" rel="nofollow noopener" '
+              'target="_blank">Xfinity device identification and history</a></p>\n'
+              '<p>No hands-on hardware test results are claimed.</p>\n'},
     {'slug': 'reserve-ip-address-on-router',
  'full_toc_labels': True,
  'reference_only': True,

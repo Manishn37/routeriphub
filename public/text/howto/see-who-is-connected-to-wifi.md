@@ -39,7 +39,7 @@ On an iPhone, open **Settings → Wi-Fi** and tap the information icon beside yo
 | Current IP | `192.168.1.36` | `192.168.1.36` |
 | Wi-Fi address | Ends in `A2:74` | Ends in `A2:74` |
 
-The sample hides most of the hardware address. Compare the full value on your own screens. A matching current IP and Wi-Fi address give you a much better identification than the word “Unknown.”
+The sample hides most of the hardware address. Compare the full value on your own screens. A matching current IP and Wi-Fi address give you a much better identification than the word “Unknown.” For unfamiliar entries and older device records, see [why a router shows unknown connected devices](https://routeriphub.com/howto/unknown-devices-on-router/).
 
 [Image: Phone Wi-Fi network details beside a router client list showing matching IP and Wi-Fi address]
 

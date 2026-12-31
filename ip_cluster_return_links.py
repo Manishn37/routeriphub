@@ -494,3 +494,15 @@ LINKS += [('/howto/reserve-ip-address-on-router/',
   'remove the old printer entry</a>.',
   'remove the old printer entry</a>. Once printing works, consider <a '
   'href="/howto/reserve-ip-address-on-router/">reserving the printer’s current IP</a> on the router.')]
+
+LINKS += [('/howto/unknown-devices-on-router/',
+  '/howto/see-who-is-connected-to-wifi/',
+  'A matching current IP and Wi-Fi address give you a much better identification than the word “Unknown.”',
+  'A matching current IP and Wi-Fi address give you a much better identification than the word “Unknown.” '
+  'For unfamiliar entries and older device records, see <a href="/howto/unknown-devices-on-router/">why a '
+  'router shows unknown connected devices</a>.'),
+ ('/howto/unknown-devices-on-router/',
+  '/howto/change-wifi-password/',
+  'rather than handing out the main password.',
+  'rather than handing out the main password. If a new name prompted the change, <a '
+  'href="/howto/unknown-devices-on-router/">identify the unfamiliar device</a> first.')]

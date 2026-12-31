@@ -3,6 +3,7 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [Why Is My Router Showing Unknown Connected Devices?](https://routeriphub.com/text/howto/unknown-devices-on-router.md) ([HTML](https://routeriphub.com/howto/unknown-devices-on-router/))
 - [TP-Link Deco Troubleshooting by Symptom](https://routeriphub.com/text/howto/tp-link-deco-troubleshooting.md) ([HTML](https://routeriphub.com/howto/tp-link-deco-troubleshooting/))
 - [How to Reserve an IP Address for a Device on Your Router](https://routeriphub.com/text/howto/reserve-ip-address-on-router.md) ([HTML](https://routeriphub.com/howto/reserve-ip-address-on-router/))
 - [How to Separate 2.4 GHz and 5 GHz Wi-Fi Networks](https://routeriphub.com/text/howto/separate-2-4-ghz-and-5-ghz-wifi.md) ([HTML](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/))

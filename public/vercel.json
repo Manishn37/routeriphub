@@ -5,6 +5,18 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/unknown-devices-on-router/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/unknown-devices-on-router.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/tp-link-deco-troubleshooting/",
       "has": [
         {
@@ -3241,6 +3253,28 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/unknown-devices-on-router/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/unknown-devices-on-router.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/unknown-devices-on-router/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/tp-link-deco-troubleshooting/",
       "headers": [

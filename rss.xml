@@ -6,8 +6,15 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:30:00 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Why Is My Router Showing Unknown Connected Devices?</title>
+      <link>https://routeriphub.com/howto/unknown-devices-on-router/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/unknown-devices-on-router/</guid>
+      <description>An unknown device on your router may be an old entry or a phone with a private address. Check when it connected and match it to a device in your home.</description>
+      <pubDate>Thu, 31 Dec 2026 00:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>How to Reserve an IP Address for a Device on Your Router</title>
       <link>https://routeriphub.com/howto/reserve-ip-address-on-router/</link>
