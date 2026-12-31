@@ -122,5 +122,12 @@
       "alt": "Router Huawei blanco y portátil con pantalla de configuración inicial en español",
       "caption": "Revisa la dirección IP indicada para tu router Huawei antes de comenzar la configuración. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.31.1": {
+    "primary": {
+      "filename": "192-168-31-1-configurar-router-xiaomi.webp",
+      "alt": "Router Xiaomi blanco y teléfono con la pantalla de configuración del Wi-Fi",
+      "caption": "Abre el asistente del Xiaomi desde su propia red y verifica el modelo. La interfaz puede variar según el modelo."
+    }
   }
 }
