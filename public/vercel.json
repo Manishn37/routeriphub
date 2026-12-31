@@ -5,6 +5,330 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/es/ip/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/10-0-0-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/10-0-0-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/10-0-0-138/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/10-0-0-138.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/10-0-1-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/10-0-1-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/10-10-10-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/10-10-10-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-0-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-0-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-1-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-1-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-1-2/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-1-2.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-1-250/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-1-250.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-1-254/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-1-254.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-10-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-10-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-100-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-100-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-11-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-11-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-112-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-112-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-12-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-12-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-128-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-128-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-178-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-178-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-2-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-2-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-212-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-212-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-3-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-3-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-31-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-31-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-4-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-4-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-50-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-50-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-68-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-68-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-8-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-8-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-86-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-86-1.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/ip/192-168-88-1/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/ip/192-168-88-1.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/fix-ip-address-conflict/",
       "has": [
         {
@@ -3277,6 +3601,600 @@
     }
   ],
   "headers": [
+    {
+      "source": "/es/ip/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/10-0-0-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/10-0-0-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/10-0-0-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/10-0-0-138/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/10-0-0-138.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/10-0-0-138/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/10-0-1-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/10-0-1-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/10-0-1-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/10-10-10-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/10-10-10-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/10-10-10-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-0-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-0-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-0-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-1-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-1-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-1-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-1-2/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-1-2.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-1-2/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-1-250/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-1-250.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-1-250/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-1-254/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-1-254.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-1-254/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-10-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-10-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-10-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-100-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-100-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-100-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-11-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-11-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-11-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-112-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-112-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-112-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-12-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-12-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-12-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-128-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-128-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-128-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-178-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-178-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-178-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-2-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-2-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-2-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-212-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-212-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-212-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-3-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-3-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-3-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-31-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-31-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-31-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-4-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-4-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-4-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-50-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-50-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-50-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-68-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-68-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-68-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-8-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-8-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-8-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-86-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-86-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-86-1/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/ip/192-168-88-1/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/ip/192-168-88-1.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/ip/192-168-88-1/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/fix-ip-address-conflict/",
       "headers": [

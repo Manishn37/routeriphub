@@ -1,0 +1,86 @@
+/* A real link works without storage, script or automatic language detection. */
+.rh-lang{position:relative;flex:none;line-height:1.3;text-align:left}
+.rh-lang summary,.es-theme{background:var(--bg-card);color:var(--text-primary);border-radius:var(--radius-md);border:1px solid var(--border-color);display:flex;align-items:center;justify-content:center;gap:.36rem;min-height:42px;padding:0 .62rem;cursor:pointer;font-size:.9rem;font-weight:600;list-style:none}
+.rh-lang summary::-webkit-details-marker{display:none}
+.rh-lang summary:hover,.rh-lang[open] summary,.es-theme:hover{border-color:var(--text-accent);background:var(--bg-card-hover)}
+.rh-lang summary:after{content:"";width:6px;height:6px;border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-2px) rotate(45deg);margin-left:2px}
+.rh-lang[open] summary:after{transform:translateY(1px) rotate(225deg)}
+.rh-lang nav{position:absolute;z-index:55;top:calc(100% + 7px);right:0;display:grid;background:var(--bg-card);border:1px solid var(--border-color);box-shadow:var(--shadow-lg);border-radius:.7rem;padding:.32rem;width:12rem}
+.rh-lang nav>*{display:flex;gap:.7rem;align-items:center;font-size:.96rem;min-height:44px;padding:.6rem .75rem;border-radius:.45rem}
+.rh-lang nav a{color:var(--text-accent);font-weight:650}
+.rh-lang nav a:hover{background:var(--bg-card-hover)}
+.rh-lang nav span{color:var(--text-secondary);background:var(--bg-code);justify-content:space-between}
+.rh-lang nav span:after{content:"✓";color:var(--text-accent)}
+.rh-lang :focus-visible,.es-main :focus-visible,.es-theme:focus-visible{outline:3px solid var(--text-accent);outline-offset:3px}
+.rh-short{display:none}
+.site-header:has(.rh-lang) .nav-wrap{gap:.5rem}
+@media(max-width:1250px){
+ .rh-short{display:inline}.rh-full{display:none}
+ .site-header:has(.rh-lang) .brand-badge{display:none}
+ .site-header:has(.rh-lang) .header-actions{gap:.4rem}
+ .site-header:has(.rh-lang) .nav-links{gap:.8rem}
+}
+@media(min-width:1025px) and (max-width:1180px){
+ .site-header:has(.rh-lang) :is(.search-trigger-text,.search-trigger-kbd){display:none}
+ .site-header:has(.rh-lang) .search-trigger-btn{min-width:42px;width:42px;padding:0;justify-content:center}
+}
+@media(max-width:600px){
+ .site-header:has(.rh-lang) .header-actions{gap:4px}
+ .rh-lang summary{padding:0 .42rem;gap:.26rem}
+ .site-header:has(.rh-lang) .brand-logo{gap:4px}
+ .site-header:has(.rh-lang) .brand-tld{display:none}
+}
+@media(max-width:420px){html[lang="en"] .rh-lang nav{right:-5rem}}
+@media(max-width:390px){
+ .site-header:has(.rh-lang) .brand-mark{width:31px}
+ .site-header:has(.rh-lang) .brand-logo .brand-name,.site-header:has(.rh-lang) .brand-logo .brand-ip{font-size:1rem}
+ .rh-lang summary svg{display:none}
+}
+@media(max-width:350px){
+ .site-header:has(.rh-lang) .brand-mark{display:none}
+ .site-header:has(.rh-lang) .nav-wrap{padding-inline:8px}
+}
+.es-main{max-width:52rem;padding:1.25rem 1.1rem 3.5rem;margin:auto;overflow-wrap:anywhere;line-height:1.75}
+.es-main [id]{scroll-margin-top:5rem}
+.es-main h1{font-size:clamp(1.82rem,4.2vw,2.35rem);line-height:1.19;letter-spacing:-.029em;margin:.9rem 0 1rem;text-wrap:balance}
+.es-main h2{font-size:1.48rem;line-height:1.32;letter-spacing:-.018em;margin:2rem 0 .85rem}
+.es-main h3{font-size:1.12rem;line-height:1.45;margin:1.25rem 0 .28rem}
+.es-main :is(ol,ul){padding-left:1.45rem;color:var(--text-secondary)}
+.es-main li{padding-left:.27rem;margin-bottom:.62rem}
+.es-main li::marker{color:var(--text-accent);font-weight:700}
+.es-main p{margin:.55rem 0 1rem;color:var(--text-secondary)}
+.es-main .rh-access p{margin:0}
+.es-main .rh-paths a{color:var(--text-accent)}
+.es-main .rh-paths .rh-primary{color:white}
+.es-nav{display:flex;gap:1.4rem;align-items:center;font-weight:600}
+.es-theme{width:42px;padding:0}
+.es-crumb{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.91rem;color:var(--text-muted)}
+.es-main .es-small,.es-foot{font-size:.9rem;color:var(--text-muted)}
+.es-foot{padding:1.65rem 1rem;text-align:center;border-top:1px solid var(--border-color);background:var(--bg-card);line-height:1.8}
+.es-main img{border-radius:var(--radius-lg);width:100%;height:auto;display:block;margin:1.5rem auto 1rem;max-height:30rem;object-fit:contain}
+.es-table{border-radius:.8rem;border:1px solid var(--border-color);overflow:hidden;margin:1rem 0}
+.es-table table{border-collapse:collapse;width:100%;text-align:left;line-height:1.52;font-size:.99rem}
+.es-table th,.es-table td{padding:.86rem 1rem;vertical-align:top}
+.es-table thead{background:#075985;color:white}
+.es-table tbody th{width:33%}
+.es-table tbody tr{background:var(--bg-card);border-top:1px solid var(--border-color)}
+.es-table tbody td{color:var(--text-secondary)}
+.es-main .es-links{list-style:none;display:grid;gap:.65rem;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));padding:0}
+.es-main .es-links li{margin:0;padding:0}
+.es-links a{display:flex;min-height:100%;flex-direction:column;gap:.25rem;padding:.9rem 1rem;border-radius:.78rem;border:1px solid var(--border-color);background:var(--bg-card);line-height:1.52}
+.es-links a:hover{border-color:var(--text-accent)}
+.es-links strong{font-size:1.08rem}.es-links span{font-size:.94rem;color:var(--text-secondary)}
+.es-main .es-tools{display:flex;gap:.3rem 1.2rem;flex-wrap:wrap;margin:1rem 0;align-items:center}
+.es-tools a{font-weight:600;padding:.45rem 0}
+.es-main .es-field{display:block;font-weight:650;margin-top:1rem}
+.es-field input{margin-top:.4rem;font-size:1rem;display:block;width:100%;padding:.83rem 1rem;background:var(--bg-card);color:var(--text-primary);border:1px solid var(--border-light);border-radius:.65rem}
+.es-main [hidden],.es-theme[hidden]{display:none!important}
+.es-nota{border-left:3px solid var(--text-accent);background:var(--bg-card);padding:.9rem 1rem;border-radius:0 .65rem .65rem 0}
+@media(max-width:760px){.es-nav{display:none}.es-main{padding:1rem}.es-main .rh-row>a{font-size:.95rem}}
+@media(max-width:520px){
+ .es-table table,.es-table tbody,.es-table tr,.es-table td,.es-table tbody th{display:block;width:100%}
+ .es-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .es-table tbody th{padding-bottom:.22rem;color:var(--text-accent)}
+ .es-table td{padding-top:0}
+ .es-main h2{font-size:1.32rem}
+}

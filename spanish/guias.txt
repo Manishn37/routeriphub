@@ -1,0 +1,425 @@
+@192.168.0.1|router|Acceso al router|Cómo entrar al router y cambiar la contraseña|Abrir 192.168.0.1|192.168.1.1 192.168.1.2 192.168.50.1
+Entra en 192.168.0.1 desde tu celular o computadora. Comprueba la puerta de enlace, identifica la clave de administrador y recupera el acceso a tu router.
+Conéctate a la red Wi-Fi principal de tu router o usa un cable de red. Si la puerta de enlace es 192.168.0.1, abre el panel y comprueba que aparece la marca de tu equipo antes de iniciar sesión.
+#Cómo abrir el panel desde casa
+-Comprueba la red activa. Si estás en la red de invitados, cambia a la principal. Si usas una computadora, puedes conectarla a un puerto LAN del router.
+-Escribe 192.168.0.1 en la barra de direcciones del navegador. Usa el protocolo que indica el fabricante para tu modelo. Si se abre un buscador, revisa que hayas escrito ceros y unos en lugar de letras.
+-Revisa el logotipo y el modelo. Si te pide crear una contraseña, guarda la nueva clave de administración en un lugar seguro. Si ya la configuraste, usa la que elegiste.
+#¿Qué clave pide cada equipo?
+En algunos TP-Link Archer la primera pantalla te pide crear una clave local. Si vinculaste un ID de TP-Link, también podrías ver la opción de acceder con esa cuenta. En equipos D-Link, Tenda o NETGEAR, comprueba el modelo y la versión de hardware antes de seguir una guía.
+Si la etiqueta dice «Wi-Fi Key», esa clave sirve para unirte a la red. Busca una referencia a la administración del equipo o consulta la contraseña que guardaste durante la instalación.
+#Por qué se abre otro router
+Imagina que conectaste un router propio al módem de tu proveedor y ambos usaban 192.168.0.1. Uno de los equipos pudo cambiar de dirección. Si tu teléfono ahora muestra 192.168.1.1 como puerta de enlace, comprueba qué equipo responde allí. No cambies las direcciones de ambos a la vez.
+|Aparecen resultados de búsqueda|Abre una pestaña nueva y escribe la dirección en la barra superior. Evita los anuncios de acceso.
+|La conexión se rechaza|Revisa si el modelo usa HTTPS o una aplicación. Compara el resultado con otro dispositivo conectado a la misma red.
+|La pantalla muestra otra marca|Comprueba si estás conectado al módem del proveedor o a un repetidor.
+?¿Puedo entrar sin servicio de internet?|Sí, si tu router admite administración local. Mantén la conexión con su Wi-Fi aunque el teléfono avise que la red no tiene internet.
+?¿Es lo mismo 192.168.0.1 que 192.168.1.1?|Son direcciones diferentes. La conexión activa de tu equipo indica cuál funciona como puerta de enlace en tu red.
+?¿Necesito restablecer el router para cambiar el nombre de la red?|Si ya entraste al panel, busca Wi-Fi o Wireless y edita el nombre de red, también llamado SSID.
+
+@192.168.1.1|router|Panel de administración|Cómo iniciar sesión y configurar tu red Wi-Fi|Abrir 192.168.1.1|192.168.0.1 192.168.1.254 192.168.1.2
+Accede al panel de 192.168.1.1 desde el celular o la computadora. Averigua qué contraseña necesitas y qué hacer si el router no responde o rechaza la clave.
+Si tu dispositivo muestra 192.168.1.1 como puerta de enlace, conéctate a la red principal y abre esa dirección en el navegador. Comprueba el nombre del equipo antes de escribir la contraseña de administración.
+#Cómo iniciar sesión desde el celular
+-Abre los ajustes de Wi-Fi y toca la red a la que estás conectado. En un iPhone busca Router. En Android busca Puerta de enlace en los detalles de la red, si aparece.
+-Si el teléfono cambia a datos móviles al detectar que no hay internet, desactívalos durante la prueba. Vuelve a activarlos al terminar.
+-Abre el navegador y escribe 192.168.1.1. Si el manual de tu modelo indica HTTPS, escribe https://192.168.1.1 en la barra superior.
+-Comprueba qué solicita la pantalla. Para un router ya configurado, usa la contraseña local que estableciste. Si aparece un asistente de instalación inesperado, confirma que has abierto el equipo correcto.
+#Cómo distinguir las contraseñas
+La tarjeta que venía con el router puede incluir una clave para conectar el teléfono al Wi-Fi y otra para administrar el equipo. En un router del proveedor también puedes ver un código de acceso. Busca el nombre exacto del campo que aparece en pantalla.
+Si el navegador completó los datos automáticamente, comprueba que pertenecen al router actual. Tras una mudanza o un cambio de proveedor, el navegador puede recordar una contraseña antigua para la misma dirección.
+#Qué revisar al entrar
+Comprueba el modelo, la dirección LAN y el nombre de la red. Si buscas un segundo equipo, abre la lista de clientes. Por ejemplo, un punto de acceso podría aparecer allí con la dirección 192.168.1.2 aunque tu celular use 192.168.1.1 para salir a internet.
+|Aparece la pantalla de inicio, pero rechaza la clave|Verifica si solicita la cuenta del proveedor o la contraseña del equipo. Usa la recuperación del modelo si olvidaste la clave.
+|La página tarda en responder|Prueba desde un puerto LAN. Si funciona, revisa la red Wi-Fi o las restricciones de acceso inalámbrico.
+|Solo falla en la computadora|Compara su puerta de enlace con la del celular y prueba una ventana privada antes de borrar datos del navegador.
+?¿Por qué no funciona 192.168.l.l?|La dirección IPv4 se escribe con cuatro grupos de números. Los dos últimos caracteres son unos, separados por un punto.
+?¿Se puede acceder desde otra casa?|Esta dirección es privada. Desde otra red podrías abrir el router de esa red. Para acceso remoto usa únicamente un servicio oficial que hayas configurado.
+?¿Cómo vuelvo a entrar después de cambiar la IP local?|Reconecta el dispositivo y vuelve a consultar su puerta de enlace. Guarda la nueva dirección en tus favoritos.
+
+@10.0.0.1|isp|Xfinity|Acceso a Xfinity y ajustes del gateway|Abrir Admin Tool|192.168.0.1 192.168.100.1 10.10.10.1
+Entra en 10.0.0.1 desde tu red de Xfinity. Activa el acceso a Admin Tool en la aplicación, identifica la contraseña correcta y revisa el modo puente en casa.
+Conéctate al Wi-Fi de casa. Si tienes un gateway Xfinity compatible, activa el acceso a Admin Tool en la aplicación Xfinity antes de abrir 10.0.0.1.
+#Cómo habilitar Admin Tool en Xfinity
+-Abre la aplicación Xfinity con la cuenta que administra el servicio. Comprueba que corresponde a tu domicilio.
+-En WiFi, entra en View WiFi equipment y después en Advanced settings. Busca Admin Tool online access.
+-Activa la opción y guarda el cambio. Si la aplicación te pide crear una contraseña de administración, guárdala. Comprueba las instrucciones de tu modelo si ya tenías el acceso activado.
+-Desde la red principal, abre http://10.0.0.1 en el navegador. Cuando reconozcas la pantalla de Xfinity, usa el usuario admin y tu contraseña de Admin Tool.
+#La aplicación y el panel tienen controles distintos
+En equipos compatibles como XB6, XB7, XB8 y XB10, la opción de acceso depende de la configuración del servicio. Si un ajuste de Wi-Fi aparece en gris, comprueba si la aplicación lo gestiona. El nombre de usuario de tu cuenta de Xfinity y la contraseña del Wi-Fi tienen funciones distintas.
+#Si tienes un router propio
+En modo puente, el gateway de Xfinity deja las funciones de enrutamiento al equipo que conectaste detrás. Para modificar el nombre de tu red, identifica primero qué equipo transmite esa señal. Activar el modo puente puede interrumpir el Wi-Fi y otros servicios. Hazlo solo si vas a configurar un router independiente.
+|La aplicación no muestra la opción|Revisa el modelo, los permisos de la cuenta y la dirección del servicio. Consulta a Xfinity si no figura tu equipo.
+|Se abre una página para comprar tiempo de conexión|Comprueba si te conectaste a una red pública o a un portal de acceso. Sal de esa red para administrar el equipo de casa.
+|El navegador no conecta|Verifica que estás en tu red privada y no en el punto de acceso público xfinitywifi. Comprueba la IP que estás usando.
+?¿10.0.0.1 siempre pertenece a Xfinity?|Otros proveedores y routers privados también pueden usarla. Las instrucciones de la aplicación corresponden a los equipos de Xfinity compatibles.
+?¿Puedo desactivar el acceso después de terminar?|Si tu aplicación ofrece el control, puedes volver al mismo menú y desactivarlo. Antes de cerrar la sesión, verifica que los cambios ya se aplicaron.
+
+@192.168.1.254|isp|AT&T y BT|Cómo entrar al gateway de AT&T o al BT Smart Hub|Elegir mi proveedor|192.168.1.1 192.168.0.1 192.168.100.1
+Abre 192.168.1.254 en tu gateway de AT&T o BT Smart Hub. Localiza el código de acceso o la contraseña de administración y resuelve errores de inicio de sesión.
+Mira el nombre del proveedor en el equipo. En un gateway de AT&T, ten a mano el Device Access Code. En un BT Smart Hub, busca la contraseña de administrador de Hub Manager.
+#AT&T o BT, ¿qué pantalla tengo que abrir?
+-Conecta tu dispositivo al Wi-Fi principal del gateway o a un puerto LAN. Confirma que su dirección actual es 192.168.1.254.
+-Si tu modelo admite acceso local por HTTP, abre http://192.168.1.254. Si el proveedor indica otra dirección o protocolo, sigue sus instrucciones.
+-En AT&T, elige el ajuste que quieras modificar. La primera pantalla puede mostrar información de estado sin pedir la clave. Cuando aparezca Device Access Code, usa el código de la etiqueta si sigue vigente.
+-En BT, comprueba que aparece Hub Manager. Para editar las opciones protegidas usa la contraseña de administrador de la tarjeta del equipo o la que elegiste después.
+#Cuando hay dos routers en casa
+Si instalaste un sistema de malla, tu dispositivo puede mostrar como puerta de enlace la IP del equipo nuevo. Si buscas las opciones de AT&T o BT, conéctate a la red del gateway que deseas administrar.
+En AT&T, IP Passthrough permite asignar la dirección pública a un equipo concreto en configuraciones compatibles. En BT, las posibilidades de modo puente dependen del modelo y del servicio. No necesitas tocar estas opciones para cambiar una contraseña.
+|El código de AT&T no funciona|Asegúrate de leer Device Access Code y de usar la etiqueta del gateway instalado, en especial si lo sustituyeron.
+|BT rechaza la clave de la tarjeta|Comprueba si se cambió la contraseña de administrador. Busca la ayuda para recuperar la clave en Hub Manager.
+|El Wi-Fi no cambia después de guardar|Comprueba si el teléfono está conectado a la red del sistema de malla en vez de la del gateway.
+?¿Por qué veo datos del equipo sin iniciar sesión?|Algunos modelos permiten consultar el estado y piden el código solo antes de guardar un cambio protegido.
+?¿Sirve la contraseña de mi cuenta de internet?|El acceso al panel local usa la clave o el código del equipo. Si no puedes recuperarlo, consulta a tu proveedor antes de borrar la configuración.
+
+@192.168.100.1|isp|Módem de cable y ONT|Estado del módem, niveles de señal y acceso a la ONT|Ver estado del módem|192.168.0.1 10.0.0.1 192.168.1.1
+Consulta la señal del módem en 192.168.100.1, interpreta los canales DOCSIS y comprueba si los ajustes del Wi-Fi están en el router o en la terminal de fibra.
+Si tu módem de cable admite 192.168.100.1, puedes consultar el estado de la línea aunque tu router use otra puerta de enlace. Para cambiar el Wi-Fi, identifica primero qué equipo transmite la red.
+#Cómo consultar el módem detrás del router
+-Mira la etiqueta del módem y comprueba que el fabricante y tu proveedor permiten consultar el estado local. En algunos equipos de fibra esta IP abre la terminal óptica u ONT.
+-Desde tu red doméstica, abre la dirección que indique el manual. Antes de desconectar cables, comprueba si aparece una tabla de canales o una pantalla de administración.
+-Busca el estado de la conexión y el registro de eventos. Apunta la hora del último corte antes de reiniciar el módem. Un reinicio puede borrar información útil.
+#Cómo leer los canales DOCSIS
+En la tabla de bajada, Downstream, revisa los canales sincronizados, la potencia en dBmV y la relación señal/ruido en dB. En la de subida, Upstream, consulta la potencia de transmisión. Compara las cifras con los límites del modelo y del tipo de canal.
+Guarda dos lecturas separadas por unos minutos, idealmente una con el servicio funcionando y otra durante un corte. Un contador de errores acumulado durante meses aporta menos información que un aumento rápido de errores no corregibles mientras se interrumpe el servicio.
+#Si tienes una terminal de fibra
+Una ONT de Huawei puede mostrar una pantalla de acceso en lugar de datos DOCSIS. Usa la cuenta que autorice el operador. Si hay un router independiente conectado a la ONT, busca en ese router las opciones inalámbricas. No modifiques los parámetros ópticos ni el registro del servicio.
+|Veo el estado sin contraseña|Algunos módems permiten consultar datos de solo lectura. Si no ves ajustes de Wi-Fi, revisa el router.
+|El panel pide una clave|Comprueba la guía de tu ARRIS SURFboard, Motorola o NETGEAR y la versión del proveedor. La clave puede ser específica del equipo.
+|No abre desde el router|Consulta si el proveedor permite esa página. Si el manual requiere una conexión Ethernet directa, sigue sus instrucciones y restaura la conexión habitual al terminar.
+?¿Por qué mi teléfono muestra otra puerta de enlace?|El teléfono envía el tráfico al router. El módem puede tener una dirección de diagnóstico independiente, accesible a través del router.
+?¿Debo restablecer el módem si la señal parece baja?|Anota canales, potencia, errores y horas de los cortes. Envía los datos al proveedor antes de restablecer el equipo. Un borrado de ajustes no corrige una avería en la línea.
+
+@192.168.50.1|router|ASUS y ZenWiFi|Entrar a ASUSWRT y localizar tu router ASUS|Abrir el router ASUS|192.168.1.1 192.168.0.1 192.168.1.2
+Abre ASUSWRT desde 192.168.50.1, comprueba si cambió la dirección de tu ASUS y localiza tu ZenWiFi o un punto de acceso desde la red principal de casa.
+Conecta el celular o la computadora a la red de tu ASUS. Si el router usa 192.168.50.1, abre ASUSWRT y utiliza la cuenta de administrador que creaste al configurarlo.
+#Cómo encontrar ASUSWRT
+-Comprueba si el ASUS está conectado directamente al módem o si hay otro router delante. Revisa la puerta de enlace de tu dispositivo.
+-En modo router, abre la IP actual. En equipos compatibles también puedes usar www.asusrouter.com desde la red local.
+-Si aparece el asistente de instalación, confirma el modelo antes de crear la cuenta. Si ya lo configuraste, introduce el usuario y la contraseña que elegiste para ASUSWRT.
+#¿Cambiaste el ASUS a modo punto de acceso?
+Al cambiar de modo, el router principal puede asignarle una dirección nueva. Entra en la lista de clientes del router principal y busca el modelo ASUS. Compara la dirección MAC con la de la interfaz conectada. También puedes usar ASUS Device Discovery si está disponible para tu sistema.
+En una red AiMesh, abre el panel del router principal para administrar la red y consultar los nodos. Si te conectas a un nodo del dormitorio, tu teléfono puede seguir mostrando la IP del router de la sala.
+#Ajustes que conviene revisar
+En el mapa de red, comprueba los clientes y el estado de internet. En la sección inalámbrica verifica qué bandas comparten nombre antes de editar la clave. Antes de modificar reglas de puertos, confirma que el ASUS es el router que gestiona la conexión.
+|La aplicación ASUS Router falla|Prueba el panel local desde la misma red. Si abre, comprueba los permisos de red local de la aplicación.
+|Solo abre el módem del operador|Busca el ASUS en la lista de clientes. Es posible que funcione como punto de acceso.
+|El marcador dejó de funcionar|Repite la consulta de puerta de enlace. Una instalación nueva o un conflicto de red pueden cambiar la dirección LAN.
+?¿Todos los ASUS usan esta IP?|Algunos equipos y configuraciones usan otra dirección, por ejemplo 192.168.1.1. Comprueba la IP actual antes de intentar entrar.
+?¿Puedo cambiar la contraseña del panel sin cambiar el Wi-Fi?|Sí. En ASUSWRT la cuenta de administración y la contraseña inalámbrica se gestionan por separado. Comprueba el nombre de la sección antes de guardar.
+
+@192.168.1.2|equipo|Dispositivo de la red local|Cómo identificar el dispositivo y entrar a sus ajustes|Identificar el equipo|192.168.1.1 192.168.1.250 192.168.50.1
+Averigua qué equipo usa 192.168.1.2 en tu red. Compara la IP y la puerta de enlace para localizar un punto de acceso, un router secundario o una impresora.
+Si 192.168.1.2 aparece en la lista de clientes, identifica el dispositivo antes de intentar entrar. Puede ser un punto de acceso, un segundo router, una impresora o tu propio teléfono.
+#Averigua quién usa 192.168.1.2
+-Compara los campos Dirección IP y Puerta de enlace de tu conexión. Si el primero muestra 192.168.1.2 y el segundo 192.168.1.1, la dirección terminada en 2 pertenece a tu dispositivo.
+-Entra al panel del router principal y abre Clientes DHCP o Dispositivos conectados. Busca la fila que contiene 192.168.1.2 y revisa si está activa.
+-Compara el nombre, el modelo y la dirección MAC con los datos del equipo que buscas. Un mismo aparato puede tener una dirección MAC para Ethernet y otra para Wi-Fi.
+#Cómo abrir un punto de acceso confirmado
+Si el equipo es tuyo y su manual indica que permite administración web en esa dirección, abre 192.168.1.2 desde la red principal con el protocolo indicado. Utiliza la cuenta propia del punto de acceso. Si el fabricante lo administra mediante una aplicación, selecciónalo allí por su nombre o número de serie.
+#Cómo conservar la dirección de un segundo router
+Para un punto de acceso configurado por DHCP, una reserva en el router principal permite mantener la misma IP. Antes de asignar una IP fija comprueba la máscara de red y el intervalo de direcciones disponibles. Evita que dos equipos reclamen la misma dirección.
+Si el segundo router dispone de un modo de punto de acceso, consulta cómo activarlo y qué puerto usar. Al guardar los cambios puede recibir una IP distinta. Vuelve a buscarlo en la lista de clientes.
+|El navegador no muestra nada|Un teléfono o una impresora pueden usar esa IP sin ofrecer una página de administración.
+|La lista indica que está desconectado|Comprueba la hora de la última conexión y actualiza la lista. Puede quedar un registro antiguo.
+|Aparecen dos dispositivos con la misma IP|Revisa las asignaciones manuales y las reservas DHCP antes de volver a conectar los equipos.
+?¿Es una dirección pública?|Es una dirección privada. La pueden usar miles de redes independientes. Consultar la IP en internet no identifica el dispositivo de tu casa.
+?¿Por qué ayer veía el repetidor y hoy veo otra cosa?|El router puede reutilizar una dirección cuando termina su asignación. Identifica el equipo por su MAC antes de guardar el nuevo acceso.
+
+@192.168.1.250|equipo|Repetidores NETGEAR|Cómo encontrar la IP de tu repetidor NETGEAR|Buscar mi repetidor|192.168.1.1 192.168.1.2 192.168.0.1
+Localiza tu repetidor NETGEAR cuando 192.168.1.250 deja de abrir. Encuentra su IP actual en el router, aunque ambos equipos compartan el mismo nombre de Wi-Fi.
+Si el repetidor ya está vinculado, consulta la lista de dispositivos del router principal. En algunos manuales de NETGEAR, 192.168.1.250 es un ejemplo. La IP que tiene hoy puede ser otra.
+#Busca el modelo en la lista de clientes
+-Anota el modelo de la etiqueta del repetidor. En equipos como EXS18, EXS25 y EXS27, el nombre inicial del dispositivo puede ser el número de modelo.
+-Abre el router principal. En muchos NETGEAR, entra en BASIC y luego en Attached Devices. Si el repetidor funciona como punto de acceso, revisa también los equipos conectados por cable.
+-Busca el modelo o el nombre que asignaste durante la instalación. Comprueba la dirección MAC y abre la IP que aparece en esa fila siguiendo el manual del repetidor.
+#Ejemplo con dos entradas NETGEAR
+Supongamos que la tabla muestra un EXS27 en 192.168.1.42 y un router Nighthawk en 192.168.1.1. Para cambiar el enlace del repetidor del pasillo, abre la dirección que termina en 42. Si ves los ajustes de internet del Nighthawk, regresa a la lista y revisa qué fila copiaste.
+#Si el repetidor aún está sin configurar
+Conéctate a la red de instalación indicada por el fabricante. En modelos compatibles puedes abrir mywifiext.net desde esa conexión. Usa 192.168.1.250 únicamente cuando el manual de tu modelo o la lista de dispositivos lo indique.
+|Los dos equipos comparten nombre de Wi-Fi|Consulta la IP del repetidor en el router. Estar a su lado no garantiza que el teléfono se haya conectado a él.
+|Hay dos repetidores iguales|Compara sus direcciones MAC con las etiquetas. Cuando los identifiques, asígnales nombres de ubicación diferentes.
+|El repetidor no aparece|Revisa su indicador de enlace con el router. Acércalo al router para comprobar la vinculación antes de volver a instalarlo.
+?¿Uso la clave del Wi-Fi para administrar el repetidor?|El acceso al repetidor tiene su propia cuenta. Algunos modelos usan un correo como usuario. Si aparece una opción de ayuda de acceso, sigue la recuperación que configuraste.
+?¿Tengo que cambiar la IP del router para llegar a .250?|No. Si el repetidor recibió una dirección diferente, utiliza la asignada. Cambiar la LAN del router podría interrumpir la red de toda la casa.
+
+@192.168.68.1|app|TP-Link Deco|Configuración de TP-Link Deco en la app y el navegador|Ver pasos en Deco|192.168.0.1 192.168.1.1 192.168.1.2
+Configura el Wi-Fi en la aplicación Deco, comprueba si tu modelo admite acceso por 192.168.68.1 y localiza la unidad principal en modo punto de acceso.
+Para instalar un Deco o cambiar la contraseña de la red, abre la aplicación Deco. Si necesitas consultar los registros desde el navegador, confirma que tu modelo y su firmware admiten esa función.
+#Cómo cambiar el nombre de la red Deco
+-Abre Deco con el ID de TP-Link que administra el sistema. Si tienes varias instalaciones, selecciona la de tu casa.
+-Entra en los ajustes de Wi-Fi y comprueba el nombre de la red principal. Si vas a editar la red de invitados, selecciónala por separado.
+-Guarda la nueva contraseña y vuelve a conectar el teléfono. Prueba un dispositivo cerca del Deco principal antes de revisar los satélites.
+#Cuándo abrir la página web de Deco
+En modelos compatibles, entra desde la red local con tplinkdeco.net o con la dirección actual de la unidad principal. Si pide la cuenta del propietario, utiliza el ID de TP-Link correspondiente. Las funciones del navegador varían según el firmware. Es posible que veas registros y datos de diagnóstico aunque los ajustes de Wi-Fi sigan en la aplicación.
+#Si Deco funciona como punto de acceso
+En ese modo, el router que está delante puede asignar las direcciones. Busca la IP en la aplicación o en los clientes del router principal. Comprueba a qué unidad corresponde antes de iniciar sesión.
+|Solo falla una habitación|Abre el mapa de red y comprueba qué Deco está desconectado y cómo enlaza con el principal.
+|No aparece el sistema en la app|Confirma el ID de TP-Link y la red seleccionada. Verifica el permiso de red local del teléfono.
+|El navegador no muestra los ajustes de Wi-Fi|Comprueba la función en la aplicación antes de restablecer la malla.
+?¿Puedo configurar la primera unidad solo con el navegador?|Para la instalación inicial utiliza la aplicación Deco y el procedimiento indicado para tu modelo.
+?¿Cada Deco usa 192.168.68.1?|Cada unidad tiene su propia dirección. Identifica el Deco principal en la aplicación antes de consultar su panel.
+
+@192.168.4.1|app|Amazon eero|Cómo cambiar el Wi-Fi de eero desde la aplicación|Ver ajustes de eero|192.168.1.1 192.168.0.1 192.168.86.1
+Gestiona tu red eero desde la aplicación, cambia la contraseña del Wi-Fi y comprueba si la dirección 192.168.4.1 corresponde al equipo que deseas configurar.
+Si tu puerta de enlace es 192.168.4.1 y tienes un sistema eero, abre la aplicación eero. Puedes cambiar el nombre del Wi-Fi aunque esa IP no muestre un formulario en el navegador.
+#Cómo editar la red doméstica
+-Abre eero y confirma que el nombre de la red corresponde a tu casa. Si administras otra vivienda, cambia a la instalación correcta.
+-Entra en Configuración (Settings) y busca Wi-Fi name & password. Comprueba si estás editando la red principal.
+-Guarda el cambio y vuelve a conectar el teléfono con la contraseña nueva. Comprueba que puede navegar usando solo Wi-Fi.
+#Qué dispositivo está desconectado
+Si el teléfono funciona y una sola computadora se quedó sin servicio, revisa su estado en la aplicación. Después de cambiar una clave, la computadora puede seguir intentando entrar con la anterior. Actualiza la conexión de ese equipo antes de reiniciar todos los eero.
+Si varios dispositivos fallan en una zona concreta, mira qué unidad les da cobertura y revisa si aparece en línea. Si fallan en toda la casa, comprueba primero el eero conectado al módem.
+|La app muestra otra casa|Revisa la cuenta y el nombre de la red antes de editar datos.
+|La IP abre el panel del proveedor|Comprueba si el sistema eero funciona en modo puente y qué equipo administra las direcciones.
+|Un equipo se queda sin conexión|Revisa su perfil en la aplicación y confirma que sigue usando la contraseña actual.
+?¿La dirección 192.168.4.1 demuestra que tengo un eero?|Puede coincidir con la puerta de enlace de una red eero, pero otras marcas también la usan. Comprueba el equipo físico.
+?¿Dónde cambio la red del módem del proveedor?|Si ese módem emite otra red Wi-Fi, utiliza sus propios controles. Comprueba en el teléfono cuál estás usando.
+
+@192.168.86.1|app|Google Nest Wifi|Cómo administrar Nest Wifi y Google Wifi en Google Home|Ver pasos en Google Home|192.168.4.1 192.168.68.1 192.168.1.1
+Usa Google Home para cambiar la clave de Nest Wifi o Google Wifi. Identifica la casa correcta y revisa los dispositivos si 192.168.86.1 no abre un panel.
+Abre Google Home y elige la casa donde instalaste Nest Wifi o Google Wifi. La dirección 192.168.86.1 puede aparecer como puerta de enlace aunque los controles de Wi-Fi estén en la aplicación.
+#Dónde cambiar la contraseña de Nest Wifi
+-Comprueba la cuenta de Google en la aplicación. Si administras varias casas, toca el nombre de la casa y selecciona la correcta.
+-Abre la sección Wi-Fi, entra en la configuración de la red y busca la contraseña. Confirma el nombre de la red antes de editarla.
+-Guarda la nueva clave. Vuelve a conectar tu teléfono y comprueba que puedes abrir una página sin depender de los datos móviles.
+#Cómo localizar un dispositivo de la casa
+En la sección Wi-Fi, abre la lista de dispositivos y elige la entrada que quieres comprobar. Si aparecen varios teléfonos con nombres parecidos, compara los datos de la conexión actual con los que muestra la aplicación. Un dispositivo puede usar una dirección privada de Wi-Fi diferente en cada red.
+|El icono de Wi-Fi no aparece|Revisa la casa y los permisos de tu cuenta. Conocer la contraseña inalámbrica no concede permisos para administrar el sistema.
+|Una cámara se desconectó tras cambiar la clave|Actualiza sus datos de conexión siguiendo las instrucciones de la cámara.
+|Ves otra IP en el teléfono|Verifica si sigues conectado al módem del proveedor o a la red de invitados.
+?¿Debo restablecer los puntos de acceso si no abre la IP?|Si la aplicación muestra los equipos y puedes administrar la red, no hace falta restablecerlos.
+?¿Cómo distingo el router del punto adicional?|Localiza la unidad que está conectada por cable al módem y compara su ubicación con los datos de la aplicación.
+
+@192.168.112.1|app|Ubiquiti AmpliFi|Ajustes de AmpliFi y acceso a la interfaz web|Configurar AmpliFi|192.168.1.2 192.168.4.1 192.168.68.1
+Cambia el Wi-Fi de AmpliFi en la aplicación y comprueba cuándo usar 192.168.112.1 para una opción avanzada del router o para localizar un punto de la malla.
+Para cambiar el Wi-Fi abre AmpliFi y selecciona el router. Si necesitas una función avanzada, revisa si tu modelo la ofrece en el navegador y confirma su dirección actual.
+#Cómo entrar en los ajustes inalámbricos
+-Conéctate a la red principal. Abre la aplicación AmpliFi y localiza el sistema que quieres administrar.
+-Selecciona el router y abre sus ajustes inalámbricos. Revisa el nombre antes de cambiar la clave, sobre todo si tienes una red para invitados.
+-Guarda los cambios y conecta un dispositivo usando los datos nuevos. Después revisa los demás clientes de la red.
+#Cómo elegir entre el router y un MeshPoint
+Para revisar la cobertura de una habitación, selecciona en la aplicación el punto de malla que la atiende. Si buscas una función web del router, sigue la documentación de esa función desde la red principal. Un MeshPoint puede tener una IP propia.
+Si el navegador solicita datos de acceso, confirma que corresponde a tu AmpliFi. Utiliza la clave de administración que elegiste durante la instalación y detente si aparece una alerta de seguridad inesperada.
+|El panel no responde|Comprueba si la IP cambió después de conectar el sistema a otro router.
+|La red funciona pero la clave falla|Distingue la contraseña de administración de la que usas para conectarte al Wi-Fi.
+|La lista muestra varios puntos de malla|Comprueba nombres y ubicaciones para identificar la unidad que quieres revisar.
+?¿Es necesario abrir 192.168.112.1 para cambiar el nombre?|Puedes cambiar el nombre desde los ajustes inalámbricos de la aplicación AmpliFi.
+?¿Por qué la puerta de enlace es de otra marca?|Un equipo del proveedor puede seguir a cargo de la red. Comprueba el modo de funcionamiento de AmpliFi antes de modificarlo.
+
+@10.0.1.1|app|Apple AirPort|Cómo configurar una base AirPort desde el Mac|Abrir los pasos para Mac|10.0.0.1 192.168.1.1 192.168.0.1
+Localiza tu estación base en Utilidad AirPort, cambia el nombre o la contraseña del Wi-Fi y comprueba qué hacer si 10.0.1.1 no muestra una página de acceso.
+Si usas una estación base de Apple, abre Utilidad AirPort en el Mac. Selecciona la unidad que corresponda a la ubicación que quieres configurar. No necesitas abrir 10.0.1.1 en el navegador para editar el Wi-Fi.
+#Cómo editar la red inalámbrica
+-Conecta el Mac a la red principal de la estación base. Busca Utilidad AirPort con Spotlight o en Aplicaciones y luego en Utilidades.
+-Selecciona la estación en el esquema de la red. Pulsa Editar e introduce la contraseña de la estación base si te la pide.
+-Abre la pestaña Inalámbrica, revisa el nombre de red y modifica la opción que necesites. Pulsa Actualizar y espera a que la estación vuelva a estar disponible.
+#Si aparecen varias estaciones
+El nombre de la estación y el nombre de la red Wi-Fi pueden ser distintos. Por ejemplo, dos bases de una vivienda pueden dar cobertura a una sola red. Antes de cambiar la configuración, comprueba cuál está conectada al módem y cuál amplía la cobertura.
+|La utilidad no encuentra la estación|Confirma que el Mac sigue en la red correcta y vuelve a abrir la utilidad.
+|La contraseña de Wi-Fi funciona pero Editar la rechaza|Busca la contraseña de la estación base que se creó al instalarla.
+|Otra marca usa esta dirección|Consulta la etiqueta del dispositivo. El método de Apple solo sirve para equipos AirPort compatibles.
+?¿Por qué el Mac indica una puerta de enlace distinta?|Si otro router se encarga de repartir direcciones, la base puede funcionar en modo puente. Búscala en Utilidad AirPort.
+?¿Qué hago si olvidé la contraseña de la base?|Identifica el modelo y consulta las opciones de recuperación de Apple. Comprueba qué ajustes conserva cada procedimiento antes de seguirlo.
+
+@192.168.212.1|equipo|Zyxel Multy|Cómo encontrar la dirección de tu Zyxel Multy|Comprobar el modo Multy|192.168.1.2 192.168.1.1 192.168.68.1
+Comprueba si tu Zyxel Multy utiliza 192.168.212.1 o 192.168.212.5, encuentra su dirección en modo puente y elige el método de acceso que admite tu modelo.
+Mira el modelo y el modo de funcionamiento de tu Multy. Zyxel documenta 192.168.212.1 y 192.168.212.5 para distintos modelos en modo estándar. En modo puente, consulta la dirección asignada.
+#Cómo encontrar la dirección correcta
+-Identifica el modelo de la unidad principal en la etiqueta. En la aplicación Multy, comprueba si el sistema funciona en modo estándar o en modo puente.
+-En modo estándar, compara la dirección que indica la guía del modelo con la que muestra la conexión de tu dispositivo.
+-En modo puente, abre la lista de clientes del router principal. Busca el Multy y confirma su dirección MAC antes de usar la IP asignada.
+#Cómo acceder después de la instalación
+Si el sistema se configuró con la aplicación, busca allí el nombre de la red. En los modelos que permiten entrar desde el navegador, usa la dirección y el protocolo que indica Zyxel. Comprueba la identidad del equipo antes de escribir la clave que creaste durante la instalación.
+|El navegador no responde en .1|Comprueba si el modelo usa .5 o si otro equipo le asignó la dirección. No cambies el modo para forzar una IP.
+|La app muestra el satélite|Selecciona la unidad principal para revisar el modo de red.
+|No recuerdas la clave|Consulta la recuperación del modelo o de la cuenta usada con la aplicación.
+?¿Es lo mismo modo estándar que modo puente?|En modo estándar el Multy puede gestionar el enrutamiento. En modo puente, normalmente el router anterior se encarga de asignar direcciones.
+?¿Hay una clave universal para 192.168.212.1?|La IP no determina la contraseña. Para una instalación nueva sigue el asistente correspondiente a tu modelo.
+
+@192.168.2.1|isp|Bell y Belkin|Entrar al módem Bell o al router Belkin|Abrir 192.168.2.1|192.168.1.1 192.168.0.1 192.168.1.254
+Accede a 192.168.2.1 en un módem Bell o un router Belkin. Localiza la clave del Home Hub o Giga Hub de Bell y comprueba cuándo debes usar otra dirección.
+Si tienes un módem Bell, identifica la generación del Home Hub o Giga Hub antes de buscar la clave. En un Belkin, comprueba primero la dirección del router en la conexión activa.
+#Dónde buscar la clave de un módem Bell
+-Conéctate al Wi-Fi principal de Bell o a un puerto LAN del módem. Abre 192.168.2.1 si coincide con la dirección de tu equipo.
+-En el Home Hub 3000, Bell indica el número de serie de la etiqueta trasera como clave inicial si no se ha cambiado.
+-En el Home Hub 4000, Giga Hub o Giga Hub 2.0, usa las flechas de la pantalla frontal para seleccionar Modem Management. Pulsa OK y sigue las indicaciones para consultar la clave.
+#Cómo entrar en un Belkin
+Un Belkin puede usar la misma IP pero tener otro método de acceso. Comprueba la referencia de la base y usa la clave de administración que elegiste. Si el Belkin funciona como punto de acceso conectado a un módem Bell, busca su dirección en la lista de clientes de Bell.
+|La pantalla frontal no ofrece el menú|Comprueba la generación exacta del módem y las instrucciones de Bell para ese modelo.
+|Se abre Bell cuando buscas Belkin|Identifica qué unidad funciona como router. Busca la dirección del equipo secundario en la lista de clientes.
+|La clave original ya no funciona|Si la cambiaste, utiliza la actual. Revisa la recuperación del fabricante antes de restablecer el módem.
+?¿La clave del módem es la del Wi-Fi?|La clave de administración permite modificar el equipo. Para conectar un teléfono necesitas la clave de la red inalámbrica.
+?¿Dónde cambio el nombre de la red si uso ambos equipos?|Comprueba qué equipo transmite el nombre que ves en el teléfono. Si cada uno emite una red diferente, modifica solo la que quieres utilizar.
+
+@192.168.8.1|router|GL.iNet y Huawei móvil|Acceso a GL.iNet y a routers móviles Huawei|Abrir 192.168.8.1|192.168.3.1 192.168.1.1 192.168.128.1
+Abre 192.168.8.1 en un router GL.iNet o un equipo móvil Huawei. Identifica la red correcta y evita que el portal del hotel interrumpa el acceso al panel.
+En un GL.iNet de viaje, conecta el teléfono al Wi-Fi que emite tu router. Si usas un Huawei con tarjeta SIM, conéctate a su red y confirma la dirección de administración de la etiqueta.
+#Cómo entrar a un Beryl AX o Slate AX
+-Busca el nombre de red de tu GL.iNet. Aunque uses el Wi-Fi de un hotel como conexión a internet, el teléfono debe estar conectado al router de viaje.
+-Abre 192.168.8.1 si es su IP actual. En la primera instalación, sigue el asistente para crear la contraseña de administración.
+-Si ya lo configuraste, usa la clave que guardaste para el panel web. Las credenciales que te entregó el hotel pertenecen al portal de huéspedes.
+#Cuando aparece la página del hotel
+Desconecta el teléfono de la red del hotel y vuelve a elegir la red de tu GL.iNet. Si el portal sigue apareciendo, comprueba si la red del hotel y la red local usan el mismo intervalo de direcciones. Antes de cambiar la LAN, anota la IP actual y consulta las instrucciones para evitar conflictos del modelo.
+#En un Huawei 4G o 5G
+Comprueba la dirección en la placa del equipo. En algunos modelos como el 4G Router 3 Pro se puede usar 192.168.8.1. En ciertos routers domésticos Huawei la dirección puede ser 192.168.3.1. Si la página abre pero no hay internet, revisa el estado de la SIM y la cobertura móvil.
+|Se abre una página de pago|No introduzcas la contraseña del router. Comprueba a qué red te conectaste.
+|El panel GL.iNet abre sin internet|La red local funciona. Revisa en el panel cómo se conecta el router al hotel o al módem.
+|El Huawei pide un PIN|Verifica si el mensaje corresponde a la tarjeta SIM. No pruebes la contraseña del Wi-Fi en ese campo.
+?¿Todos los equipos con OpenWrt usan esta dirección?|No. Consulta el modelo, el firmware instalado y la IP LAN actual.
+?¿Puedo entrar sin cobertura móvil?|En un Huawei con administración local puedes consultar el panel si sigues conectado a su Wi-Fi, aunque la conexión móvil esté caída.
+
+@192.168.3.1|router|Huawei WiFi|Cómo configurar un router Huawei desde casa|Abrir el router Huawei|192.168.8.1 192.168.1.1 192.168.100.1
+Entra en 192.168.3.1 para configurar un Huawei WiFi compatible. Distingue el router de casa del equipo móvil y recupera el acceso con el navegador o AI Life.
+Si tienes un Huawei WiFi AX3, AX3 Pro o AX2, comprueba la IP de la etiqueta y únete a la red del router. Si la etiqueta de un equipo móvil indica 192.168.8.1, sigue la guía correspondiente a esa dirección.
+#Cómo completar la primera instalación
+-Localiza en la base el nombre de la red inicial y conéctate a ella. Si la red ya tiene otro nombre, confirma que el router se configuró anteriormente.
+-Abre la dirección indicada por Huawei o utiliza AI Life cuando el modelo lo permita. Verifica el nombre del equipo que aparece en la aplicación.
+-Configura la conexión siguiendo las instrucciones de tu proveedor. Guarda el nombre de la red y la clave de administración que establezcas durante el proceso.
+#Si ya habías configurado el router
+Comprueba si el teléfono sigue conectado al Wi-Fi anterior. Al cambiar el nombre de la red durante la instalación, el equipo puede desconectarse antes de mostrar la confirmación. Únete a la nueva red y verifica su puerta de enlace.
+|Ves el panel del operador|Puede que el Huawei funcione como punto de acceso. Busca su dirección en el router del operador.
+|AI Life muestra varias unidades|Elige el router principal antes de editar la configuración de toda la red.
+|El panel solicita una contraseña|Usa la de inicio de sesión que elegiste. Comprueba si durante la instalación decidiste usar la misma que para el Wi-Fi.
+?¿Puedo abrir 192.168.3.1 desde los datos móviles?|Para acceder al panel local tienes que estar conectado a la red de ese router.
+?¿Por qué cambió la dirección al instalar otro router?|El modo de funcionamiento o un ajuste de la red local pueden haber cambiado. Comprueba la dirección actual y actualiza tu marcador.
+
+@192.168.31.1|router|Xiaomi y Mi Router|Cómo entrar al router Xiaomi y configurar el Wi-Fi|Abrir Xiaomi|192.168.1.1 192.168.0.1 192.168.3.1
+Configura tu Xiaomi Router AC1200 con 192.168.31.1 o router.miwifi.com. Comprueba la red inicial, la contraseña del panel y la IP asignada tras la instalación.
+En el Xiaomi Router AC1200, el asistente puede abrirse al conectarte al Wi-Fi inicial. Si no aparece, escribe 192.168.31.1 o router.miwifi.com en la barra del navegador desde esa red.
+#Primera instalación del Xiaomi
+-Lee el nombre de la red en la etiqueta inferior. Selecciónala en el teléfono y mantén la conexión aunque todavía no haya internet.
+-Abre la página de configuración. Si el asistente pide información del proveedor, ten a mano los datos del servicio antes de continuar.
+-Elige el nombre de red y las contraseñas. Comprueba si el asistente ofrece usar la misma clave para el panel y el Wi-Fi. Guarda lo que hayas elegido.
+-Después de aplicar los cambios, vuelve a conectar el teléfono a la red nueva y comprueba que puedes abrir el panel.
+#El router ya tiene una red personalizada
+La red inicial puede dejar de aparecer al terminar la instalación. Busca el nombre que elegiste. Si usas el Xiaomi detrás de otro router, consulta si funciona como repetidor o punto de acceso. En ese caso, la lista de clientes del router principal puede mostrar su nueva dirección.
+|El nombre router.miwifi.com no carga|Prueba la IP actual desde la misma red. Si funciona, revisa la dirección guardada en el navegador.
+|El asistente se cierra al guardar|Comprueba si el teléfono se reconectó a otra red al cambiar el nombre del Wi-Fi.
+|La contraseña inalámbrica falla en el panel|Usa la contraseña de administración configurada durante el primer acceso.
+?¿Todos los routers Xiaomi usan la misma dirección?|La referencia del AC1200 no garantiza que tu modelo o firmware use la misma IP. Verifica la etiqueta.
+?¿Puedo cambiar el Wi-Fi sin reiniciar de fábrica?|Entra en los ajustes inalámbricos, modifica la red y vuelve a conectar los dispositivos. Conserva los parámetros de conexión del proveedor.
+
+@192.168.10.1|router|TRENDnet|Acceso a TRENDnet y contraseña de administrador|Abrir TRENDnet|192.168.1.1 192.168.0.1 192.168.1.2
+Comprueba si tu router TRENDnet usa 192.168.10.1. Identifica los modelos TEW-827DRU y TEW-829DRU, localiza la clave de administrador y abre el panel local.
+Busca TEW-827DRU o TEW-829DRU en la etiqueta del router. TRENDnet documenta 192.168.10.1 para estos modelos. En otros equipos, confirma la IP que tiene tu conexión antes de iniciar sesión.
+#Cómo acceder al panel de TRENDnet
+-Conecta una computadora a un puerto LAN o únete al Wi-Fi principal. Comprueba si tu puerta de enlace coincide con la dirección del manual.
+-Abre la dirección de administración desde el navegador y verifica la marca. Si es la primera vez que entras, consulta los datos impresos en tu unidad.
+-Para los modelos indicados, los manuales especifican el usuario admin y una contraseña de administración propia del dispositivo. Si la cambiaste, usa la actual.
+#Cómo leer la etiqueta
+Localiza primero la referencia del modelo y la revisión de hardware. Después distingue la contraseña de acceso al router de la clave inalámbrica y del PIN de emparejamiento. Si utilizas una ficha de instalación, confirma que el número de serie pertenece al router que está conectado.
+|Aparece un repetidor de otra marca|No introduzcas los datos de TRENDnet. Comprueba el modelo y la red que seleccionaste.
+|El navegador no carga la dirección|Conecta la computadora directamente a un puerto LAN y revisa la IP que recibió.
+|El panel abre pero no hay internet|Comprueba el estado de la conexión WAN y el cable que llega del módem antes de editar el Wi-Fi.
+?¿Debo probar contraseñas de otros modelos?|Cada unidad puede traer una contraseña distinta. Si se perdió la etiqueta y no conoces la clave actual, usa el procedimiento oficial de recuperación.
+?¿Por qué ya no funciona mi acceso guardado?|Si cambió la dirección LAN o el modo del router, la dirección del marcador puede haber quedado obsoleta.
+
+@192.168.11.1|router|Buffalo AirStation|Cómo entrar en Buffalo AirStation y encontrar su IP|Abrir AirStation|192.168.1.2 192.168.0.1 192.168.1.1
+Encuentra tu Buffalo AirStation si 192.168.11.1 deja de funcionar. Revisa la tarjeta de instalación, su modo y la IP que le asigna el router principal.
+Si el AirStation administra tu red, compara la puerta de enlace con 192.168.11.1. Si está conectado como punto de acceso, busca su dirección actual en la lista de dispositivos del router principal.
+#Dónde encontrar el AirStation
+-Identifica el modelo y comprueba si funciona como router o como punto de acceso. No muevas el selector físico de modo para intentar entrar.
+-En modo router, abre la IP actual desde su Wi-Fi principal. Si conservas la tarjeta de configuración, revisa los datos de acceso a la administración.
+-En modo punto de acceso, busca el equipo en el router principal o utiliza AirStation Settings Tool si Buffalo la ofrece para tu sistema.
+#Qué datos necesitas de la tarjeta
+En equipos como WXR-5700AX7S y WSR-3200AX4S, consulta las instrucciones de la tarjeta específica del modelo. La clave de cifrado permite unir un dispositivo al Wi-Fi. Para cambiar los ajustes del AirStation utiliza los datos del administrador o la contraseña que elegiste después.
+|El nombre de la red es el mismo en dos plantas|Comprueba la dirección MAC del AirStation y la unidad que figura en la lista del router.
+|La tarjeta no coincide|Compara el modelo y el número de serie. Las instrucciones de otras generaciones pueden ser distintas.
+|La herramienta no encuentra el equipo|Conecta la computadora a la red local principal y comprueba si la unidad tiene enlace por cable.
+?¿Es necesario cambiar el modo para usar 192.168.11.1?|No. Localiza primero la dirección que corresponde a la configuración actual. Cambiar el modo puede interrumpir la red.
+?¿Por qué dejó de abrir al instalar el módem del operador?|Si el nuevo módem pasó a encargarse de las direcciones, busca la entrada de Buffalo en su lista de clientes.
+
+@192.168.12.1|isp|T-Mobile 5G Home Internet|Acceso al gateway de T-Mobile y a T-Life|Ver estado del gateway|192.168.0.1 192.168.128.1 192.168.8.1
+Abre 192.168.12.1 para consultar tu gateway de T-Mobile. Comprueba qué ajustes admite el Nokia 5G21 y cuándo usar T-Life para cambiar la contraseña del Wi-Fi.
+Si al entrar en 192.168.12.1 ves el estado de la conexión, el acceso local funciona. Consulta la etiqueta del gateway de T-Mobile para saber si puedes editar el Wi-Fi en esa pantalla o necesitas T-Life.
+#Qué hacer según el modelo
+-Conecta el teléfono o la computadora directamente a la red del gateway de T-Mobile Home Internet. Comprueba que la dirección local coincide con la del equipo.
+-En el Nokia 5G21, abre la interfaz local. Si solicita la clave de administrador, consulta la etiqueta o la contraseña que configuraste.
+-En ese modelo, busca Network y después Wi-Fi Networks para revisar la configuración desde la computadora. Si tu modelo solo muestra el estado, usa la aplicación de T-Mobile.
+#Cómo saber qué red estás editando
+En T-Life selecciona el servicio de internet del hogar y comprueba el nombre de la red. Si conectaste un sistema de malla al gateway, el teléfono puede usar el Wi-Fi del sistema de malla. Cambiar la contraseña en T-Life solo afectará a la red que gestiona el gateway.
+|La pantalla muestra señal, pero no hay controles|Confirma el modelo y las opciones disponibles en T-Life. Las funciones web varían según el firmware.
+|El navegador no abre la dirección|Comprueba si estás conectado a un router adicional. Únete a la red principal del gateway.
+|El Wi-Fi funciona, pero internet se corta|Anota el estado de la conexión móvil cuando ocurra. La conexión Wi-Fi con el gateway puede seguir activa.
+?¿La contraseña del panel es la de mi cuenta de T-Mobile?|Para la interfaz local usa la clave de administración del gateway. La aplicación puede pedir la cuenta del servicio.
+?¿Sirve esta dirección para un hotspot de bolsillo?|Los puntos de acceso portátiles tienen sus propias instrucciones. Comprueba la dirección de tu modelo en su pantalla o manual.
+
+@192.168.128.1|equipo|ZTE MF975S y Meraki Go|Acceso al ZTE MF975S y estado de Meraki Go|Abrir el hotspot ZTE|192.168.12.1 192.168.8.1 192.168.1.2
+Abre 192.168.128.1 en el punto de acceso ZTE MF975S de Sprint. Si usas Meraki Go, localiza la IP actual del equipo y revisa su página de estado local.
+En el ZTE MF975S de Sprint, conéctate al Wi-Fi del equipo portátil antes de abrir 192.168.128.1. Si buscas un Meraki Go, consulta su dirección en la aplicación. No des por hecho que usa la misma IP.
+#Cómo abrir la interfaz del ZTE MF975S
+-Enciende el Pocket Wi-Fi y comprueba el nombre de red que aparece en el equipo. Selecciónalo en el teléfono o la computadora.
+-Abre http://192.168.128.1 desde esa conexión. Verifica que aparezca la interfaz del punto de acceso de Sprint.
+-Pulsa Login e introduce la contraseña de la interfaz web. En el MF975S esa pantalla solo pide una contraseña. Si nunca la cambiaste, consulta el valor inicial en el manual y establece una propia al entrar.
+#Dónde buscar un Meraki Go
+Selecciona el dispositivo correcto en la aplicación Meraki Go y consulta su IP de red. Sigue las indicaciones de Cisco para la página de estado local de ese modelo. Si estás en una red administrada por una empresa, solicita los datos a su responsable.
+|Se abre el router de casa|Comprueba si la computadora sigue conectada por Ethernet al router doméstico.
+|El ZTE no acepta la clave de la red|Usa la contraseña de Web UI. La que sirve para conectar el teléfono puede ser distinta.
+|El panel abre pero no navegas|Revisa la cobertura y el estado de la línea móvil. La página local puede abrirse sin servicio celular.
+?¿Qué ocurre si veo un campo de usuario además de la contraseña?|Comprueba de nuevo la marca y el modelo de la pantalla. Esa solicitud no coincide con el acceso descrito para el MF975S de Sprint.
+?¿Cómo sé que guardé bien la nueva clave de administración?|Cierra la sesión del panel y vuelve a entrar antes de desconectar el equipo. Guarda la clave en un lugar privado.
+
+@192.168.178.1|router|FRITZ!Box|Abrir FRITZ!Box y recuperar el acceso al panel|Abrir FRITZ!Box|192.168.1.1 192.168.1.2 192.168.0.1
+Entra en tu FRITZ!Box con fritz.box o 192.168.178.1. Encuentra la dirección en modo cliente IP y revisa cómo recuperar la clave si activaste el servicio Push.
+Desde la red principal de tu FRITZ!Box, abre fritz.box. Si el equipo sigue usando la dirección de fábrica en modo router, también puedes entrar por 192.168.178.1.
+#Cómo llegar a la interfaz de FRITZ!Box
+-Conéctate a la red doméstica o a un puerto LAN autorizado. El acceso desde la red de invitados puede estar restringido.
+-Escribe fritz.box en la barra de direcciones. Si el nombre falla, consulta la puerta de enlace actual y prueba la dirección numérica de tu FRITZ!Box.
+-Utiliza la contraseña del equipo que configuraste o la de su etiqueta si sigue vigente. Revisa si la pantalla también solicita un usuario.
+#Si tu FRITZ!Box funciona como cliente IP
+En modo cliente IP, el equipo se integra en la red de otro router. Busca la entrada de FRITZ!Box en la lista de dispositivos de ese router y abre su IP actual. Si hay varios equipos, compara el modelo, la ubicación y la dirección de hardware.
+#Cómo recuperar una clave olvidada
+Si configuraste el servicio Push para recuperar el acceso, usa la opción de contraseña olvidada de la pantalla de inicio y revisa el correo asociado. Si no está disponible, consulta el procedimiento de tu modelo antes de borrar ajustes de internet o telefonía.
+|fritz.box abre una búsqueda|Comprueba la dirección y la red del dispositivo. Utiliza la IP local confirmada.
+|El navegador muestra el equipo equivocado|Localiza la FRITZ!Box que necesitas en la lista del router principal.
+|Se rechaza la clave de la etiqueta|Revisa si la sustituiste al configurar el equipo o si estás usando la clave inalámbrica.
+?¿Se cambia la contraseña del panel al cambiar el Wi-Fi?|Son ajustes independientes. Guarda la contraseña del panel por separado.
+?¿Puedo aplicar las instrucciones de otro modelo para restaurarlo?|Comprueba el modelo y la versión de FRITZ!OS. Sigue el procedimiento correspondiente para evitar perder ajustes que todavía necesitas.
+
+@192.168.88.1|router|MikroTik RouterOS|Cómo entrar a MikroTik con WebFig o WinBox|Abrir WebFig|192.168.1.1 10.10.10.1 192.168.1.2
+Accede a MikroTik por 192.168.88.1 desde un puerto LAN. Comprueba cuándo usar WebFig o WinBox y qué datos de administración corresponden a tu equipo local.
+En muchos perfiles domésticos de RouterOS, 192.168.88.1 es la dirección de la red local. Comprueba en la guía rápida qué puerto y qué herramienta corresponden a tu MikroTik antes de conectar el cable.
+#Cómo elegir el método de administración
+-Lee el modelo completo, por ejemplo hAP ax³. Conecta la computadora al puerto que la guía identifica como LAN. Un puerto reservado para internet puede rechazar el acceso de administración.
+-Si el modelo admite WebFig y conserva esa dirección, abre 192.168.88.1 en el navegador según las instrucciones del equipo.
+-Si la guía indica WinBox, utiliza la aplicación oficial de MikroTik y la dirección del router que administras. Verifica la identidad del equipo antes de iniciar sesión.
+#Qué contraseña necesitas
+Consulta la etiqueta, la caja o la guía rápida de la unidad. Algunos equipos incluyen datos de fábrica propios. En una instalación existente usa la cuenta que configuró el administrador. Si el asistente solicita una clave nueva, crea una contraseña única y guárdala.
+Antes de aplicar cambios a RouterOS, comprueba qué puerto lleva la conexión a internet y cuál usas para administrar el equipo. Una modificación de la red local puede interrumpir tu sesión.
+|La computadora no recibe dirección|Comprueba el puerto y la configuración de red del modelo. Algunos perfiles no ofrecen asignación automática en todos los puertos.
+|WinBox funciona y WebFig no abre|Revisa el método permitido por tu configuración. Si el acceso web está deshabilitado, utiliza el método autorizado.
+|La puerta de enlace es distinta|Confirma si otro router gestiona la LAN o si el administrador cambió el perfil original.
+?¿Todos los MikroTik salen de fábrica con 192.168.88.1?|Los perfiles cambian según el equipo y su función. Consulta la guía correspondiente a tu referencia exacta.
+?¿Necesito abrir la administración a internet?|Para gestionar el router desde su red local no necesitas exponer el panel a internet.
+
+@10.0.0.138|isp|Telstra y Thomson|Identifica tu módem Telstra antes de entrar|Identificar mi módem|192.168.0.1 10.0.0.1 192.168.1.1
+Comprueba si tu módem utiliza 10.0.0.138, mymodem o 192.168.0.1. Identifica la generación de tu Telstra Smart Modem y localiza su contraseña de administración.
+Si una guía antigua te indica 10.0.0.138, mira la etiqueta de tu módem. En los Smart Modem actuales, Telstra indica mymodem o 192.168.0.1. Comprueba primero a qué equipo estás conectado.
+#Cómo identificar el modelo de Telstra
+-Busca la generación y la referencia en la base. El Arcadyan LH1000 y el Technicolor DJA0231 corresponden a Smart Modem Gen 2.
+-Únete al Wi-Fi del módem y consulta la puerta de enlace actual. Si tu guía indica http://mymodem o http://192.168.0.1, usa esa dirección desde una conexión de confianza.
+-En equipos antiguos, consulta si el proveedor documenta telstra.gateway o 10.0.0.138. Comprueba el nombre del módem antes de continuar.
+#Qué dato usar en la pantalla de acceso
+Telstra indica el usuario admin para los Smart Modem compatibles. Si la configuración no ha cambiado, en las generaciones 3 y 4 consulta la clave Wi-Fi impresa en la base. Para Gen 2 y 1.1 revisa los datos iniciales de la guía de Telstra. Si personalizaste la contraseña de administración, utiliza la que guardaste.
+|Tienes un Thomson de otro proveedor|Identifica el modelo y consulta las instrucciones de ese operador. Los datos de Telstra no se aplican a todos los Thomson.
+|mymodem no abre|Comprueba si estás en la red del módem. Prueba la dirección numérica confirmada en el equipo.
+|Cambiaste de generación|Actualiza el marcador y comprueba que el navegador no esté rellenando la contraseña del módem anterior.
+?¿Por qué 10.0.0.138 funcionaba antes?|Una sustitución del módem o un cambio de configuración puede modificar la IP del panel. La conexión antigua no determina la dirección actual.
+?¿Puedo usar la misma clave después de cambiar el Wi-Fi?|Si el manual hace referencia a la clave impresa, consulta la etiqueta original. Una contraseña de administración que ya personalizaste tiene prioridad.
+
+@10.10.10.1|equipo|Puerta de enlace privada|Cómo comprobar si es la dirección de tu router|Comprobar mi red|10.0.0.1 10.0.0.138 192.168.1.1
+Verifica si 10.10.10.1 es tu puerta de enlace o la dirección de otro equipo. Identifica la conexión activa y comprueba cómo abrir tu router de forma segura.
+Comprueba la puerta de enlace de la conexión activa antes de abrir 10.10.10.1. Si estás en una empresa, escuela u hotel, consulta al responsable de la red para resolver problemas de acceso.
+#Cómo confirmar la dirección en tu red
+-Abre los detalles de Wi-Fi o Ethernet. Distingue la dirección de tu dispositivo de la puerta de enlace. Si estás conectado a varias redes, comprueba cuál corresponde a tu router.
+-Si la puerta de enlace es 10.10.10.1 y administras ese equipo, busca el método de acceso que indica el fabricante. Algunos equipos se gestionan desde una aplicación.
+-Si el modelo admite un panel web, escribe la dirección con el protocolo indicado. Verifica el nombre del equipo antes de introducir la contraseña.
+#Qué significa una dirección que empieza por 10
+La dirección pertenece a un intervalo privado. Puede aparecer en una red doméstica, en una red de trabajo o en una conexión VPN. Por sí sola no identifica una marca ni revela la máscara de red.
+Si el equipo está detrás de otro router, comprueba qué dispositivo asigna las direcciones. Antes de cambiar la IP LAN o la configuración de puertos, anota los valores actuales. Cambiar la red del equipo equivocado podría dejar otros dispositivos sin conexión.
+|Ves 10.10.10.1 solo con una VPN activa|Comprueba qué adaptador muestra esa dirección. En un equipo de trabajo, conserva las políticas de la organización.
+|La página pide un código de huésped|Estás ante un portal de acceso. Solicita el código al establecimiento y mantén en privado las claves de tu router.
+|La dirección contiene letras|Usa cuatro grupos de cifras separados por puntos. Revisa en particular los ceros y los unos.
+?¿10.10.10.1 y 10.0.0.1 llevan al mismo equipo?|Son dos direcciones distintas. Consulta cuál está asignada a tu router antes de abrir el navegador.
+?¿Existe una contraseña predeterminada para esta IP?|La contraseña depende del dispositivo y de su configuración. Consulta la etiqueta, el manual del modelo o el administrador autorizado.

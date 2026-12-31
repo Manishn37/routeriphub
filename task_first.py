@@ -713,6 +713,8 @@ def apply(root, header, footer):
         write(public/path.strip('/')/'index.html',s)
     indexes(root,pages)
     version_search(public,pages)
+    from spanish import generate as spanish_ip_guides
+    spanish_ip_guides(public)
 
 
 if __name__ == '__main__':
