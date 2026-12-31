@@ -129,5 +129,12 @@
       "alt": "Router Xiaomi blanco y teléfono con la pantalla de configuración del Wi-Fi",
       "caption": "Abre el asistente del Xiaomi desde su propia red y verifica el modelo. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.10.1": {
+    "primary": {
+      "filename": "192-168-10-1-acceso-router-trendnet.webp",
+      "alt": "Router TRENDnet conectado por Ethernet a un portátil con pantalla de inicio de sesión",
+      "caption": "Consulta el modelo exacto de TRENDnet para confirmar su dirección y los datos de acceso. La interfaz puede variar según el modelo."
+    }
   }
 }
