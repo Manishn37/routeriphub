@@ -66,5 +66,12 @@
       "alt": "Dos unidades de malla TP-Link Deco y teléfono con los ajustes de red en español",
       "caption": "Para cambiar el Wi-Fi de Deco, usa la aplicación y comprueba qué funciones web admite tu modelo. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.4.1": {
+    "primary": {
+      "filename": "192-168-4-1-ajustes-wifi-eero.webp",
+      "alt": "Teléfono en la red eero y nodo eero sobre una mesa",
+      "caption": "Los ajustes habituales de eero se realizan en su aplicación, no necesariamente desde la dirección IP. La interfaz puede variar según el modelo."
+    }
   }
 }
