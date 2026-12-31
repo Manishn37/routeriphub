@@ -143,5 +143,12 @@
       "alt": "Router Buffalo AirStation junto a un portátil con el comando ipconfig de Windows",
       "caption": "Si el AirStation actúa como punto de acceso, busca su IP en la lista de clientes del router principal. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.12.1": {
+    "primary": {
+      "filename": "192-168-12-1-estado-gateway-tmobile.webp",
+      "alt": "Gateway T-Mobile de red móvil y teléfono que muestra el estado de conexión",
+      "caption": "Consulta el estado local y comprueba si tu modelo requiere T-Life para editar el Wi-Fi. La interfaz puede variar según el modelo."
+    }
   }
 }
