@@ -164,5 +164,12 @@
       "alt": "Router FRITZ!Box rojo y blanco junto a un portátil con la pantalla de acceso",
       "caption": "Abre fritz.box o consulta la dirección actual de la red desde un dispositivo conectado. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.88.1": {
+    "primary": {
+      "filename": "192-168-88-1-acceso-router-mikrotik.webp",
+      "alt": "Router MikroTik con puertos Ethernet conectados y portátil con pantalla de administración",
+      "caption": "Consulta la guía del modelo antes de elegir WebFig o WinBox para administrar RouterOS. La interfaz puede variar según el modelo."
+    }
   }
 }
