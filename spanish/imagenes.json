@@ -17,5 +17,12 @@
       "alt": "Teléfono con la pantalla de acceso al router en español y router doméstico al fondo",
       "caption": "Abre la dirección del router desde el navegador de tu teléfono conectado a la red principal. La interfaz puede variar según el modelo."
     }
+  },
+  "10.0.0.1": {
+    "primary": {
+      "filename": "10-0-0-1-acceso-gateway-xfinity.webp",
+      "alt": "Gateway Xfinity blanco y teléfono con los ajustes de Wi-Fi en español",
+      "caption": "Comprueba la red Wi-Fi de casa y activa el acceso a Admin Tool en la aplicación si tu modelo lo requiere. La interfaz puede variar según el modelo."
+    }
   }
 }
