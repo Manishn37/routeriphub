@@ -3,19 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>192.168.100.1 – Estado del módem, niveles de señal y acceso a la ONT</title>
+  <title>192.168.100.1 – Estado del módem de cable, acceso a la ONT y niveles de señal</title>
   <meta name="description" content="Consulta la señal del módem en 192.168.100.1, interpreta los canales DOCSIS y comprueba si los ajustes del Wi-Fi están en el router o en la terminal de fibra.">
   <link rel="canonical" href="https://routeriphub.com/es/ip/192-168-100-1/">
   <link rel="alternate" hreflang="en" href="https://routeriphub.com/ip/192-168-100-1/">
   <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/ip/192-168-100-1/">
   <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/ip/192-168-100-1/">
   <link rel="alternate" type="text/markdown" href="/text/es/ip/192-168-100-1.md" title="Versión en texto">
+  <!-- Favicon Suite -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0284c7">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="RouterIPHub">
   <meta property="og:url" content="https://routeriphub.com/es/ip/192-168-100-1/">
-  <meta property="og:title" content="192.168.100.1 – Estado del módem, niveles de señal y acceso a la ONT">
+  <meta property="og:title" content="192.168.100.1 – Estado del módem de cable, acceso a la ONT y niveles de señal">
   <meta property="og:description" content="Consulta la señal del módem en 192.168.100.1, interpreta los canales DOCSIS y comprueba si los ajustes del Wi-Fi están en el router o en la terminal de fibra.">
 <meta property="og:image" content="https://routeriphub.com/images/es/ip/192-168-100-1-estado-modem-cable.webp">
   <meta property="og:image:alt" content="Módem de cable conectado y portátil con una tabla de canales DOCSIS">
@@ -35,9 +41,10 @@
   <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
   <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
   <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
-  <script defer src="/js/idioma.js?v=b1b8006af1"></script>
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
   <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guías IP", "item": "https://routeriphub.com/es/ip/"}, {"@type": "ListItem", "position": 2, "name": "192.168.100.1", "item": "https://routeriphub.com/es/ip/192-168-100-1/"}]}, {"@type": "TechArticle", "url": "https://routeriphub.com/es/ip/192-168-100-1/", "name": "192.168.100.1 – Estado del módem, niveles de señal y acceso a la ONT", "description": "Consulta la señal del módem en 192.168.100.1, interpreta los canales DOCSIS y comprueba si los ajustes del Wi-Fi están en el router o en la terminal de fibra.", "inLanguage": "es", "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}, "dateModified": "2026-12-31", "headline": "192.168.100.1 – Estado del módem, niveles de señal y acceso a la ONT", "datePublished": "2026-12-31", "author": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/about/"}, "image": "https://routeriphub.com/images/es/ip/192-168-100-1-estado-modem-cable.webp"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Guías IP", "item": "https://routeriphub.com/es/ip/"}, {"@type": "ListItem", "position": 2, "name": "192.168.100.1", "item": "https://routeriphub.com/es/ip/192-168-100-1/"}]}, {"@type": "TechArticle", "url": "https://routeriphub.com/es/ip/192-168-100-1/", "name": "192.168.100.1 – Estado del módem de cable, acceso a la ONT y niveles de señal", "description": "Consulta la señal del módem en 192.168.100.1, interpreta los canales DOCSIS y comprueba si los ajustes del Wi-Fi están en el router o en la terminal de fibra.", "inLanguage": "es", "publisher": {"@type": "Organization", "name": "RouterIPHub", "url": "https://routeriphub.com/"}, "dateModified": "2026-12-31", "headline": "192.168.100.1 – Estado del módem de cable, acceso a la ONT y niveles de señal", "datePublished": "2026-12-31", "author": {"@type": "Person", "name": "Vikas Behl", "url": "https://routeriphub.com/authors/vikas-behl/"}, "image": "https://routeriphub.com/images/es/ip/192-168-100-1-estado-modem-cable.webp"}]}</script>
   <!-- Production Analytics Gatekeeper -->
   <script>
     var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
@@ -83,8 +90,9 @@
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
-  <header class="site-header"><div class="container nav-wrap">
-    <a href="/es/ip/" class="brand-logo" aria-label="RouterIPHub en español">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
         <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <!-- Antenna -->
   <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
@@ -117,55 +125,617 @@
 </span>
         <span class="brand-badge">2026</span>
       </a>
-    <nav class="es-nav" aria-label="Navegación principal"><a href="/es/ip/">Guías IP</a><a href="#puerta">Encontrar mi router</a></nav>
-    <div class="header-actions"><details class="rh-lang">
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
           <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
             <span class="rh-full">Español</span><span class="rh-short">ES</span>
           </summary>
           <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/ip/192-168-100-1/" hreflang="en" lang="en">English</a></nav>
         </details>
-      <button class="es-theme" type="button" hidden aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
-        <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
-      </button>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
     </div>
-  </div></header>
-  <main class="es-main">
-<nav class="es-crumb" aria-label="Ruta de navegación"><a href="/es/ip/">Guías IP</a> › 192.168.100.1</nav>
-    <article><h1>192.168.100.1 – Estado del módem, niveles de señal y acceso a la ONT</h1>
-    <div class="rh-paths rh-access" data-rh-actions data-ip-quick-actions="192.168.100.1" role="group" aria-label="Acceso rápido">
-<p>Si tu módem de cable admite 192.168.100.1, puedes consultar el estado de la línea aunque tu router use otra puerta de enlace. Para cambiar el Wi-Fi, identifica primero qué equipo transmite la red.</p>
-<div class="rh-row"><a class="rh-primary" href="http://192.168.100.1/" target="_blank" rel="nofollow noopener noreferrer" aria-label="Ver estado del módem (se abre en otra pestaña)" data-rh-event="open">Ver estado del módem</a> <button type="button" data-copy="192.168.100.1" data-rh-event="copy" hidden>Copiar IP</button> <a href="#puerta" data-rh-event="gateway">Ver mi puerta de enlace</a></div>
-<p class="rh-hint">Usa este enlace solo en tu propia red si el modelo admite HTTP local. Si requiere HTTPS o una aplicación, sigue las instrucciones del fabricante. Detente si aparece un aviso de seguridad inesperado.</p>
-<div class="rh-row rh-next"><a href="#problemas">Resolver problemas</a> <a href="#preguntas">Preguntas frecuentes</a> <a href="/es/ip/">Buscar otra IP</a></div>
-</div>
-<p class="es-small">Guía en español · 31 de diciembre de 2026</p>
-<section id="pasos"><h2>Cómo consultar el módem detrás del router</h2>
-<ol>
-<li>Mira la etiqueta del módem y comprueba que el fabricante y tu proveedor permiten consultar el estado local. En algunos equipos de fibra esta IP abre la terminal óptica u ONT.</li>
-<li>Desde tu red doméstica, abre la dirección que indique el manual. Antes de desconectar cables, comprueba si aparece una tabla de canales o una pantalla de administración.</li>
-<li>Busca el estado de la conexión y el registro de eventos. Apunta la hora del último corte antes de reiniciar el módem. Un reinicio puede borrar información útil.</li>
-</ol>
-<h2>Cómo leer los canales DOCSIS</h2>
-<p>En la tabla de bajada, Downstream, revisa los canales sincronizados, la potencia en dBmV y la relación señal/ruido en dB. En la de subida, Upstream, consulta la potencia de transmisión. Compara las cifras con los límites del modelo y del tipo de canal.</p>
-<p>Guarda dos lecturas separadas por unos minutos, idealmente una con el servicio funcionando y otra durante un corte. Un contador de errores acumulado durante meses aporta menos información que un aumento rápido de errores no corregibles mientras se interrumpe el servicio.</p>
-<h2>Si tienes una terminal de fibra</h2>
-<p>Una ONT de Huawei puede mostrar una pantalla de acceso en lugar de datos DOCSIS. Usa la cuenta que autorice el operador. Si hay un router independiente conectado a la ONT, busca en ese router las opciones inalámbricas. No modifiques los parámetros ópticos ni el registro del servicio.</p></section>
-<figure style="margin:1.5rem 0 1.25rem"><img width="1600" height="900" loading="lazy" decoding="async" src="/images/es/ip/192-168-100-1-estado-modem-cable.webp" alt="Módem de cable conectado y portátil con una tabla de canales DOCSIS"><figcaption class="es-small">Consulta el estado y los canales DOCSIS del módem y guarda las lecturas antes de reiniciarlo. La interfaz puede variar según el modelo.</figcaption></figure>
-<section id="problemas"><h2>Si tienes problemas con 192.168.100.1</h2><div class="es-table"><table><thead><tr><th scope="col">Qué ocurre</th><th scope="col">Qué puedes hacer</th></tr></thead><tbody><tr><th scope="row">Veo el estado sin contraseña</th><td>Algunos módems permiten consultar datos de solo lectura. Si no ves ajustes de Wi-Fi, revisa el router.</td></tr><tr><th scope="row">El panel pide una clave</th><td>Comprueba la guía de tu ARRIS SURFboard, Motorola o NETGEAR y la versión del proveedor. La clave puede ser específica del equipo.</td></tr><tr><th scope="row">No abre desde el router</th><td>Consulta si el proveedor permite esa página. Si el manual requiere una conexión Ethernet directa, sigue sus instrucciones y restaura la conexión habitual al terminar.</td></tr></tbody></table></div></section>
-<section id="puerta"><h2>Cómo consultar tu puerta de enlace</h2>
-<p>Consulta la conexión que usas en este momento. En una red doméstica, la dirección IP identifica tu dispositivo y la puerta de enlace suele identificar el router principal.</p>
-<div class="es-table"><table><thead><tr><th scope="col">Dispositivo</th><th scope="col">Dónde mirar</th></tr></thead><tbody><tr><th scope="row">Windows</th><td>Abre el Símbolo del sistema y escribe ipconfig. En el adaptador activo, busca Puerta de enlace predeterminada.</td></tr><tr><th scope="row">iPhone o iPad</th><td>En Ajustes, abre Wi-Fi y toca la información de tu red. Lee el campo Router en la sección IPv4.</td></tr><tr><th scope="row">Android</th><td>Abre los detalles de tu red Wi-Fi y busca Puerta de enlace en las opciones avanzadas. Algunos teléfonos no muestran este dato.</td></tr><tr><th scope="row">Mac</th><td>En Ajustes del Sistema, abre Red y elige la conexión activa. En Detalles, entra en TCP/IP y busca Router.</td></tr></tbody></table></div>
-<p>Si buscas un repetidor o un punto de acceso, revisa la lista de dispositivos conectados del router principal. Cada unidad puede tener su propia IP de administración.</p></section>
-<h2>Antes de restablecer el equipo</h2>
-<p>Anota el modelo, la IP que responde y el mensaje que aparece. Reiniciar el equipo interrumpe la conexión unos minutos. Restablecer los valores de fábrica puede borrar los ajustes de red. Si solo cambió la dirección, actualiza el marcador del navegador y conserva la configuración.</p>
-<section id="preguntas"><h2>Preguntas frecuentes</h2><h3>¿Por qué mi teléfono muestra otra puerta de enlace?</h3><p>El teléfono envía el tráfico al router. El módem puede tener una dirección de diagnóstico independiente, accesible a través del router.</p><h3>¿Debo restablecer el módem si la señal parece baja?</h3><p>Anota canales, potencia, errores y horas de los cortes. Envía los datos al proveedor antes de restablecer el equipo. Un borrado de ajustes no corrige una avería en la línea.</p></section>
-<h2>Otras guías en español</h2><ul class="es-links"><li><a href="/es/ip/192-168-0-1/"><strong>192.168.0.1</strong> <span>Acceso al router</span></a></li><li><a href="/es/ip/10-0-0-1/"><strong>10.0.0.1</strong> <span>Xfinity</span></a></li><li><a href="/es/ip/192-168-1-1/"><strong>192.168.1.1</strong> <span>Panel de administración</span></a></li></ul>
-<section><h2>Documentación de referencia</h2><ul><li><a href="https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SB8200-Ethernet-Ports" rel="nofollow noopener noreferrer">Puertos Ethernet del ARRIS SB8200</a></li><li><a href="https://kb.netgear.com/000059644/Log-In-to-the-Cable-Modem-Router" rel="nofollow noopener noreferrer">Acceso al módem NETGEAR a través del router</a></li><li><a href="https://arris.my.salesforce-sites.com/consumers/kA5Qi0000003S0SKAU" rel="nofollow noopener noreferrer">Ayuda para el ARRIS SB8200</a></li><li><a href="https://arris.my.salesforce-sites.com/consumers/articles/knowledge/S33-Troubleshooting-Internet-Connection" rel="nofollow noopener noreferrer">Diagnóstico de conexión del ARRIS S33</a></li><li><a href="https://en-us.support.motorola.com/app/answers/detail/a_id/177990/~/mb8600-%7C-frequently-asked-questions" rel="nofollow noopener noreferrer">Preguntas frecuentes sobre el Motorola MB8600</a></li><li><a href="https://kb.netgear.com/000059644/How-do-I-log-in-to-my-NETGEAR-cable-modem" rel="nofollow noopener noreferrer">Inicio de sesión en el módem de cable NETGEAR</a></li></ul></section>
-    <p class="es-small"><a href="/text/es/ip/192-168-100-1.md">Versión en texto</a> · <a href="/ip/192-168-100-1/" hreflang="en">Leer en inglés</a></p></article>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumbs Bar -->
+  <div class="breadcrumbs-bar">
+    <div class="container">
+      <nav aria-label="Ruta de navegación" class="breadcrumbs">
+        <a href="/" hreflang="en">Inicio</a> <span class="sep">&rsaquo;</span> <a href="/es/ip/">Directorio IP</a> <span class="sep">&rsaquo;</span> <span aria-current="page">192.168.100.1</span>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container" style="padding-top: 1.5rem; padding-bottom: 3.5rem;">
+    <div class="post-layout">
+      <!-- Main Content Column -->
+      <article class="post-main-content">
+        <header class="post-header">
+          <h1 class="post-title" style="font-size: 2.25rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.75rem;">192.168.100.1 – Estado del módem de cable, acceso a la ONT y niveles de señal</h1>
+        <div class="rh-paths rh-access" data-rh-actions data-ip-quick-actions="192.168.100.1" role="group" aria-label="Por dónde empezar">
+          <p>¿Quiere comprobar los niveles de señal del cable o el registro de eventos? Conéctese a la red doméstica y confirme que el manual del módem indica 192.168.100.1 como dirección de estado.</p>
+          <div class="rh-row"><a href="http://192.168.100.1/" class="rh-primary" target="_blank" rel="nofollow noopener noreferrer" aria-label="Comprobar el estado del módem (abre una nueva pestaña)" data-rh-event="open">Comprobar el estado del módem</a> <button type="button" class="copy-btn" hidden data-rh-event="copy" data-copy="192.168.100.1" aria-label="Copiar IP 192.168.100.1">Copiar IP</button> <a href="/find-router-ip/" data-rh-event="gateway">Encontrar mi puerta de enlace</a></div>
+          <p class="rh-hint">Para cambiar la configuración de Wi-Fi, busque la puerta de enlace de su router. Abra esta dirección solo en su propia red si su dispositivo admite HTTP local. Use HTTPS o la aplicación oficial si es necesario. Deténgase en una advertencia de seguridad inesperada.</p>
+          <div class="rh-row rh-next"><a href="/howto/check-modem-signal-levels/">Leer niveles de señal</a> <a href="/howto/access-cable-modem-behind-router/">Módem detrás de un router</a> <a href="/howto/access-huawei-fiber-router-settings/">Ajustes de fibra Huawei</a></div>
+        </div>
+        <!-- rh-after-answer -->
+        <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="/text/es/ip/192-168-100-1.md">Versión en texto</a></p>
+        <p style="font-size:.9rem;color:var(--text-secondary);margin:0 0 1rem">Por <a href="/authors/vikas-behl/">Vikas Behl</a> · Actualizado el <time datetime="2026-12-31">31 de diciembre de 2026</time></p>
+        </header>
+
+        <figure style="margin:1.5rem 0 1.25rem"><img width="1600" height="900" loading="lazy" decoding="async" src="/images/es/ip/192-168-100-1-estado-modem-cable.webp" alt="Módem de cable conectado y portátil con una tabla de canales DOCSIS"><figcaption class="es-small">Consulte el estado y los canales DOCSIS del módem y guarde las lecturas antes de reiniciarlo. La interfaz puede variar según el modelo.</figcaption></figure>
+
+        <section id="modem-or-router" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Página de estado del módem o inicio de sesión del router: ¿Cuál está mirando?</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Compruebe qué carga cuando abra la dirección que aparece en la lista de su equipo. La pantalla le indicará si llegó a los diagnósticos del módem o a un dispositivo que también administra Wi-Fi.
+          </p>
+          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li><strong>Tablas de señales o registros de eventos:</strong> Puede estar en un módem independiente como el ARRIS SB8200 o Motorola MB8600. Si tiene un ARRIS SBG8300 en su lugar, también maneja Wi-Fi a menos que esté en modo puente. <a href="https://arris.my.salesforce-sites.com/consumers/articles/Knowledge/SB8200-Ethernet-Ports">Vea la comparación de modelos de ARRIS</a>.</li>
+            <li><strong>Pantalla de inicio de sesión:</strong> Compruebe que corresponda al modelo de la etiqueta. Un módem independiente también puede pedir que inicie sesión. Consulte el manual antes de introducir credenciales.</li>
+            <li><strong>Nada se carga:</strong> Confirme que está en su propia red doméstica y que la dirección coincide con su modelo. Luego intente las comprobaciones de conexión a continuación. Un tiempo de espera solo no prueba un error del cable.</li>
+          </ul>
+          <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
+            <table class="data-table" style="width: 100%; border-collapse: collapse;">
+              <thead>
+                <tr style="background: var(--bg-secondary); text-align: left;">
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Referencia rápida</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Valor habitual</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">URL de acceso</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>http://192.168.100.1</code> <span style="font-size: 0.8rem; color: var(--text-muted);">(LAN local / enlace de módem)</span></td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Equipos habituales</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Arris SURFboard (SB8200, S33), Motorola MB8600, Netgear CM1000/CM2000, ONTs de Huawei, Virgin Media Hub (Modo módem)</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Propósito principal</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Diagnósticos de señales descendentes/ascendentes DOCSIS, registros de eventos, reinicio o configuración ONT Wi-Fi</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Nombre de usuario típico</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Varía por dispositivo y proveedor. Compruebe el modelo exacto.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Alternativa por Ethernet</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Siga la documentación del módem si requiere una IP manual.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="how-to-open" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Cómo abrir 192.168.100.1 y qué hacer si se agota el tiempo de espera</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            Comience con el Wi-Fi de su hogar habitual. <a href="https://kb.netgear.com/000059644/Log-In-to-the-Cable-Modem-Router">NETGEAR documenta el acceso a través de un router Wi-Fi conectado al módem</a> para modelos como el CM1000. Su dispositivo no siempre necesita una dirección 192.168.100.x. Si la página no se abre, use Ethernet directo solo si las instrucciones del módem lo recomiendan; desenchufar el router puede interrumpir el acceso a Internet para el resto de la casa.
+          </p>
+          <ol style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.8; color: var(--text-secondary);">
+            <li>Desactive temporalmente la VPN y apague los <strong>datos móviles</strong> si la prueba se realiza desde un teléfono o tableta.</li>
+            <li>Abra Chrome, Safari, Edge o Firefox y haga clic en la <strong>barra de direcciones</strong>. Evite el cuadro de búsqueda de Google. Escribir <code>192.168.100.1</code> en el buscador muestra resultados de Internet en lugar de abrir la página local del equipo.</li>
+            <li>Escriba <code>http://192.168.100.1</code> y pulse <strong>Intro</strong>.</li>
+            <li>Compruebe que aparece la tabla <strong>DOCSIS Connection Status</strong> o la pantalla de acceso de la ONT antes de introducir una contraseña.</li>
+          </ol>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            <strong>¿Sigue sin responder por Ethernet?</strong> Compruebe si su modelo documenta una solución IP manual. Utilice sus configuraciones especificadas y restaure el direccionamiento automático después.
+          </p>
+          <p style="line-height: 1.7; color: var(--text-secondary);">
+            <strong>¿El navegador muestra una advertencia de certificado?</strong> Deténgase antes de ingresar las credenciales. Compruebe la dirección, el método de conexión y el comportamiento esperado en la documentación de su modelo exacto. Si no puede verificar el mensaje, salga de la página y comuníquese con su ISP o con el fabricante.
+          </p>
+        </section>
+
+        <section id="default-credentials" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Nombres de usuario y contraseñas predeterminados</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            Algunos módems de cable muestran el estado sin iniciar sesión. Otros requieren un inicio de sesión de administración separado. Si el módem se encuentra detrás de un router separado, siga las instrucciones <a href="/howto/access-cable-modem-behind-router/">pasos de acceso de módem de cable</a>. Use las instrucciones exactas del modelo y su contraseña actual si la cambió.
+          </p>
+          <figure style="margin: 1.5rem 0;">
+            <img src="/images/ip/192-168-100-1-modem-ont-label-credentials.webp" alt="Pasos de inicio de sesión del módem ilustrados: busque el modelo, verifique la documentación de su firmware y proveedor, luego siga el método de inicio de sesión documentado." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">El inicio de sesión en módem varía según el modelo, el firmware y el proveedor de Internet. Compruebe la documentación de su propio dispositivo en lugar de adivinar una contraseña.</figcaption>
+          </figure>
+          <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
+            <table class="data-table" style="width: 100%; border-collapse: collapse;">
+              <thead>
+                <tr style="background: var(--bg-secondary); text-align: left;">
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Línea de dispositivo / modelo</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Usuario</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Contraseña predeterminada</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Particularidades del modelo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/arris/">Arris SURFboard (SB8200, S33, S34)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> para el administrador web documentado</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use la contraseña actual o el valor inicial documentado para su unidad</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://arris.my.salesforce-sites.com/consumers/kA5Qi0000003S0SKAU">ARRIS SB8200</a> y <a href="https://arris.my.salesforce-sites.com/consumers/articles/knowledge/S33-Troubleshooting-Internet-Connection">S33/S34</a> La documentación describe las variantes iniciales, incluidos los últimos ocho dígitos en serie.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/motorola/">Motorola MB8600</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> en MB8600</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Use la contraseña que estableció o el valor predeterminado MB8600 documentado</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://en-us.support.motorola.com/app/answers/detail/a_id/177990/~/mb8600-%7C-frequently-asked-questions">Instrucciones para Motorola MB8600</a>. Otros modelos pueden diferir.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/netgear/">Módems de cable Netgear (CM1000 / CM2000)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><code>admin</code> Según el manual</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Para CM2000, cree una contraseña cuando se le solicite o use la que ya esté configurada.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);"><a href="https://kb.netgear.com/000059644/How-do-I-log-in-to-my-NETGEAR-cable-modem">NETGEAR dice que el CM2000 no tiene contraseña predeterminada.</a> Siga el manual para otros modelos.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/brands/huawei/">ONTs de fibra Huawei (<code>HG8245H</code>, <code>EG8145V5</code>)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Usar el acceso aprobado por el proveedor</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Usar el acceso aprobado por el proveedor</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Compruebe la etiqueta del dispositivo y las instrucciones de su ISP.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;"><a href="/isp/virgin-media-hub-login-admin-access/">Virgin Media Hub (modo módem)</a></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Ninguno</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Contraseña de configuración</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Impresa en la etiqueta de la base. El Hub cambia a esta dirección desde <a href="/es/ip/192-168-0-1/"><code>192.168.0.1</code></a> cuando se activa el modo módem.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Módems de solo lectura heredados</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Ninguno</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Ninguno</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Se abre directamente al estado de la señal con el cuadro de inicio de sesión cero.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="signal-levels" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Lectura de niveles de señal DOCSIS en 192.168.100.1</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            Si se interrumpe la conexión a Internet con frecuencia, abrir <code>192.168.100.1</code> antes de llamar al proveedor le permitirá comunicar datos precisos para el diagnóstico. Revise estos cinco indicadores en <strong>Conexión</strong> o <strong>Situación</strong>:
+          </p>
+          <figure style="margin: 1.5rem 0;">
+            <img src="/images/ip/192-168-100-1-modem-signal-status-dashboard.webp" alt="Lista de comprobación para registrar la potencia descendente, la relación señal-ruido, la potencia de transmisión ascendente y las entradas de registro de eventos relevantes." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Estos son campos a buscar, no lecturas de ejemplo. Compárelos con su módem exacto y la guía de su proveedor.</figcaption>
+          </figure>
+          <div class="table-wrap" style="overflow-x: auto; margin: 1.25rem 0;">
+            <table class="data-table" style="width: 100%; border-collapse: collapse;">
+              <thead>
+                <tr style="background: var(--bg-secondary); text-align: left;">
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Métrica de diagnóstico</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Qué comparar</th>
+                  <th style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Cómo usar la lectura</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Potencia de bajada</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Utilice el rango para su modelo de módem.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Una lectura baja o alta le da a su ISP un punto de partida para verificar la señal en el módem.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Relación señal/ruido de bajada (SNR)</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Compruebe el tipo de canal y las especificaciones de su modelo.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Registre el canal afectado y si la lectura cambia durante un abandono.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Potencia de subida</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Utilice la guía de su modelo para los canales en uso.</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Compare las lecturas cuando el servicio funciona y cuando cae.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Canales agrupados sincronizados</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Todos los canales habilitados <code>Locked</code></td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Su ISP puede confirmar qué canales deben estar presentes en su servicio. Para ejemplos de flujo descendente, SNR y flujo ascendente, consulte <a href="/howto/check-modem-signal-levels/">cómo comprobar los niveles de señal del módem</a>.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color); font-weight: 600;">Registro de eventos</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Pocos o ningún error crítico</td>
+                  <td style="padding: 0.75rem 1rem; border: 1px solid var(--border-color);">Los eventos repetidos de <strong>T3</strong> y <strong>tiempos de espera T4</strong> o <strong>fallos de sincronización (SYNC)</strong> son pistas útiles cuando se producen al mismo tiempo que los abandonos.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="wifi-settings" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Cambiar la configuración de Wi-Fi (solo ONTs y puertas de enlace de Huawei)</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary);">Un módem por cable independiente no proporciona Wi-Fi. Utilice la configuración propia del router separado si tiene uno. Para una puerta de enlace combinada o una unidad de fibra emitida por el proveedor, siga las instrucciones del proveedor para cambiar Wi-Fi.</p>
+        </section>
+
+        <section id="troubleshooting" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Qué hacer si 192.168.100.1 no se abre o muestra valores anómalos</h2>
+          <ul style="margin: 1rem 0 1.25rem 1.5rem; line-height: 1.85; color: var(--text-secondary);">
+            <li><strong>Página rechaza conexiones después de intercambiar routers:</strong> Compruebe las instrucciones de su modelo de módem para llegar a la página de estado a través de un router o Ethernet directo. Si se recomienda un reinicio, espere una interrupción temporal de Internet.</li>
+            <li><strong>Las lecturas están fuera del rango para su modelo:</strong> Anote el canal, los valores de potencia y SNR y la hora del corte. Comparta estos datos y las entradas correspondientes del <strong>Registro de eventos</strong> con el proveedor.</li>
+            <li><strong>El módem se reinicia cada pocas horas:</strong> Compruebe que la fuente de alimentación y las conexiones originales sean seguras y que los respiraderos estén limpios. Compruebe si hay una interrupción y comparta las marcas de tiempo o los registros de eventos con su ISP.</li>
+            <li><strong>No puede entrar a la ONT del proveedor.</strong> Pregunte a su ISP cómo acceder a la configuración del cliente compatible. No intente cuentas de servicio o restablecer la unidad.</li>
+            <li><strong>Revise los errores de escritura.</strong> Compruebe que no escribió <code>192.168.l00.1</code> (con la letra <code>L</code>), <a href="/es/ip/192-168-10-1/"><code>192.168.10.1</code></a> (subred diferente), <code>192.168.1.100</code> (una dirección DHCP del cliente), o <code>192.168.100.01</code> (cero inicial).</li>
+          </ul>
+        </section>
+
+        <section id="factory-reset" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">No restablezca un módem solo para leer los niveles de señal</h2>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1rem;">
+            No restablezca de fábrica un módem solo para leer los niveles de señal. Un restablecimiento puede borrar la configuración necesaria para el servicio, particularmente en equipos emitidos por el proveedor.
+          </p>
+          <p style="line-height: 1.7; color: var(--text-secondary); margin-bottom: 1.25rem;">
+            Si está bloqueado, consulte los pasos oficiales de recuperación de contraseña de su modelo. Pregunte a su ISP antes de restablecer el equipo emitido por el proveedor; un restablecimiento de fábrica puede borrar la configuración que mantiene conectado su servicio.
+          </p>
+          <figure style="margin: 1.5rem 0;">
+            <img src="/images/ip/192-168-100-1-factory-reset-button-pinhole.webp" alt="Lista de comprobación que recomienda la página de estado o las instrucciones de recuperación del modelo antes de cualquier restablecimiento de fábrica." width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border-color);">
+            <figcaption style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center;">Los restablecimientos de fábrica pueden borrar la configuración personalizada e interrumpir el servicio. Compruebe la guía de recuperación de su modelo o póngase en contacto con su proveedor primero.</figcaption>
+          </figure>
+        </section>
+
+        <section id="faqs" style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem;">Preguntas frecuentes</h2>
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">¿Qué es 192.168.100.1?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;"><code>192.168.100.1</code> es una dirección IPv4 privada utilizada principalmente como la página de estado de diagnóstico incorporada para módems de cable DOCSIS (Arris, Motorola, Netgear) y como el portal de inicio de sesión de administración para ONT de fibra seleccionados (como Huawei) y Virgin Media Hubs puenteados.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">¿Es 192.168.100.1 la dirección de acceso a mi router Wi-Fi?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Normalmente no. Si <code>192.168.100.1</code> muestra tablas de potencia sin menús de Wi-Fi, es probable que esté viendo el panel de un módem independiente. Acceda al router inalámbrico por separado en <a href="/es/ip/192-168-1-1/"><code>192.168.1.1</code></a> o <a href="/es/ip/192-168-0-1/"><code>192.168.0.1</code></a> para cambiar los ajustes del Wi-Fi.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">¿Por qué no se abre 192.168.100.1 a través de Wi-Fi?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">Algunas configuraciones no enrutan las solicitudes desde Wi-Fi a la página de estado del módem. Confirme la dirección y use Ethernet directo solo si su modelo lo admite.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">¿Cuál es la contraseña predeterminada para 192.168.100.1 en un Arris SB8200?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">ARRIS documenta más de una contraseña inicial de Web Manager para el SB8200. Siga las instrucciones del modelo y use la contraseña que estableció si se cambió.</p>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 1.25rem; border-radius: 8px; border: 1px solid var(--border-color);">
+              <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">¿Debo restablecer de fábrica mi módem u ONT para solucionar 192.168.100.1?</h3>
+              <p style="margin: 0; color: var(--text-secondary); line-height: 1.6;">No. Confirme primero el modelo, la dirección y el método de conexión compatible. Para equipos proporcionados por ISP, pregunte a su proveedor antes de realizar un restablecimiento de fábrica.</p>
+            </div>
+          </div>
+        </section>
+      <div class="byline-meta-card">
+        <div class="byline-author-group">
+          <div class="byline-avatar">VB</div>
+          <div class="byline-text">
+            <div class="byline-line-1">
+              <span class="byline-role">Propietario del sitio</span>
+              <a href="/authors/vikas-behl/" class="byline-name">Vikas Behl</a>
+              <span class="byline-badge">Más de 12 años de experiencia</span>
+            </div>
+            <div class="byline-line-2">Ingeniero sénior de redes y soporte técnico</div>
+          </div>
+        </div>
+        <div class="byline-divider"></div>
+        <div class="byline-review-group">
+          <span class="byline-role">Tipo de guía</span>
+          <span class="byline-status">Referencia técnica</span>
+        </div>
+        <div class="byline-divider"></div>
+        <div class="byline-date-group">
+          <span class="byline-role">Última actualización</span>
+          <time datetime="2026-12-31" class="byline-date">31 de diciembre de 2026</time>
+        </div>
+      </div>
+      </article>
+
+      <!-- Sticky Sidebar -->
+      <aside class="post-sidebar">
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+            Índice
+          </h3>
+          <ul class="sidebar-toc-list">
+            <li><a href="#modem-or-router">Estado del módem o acceso al router</a></li>
+            <li><a href="#how-to-open">Cómo abrir 192.168.100.1</a></li>
+            <li><a href="#default-credentials">Nombres de usuario y contraseñas predeterminados</a></li>
+            <li><a href="#signal-levels">Lectura de niveles de señal DOCSIS</a></li>
+            <li><a href="#wifi-settings">Configuración de Wi-Fi de Huawei ONT</a></li>
+            <li><a href="#troubleshooting">Soluciones para fallos de acceso o de señal</a></li>
+            <li><a href="#factory-reset">Cuándo evitar un restablecimiento de fábrica</a></li>
+            <li><a href="#faqs">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+            Otras puertas de enlace
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/es/ip/192-168-1-1/"><span>192.168.1.1 (ASUS / Netgear)</span> &rarr;</a></li>
+            <li><a href="/es/ip/192-168-0-1/"><span>192.168.0.1 (TP-Link / D-Link)</span> &rarr;</a></li>
+            <li><a href="/es/ip/10-0-0-1/"><span>10.0.0.1 (Xfinity / Comcast)</span> &rarr;</a></li>
+            <li><a href="/es/ip/192-168-1-254/"><span>192.168.1.254 (AT&amp;T / BT Hub)</span> &rarr;</a></li>
+            <li><a href="/es/ip/"><span>Todas las puertas de enlace</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+            Herramientas de diagnóstico
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/tools/detect-gateway/"><span>Detector de puerta de enlace</span> &rarr;</a></li>
+            <li><a href="/tools/cgnat-double-nat-checker/"><span>detector de CGNAT y doble NAT</span> &rarr;</a></li>
+            <li><a href="/tools/mtu-mss-calculator/"><span>Calculadora de MTU y TCP MSS</span> &rarr;</a></li>
+            <li><a href="/tools/dns-speed-test/"><span>Prueba de velocidad DNS pública</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h3 class="sidebar-widget-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            Guías relacionadas
+          </h3>
+          <ul class="sidebar-links-list">
+            <li><a href="/isp/virgin-media-hub-login-admin-access/"><span>Modo módem de Virgin Media Hub</span> &rarr;</a></li>
+            <li><a href="/brands/arris/"><span>Directorio ARRIS SURFboard</span> &rarr;</a></li>
+            <li><a href="/brands/motorola/"><span>Módems de cable Motorola</span> &rarr;</a></li>
+            <li><a href="/brands/huawei/"><span>Directorio de routers y ONT de Huawei</span> &rarr;</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget" style="background: var(--bg-secondary); border-radius: 8px; padding: 1.25rem;">
+          <h3 class="sidebar-widget-title" style="margin: 0 0 0.5rem 0; font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">Verificación editorial</h3>
+          <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted); line-height: 1.5;">
+            Responsable de la guía <strong>Vikas Behl</strong>. Esta referencia se basa en la documentación técnica de los equipos. No se presentan resultados de pruebas físicas.
+          </p>
+        </div>
+      </aside>
+    </div>
   </main>
-  <footer class="es-foot"><strong>RouterIPHub.com</strong> · <a href="/es/ip/">Todas las guías IP</a>
-  <p>Guías independientes para tu red doméstica. No te pedimos contraseñas.</p>
-  <p>En inglés · <a href="/about/" hreflang="en">Quiénes somos</a> · <a href="/contact/" hreflang="en">Contacto</a> · <a href="/privacy/" hreflang="en">Privacidad</a> · <a href="/terms/" hreflang="en">Condiciones</a></p></footer>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
 </body>
 </html>

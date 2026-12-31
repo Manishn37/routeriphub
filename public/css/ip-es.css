@@ -1,0 +1,12 @@
+/* The mobile header has the same three trailing controls in both languages. */
+@media(max-width:420px){html[lang="es"] .rh-lang nav{right:-5rem}}
+html[lang="es"] main :is(h1,h2,h3,li,p,td,th,a){overflow-wrap:anywhere}
+html[lang="es"] main :is(.post-main-content,.post-sidebar,.card){min-width:0}
+html[lang="es"] main figure img{max-width:100%;height:auto}
+html[lang="es"] main figure .es-small{font-size:.88rem;color:var(--text-secondary);line-height:1.6;text-align:center;margin:.55rem auto}
+html[lang="es"] main [hidden]{display:none!important}
+html[lang="es"] .es-field{display:block;font-weight:650;max-width:42rem;margin:1.5rem 0 .4rem}
+html[lang="es"] .es-field input{display:block;margin-top:.4rem;padding:.82rem;width:100%;border-radius:.65rem;border:1px solid var(--border-light);background:var(--bg-card);color:var(--text-primary);font-size:1rem}
+html[lang="es"] main [id]{scroll-margin-top:5rem}
+html[lang="es"] main .network-topology-card{max-width:100%;overflow-x:auto}
+html[lang="es"] main .es-table-wrap{max-width:100%;overflow-x:auto}

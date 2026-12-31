@@ -2,67 +2,238 @@
 
 Canonical HTML: https://routeriphub.com/es/ip/
 
-Busca la dirección que aparece en tu red o el nombre de tu equipo. Si no sabes cuál usar, comprueba primero la puerta de enlace de tu celular o computadora.
+Directorio de direcciones IP privadas
 
-26 guías
 
-## Routers domésticos y de viaje
+Elija la dirección que coincida con su tarea. Su puerta de enlace, módem y dispositivos conectados pueden tener cada uno una dirección local diferente.
+ [Inicio de sesión del router](https://routeriphub.com/find-router-ip/) · [Estado del módem](https://routeriphub.com/es/ip/192-168-100-1/) · [Red de malla Deco](https://routeriphub.com/es/ip/192-168-68-1/) · [IP asignada al dispositivo](https://routeriphub.com/es/ip/192-168-1-2/) · [Configurar el repetidor](https://routeriphub.com/es/ip/192-168-1-250/)
 
-- [**192.168.0.1** Acceso al router](https://routeriphub.com/es/ip/192-168-0-1/)
-- [**192.168.1.1** Panel de administración](https://routeriphub.com/es/ip/192-168-1-1/)
-- [**192.168.50.1** ASUS y ZenWiFi](https://routeriphub.com/es/ip/192-168-50-1/)
-- [**192.168.8.1** GL.iNet y Huawei móvil](https://routeriphub.com/es/ip/192-168-8-1/)
-- [**192.168.3.1** Huawei WiFi](https://routeriphub.com/es/ip/192-168-3-1/)
-- [**192.168.31.1** Xiaomi y Mi Router](https://routeriphub.com/es/ip/192-168-31-1/)
-- [**192.168.10.1** TRENDnet](https://routeriphub.com/es/ip/192-168-10-1/)
-- [**192.168.11.1** Buffalo AirStation](https://routeriphub.com/es/ip/192-168-11-1/)
-- [**192.168.178.1** FRITZ!Box](https://routeriphub.com/es/ip/192-168-178-1/)
-- [**192.168.88.1** MikroTik RouterOS](https://routeriphub.com/es/ip/192-168-88-1/)
+[Comprobar la puerta de enlace](https://routeriphub.com/tools/detect-gateway/)   [Consultar IP pública y ASN](https://routeriphub.com/tools/ip-address-checker/)
 
-## Módems y equipos del proveedor
+## ¿Qué dirección IP necesita?
 
-- [**10.0.0.1** Xfinity](https://routeriphub.com/es/ip/10-0-0-1/)
-- [**192.168.1.254** AT&T y BT](https://routeriphub.com/es/ip/192-168-1-254/)
-- [**192.168.100.1** Módem de cable y ONT](https://routeriphub.com/es/ip/192-168-100-1/)
-- [**192.168.2.1** Bell y Belkin](https://routeriphub.com/es/ip/192-168-2-1/)
-- [**192.168.12.1** T-Mobile 5G Home Internet](https://routeriphub.com/es/ip/192-168-12-1/)
-- [**10.0.0.138** Telstra y Thomson](https://routeriphub.com/es/ip/10-0-0-138/)
+| IP de la puerta de enlace | Marcas habituales | Por dónde empezar | Función de la dirección |
+| --- | --- | --- | --- |
+| [**192.168.1.1**](https://routeriphub.com/es/ip/192-168-1-1/) | Netgear, ASUS, Linksys, Cisco, Ubiquiti | Compruebe la puerta de enlace y utilice las instrucciones de inicio de sesión del modelo exacto. | Puerta de enlace predeterminada principal |
+| [**192.168.0.1**](https://routeriphub.com/es/ip/192-168-0-1/) | TP-Link, D-Link, Arris, Sky Broadband | Compruebe la puerta de enlace y utilice las instrucciones de inicio de sesión del modelo exacto. | Puerta de enlace predeterminada principal |
+| [**10.0.0.1**](https://routeriphub.com/es/ip/10-0-0-1/) | Gateways de Xfinity compatibles y algunos otros routers | En los equipos Xfinity compatibles, abra primero la aplicación Xfinity y habilite el acceso a Admin Tool. | Puerta de enlace ISP de clase A |
+| [**192.168.1.254**](https://routeriphub.com/es/ip/192-168-1-254/) | AT&T Fiber (BGW320), BT Smart Hub 2 | El código de acceso al dispositivo de AT&T y la contraseña de administrador de BT Hub son diferentes. Siga la guía de su proveedor. | Última dirección asignable de la subred |
+| [**192.168.1.2**](https://routeriphub.com/es/ip/192-168-1-2/) | Computadoras, teléfonos, impresoras y repetidores | Identifique primero el dispositivo en la lista de dispositivos conectados de su enrutador. | Dispositivo cliente (no router) |
+| [**192.168.100.1**](https://routeriphub.com/es/ip/192-168-100-1/) | Módems de cable DOCSIS y terminales de fibra ONT | Para niveles de señal o registros de eventos, confirme la dirección del módem en su manual. | IP de diagnóstico en modo puente |
+| [**192.168.1.250**](https://routeriphub.com/es/ip/192-168-1-250/) | Extensores NETGEAR compatibles | ¿Ya está emparejado? Busque su IP actual en la lista de dispositivos conectados. | Dirección alternativa de configuración |
 
-## Redes que se administran con una aplicación
+## Acceso a routers y puertas de enlace
 
-- [**192.168.68.1** TP-Link Deco](https://routeriphub.com/es/ip/192-168-68-1/)
-- [**192.168.4.1** Amazon eero](https://routeriphub.com/es/ip/192-168-4-1/)
-- [**192.168.86.1** Google Nest Wifi](https://routeriphub.com/es/ip/192-168-86-1/)
-- [**192.168.112.1** Ubiquiti AmpliFi](https://routeriphub.com/es/ip/192-168-112-1/)
-- [**10.0.1.1** Apple AirPort](https://routeriphub.com/es/ip/10-0-1-1/)
+255.255.255.0 (/24) Clase C privada
 
-## Repetidores y otros equipos de red
+### [192.168.1.1](https://routeriphub.com/es/ip/192-168-1-1/)
 
-- [**192.168.1.2** Dispositivo de la red local](https://routeriphub.com/es/ip/192-168-1-2/)
-- [**192.168.1.250** Repetidores NETGEAR](https://routeriphub.com/es/ip/192-168-1-250/)
-- [**192.168.212.1** Zyxel Multy](https://routeriphub.com/es/ip/192-168-212-1/)
-- [**192.168.128.1** ZTE MF975S y Meraki Go](https://routeriphub.com/es/ip/192-168-128-1/)
-- [**10.10.10.1** Puerta de enlace privada](https://routeriphub.com/es/ip/10-10-10-1/)
+Netgear, ASUS, Linksys, Cisco, Verizon Fios, Ubiquiti
 
-## ¿Qué dirección debo usar?
+Inicio de sesión del router [Guía para 192.168.1.1 →](https://routeriphub.com/es/ip/192-168-1-1/)
 
-**Quiero cambiar el Wi-Fi.** Comprueba qué router o sistema de malla emite el nombre de la red que usas. Si tienes un módem y un router por separado, revisa cuál de los dos gestiona la red inalámbrica.
+255.255.255.0 (/24) Clase C privada
 
-**Quiero ver la señal del módem.** Algunos modelos tienen una dirección de diagnóstico independiente. Revisa el modelo antes de abrir [192.168.100.1](https://routeriphub.com/es/ip/192-168-100-1/).
+### [192.168.0.1](https://routeriphub.com/es/ip/192-168-0-1/)
 
-**Veo una solicitud de contraseña.** Comprueba si pide la clave del administrador, la de la red Wi-Fi o la cuenta de la aplicación. No introduzcas datos si aparece otra marca o una alerta de seguridad inesperada.
+TP-Link, D-Link, Arris, Sky Broadband, Virgin Media
 
-## Cómo consultar tu puerta de enlace
+Inicio de sesión del router [Guía para 192.168.0.1 →](https://routeriphub.com/es/ip/192-168-0-1/)
 
-Consulta la conexión que usas en este momento. En una red doméstica, la dirección IP identifica tu dispositivo y la puerta de enlace suele identificar el router principal.
+255.255.255.0 (/24 asignación local estándar) Clase A privada
 
-| Dispositivo | Dónde mirar |
-| --- | --- |
-| Windows | Abre el Símbolo del sistema y escribe ipconfig. En el adaptador activo, busca Puerta de enlace predeterminada. |
-| iPhone o iPad | En Ajustes, abre Wi-Fi y toca la información de tu red. Lee el campo Router en la sección IPv4. |
-| Android | Abre los detalles de tu red Wi-Fi y busca Puerta de enlace en las opciones avanzadas. Algunos teléfonos no muestran este dato. |
-| Mac | En Ajustes del Sistema, abre Red y elige la conexión activa. En Detalles, entra en TCP/IP y busca Router. |
+### [10.0.0.1](https://routeriphub.com/es/ip/10-0-0-1/)
 
-Si buscas un repetidor o un punto de acceso, revisa la lista de dispositivos conectados del router principal. Cada unidad puede tener su propia IP de administración.
+Xfinity (Comcast), Apple AirPort, Cisco, Spectrum
 
-[Versión en texto](https://routeriphub.com/text/es/ip.md) · [Leer en inglés](https://routeriphub.com/ip/)
+Pasarela de Xfinity [Guía para 10.0.0.1 →](https://routeriphub.com/es/ip/10-0-0-1/)
+
+255.255.255.0 (/24) Clase C privada
+
+### [192.168.1.254](https://routeriphub.com/es/ip/192-168-1-254/)
+
+AT&T Fiber (BGW320), BT Smart Hub (Reino Unido), Plusnet, 2Wire
+
+Inicio de sesión del router [Guía para 192.168.1.254 →](https://routeriphub.com/es/ip/192-168-1-254/)
+
+255.255.255.0 (/24) RFC 1918 IPv4 privado
+
+### [192.168.2.1](https://routeriphub.com/es/ip/192-168-2-1/)
+
+Routers Belkin seleccionados y Bell Home Hub o Giga Hub
+
+Inicio de sesión del router [Guía para 192.168.2.1 →](https://routeriphub.com/es/ip/192-168-2-1/)
+
+255.255.255.0 (/24) Clase C privada
+
+### [192.168.10.1](https://routeriphub.com/es/ip/192-168-10-1/)
+
+TRENDnet, Zyxel y equipos combinados Motorola
+
+Inicio de sesión del router [Guía para 192.168.10.1 →](https://routeriphub.com/es/ip/192-168-10-1/)
+
+255.255.255.0 (/24) Clase C privada
+
+### [192.168.11.1](https://routeriphub.com/es/ip/192-168-11-1/)
+
+Buffalo AirStation y versiones japonesas de DD-WRT
+
+Inicio de sesión del router [Guía para 192.168.11.1 →](https://routeriphub.com/es/ip/192-168-11-1/)
+
+255.255.255.0 (/24) Clase C privada
+
+### [192.168.12.1](https://routeriphub.com/es/ip/192-168-12-1/)
+
+T-Mobile Home Internet 5G (KVD21, Arcadyan, Sagemcom)
+
+Puerta de enlace T-Mobile [Guía para 192.168.12.1 →](https://routeriphub.com/es/ip/192-168-12-1/)
+
+255.255.255.0 (/24) RFC 1918 IPv4 privado
+
+### [192.168.31.1](https://routeriphub.com/es/ip/192-168-31-1/)
+
+Routers Xiaomi seleccionados
+
+Inicio de sesión del router [Guía para 192.168.31.1 →](https://routeriphub.com/es/ip/192-168-31-1/)
+
+255.255.255.0 (/24) RFC 1918 IPv4 privado
+
+### [192.168.88.1](https://routeriphub.com/es/ip/192-168-88-1/)
+
+Dispositivos MikroTik RouterOS seleccionados
+
+Inicio de sesión del router [Guía para 192.168.88.1 →](https://routeriphub.com/es/ip/192-168-88-1/)
+
+255.255.255.0 (/24) Clase C privada
+
+### [192.168.178.1](https://routeriphub.com/es/ip/192-168-178-1/)
+
+AVM FRITZ!Box (7590 AX, 6660 Cable, 5590 Fiber)
+
+Inicio de sesión del router [Guía para 192.168.178.1 →](https://routeriphub.com/es/ip/192-168-178-1/)
+
+255.255.255.0 (/24) RFC 1918 IPv4 privado
+
+### [192.168.50.1](https://routeriphub.com/es/ip/192-168-50-1/)
+
+Algunos routers ASUS
+
+Inicio de sesión del router [Guía para 192.168.50.1 →](https://routeriphub.com/es/ip/192-168-50-1/)
+
+255.255.255.0 (/24) RFC 1918 IPv4 privado
+
+### [192.168.3.1](https://routeriphub.com/es/ip/192-168-3-1/)
+
+Algunos routers domésticos Huawei (WiFi AX3, AX2 y otros)
+
+Inicio de sesión del router [Guía para 192.168.3.1 →](https://routeriphub.com/es/ip/192-168-3-1/)
+
+255.255.255.0 (/24) Clase A privada
+
+### [10.10.10.1](https://routeriphub.com/es/ip/10-10-10-1/)
+
+Routers, módems, puntos de acceso y redes empresariales personalizados
+
+Confirmar dirección [Guía para 10.10.10.1 →](https://routeriphub.com/es/ip/10-10-10-1/)
+
+## Módems y puntos de acceso móviles
+
+255.255.255.0 (/24) RFC 1918 IPv4 privado
+
+### [192.168.8.1](https://routeriphub.com/es/ip/192-168-8-1/)
+
+Algunos routers de viaje GL.iNet y equipos móviles Huawei
+
+Router de viaje o punto de acceso [Guía para 192.168.8.1 →](https://routeriphub.com/es/ip/192-168-8-1/)
+
+255.255.255.0 (/24) Clase C privada
+
+### [192.168.100.1](https://routeriphub.com/es/ip/192-168-100-1/)
+
+ONT de Huawei, módems de cable Motorola y ARRIS, modo módem de Virgin Media
+
+Estado del módem [Guía para 192.168.100.1 →](https://routeriphub.com/es/ip/192-168-100-1/)
+
+255.255.255.0 (/24) Clase A privada
+
+### [10.0.0.138](https://routeriphub.com/es/ip/10-0-0-138/)
+
+Telstra (Australia), Thomson / SpeedTouch, Technicolor
+
+Módem antiguo [Guía para 10.0.0.138 →](https://routeriphub.com/es/ip/10-0-0-138/)
+
+255.255.255.0 (/24) Clase C privada
+
+### [192.168.128.1](https://routeriphub.com/es/ip/192-168-128-1/)
+
+Sprint Pocket Wi-Fi ZTE MF975S
+
+Punto de acceso ZTE [Guía para 192.168.128.1 →](https://routeriphub.com/es/ip/192-168-128-1/)
+
+## Sistemas de malla y aplicaciones
+
+255.255.255.0 (/24) Clase C privada
+
+### [192.168.68.1](https://routeriphub.com/es/ip/192-168-68-1/)
+
+Serie de malla para todo el hogar TP-Link Deco (X55, XE75, BE85)
+
+Aplicación Deco [Guía para 192.168.68.1 →](https://routeriphub.com/es/ip/192-168-68-1/)
+
+255.255.255.0 (/24) Clase A privada
+
+### [10.0.1.1](https://routeriphub.com/es/ip/10-0-1-1/)
+
+Apple AirPort Extreme, AirPort Time Capsule y Cisco
+
+Utilidad AirPort [Guía para 10.0.1.1 →](https://routeriphub.com/es/ip/10-0-1-1/)
+
+255.255.252.0 (intervalo DHCP predeterminado /22) Clase C privada
+
+### [192.168.4.1](https://routeriphub.com/es/ip/192-168-4-1/)
+
+Amazon eero Mesh Wi-Fi (eero 6, Pro 6E, Max 7)
+
+Aplicación eero [Guía para 192.168.4.1 →](https://routeriphub.com/es/ip/192-168-4-1/)
+
+255.255.255.0 (/24) Clase C privada
+
+### [192.168.86.1](https://routeriphub.com/es/ip/192-168-86-1/)
+
+Google Nest Wifi, Google Wifi
+
+Google Home [Guía para 192.168.86.1 →](https://routeriphub.com/es/ip/192-168-86-1/)
+
+255.255.255.0 (/24) Clase C privada
+
+### [192.168.112.1](https://routeriphub.com/es/ip/192-168-112-1/)
+
+Ubiquiti AmpliFi (Alien, HD e Instant)
+
+Configuración de AmpliFi [Guía para 192.168.112.1 →](https://routeriphub.com/es/ip/192-168-112-1/)
+
+Varía con la configuración de red RFC 1918 IPv4 privado
+
+### [192.168.212.1](https://routeriphub.com/es/ip/192-168-212-1/)
+
+Dispositivos de malla Zyxel Multy seleccionados
+
+Configuración de Multy [Guía para 192.168.212.1 →](https://routeriphub.com/es/ip/192-168-212-1/)
+
+## Repetidores y direcciones asignadas
+
+IP de cliente o repetidor Clase C privada
+
+### [192.168.1.2](https://routeriphub.com/es/ip/192-168-1-2/)
+
+Extensores de rango Wi-Fi, puntos de acceso secundarios, repetidores
+
+IP asignada al dispositivo [Guía para 192.168.1.2 →](https://routeriphub.com/es/ip/192-168-1-2/)
+
+IP de cliente o repetidor Clase C privada
+
+### [192.168.1.250](https://routeriphub.com/es/ip/192-168-1-250/)
+
+Extensores de alcance Wi-Fi NETGEAR (EX, EAX, Serie EXS)
+
+Configurar el repetidor [Guía para 192.168.1.250 →](https://routeriphub.com/es/ip/192-168-1-250/)

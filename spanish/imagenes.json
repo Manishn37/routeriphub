@@ -3,47 +3,47 @@
     "primary": {
       "filename": "192-168-0-1-acceso-panel-router-variante-1.webp",
       "alt": "Portátil con pantalla de inicio de sesión en español junto a un router TP-Link",
-      "caption": "Panel de acceso local: comprueba que la dirección y el equipo son correctos antes de introducir la contraseña. La interfaz puede variar según el modelo."
+      "caption": "En el panel local, compruebe que la dirección y el equipo son correctos antes de introducir la contraseña. La interfaz puede variar según el modelo."
     },
     "secondary": {
       "filename": "192-168-0-1-acceso-panel-router-variante-2.webp",
       "alt": "Portátil conectado por cable Ethernet a un router TP-Link, con una pantalla de inicio de sesión en español",
-      "caption": "Si el acceso por Wi-Fi no funciona, conecta la computadora a un puerto LAN del router y vuelve a comprobar su dirección. La interfaz puede variar según el modelo."
+      "caption": "Si el acceso por Wi-Fi no funciona, conecte la computadora a un puerto LAN del router y vuelva a comprobar su dirección. La interfaz puede variar según el modelo."
     }
   },
   "192.168.1.1": {
     "primary": {
       "filename": "192-168-1-1-acceso-router-celular.webp",
       "alt": "Teléfono con la pantalla de acceso al router en español y router doméstico al fondo",
-      "caption": "Abre la dirección del router desde el navegador de tu teléfono conectado a la red principal. La interfaz puede variar según el modelo."
+      "caption": "Abra la dirección del router desde el navegador de su teléfono conectado a la red principal. La interfaz puede variar según el modelo."
     }
   },
   "10.0.0.1": {
     "primary": {
       "filename": "10-0-0-1-acceso-gateway-xfinity.webp",
       "alt": "Gateway Xfinity blanco y teléfono con los ajustes de Wi-Fi en español",
-      "caption": "Comprueba la red Wi-Fi de casa y activa el acceso a Admin Tool en la aplicación si tu modelo lo requiere. La interfaz puede variar según el modelo."
+      "caption": "Compruebe la red Wi-Fi de casa y active el acceso a Admin Tool en la aplicación si su modelo lo requiere. La interfaz puede variar según el modelo."
     }
   },
   "192.168.1.254": {
     "primary": {
       "filename": "192-168-1-254-acceso-gateway-att-bt.webp",
       "alt": "Gateway de AT&T con portátil que muestra el estado de conexión en español",
-      "caption": "Identifica el proveedor y el tipo de contraseña que solicita el equipo antes de modificar los ajustes. La interfaz puede variar según el modelo."
+      "caption": "Identifique el proveedor y el tipo de contraseña que solicita el equipo antes de modificar los ajustes. La interfaz puede variar según el modelo."
     }
   },
   "192.168.100.1": {
     "primary": {
       "filename": "192-168-100-1-estado-modem-cable.webp",
       "alt": "Módem de cable conectado y portátil con una tabla de canales DOCSIS",
-      "caption": "Consulta el estado y los canales DOCSIS del módem y guarda las lecturas antes de reiniciarlo. La interfaz puede variar según el modelo."
+      "caption": "Consulte el estado y los canales DOCSIS del módem y guarde las lecturas antes de reiniciarlo. La interfaz puede variar según el modelo."
     }
   },
   "192.168.50.1": {
     "primary": {
       "filename": "192-168-50-1-acceso-router-asus.webp",
       "alt": "Router ASUS junto a un portátil con el panel de configuración de red",
-      "caption": "Verifica la dirección actual de tu router ASUS y usa la cuenta de administración que creaste. La interfaz puede variar según el modelo."
+      "caption": "Verifique la dirección actual de su router ASUS y use la cuenta de administración que creó. La interfaz puede variar según el modelo."
     }
   },
   "192.168.1.2": {
@@ -57,14 +57,14 @@
     "primary": {
       "filename": "192-168-1-250-buscar-ip-repetidor-netgear.webp",
       "alt": "Persona con portátil junto a un repetidor de red conectado a una toma eléctrica",
-      "caption": "Consulta la IP actual del repetidor en la lista de clientes del router principal; puede ser distinta de 192.168.1.250. La interfaz puede variar según el modelo."
+      "caption": "Consulte la IP actual del repetidor en la lista de clientes del router principal. Puede ser distinta de 192.168.1.250. La interfaz puede variar según el modelo."
     }
   },
   "192.168.68.1": {
     "primary": {
       "filename": "192-168-68-1-configurar-wifi-deco.webp",
       "alt": "Dos unidades de malla TP-Link Deco y teléfono con los ajustes de red en español",
-      "caption": "Para cambiar el Wi-Fi de Deco, usa la aplicación y comprueba qué funciones web admite tu modelo. La interfaz puede variar según el modelo."
+      "caption": "Para cambiar el Wi-Fi de Deco, use la aplicación y compruebe qué funciones web admite su modelo. La interfaz puede variar según el modelo."
     }
   },
   "192.168.4.1": {
@@ -78,112 +78,112 @@
     "primary": {
       "filename": "192-168-86-1-configurar-nest-wifi.webp",
       "alt": "Nodo Google Nest Wifi y teléfono con los detalles de la conexión de red",
-      "caption": "Consulta la dirección de red y usa Google Home para gestionar el Wi-Fi. La interfaz puede variar según el modelo."
+      "caption": "Consulte la dirección de red y use Google Home para gestionar el Wi-Fi. La interfaz puede variar según el modelo."
     }
   },
   "192.168.112.1": {
     "primary": {
       "filename": "192-168-112-1-ajustes-amplifi.webp",
       "alt": "Router AmpliFi con pantalla circular y teléfono con ajustes de Wi-Fi",
-      "caption": "Comprueba las funciones de administración que admite tu AmpliFi y usa su aplicación cuando corresponda. La interfaz puede variar según el modelo."
+      "caption": "Compruebe las funciones de administración que admite su AmpliFi y use su aplicación cuando corresponda. La interfaz puede variar según el modelo."
     }
   },
   "10.0.1.1": {
     "primary": {
       "filename": "10-0-1-1-configurar-base-airport.webp",
       "alt": "Estación base AirPort y computadora Mac con ventana de ajustes de red",
-      "caption": "Usa Utilidad AirPort para editar la estación base y verifica la conexión activa. La interfaz puede variar según el modelo."
+      "caption": "Use la Utilidad AirPort para editar la estación base y verifique la conexión active. La interfaz puede variar según el modelo."
     }
   },
   "192.168.212.1": {
     "primary": {
       "filename": "192-168-212-1-localizar-router-zyxel-multy.webp",
       "alt": "Equipo Zyxel Multy conectado a la red y portátil con configuración de red",
-      "caption": "Confirma el modelo y el modo de funcionamiento para localizar la dirección actual de Multy. La interfaz puede variar según el modelo."
+      "caption": "Confirme el modelo y el modo de funcionamiento para localizar la dirección actual de Multy. La interfaz puede variar según el modelo."
     }
   },
   "192.168.2.1": {
     "primary": {
       "filename": "192-168-2-1-acceso-modem-bell.webp",
       "alt": "Módem Bell y portátil con la pantalla de estado de la red en español",
-      "caption": "Identifica el modelo de Bell o Belkin y comprueba su dirección de administración antes de iniciar sesión. La interfaz puede variar según el modelo."
+      "caption": "Identifique el modelo de Bell o Belkin y compruebe su dirección de administración antes de iniciar sesión. La interfaz puede variar según el modelo."
     }
   },
   "192.168.8.1": {
     "primary": {
       "filename": "192-168-8-1-acceso-router-viaje.webp",
       "alt": "Router de viaje GL.iNet y teléfono con pantalla de inicio de sesión",
-      "caption": "Conéctate al Wi-Fi del router de viaje y comprueba su dirección de administración. La interfaz puede variar según el modelo."
+      "caption": "Conéctese al Wi-Fi del router de viaje y compruebe su dirección de administración. La interfaz puede variar según el modelo."
     }
   },
   "192.168.3.1": {
     "primary": {
       "filename": "192-168-3-1-configurar-router-huawei.webp",
       "alt": "Router Huawei blanco y portátil con pantalla de configuración inicial en español",
-      "caption": "Revisa la dirección IP indicada para tu router Huawei antes de comenzar la configuración. La interfaz puede variar según el modelo."
+      "caption": "Revise la dirección IP indicada para su router Huawei antes de comenzar la configuración. La interfaz puede variar según el modelo."
     }
   },
   "192.168.31.1": {
     "primary": {
       "filename": "192-168-31-1-configurar-router-xiaomi.webp",
       "alt": "Router Xiaomi blanco y teléfono con la pantalla de configuración del Wi-Fi",
-      "caption": "Abre el asistente del Xiaomi desde su propia red y verifica el modelo. La interfaz puede variar según el modelo."
+      "caption": "Abra el asistente del Xiaomi desde su propia red y verifique el modelo. La interfaz puede variar según el modelo."
     }
   },
   "192.168.10.1": {
     "primary": {
       "filename": "192-168-10-1-acceso-router-trendnet.webp",
       "alt": "Router TRENDnet conectado por Ethernet a un portátil con pantalla de inicio de sesión",
-      "caption": "Consulta el modelo exacto de TRENDnet para confirmar su dirección y los datos de acceso. La interfaz puede variar según el modelo."
+      "caption": "Consulte el modelo exacto de TRENDnet para confirmar su dirección y los datos de acceso. La interfaz puede variar según el modelo."
     }
   },
   "192.168.11.1": {
     "primary": {
       "filename": "192-168-11-1-localizar-router-buffalo.webp",
       "alt": "Router Buffalo AirStation junto a un portátil con el comando ipconfig de Windows",
-      "caption": "Si el AirStation actúa como punto de acceso, busca su IP en la lista de clientes del router principal. La interfaz puede variar según el modelo."
+      "caption": "Si el AirStation actúa como punto de acceso, busque su IP en la lista de clientes del router principal. La interfaz puede variar según el modelo."
     }
   },
   "192.168.12.1": {
     "primary": {
       "filename": "192-168-12-1-estado-gateway-tmobile.webp",
       "alt": "Gateway T-Mobile de red móvil y teléfono que muestra el estado de conexión",
-      "caption": "Consulta el estado local y comprueba si tu modelo requiere T-Life para editar el Wi-Fi. La interfaz puede variar según el modelo."
+      "caption": "Consulte el estado local y compruebe si su modelo requiere T-Life para editar el Wi-Fi. La interfaz puede variar según el modelo."
     }
   },
   "192.168.128.1": {
     "primary": {
       "filename": "192-168-128-1-acceso-hotspot-zte.webp",
       "alt": "Punto de acceso portátil ZTE y portátil con el panel de administración de red en español",
-      "caption": "Conéctate al Wi-Fi del ZTE y confirma su dirección mediante el manual del modelo. La interfaz puede variar según el modelo."
+      "caption": "Conéctese al Wi-Fi del ZTE y confirme su dirección mediante el manual del modelo. La interfaz puede variar según el modelo."
     }
   },
   "192.168.178.1": {
     "primary": {
       "filename": "192-168-178-1-acceso-panel-fritzbox.webp",
       "alt": "Router FRITZ!Box rojo y blanco junto a un portátil con la pantalla de acceso",
-      "caption": "Abre fritz.box o consulta la dirección actual de la red desde un dispositivo conectado. La interfaz puede variar según el modelo."
+      "caption": "Abra fritz.box o consulte la dirección actual de la red desde un dispositivo conectado. La interfaz puede variar según el modelo."
     }
   },
   "192.168.88.1": {
     "primary": {
       "filename": "192-168-88-1-acceso-router-mikrotik.webp",
       "alt": "Router MikroTik con puertos Ethernet conectados y portátil con pantalla de administración",
-      "caption": "Consulta la guía del modelo antes de elegir WebFig o WinBox para administrar RouterOS. La interfaz puede variar según el modelo."
+      "caption": "Consulte la guía del modelo antes de elegir WebFig o WinBox para administrar RouterOS. La interfaz puede variar según el modelo."
     }
   },
   "10.0.0.138": {
     "primary": {
       "filename": "10-0-0-138-identificar-modem-telstra.webp",
       "alt": "Módem Telstra y portátil con los detalles de conexión de red en español",
-      "caption": "Identifica primero la generación del módem, porque los modelos actuales pueden usar otra dirección. La interfaz puede variar según el modelo."
+      "caption": "Identifique primero la generación del módem, porque los modelos actuales pueden usar otra dirección. La interfaz puede variar según el modelo."
     }
   },
   "10.10.10.1": {
     "primary": {
       "filename": "10-10-10-1-verificar-puerta-enlace.webp",
       "alt": "Persona consultando los datos de red en un portátil junto a un router de oficina",
-      "caption": "Confirma la puerta de enlace de tu conexión activa y consulta al administrador si la red no es tuya. La interfaz puede variar según el modelo."
+      "caption": "Confirme la puerta de enlace de su conexión active y consulte al administrador si la red no es suya. La interfaz puede variar según el modelo."
     }
   }
 }
