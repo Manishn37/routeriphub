@@ -1,0 +1,14 @@
+{
+  "192.168.0.1": {
+    "primary": {
+      "filename": "192-168-0-1-acceso-panel-router-variante-1.webp",
+      "alt": "Portátil con pantalla de inicio de sesión en español junto a un router TP-Link",
+      "caption": "Panel de acceso local: comprueba que la dirección y el equipo son correctos antes de introducir la contraseña. La interfaz puede variar según el modelo."
+    },
+    "secondary": {
+      "filename": "192-168-0-1-acceso-panel-router-variante-2.webp",
+      "alt": "Portátil conectado por cable Ethernet a un router TP-Link, con una pantalla de inicio de sesión en español",
+      "caption": "Si el acceso por Wi-Fi no funciona, conecta la computadora a un puerto LAN del router y vuelve a comprobar su dirección. La interfaz puede variar según el modelo."
+    }
+  }
+}

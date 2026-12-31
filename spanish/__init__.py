@@ -298,7 +298,29 @@ def details(g):
 <p class="es-nota">Si olvidaste el acceso al panel, revisa la recuperación del fabricante. Un restablecimiento de fábrica puede borrar los datos del proveedor. Antes de hacerlo, confirma cómo volver a configurar el servicio.</p>'''
 
 
-def article(g,guides,source):
+def localized_visual(public, ip, slot='primary'):
+    manifest = Path(__file__).with_name('imagenes.json')
+    if not manifest.is_file():
+        return ''
+    record = json.loads(manifest.read_text(encoding='utf-8')).get(ip, {}).get(slot)
+    if not record:
+        return ''
+    filename = record['filename']
+    if not re.fullmatch(r'[a-z0-9-]+\.webp', filename) or not filename.startswith(ip.replace('.', '-')+'-'):
+        raise ValueError('Invalid Spanish image filename: '+filename)
+    src = '/images/es/ip/'+filename
+    if not (public/src.lstrip('/')).is_file():
+        raise ValueError('Missing Spanish image: '+src)
+    alt = record['alt'].strip()
+    caption = record['caption'].strip()
+    if not alt or not caption:
+        raise ValueError('Missing Spanish visual metadata: '+ip)
+    return (f'<figure style="margin:1.5rem 0 1.25rem">'
+            f'<img width="1600" height="900" loading="lazy" decoding="async" src="{e(src)}" alt="{e(alt)}">'
+            f'<figcaption class="es-small">{e(caption)}</figcaption></figure>')
+
+
+def article(g,guides,source,public):
     linked = {g.ip}
 
     def format_text(text):
@@ -310,8 +332,9 @@ def article(g,guides,source):
             return f'<a href="/es{guides[ip].path}">{ip}</a>'
         return re.sub(r'(?<!/)\b(?:\d+\.){3}\d+\b',link,e(text))
 
-    hero = ''
-    if g.ip in ALTS:
+    hero = localized_visual(public,g.ip)
+    supplementary = localized_visual(public,g.ip,'secondary')
+    if not hero and g.ip in ALTS:
         img = re.search(r'<main\b.*?<img [^>]*src="(/images/[^"]+)"',source,re.S)
         if img:
             hero = f'<img loading="lazy" decoding="async" src="{e(img[1])}" alt="{e(ALTS[g.ip])}">'
@@ -324,7 +347,7 @@ def article(g,guides,source):
 <section id="pasos">{body}</section>
 {hero}
 <section id="problemas"><h2>Si tienes problemas con {g.ip}</h2>{problems}</section>
-{gateway()}
+{gateway()}{chr(10)+supplementary if supplementary else ""}
 {details(g)}
 <section id="preguntas"><h2>Preguntas frecuentes</h2>{faq}</section>
 <h2>Otras guías en español</h2>{cards(guides[ip] for ip in g.related)}
@@ -359,6 +382,9 @@ def page(public,template,assets,path,title,desc,content,guide=None):
     if picture:
         obj['image'] = BASE+picture[1]
         social = f'<meta property="og:image" content="{e(obj["image"])}">'
+        localized = re.search(r'<img [^>]*src="/images/es/ip/[^"]+" alt="([^"]+)"',content)
+        if localized:
+            social += f'\n  <meta property="og:image:alt" content="{localized[1]}">'
     graph.append(obj)
     schema = json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False)
     kind = 'article' if guide else 'website'
@@ -429,7 +455,7 @@ def generate(public):
         files[f] = english(original,path,assets)
         if guide:
             title,desc = guide.title,guide.desc
-            main = article(guide,guides,original)
+            main = article(guide,guides,original,public)
         else:
             title = 'Direcciones IP para entrar al router y configurar el Wi-Fi'
             desc = 'Busca la dirección IP de tu router por marca o modelo, comprueba la puerta de enlace y sigue las instrucciones en español para entrar y configurar tu red Wi-Fi.'

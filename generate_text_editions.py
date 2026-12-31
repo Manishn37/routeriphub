@@ -74,7 +74,8 @@ def render(n, canonical):
     if tag == 'br': return '  \n'
     if tag == 'img':
         a = tidy(n.attrs.get('alt') or '')
-        return ' [Image: ' + a.replace('[','').replace(']','') + '] ' if a else ''
+        label = 'Imagen' if canonical.startswith(BASE+'/es/') else 'Image'
+        return ' ['+label+': ' + a.replace('[','').replace(']','') + '] ' if a else ''
     if tag == 'pre': return '\n\n```\n' + raw(n).rstrip() + '\n```\n\n'
     if tag == 'code': return '`' + tidy(raw(n)).replace('`','’') + '`'
     if tag == 'table':
