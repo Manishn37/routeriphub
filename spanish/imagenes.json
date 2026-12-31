@@ -45,5 +45,12 @@
       "alt": "Router ASUS junto a un portátil con el panel de configuración de red",
       "caption": "Verifica la dirección actual de tu router ASUS y usa la cuenta de administración que creaste. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.1.2": {
+    "primary": {
+      "filename": "192-168-1-2-identificar-dispositivo-red.webp",
+      "alt": "Portátil con lista de dispositivos conectados e impresora en una oficina doméstica",
+      "caption": "La lista de clientes del router ayuda a identificar qué equipo tiene asignada 192.168.1.2. La interfaz puede variar según el modelo."
+    }
   }
 }
