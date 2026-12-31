@@ -108,5 +108,12 @@
       "alt": "Módem Bell y portátil con la pantalla de estado de la red en español",
       "caption": "Identifica el modelo de Bell o Belkin y comprueba su dirección de administración antes de iniciar sesión. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.8.1": {
+    "primary": {
+      "filename": "192-168-8-1-acceso-router-viaje.webp",
+      "alt": "Router de viaje GL.iNet y teléfono con pantalla de inicio de sesión",
+      "caption": "Conéctate al Wi-Fi del router de viaje y comprueba su dirección de administración. La interfaz puede variar según el modelo."
+    }
   }
 }
