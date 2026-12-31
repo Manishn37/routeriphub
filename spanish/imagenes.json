@@ -31,5 +31,12 @@
       "alt": "Gateway de AT&T con portátil que muestra el estado de conexión en español",
       "caption": "Identifica el proveedor y el tipo de contraseña que solicita el equipo antes de modificar los ajustes. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.100.1": {
+    "primary": {
+      "filename": "192-168-100-1-estado-modem-cable.webp",
+      "alt": "Módem de cable conectado y portátil con una tabla de canales DOCSIS",
+      "caption": "Consulta el estado y los canales DOCSIS del módem y guarda las lecturas antes de reiniciarlo. La interfaz puede variar según el modelo."
+    }
   }
 }
