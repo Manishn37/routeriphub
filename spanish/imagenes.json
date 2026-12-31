@@ -115,5 +115,12 @@
       "alt": "Router de viaje GL.iNet y teléfono con pantalla de inicio de sesión",
       "caption": "Conéctate al Wi-Fi del router de viaje y comprueba su dirección de administración. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.3.1": {
+    "primary": {
+      "filename": "192-168-3-1-configurar-router-huawei.webp",
+      "alt": "Router Huawei blanco y portátil con pantalla de configuración inicial en español",
+      "caption": "Revisa la dirección IP indicada para tu router Huawei antes de comenzar la configuración. La interfaz puede variar según el modelo."
+    }
   }
 }
