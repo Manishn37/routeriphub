@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo separar las redes Wi-Fi de 2,4 y 5 GHz | Router IP Hub</title>
+  <meta name="description" content="Cómo separar las redes Wi-Fi de 2,4 y 5 GHz">
+  <link rel="canonical" href="https://routeriphub.com/es/howto/separate-2-4-ghz-and-5-ghz-wifi/">
+  <link rel="alternate" hreflang="en" href="https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/">
+  <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/howto/separate-2-4-ghz-and-5-ghz-wifi/">
+  <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:url" content="https://routeriphub.com/es/howto/separate-2-4-ghz-and-5-ghz-wifi/">
+  <meta property="og:title" content="Cómo separar las redes Wi-Fi de 2,4 y 5 GHz">
+  <meta property="og:description" content="Cómo separar las redes Wi-Fi de 2,4 y 5 GHz">
+
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
+  
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+<style>.es-guide{max-width:880px;padding-block:2rem;line-height:1.65;overflow-wrap:anywhere}.es-guide :is(h1,h2,h3){line-height:1.25;margin:1.2em 0 .6em}.es-guide :is(p,li,figure){margin:.85em 0}.es-guide :is(ol,ul){padding-left:1.6em}.es-guide ol{list-style:decimal}.es-guide ul{list-style:disc}.es-guide table{width:100%;border-collapse:collapse}.es-guide :is(td,th){padding:.6em;border:1px solid #8094aa66;vertical-align:top}.es-guide pre{white-space:pre-wrap}.es-guide input{width:100%;padding:1em}.es-guide small{display:block}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/es/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
+          <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span class="rh-full">Español</span><span class="rh-short">ES</span>
+          </summary>
+          <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/howto/separate-2-4-ghz-and-5-ghz-wifi/" hreflang="en" lang="en">English</a></nav>
+        </details>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container prose es-guide"><nav><a href="/es/ip/">Directorio IP</a> · <a href="/es/howto/">Guías</a> · <a href="/howto/separate-2-4-ghz-and-5-ghz-wifi/" lang="en">English</a></nav>
+        
+
+        <h1>Cómo separar las redes Wi-Fi de 2,4 y 5 GHz</h1>
+        <p><a href="https://routeriphub.com/text/howto/separate-2-4-ghz-and-5-ghz-wifi.md">Versión de texto en inglés</a></p>
+
+
+        <p>Apaga Smart Connect o el ajuste que combina las bandas Wi-Fi, luego da 2,4 GHz y 5 GHz diferentes nombres de red. Guarde ambos nombres y compruébelos en un teléfono de doble banda. Algunos routers mantienen el mismo nombre en ambas bandas incluso después de apagar Smart Connect.</p>
+<figure>
+<a href="https://routeriphub.com/images/howto/separate-wifi-bands-phone-ssid-list.webp">Ver imagen original</a>
+<figcaption>Comprueba si ambos nombres Wi-Fi aparecen después de guardar.</figcaption>
+</figure>
+
+<p>Antes de dividir, comprueba si utiliza Wi-Fi 6E o Wi-Fi 7 con la banda de 6 GHz. La guía de compatibilidad de Apple recomienda un nombre compartido en las tres bandas. Los nombres separados pueden limitar la compatibilidad en los dispositivos Apple compatibles; primero, prueba la opción de configuración temporal si solo necesitas conectar un accesorio. <a href="https://support.apple.com/en-us/102285">[1]</a></p>
+<h2 id="which-band-should-keep-the-old-name">¿Qué banda debería conservar el nombre antiguo?</h2>
+<p>Si ya tienes una docena de enchufes inteligentes en MapleHome, mantén ese nombre y contraseña en 2,4 GHz. Renombra sólo la banda de 5 GHz a MapleHome-5. Puede mover un puñado de portátiles y teléfonos sin configurar cada enchufe de nuevo, siempre que la seguridad de 2,4 GHz y la contraseña se mantengan compatibles.</p>
+<div><table>
+<thead>
+<tr>
+<th>Qué desea mantener conectado</th>
+<th>Nombre para dejar en paz</th>
+<th>Cambia este</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Luces y enchufes de 2,4 GHz existentes</td>
+<td>2,4 GHz</td>
+<td>Dar 5 GHz un nuevo nombre</td>
+</tr>
+<tr>
+<td>Laptops que deben permanecer en 5 GHz</td>
+<td>5 GHz</td>
+<td>Dar 2,4 GHz un nuevo nombre y reconectar los dispositivos antiguos</td>
+</tr>
+<tr>
+<td>Un único accesorio nuevo durante la configuración</td>
+<td>Ambas, si es posible</td>
+<td>Primero pruebe una opción temporal de configuración de 2,4 GHz</td>
+</tr>
+</tbody>
+</table></div>
+<p>Si sólo necesita emparejar un enchufe inteligente, pruebe sus instrucciones de configuración en la red combinada primero. Un dispositivo de 2,4 GHz puede unirse a una radio compatible de 2,4 GHz incluso cuando tu teléfono utiliza 5 GHz. <a href="/es/howto/smart-plug-wont-connect-2-4-ghz-wifi/">[1]</a></p>
+
+<figure>
+<a href="https://routeriphub.com/images/howto/router-smart-connect-disabled-separate-ssid.webp">Ver imagen original</a>
+<figcaption>Mantenga el nombre original de los dispositivos que lo necesitan. La configuración de la imagen es para la orientación.</figcaption>
+</figure>
+<h2 id="change-the-names-on-a-tp-link-router">Cambiar los nombres en un router TP-Link</h2>
+<ol>
+<li>Guarde una copia privada de la configuración de Wi-Fi existente. Use Ethernet si puede, ya que guardar puede desconectar tu teléfono.</li>
+<li><a href="/es/howto/access-my-router-settings-page/">Abre la configuración de tu router. Si un sistema de malla suministra el Wi-Fi, utilice sus controles.</a></li>
+<li>Encuentre el menú inalámbrico que coincida con su pantalla utilizando las rutas específicas del modelo de TP-Link. Apaga Smart Connect y deja ambas bandas habilitadas. <a href="https://www.tp-link.com/us/support/faq/3085/">[1]</a></li>
+<li>Edite el nombre de red o SSID para la banda que eligió. Mantenga una fuerte seguridad y contraseñas en ambas bandas. No degrade la seguridad sólo para dividir los nombres.</li>
+<li>Guardar y reabrir la lista Wi-Fi cerca del router. Únase al nuevo nombre y cargue una página web.</li>
+</ol>
+<div><table>
+<thead>
+<tr>
+<th>Interfaz web TP-Link</th>
+<th>Dónde buscar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Una sección Wi-Fi en el menú principal</td>
+<td>Wi-Fi → Red principal</td>
+</tr>
+<tr>
+<td>Una pestaña avanzada con controles inalámbricos</td>
+<td>Avanzado → Inalámbrico → Configuración inalámbrica</td>
+</tr>
+<tr>
+<td>Un nombre sin campos separados</td>
+<td><a href="/es/howto/xfinity-wifi-settings-grayed-out/">Comprueba si su modelo o proveedor soporta una división; en algunas pasarelas Xfinity, los controles pueden no estar disponibles.</a></td>
+</tr>
+</tbody>
+</table></div>
+
+<figure>
+<a href="https://routeriphub.com/images/howto/smart-plug-laptop-separate-wifi-bands.webp">Ver imagen original</a>
+<figcaption>Mantener el nombre de 2,4 GHz puede evitar la reparación de accesorios compatibles.</figcaption>
+</figure>
+<h2 id="only-one-name-appears-after-saving">Sólo aparece un nombre después de guardar</h2>
+<p>Primero lea los dos campos SSID de nuevo. Un interruptor Smart Connect desactivado y dos nombres idénticos todavía pueden producir una sola entrada en la lista de tu teléfono. Confirme que ambas radios están habilitadas y que ninguno de los SSID está oculto.</p>
+<div><table>
+<thead>
+<tr>
+<th>Lo que ves</th>
+<th>Qué comprobar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ambos nombres en un portátil, uno en un enchufe</td>
+<td>Un enchufe de 2,4 GHz-sólo no lista 5 GHz.</td>
+</tr>
+<tr>
+<td>El segundo nombre aparece sólo cerca del router</td>
+<td>Prueba el mismo teléfono en ambas habitaciones antes de cambiar cualquier otra cosa.</td>
+</tr>
+<tr>
+<td>El nombre original permanece en un extensor</td>
+<td><a href="/es/howto/install-wifi-extender/">Comprueba la configuración inalámbrica del extensor por separado.</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="do-different-wi-fi-names-keep-devices-apart">¿Los diferentes nombres Wi-Fi mantienen los dispositivos separados?</h3>
+<p>Dos nombres todavía pueden conducir a la misma red doméstica. Para los visitantes, utilice una red de invitados con acceso local restringido y comprueba si un dispositivo invitado puede llegar a tu impresora. <a href="/es/howto/guest-wifi-network-setup/">[1]</a></p>
+<h3 id="can-i-combine-the-bands-again">¿Puedo combinar las bandas de nuevo?</h3>
+<p>Sí, si tu router lo admite. Restaurar la configuración de nombre y seguridad original y volver a activar Smart Connect. Los dispositivos que guardan sólo el nombre temporal pueden necesitar reunirse. Con una red compatible de 6 GHz, restaurar el nombre compartido también puede restaurar la compatibilidad completa descrita en la guía de Apple arriba.</p>
+<p>No se reclaman resultados de pruebas de hardware.</p>
+
+
+        
+
+        
+
+
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      
+
+      <p><a href="/howto/separate-2-4-ghz-and-5-ghz-wifi/">Original en inglés</a> · Traducción asistida por computadora.</p></main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
+</body>
+</html>

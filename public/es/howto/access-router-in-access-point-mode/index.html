@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo acceder a un router en modo de punto de acceso | Router IP Hub</title>
+  <meta name="description" content="Cómo acceder a un router en modo de punto de acceso">
+  <link rel="canonical" href="https://routeriphub.com/es/howto/access-router-in-access-point-mode/">
+  <link rel="alternate" hreflang="en" href="https://routeriphub.com/howto/access-router-in-access-point-mode/">
+  <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/howto/access-router-in-access-point-mode/">
+  <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/howto/access-router-in-access-point-mode/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:url" content="https://routeriphub.com/es/howto/access-router-in-access-point-mode/">
+  <meta property="og:title" content="Cómo acceder a un router en modo de punto de acceso">
+  <meta property="og:description" content="Cómo acceder a un router en modo de punto de acceso">
+
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
+  
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+<style>.es-guide{max-width:880px;padding-block:2rem;line-height:1.65;overflow-wrap:anywhere}.es-guide :is(h1,h2,h3){line-height:1.25;margin:1.2em 0 .6em}.es-guide :is(p,li,figure){margin:.85em 0}.es-guide :is(ol,ul){padding-left:1.6em}.es-guide ol{list-style:decimal}.es-guide ul{list-style:disc}.es-guide table{width:100%;border-collapse:collapse}.es-guide :is(td,th){padding:.6em;border:1px solid #8094aa66;vertical-align:top}.es-guide pre{white-space:pre-wrap}.es-guide input{width:100%;padding:1em}.es-guide small{display:block}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/es/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
+          <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span class="rh-full">Español</span><span class="rh-short">ES</span>
+          </summary>
+          <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/howto/access-router-in-access-point-mode/" hreflang="en" lang="en">English</a></nav>
+        </details>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container prose es-guide"><nav><a href="/es/ip/">Directorio IP</a> · <a href="/es/howto/">Guías</a> · <a href="/howto/access-router-in-access-point-mode/" lang="en">English</a></nav>
+        
+
+        <h1>Cómo acceder a un router en modo de punto de acceso</h1>
+
+
+                <p><a href="https://routeriphub.com/text/howto/access-router-in-access-point-mode.md">Versión de texto en inglés</a></p>
+<p>Inicia sesión en el router principal y encuentra el punto de acceso en su lista de dispositivos conectados. Abre la IP junto a su nombre, o usa su dirección fija conocida si configuras una manualmente. La puerta de enlace que se muestra en tu teléfono es generalmente la dirección del router principal, no el punto de acceso.</p>
+<figure><a href="https://routeriphub.com/images/howto/access-router-in-ap-mode.webp">Ver imagen original</a></figure>
+<h2 id="why-the-original-address-opens-a-different-box">Por qué la dirección original abre una caja diferente</h2>
+<p>Supongamos que el router de arriba se abriera a 192.168.1.1. Lo cambiaste al modo punto de acceso para que el router de abajo pudiera manejar toda la red. Arriba Wi-Fi todavía funciona, pero escribiendo el número antiguo trae el router de abajo. Esta es una razón común una dirección de acceso abre el router equivocado. <a href="https://routeriphub.com/ip/192-168-1-1/">[1]</a> <a href="/es/howto/192-168-0-1-opens-wrong-router/">[2]</a></p>
+<p>Un punto de acceso de trabajo puede proporcionar Wi-Fi y tener su propia dirección de gestión, mientras que los clientes normalmente conectados utilizan el router de abajo como su puerta de enlace.</p>
+<div><table>
+<thead>
+<tr>
+<th>Dispositivo en este ejemplo</th>
+<th>Dirección actual</th>
+<th>Lo que puedes hacer allí</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>router principal</td>
+<td>192.168.1.1</td>
+<td>Vea qué dispositivos han recibido direcciones</td>
+</tr>
+<tr>
+<td>Punto de acceso de arriba</td>
+<td>192.168.1.27</td>
+<td>Abre los controles de la unidad de arriba si es compatible con la gestión local</td>
+</tr>
+<tr>
+<td>Computadora portátil arriba</td>
+<td>192.168.1.83</td>
+<td>Utilice el navegador para llegar a cualquiera de los dispositivos</td>
+</tr>
+</tbody>
+</table>
+</div>
+<figure><a href="https://routeriphub.com/images/howto/access-point-phone-gateway.webp">Ver imagen original</a></figure>
+<h2 id="look-up-the-access-point-from-the-main-router">Busca el punto de acceso desde el router principal</h2>
+<ol>
+<li>Tenga en cuenta el modelo y la ubicación del punto de acceso. Si la etiqueta lista varias direcciones MAC, busque la asociada con la conexión activa.</li>
+<li>Únete a la red principal, no a una red de invitados, y abre la configuración del router principal. Revisa la aplicación del proveedor si es ahí donde gestionas los dispositivos conectados. <a href="/es/howto/access-my-router-settings-page/">[1]</a></li>
+<li>Abre Clientes, Mapa de red o Dispositivos adjuntos. Incluya conexiones por cable. Un punto de acceso vinculado por Ethernet puede aparecer aquí incluso cuando todos sus usuarios están en Wi-Fi.</li>
+<li>Abre la entrada correspondiente y copiar su dirección IPv4. Escriba en una pestaña del navegador nuevo utilizando el método de conexión en el manual del punto de acceso.</li>
+<li>Confirme que la página identifica el dispositivo esperado antes de introducir sus credenciales de administrador. Si el panel muestra un modo de funcionamiento, comprueba el punto de acceso o AP. Pare en una página desconocida o advertencia de seguridad inesperada del navegador; verifica el método de conexión documentado del modelo.</li>
+</ol>
+<p>Si el número cambia más tarde, reserve la entrada verificada en el router principal cuando sea compatible con reservas DHCP. Una reserva es útil para un punto de acceso que solicita una dirección automáticamente.</p>
+<h2 id="the-access-point-is-missing-from-dhcp-clients">Falta el punto de acceso de los clientes DHCP</h2>
+<p>Una lista DHCP muestra los dispositivos que solicitaron concesión DHCPs. Algunos routers antiguos convertidos a puntos de acceso mantienen la dirección que usted introdujo manualmente durante la configuración de dos routers. <a href="/es/howto/two-routers-access-point-mode/">[1]</a></p>
+<div><table>
+<thead>
+<tr>
+<th>¿Cómo lo preparaste?</th>
+<th>Dónde buscar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Modo AP seleccionado y dirección automática aceptada</td>
+<td>Arrendamientos actuales del router principal y lista completa de clientes</td>
+</tr>
+<tr>
+<td>Cambiada manualmente la IP LAN del segundo router</td>
+<td>Notas de instalación, marcadores guardados o su registro de configuración</td>
+</tr>
+<tr>
+<td>Se añadió un satélite a un sistema de malla controlada</td>
+<td>La aplicación o controlador del sistema principal, bajo nodos o dispositivos</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="what-if-i-changed-my-main-router">¿Qué pasa si cambié mi router principal?</h3>
+<p>Un punto de acceso fijo en 192.168.1.2 puede seguir enviando tráfico Wi-Fi después de que el nuevo router comience a usar 192.168.0.1. Con una máscara típica de 255.255.255.0, un portátil en la nueva red puede no poder abrir esa antigua dirección de gestión. <a href="https://routeriphub.com/ip/192-168-0-1/">[1]</a></p>
+<figure><a href="https://routeriphub.com/images/howto/access-point-direct-lan-recovery.webp">Ver imagen original</a></figure>
+<p>Comprueba las notas de configuración antiguas. Si conoce la dirección fija anterior del punto de acceso, las instrucciones de recuperación de acceso AP de TP-Link describen por qué un ordenador en una subred diferente puede necesitar una dirección temporal en la subred del punto de acceso. Esto no se aplica a todas las configuraciones de dirección automática o malla. <a href="https://www.tp-link.com/us/support/faq/3622/">[1]</a></p>
+<p>Para una AP configurada manualmente que su modelo le permite llegar directamente, utilice su método de recuperación documentado. Cuando se admite Ethernet directo y una dirección IPv4 temporal, primero registre la configuración IP automática o manual actual del portátil. Trabajar en el AP aislado durante una ventana de mantenimiento: desconectar su enlace ascendente al router principal, conectar su portátil al puerto LAN compatible con el AP y apagar temporalmente el Wi-Fi portátil. Para la antigua dirección AP conocida de 192.168.1.2/24, una dirección diferente como 192.168.1.10 con máscara 255.255.255.0 en el portátil puede poner ambos en la subred vieja sin cambiar el router principal. No necesita una puerta de enlace predeterminada para esta prueba local aislada.</p>
+<p>Comprueba el modelo y la dirección de gestión confirmada antes de cambiar nada. Si desea mover la AP a la nueva subred, utilice una dirección no utilizada fuera del rango DHCP del nuevo router, siguiendo el manual de AP, o adopte la dirección automática y utilice una reserva en el router principal si ambos dispositivos admiten ese método. Restaurar la configuración IP original del portátil y Wi-Fi, volver a conectar el enlace ascendente y verificar que el AP se abre en su nueva dirección o asignado. Si no conoce la dirección antigua, no adivine una IP estática ni restablezca un AP que funcione; use el método de descubrimiento del modelo o pregunte a su fabricante.</p>
+<h2 id="when-the-manufacturer-has-a-different-way-in">Cuando el fabricante tiene una manera diferente en</h2>
+<div><table>
+<thead>
+<tr>
+<th>Equipo</th>
+<th>Otra opción útil</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Puntos de acceso ASUS soportados</td>
+<td>ASUS Device Discovery puede identificar la unidad y su IP actual. ASUS también documenta un nombre de host específico de AP en lugar del nombre de host ordinario del router para los modelos aplicables. <a href="https://www.asus.com/us/support/faq/1037094/">[1]</a></td>
+</tr>
+<tr>
+<td>Punto de acceso TP-Link con direccionamiento automático</td>
+<td>Busque su alquiler actual en la aplicación principal del router o interfaz web.</td>
+</tr>
+<tr>
+<td>TP-Link Deco en modo AP</td>
+<td>Comprueba la aplicación Deco para la unidad y el router principal para la asignación de direcciones. Modo Deco AP deja la asignación IP al router raíz. <a href="https://www.tp-link.com/us/support/faq/1842/?app=deco">[1]</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="frequently-asked-questions">Preguntas frecuentes</h2>
+<h3 id="why-are-the-internet-and-dhcp-menus-missing">¿Por qué faltan los menús de Internet y DHCP?</h3>
+<p>Esas tareas normalmente pertenecen al router principal en este arreglo. Si está tratando de reservar una dirección de impresora o cambiar la conexión a Internet, abre el router principal. Deje el punto de acceso en su modo actual para preservar la configuración Wi-Fi en funcionamiento. Para un AP ASUS que aún no se abrirá, ASUS documenta sus opciones de acceso web específicas para AP. <a href="https://www.asus.com/us/support/faq/1051175/">[1]</a></p>
+<h3 id="is-the-access-point-address-the-same-as-my-default-gateway">¿La dirección de punto de acceso es la misma que mi puerta de enlace predeterminada?</h3>
+<p>Normalmente no en una red con un router principal separado. La puerta de enlace predeterminada identifica el tráfico de enrutamiento del dispositivo, mientras que un punto de acceso gestionado por el navegador puede tener su propia dirección de gestión separada. Encuentre la AP en la lista de dispositivos del router principal o utilice la dirección de gestión fija que asignó previamente.</p>
+<h3 id="can-i-keep-the-same-ap-management-address">¿Puedo mantener la misma dirección de gestión de AP?</h3>
+<p>Si AP utiliza DHCP, haga una reserva para su entrada verificada en el router principal cuando esté soportado. Si AP tiene una dirección configurada manualmente, manténgala en la subred correcta sin entrar en conflicto con asignaciones automáticas. Comprueba la página de gestión después de reconectarse, y luego actualiza su marcador.</p>
+<p>Referencia independiente RouterIPHub. Comprobada con la documentación de soporte ASUS y TP-Link el 27 de diciembre de 2026. Las direcciones son ejemplos trabajados; no se reclaman pruebas de dispositivos manuales.</p>
+<p>Las fotos son guías visuales generadas para los pasos documentados.</p>
+
+        
+
+        
+
+
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      
+
+      <p><a href="/howto/access-router-in-access-point-mode/">Original en inglés</a> · Traducción asistida por computadora.</p></main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
+</body>
+</html>

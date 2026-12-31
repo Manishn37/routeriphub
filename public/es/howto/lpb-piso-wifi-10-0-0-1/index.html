@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo acceder a LPB Piso WiFi desde 10.0.0.1 | Router IP Hub</title>
+  <meta name="description" content="Cómo acceder a LPB Piso WiFi desde 10.0.0.1">
+  <link rel="canonical" href="https://routeriphub.com/es/howto/lpb-piso-wifi-10-0-0-1/">
+  <link rel="alternate" hreflang="en" href="https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/">
+  <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/howto/lpb-piso-wifi-10-0-0-1/">
+  <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/howto/lpb-piso-wifi-10-0-0-1/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:url" content="https://routeriphub.com/es/howto/lpb-piso-wifi-10-0-0-1/">
+  <meta property="og:title" content="Cómo acceder a LPB Piso WiFi desde 10.0.0.1">
+  <meta property="og:description" content="Cómo acceder a LPB Piso WiFi desde 10.0.0.1">
+
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
+  
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+<style>.es-guide{max-width:880px;padding-block:2rem;line-height:1.65;overflow-wrap:anywhere}.es-guide :is(h1,h2,h3){line-height:1.25;margin:1.2em 0 .6em}.es-guide :is(p,li,figure){margin:.85em 0}.es-guide :is(ol,ul){padding-left:1.6em}.es-guide ol{list-style:decimal}.es-guide ul{list-style:disc}.es-guide table{width:100%;border-collapse:collapse}.es-guide :is(td,th){padding:.6em;border:1px solid #8094aa66;vertical-align:top}.es-guide pre{white-space:pre-wrap}.es-guide input{width:100%;padding:1em}.es-guide small{display:block}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/es/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
+          <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span class="rh-full">Español</span><span class="rh-short">ES</span>
+          </summary>
+          <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/howto/lpb-piso-wifi-10-0-0-1/" hreflang="en" lang="en">English</a></nav>
+        </details>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container prose es-guide"><nav><a href="/es/ip/">Directorio IP</a> · <a href="/es/howto/">Guías</a> · <a href="/howto/lpb-piso-wifi-10-0-0-1/" lang="en">English</a></nav>
+        
+
+        <h1>Cómo acceder a LPB Piso WiFi desde 10.0.0.1</h1>
+        <p><a href="https://routeriphub.com/text/howto/lpb-piso-wifi-10-0-0-1.md">Versión de texto en inglés</a></p>
+
+<div><p>Respuesta rápida: Únete a la red Piso Wi-Fi llamada en la máquina y abre el aviso de inicio de sesión. Si el operador lista 10.0.0.1, insértelo en la barra de direcciones del navegador. Compre o detenga el tiempo en el portal del cliente. Si la página muestra un inicio de sesión del administrador, pare y pregunte al operador. <a href="https://routeriphub.com/ip/10-0-0-1/">[1]</a></p></div>
+<p>LPB es un software Wi-Fi prepago, por lo que el portal controla su tiempo, así como el acceso a la red. La misma IP privada puede abrir un dispositivo completamente diferente en otra red. Confirme el nombre Wi-Fi y el portal de la máquina antes de comprar tiempo o ingresar un vale.</p>
+<h2 id="customer-portal-vs-vendo-admin-know-which-url-you-need">Portal del cliente vs. administrador de Vendo: Saber qué URL necesita</h2>
+<div><table>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>¿Quién lo está usando?</th>
+<th>Por dónde empezar</th>
+<th>Qué esperar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tiempo de compra del cliente</td>
+<td>Únete a la red Wi-Fi publicada y abre su mensaje de inicio de sesión o dirección publicada.</td>
+<td>Una página de cliente con las opciones de pago disponibles y cualquier tiempo restante.</td>
+</tr>
+<tr>
+<td>Cliente que regresa</td>
+<td>Reúnete a la misma red, luego abre el mismo portal.</td>
+<td>Un balance de sesión o reanudar el control si su máquina y sesión lo soportan.</td>
+</tr>
+<tr>
+<td>Propietario gestionando su máquina</td>
+<td>Utilice la dirección de gestión en sus notas de instalación o en el panel de control oficial de la LPB para esa instalación.</td>
+<td>Admin, inicio de sesión y configuración. Trate una conexión pública con el cliente y la interfaz de gestión como separada.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Si acabas de insertar una moneda y la pantalla te pide que introduzcas una contraseña de administrador, no estás en la compra del cliente. Vuelve a las instrucciones publicadas. No introduzca el código de desbloqueo de tu teléfono, contraseña de correo electrónico, o credenciales de router en una página de Piso Wi-Fi.</p>
+<h2 id="how-to-use-10-0-0-1-for-pause-time-and-insert-coin-customers">Cómo usar 10.0.0.1 para pausar tiempo e insertar moneda (clientes)</h2>
+<ol>
+<li>Abre la configuración de Wi-Fi y seleccione el nombre de la red publicada en la máquina. Si tu teléfono abre un inicio de sesión en la pantalla de red, pruébelo primero. Si esa pantalla no aparece, escriba la dirección de portal publicada en la barra de direcciones del navegador. Abre http://10.0.0.1 sólo si el operador lista esa dirección.</li>
+<li>Comprueba el nombre del portal y la tarifa disponible. Si ve la opción Insertar moneda o un vale, siga las instrucciones para esa unidad. Espere a que el portal indique que está listo antes de insertar monedas.</li>
+<li>Confirme el saldo o el temporizador realmente cambiado después del pago. Si no lo hizo, tenga en cuenta la máquina, el tiempo y la cantidad, y póngase en contacto con el operador antes de pagar una segunda vez. Una página en blanco no le dice si la máquina acredita el primer pago.</li>
+<li>Si el Tiempo de pausa está disponible, pulse antes de salir y espere a que el portal confirme la sesión pausada. Reúnase a la red y utilice el control de reanudación del portal cuando regrese. LCB describe pausa y reanudar para su función de sesión en la nube; la disponibilidad y apariencia pueden depender de la instalación. <a href="https://www.lpbpisowifi.com/">[1]</a></li>
+</ol>
+<p>Si no puedes ver tu saldo anterior, comprueba que te uniste a la misma red y que estés usando el mismo dispositivo o vale. Un teléfono puede presentar una dirección Wi-Fi privada diferente con el tiempo, y diferentes sesiones también pueden expirar o seguir diferentes reglas. Deje en paz la configuración de privacidad del teléfono; pídale al operador que comprueba el pago o el saldo. No pruebe una sesión que falta al comprar más tiempo.</p>
+<h2 id="how-to-log-in-at-10-0-0-1-admin-machine-owners">Cómo iniciar sesión en 10.0.0.1/admin (propietarios de máquinas)</h2>
+<p>Esta sección es para propietarios y operadores autorizados. Utilice la dirección de gestión y los detalles de inicio de sesión de su propia instalación. Algunas configuraciones anteriores se documentan con una ruta de administración local, pero la URL en una guía genérica no puede verificar lo que utiliza su instalación. Comprueba la identidad asignada de la unidad en el tablero de gestión de LPB o las notas de configuración de su distribuidor.</p>
+<ol>
+<li>Conéctese desde la red de gestión como se documenta para su máquina. Use un portátil que controle y detenga si la página es para otro dispositivo.</li>
+<li>Inicia sesión con tu propia cuenta de administrador. No utilices listas de contraseñas de Internet como método de recuperación. Si una unidad todavía utiliza su configuración de fábrica, confirme el procedimiento de incorporación apropiado a través de su distribuidor y establezca una contraseña de gestión única como se indica.</li>
+<li>Comprueba el modelo y la versión de software antes de cambiar la configuración del portal. Antes de cualquier acción de actualización o recuperación, registre la configuración actual y conserve cualquier copia de seguridad que la versión instalada admite.</li>
+</ol>
+<h3 id="enabling-or-disabling-pause-time-in-lpb-admin">Activar o desactivar el tiempo de pausa en el administrador de la LPB</h3>
+<p>Confirme que la opción de pausa es compatible con su versión y modo de pago. Utilice la configuración oficial de su máquina en lugar de una captura de pantalla anterior que puede mostrar un portal o un orden de menú diferente. Después de guardar un cambio autorizado, verifica a través de la página de cliente publicada en su propia unidad que el botón esperado aparece o desaparece. Comprueba tanto la acción como su confirmación. Si la página no se actualiza, confirme que ha editado la máquina y el portal correctos antes de cambiar otros ajustes.</p>
+<h2 id="why-10-0-0-1-wont-load-on-lpb-piso-wifi-client-vs-hardware-fixes">Por qué 10.0.0.1 no se carga en LPB Piso Wi-Fi (Client vs. Hardware Fixes)</h2>
+<div><table>
+<colgroup>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Lo que ves</th>
+<th>Comprobar antes de cambiar nada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El teléfono no muestra internet, pero se queda en la red de Piso Wi-Fi.</td>
+<td>Pruebe el indicador de inicio de sesión Wi-Fi normal. Un portal local puede cargar antes de haber pagado acceso a Internet.</td>
+</tr>
+<tr>
+<td>El navegador muestra resultados de búsqueda u otro router.</td>
+<td>Confirme el nombre Wi-Fi y escriba la dirección publicada de la máquina en la barra de direcciones. No introduzca credenciales en la otra página.</td>
+</tr>
+<tr>
+<td>Sólo un teléfono no puede ver el portal.</td>
+<td>Compare con otro teléfono en la misma red. Si el segundo teléfono funciona, concéntrese en el primer dispositivo en lugar de la máquina.</td>
+</tr>
+<tr>
+<td>Ningún dispositivo de cliente se conecta, o ninguno obtiene una dirección local.</td>
+<td>Los clientes deben contactar con el operador. Los operadores pueden comprobar indicadores de enlace Ethernet y de energía con sus manuales de equipo antes de reiniciar o cambiar la configuración.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Si un teléfono vuelve a caer en el celular durante la prueba, apague brevemente los datos móviles y restaurarlos después. Para una dirección local numérica, no es necesario cambiar DNS o desactivar DNS privado. No obligues a redireccionar a través de un sitio web no relacionado o ignorar una advertencia de seguridad inesperada.</p>
+<p>En su propia unidad, tenga en cuenta lo que hace cada dispositivo: no puede unirse a la red, se une sin una dirección, o se une pero no puede abrir el portal. Esas observaciones ayudan a distinguir Wi-Fi o direcciones locales del propio portal. Una IP fuera de un rango familiar no prueba por sí misma que el hardware esté roto; algunas instalaciones utilizan una subred diferente. Comprueba la red esperada en su propia configuración antes de cambiar el equipo o el almacenamiento.</p>
+<h2 id="wait-before-resetting-lpb-has-no-ldquo-router-reset-button-rdquo">Esperar antes de reiniciar: LPB no tiene “botón de reinicio de la red”</h2>
+<p>El botón de reset de un punto de acceso externo normalmente afecta a ese punto de acceso, no a la cuenta de LPB o al software de facturación en un controlador separado. Trata cada caja y sus ajustes por separado.</p>
+<p>Si usted es dueño de la máquina y no puede iniciar sesión, reúna su versión de software, mensaje de error y sus notas de configuración de trabajo conocido. Mantenga cualquier licencia y detalles de cuenta privada. Pregunte a su distribuidor o soporte de LPB para el procedimiento de recuperación documentado y comprueba cómo restaurar los registros de configuración y facturación antes de seguir cualquier instrucciones de reinicio o reinstalación.</p>
+
+
+
+        <h2 id="faqs">FAQs</h2>
+        <div>
+          
+        <div>
+          <h3>¿Cuál es el inicio de sesión y contraseña predeterminados para LPB Piso Wi-Fi 10.0.0.1?</h3>
+          <p>Utilice las instrucciones oficiales de su versión instalada o pregunte a su distribuidor. El portal del cliente no necesita una contraseña de administrador. En el equipo que posee, reemplace las credenciales de fábrica durante la configuración en lugar de confiar en valores de los antiguos tutoriales.</p>
+        </div>
+        <div>
+          <h3>¿Por qué no abre 10.0.0.1 en mi teléfono cuando está conectado a Piso Wi-Fi?</h3>
+          <p>Confirme la lista de la máquina que la dirección y tu teléfono todavía está en su Wi-Fi. Pruebe el indicador de inicio de sesión de la red, a continuación, la dirección documentada. Si un segundo dispositivo en ese mismo Wi-Fi también falla, pida al operador que comprueba el portal.</p>
+        </div>
+        <div>
+          <h3>¿Por qué mi botón Tiempo de pausa o los minutos restantes desaparecieron?</h3>
+          <p>Podría ser que la sesión expirara, la máquina tiene diferentes opciones, o el portal ya no reconoce su sesión. Reúnase a la misma red, comprueba los detalles de su bono o sesión y pida al operador que verifica su saldo antes de volver a pagar.</p>
+        </div>
+        <div>
+          <h3>¿Es 10.0.0.1 lo mismo para los clientes y propietarios de vendo?</h3>
+          <p>Algunas instalaciones utilizan la misma dirección de puerta de enlace para diferentes páginas, pero los pagos y la gestión son independientes. Utilice el portal de clientes publicado para comprar tiempo y el inicio de sesión documentado del operador sólo si se gestiona esa máquina.</p>
+        </div>
+        <div>
+          <h3>¿Puedo restablecer el LPB Piso Wi-Fi presionando un agujero de reinicio en la antena Wi-Fi?</h3>
+          <p>El reinicio de un punto de acceso externo puede borrar sus propios ajustes sin recuperar el controlador LPB. Siga el procedimiento de recuperación del distribuidor para la unidad afectada, y preserve primero cualquier copia de seguridad soportada.</p>
+        </div>
+        </div>
+
+        <h2 id="bottom-line">En resumen</h2>
+        <div>
+          <p>Únete a la red Wi-Fi publicada y utiliza su propio portal de clientes. Confirma que el portal muestra los minutos que has pagado antes de volver a pagar. Si opera la unidad, verifica los pasos de dirección y recuperación para esa instalación en lugar de confiar en una lista de contraseñas antigua o restablecer un punto de acceso separado.</p>
+        </div>
+
+        
+        
+
+        
+
+        
+
+        
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      
+
+      <p><a href="/howto/lpb-piso-wifi-10-0-0-1/">Original en inglés</a> · Traducción asistida por computadora.</p></main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
+</body>
+</html>

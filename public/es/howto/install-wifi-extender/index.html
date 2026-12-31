@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo instalar un repetidor Wi-Fi | Router IP Hub</title>
+  <meta name="description" content="Cómo instalar un repetidor Wi-Fi">
+  <link rel="canonical" href="https://routeriphub.com/es/howto/install-wifi-extender/">
+  <link rel="alternate" hreflang="en" href="https://routeriphub.com/howto/install-wifi-extender/">
+  <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/howto/install-wifi-extender/">
+  <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/howto/install-wifi-extender/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:url" content="https://routeriphub.com/es/howto/install-wifi-extender/">
+  <meta property="og:title" content="Cómo instalar un repetidor Wi-Fi">
+  <meta property="og:description" content="Cómo instalar un repetidor Wi-Fi">
+
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
+  
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+<style>.es-guide{max-width:880px;padding-block:2rem;line-height:1.65;overflow-wrap:anywhere}.es-guide :is(h1,h2,h3){line-height:1.25;margin:1.2em 0 .6em}.es-guide :is(p,li,figure){margin:.85em 0}.es-guide :is(ol,ul){padding-left:1.6em}.es-guide ol{list-style:decimal}.es-guide ul{list-style:disc}.es-guide table{width:100%;border-collapse:collapse}.es-guide :is(td,th){padding:.6em;border:1px solid #8094aa66;vertical-align:top}.es-guide pre{white-space:pre-wrap}.es-guide input{width:100%;padding:1em}.es-guide small{display:block}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/es/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
+          <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span class="rh-full">Español</span><span class="rh-short">ES</span>
+          </summary>
+          <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/howto/install-wifi-extender/" hreflang="en" lang="en">English</a></nav>
+        </details>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container prose es-guide"><nav><a href="/es/ip/">Directorio IP</a> · <a href="/es/howto/">Guías</a> · <a href="/howto/install-wifi-extender/" lang="en">English</a></nav>
+        
+
+        <h1>Cómo instalar un repetidor Wi-Fi</h1>
+        <p><a href="https://routeriphub.com/text/howto/install-wifi-extender.md">Versión de texto en inglés</a></p>
+
+        
+        
+<p>Resumen rápido: Configure el extensor cerca de tu router y confirme que un dispositivo puede navegar a través de él. Luego muévalo hacia la habitación débil y comprueba el indicador de enlace del router en la nueva salida. Si el extensor admite el modo Access Point y puede ejecutar Ethernet de vuelta al router, puede saltarse el relé inalámbrico.</p>
+<figure>
+        <a href="https://routeriphub.com/images/howto/wifi-extender-initial-setup-near-router.webp">Ver imagen original</a>
+        <figcaption>Iniciar la configuración cerca del router. Después de emparejar, mueva el extensor a una salida donde todavía recibe una señal utilizable.</figcaption>
+      </figure>
+
+<h2 id="dont-plug-it-into-the-dead-zone-first">No lo conectes a la zona muerta primero</h2>
+<p>Un teléfono puede mostrar barras Wi-Fi completas junto a un extensor incluso cuando el enlace del extensor de vuelta al router es débil. Esas barras describen la conexión del teléfono con el extensor. No le dicen si el extensor puede llegar al router de forma fiable.</p>
+<p>Configurelo cerca del router primero. Antes de moverlo, únase a la red extendida en un dispositivo y abre una página que no esté caché. Si eso falla en la misma habitación, primero arregle el emparejamiento o la conexión a Internet. Mover el extensor añade otra variable.</p>
+<h2 id="step-1-pick-your-setup-method-wps-app-or-browser">Paso 1: Elija su método de configuración (WPS, aplicación o navegador)</h2>
+<p>Utilice el método de configuración de su extensor soporta. Si tu router tiene WPS apagado, utilice la aplicación del modelo o asistente del navegador en su lugar.</p>
+<div><table>
+<thead>
+<tr>
+<th>Método de configuración</th>
+<th>Mejor cuando</th>
+<th>Comprobar primero</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Botón WPS</td>
+<td>Ambos dispositivos soportan pulsador WPS</td>
+<td>¿Qué dispositivo va primero en su manual</td>
+</tr>
+<tr>
+<td>Aplicación móvil del vendedor</td>
+<td>Compraste un extensor TP-Link (Tether), Netgear (Nighthawk) o ASUS</td>
+<td>¿Qué aplicación es compatible con tu modelo exacto</td>
+</tr>
+<tr>
+<td>Navegador web</td>
+<td>WPS no está disponible, o su configuración web de documentos de modelo</td>
+<td>La correcta configuración de Wi-Fi, dirección local y revisión de modelos</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="method-a-pair-with-wps">Método A: Par con WPS</h3>
+<p>Enchufa el extensor cerca del router y espera a que el modelo esté listo. Sigue el manual exacto para el orden de los botones, pulsa la longitud y la ventana de emparejamiento, especialmente si WPS y Reset comparten un botón.</p>
+<ul>
+<li>TP-Link RE200 V5 / RE220 V3: Presiona WPS en el router primero, luego el extensor dentro de la ventana del manual.</li>
+<li><a href="https://www.downloads.netgear.com/files/GDC/EXS25/EXS25_QSG_EN.pdf#page=2">NETGEAR EXS25: Presiona WPS en el extensor primero, luego WPS o Sync en el router en dos minutos.</a></li>
+</ul>
+<p>Comprueba el indicador de emparejamiento documentado antes de mover el extensor. Si WPS falla, utilice la aplicación o configuración del navegador compatible con su modelo en su lugar.</p>
+<h3 id="method-b-use-the-extenders-app">Método B: Utilice la aplicación del extensor</h3>
+<ol>
+<li>Abre la aplicación documentada para su modelo, como el tether TP-Link o el Nighthawk NETGEAR en modelos compatibles.</li>
+<li>Únete a la configuración del extensor Wi-Fi sólo si la aplicación pregunta. Asegúrate de estar conectado al dispositivo que posees.</li>
+<li>Seleccione su Wi-Fi personal, introduzca su contraseña actual y siga los avisos hasta que termine la configuración. Únase a la red extendida y confirme que un sitio se carga antes de mover el extensor.</li>
+</ol>
+<figure>
+        <a href="https://routeriphub.com/images/howto/wifi-extender-setup-wizard-ssid-selection.webp">Ver imagen original</a>
+        <figcaption>Durante la configuración de la aplicación o navegador, seleccione el Wi-Fi del router principal cuando se le solicite. Bandas compatibles y nombres de red extendida dependen del extensor y el modo de configuración.</figcaption>
+      </figure>
+
+<h3 id="method-c-use-the-models-browser-setup">Método C: Utilice la configuración del navegador del modelo</h3>
+<ol>
+<li>Únete a la configuración documentada Wi-Fi del extensor o usa Ethernet si el manual admite la configuración a través de su puerto.</li>
+<li>Escriba la dirección de configuración documentada en la barra de direcciones del navegador. Consulte la guía de direcciones de configuración de TP-Link o la guía de direcciones para la configuración de NETTGEAR si su modelo lista uno de esos nombres. <a href="https://routeriphub.com/extenders/tplinkrepeater-net/">[1]</a> <a href="https://routeriphub.com/extenders/mywifiext-net/">[2]</a></li>
+<li>Utilice el asistente de configuración para seleccionar su Wi-Fi de casa y unirse a él. La contraseña de gestión del extensor, si se solicita, está separada de la contraseña para unirse a su Wi-Fi hogar.</li>
+</ol>
+<p>Después de emparejar, el nombre de host de configuración puede funcionar en la red correcta. Si no funciona, busque la dirección IP actual del extensor en la lista de dispositivos conectados de tu router. Vea cómo distinguir las entradas de extensor similares. Si ve una página de inicio de sesión o advertencia de seguridad inesperada, verifica la dirección antes de introducir una contraseña. <a href="/es/howto/find-extender-ip-after-setup/">[1]</a></p>
+<h2 id="step-2-match-your-wi-fi-name-or-add-ext">Paso 2: Coincide con tu nombre Wi-Fi o añade _EXT?</h2>
+<p>Un nombre separado como HomeWiFi_EXT facilita la primera prueba: puedes ver qué red se unió tu teléfono sin leer una lista de dispositivos. Si la velocidad disminuye después de salir de la habitación, cambia a la red principal y compárala desde el mismo lugar.</p>
+<p>Mantener un nombre de red es más conveniente después de la configuración. Comprueba si tu router, extensor y firmware exactos soportan el mismo sistema de malla si desea roaming coordinado. El hecho de coincidir el nombre y la contraseña no hace que dos dispositivos sean una malla, y un teléfono puede permanecer conectado al punto de acceso que ya estaba utilizando.</p>
+<p>Si mantiene los nombres idénticos, comprueba la lista de dispositivos conectados del extensor, si está disponible, para ver si tu teléfono de prueba realmente se unió a él. De lo contrario, una prueba exitosa puede estar todavía midiendo el router principal.</p>
+<h2 id="step-3-place-the-extender-using-the-halfway-rule">Paso 3: Coloque el extensor usando la regla de mitad de camino</h2>
+<p>Comience con una salida a medio camino hacia la habitación débil. Si la señal del extensor del router ya está pobre allí, muévelo más cerca del router. Comprueba la luz de señal o enlace del router en el gráfico LED de su modelo; las luces Power y WPS responden a diferentes preguntas. Por ejemplo, ámbar sólido en la luz de router del EXS25 Enlace significa un buen enlace. No significa que cada extensor con una luz ámbar necesita moverse.</p>
+<p>Dele tiempo al extensor para que vuelva a conectarse después de moverlo. Comprueba la luz del router-link primero. Después, una la red extendida y pruebe desde la sala de problemas usando el mismo dispositivo y la misma tarea, como una videollamada o una página que se actualiza. Compare con y sin el extensor si no está claro si la habitación mejoró.</p>
+<div><table>
+<thead>
+<tr>
+<th>Lo que ves</th>
+<th>Qué intentar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Extender tiene potencia, pero su luz de enlace del router muestra una conexión débil</td>
+<td>Muévelo una salida más cerca del router y vuelva a comprobar la luz antes de probar la habitación.</td>
+</tr>
+<tr>
+<td>El enlace Router se ve bien, pero el teléfono pierde Wi-Fi en la habitación</td>
+<td>Pruebe otra salida con menos paredes entre el extensor y la habitación. Comprueba el enlace del router de nuevo después de moverlo.</td>
+</tr>
+<tr>
+<td>Ambos enlaces parecen buenos, pero el mismo problema ocurre en el Wi-Fi principal</td>
+<td>Arreglar el router o corte de Internet antes de cambiar la configuración del extensor.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="/es/howto/two-routers-access-point-mode/">Un punto de acceso con cable es una opción si ninguna salida le da un buen enlace a ambos lugares.</a></p>
+<h2 id="step-4-repeater-mode-vs-access-point-ap-mode">Paso 4: Modo repetidor vs. Modo punto de acceso (AP)</h2>
+<p>En modo repetidor el extensor alcanza el router a través de Wi-Fi. En modo Punto de acceso en modelos compatibles, un cable Ethernet lleva esa conexión. Un cable desde la consola hasta el extensor puede dar a la consola una conexión cableada al extensor mientras que el extensor todavía utiliza una conexión inalámbrica de vuelta al router.</p>
+<div><table>
+<thead>
+<tr>
+<th>El cable corre entre...</th>
+<th>Qué comprobar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Puerto Router LAN (o su interruptor) y el extensor</td>
+<td>Utilice el modo AP documentado del extensor cuando sea compatible con un enlace ascendente con cable. Comprueba el manual para saber cuándo conectar el cable y cómo cambiar de modo.</td>
+</tr>
+<tr>
+<td>Extensor y un portátil o consola</td>
+<td>En modo repetidor, se trata de una conexión de cliente cableada en modelos que lo soportan. El enlace de vuelta al router sigue siendo inalámbrico.</td>
+</tr>
+<tr>
+<td>router y extensor, pero el modelo no tiene modo AP</td>
+<td>No asuma que un enchufe Ethernet lo convierte en un punto de acceso cableado. Comprueba el manual antes de añadir el cable.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Después de cambiar al modo AP, une el Wi-Fi desde un dispositivo separado y confirma que se conecta. Utilice un modo de seguridad soportado por el extensor y tus dispositivos; no cambie a una red abierta para completar la configuración.</p>
+<figure>
+        <a href="https://routeriphub.com/images/howto/wifi-extender-ethernet-access-point-mode.webp">Ver imagen original</a>
+        <figcaption>Utilice una conexión Ethernet de vuelta a tu router sólo si su extensor es compatible con el modo Punto de acceso.</figcaption>
+      </figure>
+
+<p>Antes de elegir el modo AP cableado, comprueba la velocidad del puerto para su revisión de hardware. Las especificaciones de TP-Link RE315 de EE.UU. listan un puerto Ethernet de 10/100 Mbps. En el modo AP, el cruce de tráfico que enlace cableado no puede superar su velocidad de enlace, y el rendimiento utilizable es menor. Un número mayor en la caja Wi-Fi no cambia ese puerto. <a href="https://www.tp-link.com/us/home-networking/range-extender/re315/">[1]</a></p>
+<h2 id="quick-fixes-when-setup-fails-and-how-to-keep-it-fast">Fijaciones rápidas cuando falla la configuración (y cómo mantenerla rápida)</h2>
+<ul>
+<li>Tiempos de espera de WPS: vuelva a comprobar el orden en su manual y confirme que ambos dispositivos admiten pulsador WPS. Si WPS no está disponible o está desactivada, utilice la aplicación o el método del navegador soportado.</li>
+<li>El extensor se conecta pero no hay Internet: probar un dispositivo en el router principal primero. Si eso funciona, volver a comprobar que el extensor seleccionado la red correcta y está en el rango. Volver a ejecutar su asistente de configuración antes de considerar un restablecimiento de fábrica. Si se necesita un restablecimiento, utilice las instrucciones exactas del modelo.</li>
+<li>Las velocidades son malas en la sala de lejos: Mueve el extensor hacia el router y prueba de nuevo. Compare desde el mismo lugar en el mismo dispositivo. Si la mejora todavía no está clara, utilice un nombre de extensor separado temporalmente para saber qué conexión está midiendo.</li>
+</ul>
+<h2 id="faqs">FAQs</h2>
+<h3 id="what-is-a-wi-fi-extender-and-how-does-it-work">¿Qué es un extensor Wi-Fi y cómo funciona?</h3>
+<p>Un extensor Wi-Fi recibe la señal inalámbrica existente de tu router principal y la retransmite a habitaciones con una cobertura débil. Colocarlo aproximadamente a medio camino entre tu router y la zona muerta extiende la gama de Wi-Fi utilizable sin tirar de nuevos cables Ethernet a través de las paredes.</p>
+<h3 id="can-a-wi-fi-extender-increase-my-internet-speed">¿Puede un extensor Wi-Fi aumentar mi velocidad de Internet?</h3>
+<p>Un extensor puede mejorar la velocidad que realmente obtiene en una habitación débil, pero no puede aumentar la velocidad de la conexión que lo alimenta. Un relé inalámbrico puede costar tiempo de aire, especialmente cuando ambos lúpulo comparten un canal. Un punto de acceso con cable omite el relé; su puerto Ethernet y el enlace Wi-Fi siguen siendo importantes.</p>
+<h3 id="do-i-set-up-a-wi-fi-extender-near-the-router-or-in-the-dead-zone">¿Configuro un extensor Wi-Fi cerca del router o en la zona muerta?</h3>
+<p>Par en la misma habitación que el router. Después de emparejar, mueva el extensor hacia la habitación débil, pero mantenerlo dentro de un buen rango del router. Confirme el indicador de enlace del router utilizando el gráfico LED de su modelo y prueba desde la habitación que desea cubrir.</p>
+<h3 id="why-wont-tplinkrepeaternet-or-mywifiextnet-load">¿Por qué no carga tplinkrepeater.net o mywifiext.net?</h3>
+<p>Durante la configuración, unirse a la red de configuración documentada del extensor e introducir su dirección local. Después de emparejar, algunos modelos todavía aceptan el nombre de host. Si falla, encontrar la IP actual del extensor en la lista de dispositivos conectados de tu router.</p>
+<h3 id="should-a-wi-fi-extender-have-the-same-name-as-my-router">¿Debería un extensor Wi-Fi tener el mismo nombre que mi router?</h3>
+<p>Utilice un nombre separado durante la configuración si desea indicar las dos conexiones aparte. Un nombre compartido es conveniente más tarde, pero no garantiza roaming. Para itinerancia coordinada, confirme que ambos dispositivos soportan el mismo sistema de malla en su firmware actual.</p>
+<h2 id="bottom-line">En resumen</h2><div><p>Comience cerca de tu router, a continuación, elija una salida que todavía recibe una buena señal. Comprueba el significado LED en el manual de su modelo. Si usted tiene Ethernet de nuevo al router y su extensor admite el modo Punto de acceso, modo con cable evita el salto de relé inalámbrico.</p></div>
+
+
+
+        
+
+        
+
+        
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      
+
+      <p><a href="/howto/install-wifi-extender/">Original en inglés</a> · Traducción asistida por computadora.</p></main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo reducir la latencia al subir archivos | Router IP Hub</title>
+  <meta name="description" content="Cómo reducir la latencia al subir archivos">
+  <link rel="canonical" href="https://routeriphub.com/es/howto/internet-lags-when-uploading/">
+  <link rel="alternate" hreflang="en" href="https://routeriphub.com/howto/internet-lags-when-uploading/">
+  <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/howto/internet-lags-when-uploading/">
+  <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/howto/internet-lags-when-uploading/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:url" content="https://routeriphub.com/es/howto/internet-lags-when-uploading/">
+  <meta property="og:title" content="Cómo reducir la latencia al subir archivos">
+  <meta property="og:description" content="Cómo reducir la latencia al subir archivos">
+
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
+  
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+<style>.es-guide{max-width:880px;padding-block:2rem;line-height:1.65;overflow-wrap:anywhere}.es-guide :is(h1,h2,h3){line-height:1.25;margin:1.2em 0 .6em}.es-guide :is(p,li,figure){margin:.85em 0}.es-guide :is(ol,ul){padding-left:1.6em}.es-guide ol{list-style:decimal}.es-guide ul{list-style:disc}.es-guide table{width:100%;border-collapse:collapse}.es-guide :is(td,th){padding:.6em;border:1px solid #8094aa66;vertical-align:top}.es-guide pre{white-space:pre-wrap}.es-guide input{width:100%;padding:1em}.es-guide small{display:block}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/es/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
+          <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span class="rh-full">Español</span><span class="rh-short">ES</span>
+          </summary>
+          <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/howto/internet-lags-when-uploading/" hreflang="en" lang="en">English</a></nav>
+        </details>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container prose es-guide"><nav><a href="/es/ip/">Directorio IP</a> · <a href="/es/howto/">Guías</a> · <a href="/howto/internet-lags-when-uploading/" lang="en">English</a></nav>
+        
+
+        <h1>Cómo reducir la latencia al subir archivos</h1>
+        <p><a href="https://routeriphub.com/text/howto/internet-lags-when-uploading.md">Versión de texto en inglés</a></p>
+
+        <figure><a href="https://routeriphub.com/images/howto/bufferbloat-speedtest-example-results.webp">Ver imagen original</a></figure>
+        <p>Si su Internet se retrasa cuando sube archivos, ejecute una prueba de bufferbloat y compare el ping inactivo con el ping durante una carga. Bufferbloat es un retraso adicional causado por paquetes que se acumulan en una cola. Si ping se dispara en Ethernet y se cae cuando la carga se detiene, intenta limitar la tasa de carga de la aplicación primero.</p>
+<h2 id="how-to-run-a-bufferbloat-test-and-read-the-results">Cómo realizar una prueba de bufferbloat y leer los resultados</h2>
+<ol>
+<li>Pausa otras grandes transferencias. Detenga copias de seguridad, actualizaciones de juegos y transferencias de archivos donde pueda. Deja que cualquiera que utilice la conexión sepa: la prueba puede interrumpir brevemente llamadas o juegos. Si está en un plan medido, recuerde que transfiere datos de ambas maneras.</li>
+<li>Conectar al router principal. Conectar un portátil a un puerto LAN en el router principal en lugar de en un satélite de malla o extensor. Apagar Wi-Fi en el portátil brevemente por lo que utiliza el cable. Si su velocidad por cable se eleva inesperadamente cerca de 95 Mbps en un plan más rápido, comprueba la velocidad de enlace Ethernet antes de utilizar esa ejecución para establecer un límite de velocidad del router. Si sólo tiene Wi-Fi, comience cerca del router principal y tenga en cuenta que el resultado es inalámbrico. <a href="/es/howto/ethernet-stuck-at-100-mbps/">[1]</a></li>
+<li>Grabe los tres números de latencia. Ejecute la prueba de Waveform búferbloat. Mantenga su pestaña delante y cierra cualquier pestaña pesada. Nota de latencia descargada, el retraso adicional durante la descarga y carga, y las tasas de descarga y carga medidas. Mantenga los números incluso si la herramienta le da un grado de letra. Un signo más significa retraso añadido, no el total. <a href="https://www.waveform.com/tools/bufferbloat">[1]</a></li>
+<li>Vea si el patrón se repite. Ejecute la misma prueba de nuevo. Luego compare con su configuración normal, cambiando una cosa a la vez. Un pico puede ser ruido; busque un salto que se alinea repetidamente con una conexión ocupada.</li>
+</ol>
+<h2 id="read-the-upload-and-download-results-separately">Lea los resultados de la carga y descarga por separado</h2>
+<p>Digamos que su latencia inactiva es de 23 ms y la herramienta muestra +117 ms durante la carga. Eso es aproximadamente 140 ms mientras se carga. Si la descarga añade sólo 5 ms, el retraso adicional es mayormente en la carga. Estos son números de muestra para mostrar cómo leer el informe, no un umbral de paso/fracaso.</p>
+<div><table>
+<thead>
+<tr>
+<th>Lo que ves</th>
+<th>Qué hacer a continuación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El tiempo de espera es constante; subir añade retraso sobre Ethernet</td>
+<td>Pausa la copia de seguridad que desencadena el problema, o tapa su tasa de carga. Reprueba antes de comprar equipo.</td>
+</tr>
+<tr>
+<td>Descarga añade retraso, pero la carga no</td>
+<td>Comprueba las descargas grandes y las actualizaciones del juego primero. Si intenta configurar el tráfico del router, afinar el lado de descarga.</td>
+</tr>
+<tr>
+<td>Sólo Wi-Fi muestra el pico</td>
+<td>Repita cerca del router principal. Si mejora allí, comprueba la señal, interferencia o la conexión de malla antes de cambiar la configuración de Internet.</td>
+</tr>
+<tr>
+<td>Latencia inmóvil se mantiene alta o inestable sobre Ethernet con transferencias pausadas</td>
+<td>Pruebe otro punto final de prueba cercano. Si persiste en todos los puntos finales y dispositivos, registre el tiempo y pida a tu ISP que investigue.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un gran aumento bajo carga es consistente con paquetes esperando en una cola en algún lugar a lo largo de la ruta. La prueba no puede decirle si esa cola está en tu router, el módem o el equipo del proveedor. Una buena velocidad de descarga no lo descarta. Los megabits por segundo miden la cantidad de datos que se mueven; los milisegundos miden el tiempo que tarda una respuesta.</p>
+<h2 id="one-upload-gives-you-a-cheaper-experiment">Una carga te da un experimento más barato</h2>
+<p>Si una aplicación de respaldo o sincronización activa el desfase de manera fiable, comience allí. Pausa la transferencia y vea si la llamada o el juego se recupera. Reanuda con una tapa de carga si la aplicación lo admite, o programa el trabajo fuera de llamadas.</p>
+<p>Comprobar las unidades. Una aplicación de respaldo puede pedir megabytes por segundo (MB/s), mientras que la prueba informa megabits por segundo (Mbps). En una conexión que mide repetidamente alrededor de 16 Mbps de carga, un límite de aplicación de 1 MB/s limita esa aplicación a unos 8 Mbps. Es un ejemplo conservador, no un entorno que cada hogar debería usar.</p>
+<p>La copia de seguridad terminará más tarde, pero otros dispositivos tienen más espacio. Se espera un mejor resultado con la copia de seguridad pausada. Para ver si la tapa ayudó, repita la llamada original o el juego mientras la carga con tapa todavía está en ejecución.</p>
+<h2 id="try-smart-queue-management-if-several-devices-cause-it">Pruebe la gestión inteligente de colas si varios dispositivos lo causan</h2>
+<p>En un router que administra, busque Smart Queue Management (SQM) o una función documentada de configuración de ancho de banda. Si no sabe cómo iniciar sesión, encuentre la página de configuración del router antes de buscar el control. Algunos productos lo ponen bajo QoS, pero un dispositivo-prioridad de alternar por sí solo no le dice si puede controlar las colas. CAKE y FQ-CoDel son nombres que puede ver en el firmware que soporta SQM. <a href="/es/howto/access-my-router-settings-page/">[1]</a></p>
+<p>Anote sus configuraciones antiguas. Si tu router pide tarifas de carga y descarga, utilice las velocidades de tu conexión pueden sostener, no los números en el plan. Siguiendo las instrucciones del router, iniciar la dirección afectada un poco por debajo de la tasa de medición repetible. Esto permite que el router gestionar una cola a una velocidad ligeramente inferior a la capacidad del enlace. Para una conexión cuya velocidad varía, medir cuando el problema suele ocurrir en lugar de sintonizar con el resultado más rápido. La guía SQM del Proyecto Bufferbloat explica el cambio de configuración. <a href="https://www.bufferbloat.net/projects/bloat/wiki/What_can_I_do_about_Bufferbloat/">[1]</a></p>
+<p>Ejecute la misma prueba cableada de nuevo. Busque menos retraso añadido sin perder más rendimiento que el que puede vivir. Si la velocidad disminuye bruscamente y la latencia apenas cambia, restaurar los ajustes antiguos. Comprueba si su modelo puede dar forma al tráfico a su velocidad de enlace, y si otros dispositivos se conectan directamente a la pasarela ISP y evitan que el router haga la configuración. Si tu ISP bloquea esos ajustes, apéguese a los límites de la aplicación primero. No hay necesidad de restablecer la puerta de entrada o cambiar su modo de funcionamiento para ejecutar esta prueba.</p>
+<h2 id="what-if-the-test-looks-fine-but-the-call-still-freezes">¿Y si la prueba se ve bien, pero la llamada sigue congelada?</h2>
+<p>Ejecutar en el momento en que el problema suele ocurrir y en el dispositivo que deja caer la llamada. Si el resultado por cable se mantiene estable, pero su portátil lucha arriba, comparar Wi-Fi en dos ubicaciones. Si solo una llamada o servicio de juego se comporta mal, pruebe otro servicio en la misma conexión antes de cambiar toda la red. <a href="/es/howto/wifi-slow-in-one-room/">[1]</a></p>
+<p>Si contactas con tu ISP, dales latencia ociosa y cargada, tasas de carga y descarga, hora del día, y si la prueba se ha realizado sobre Ethernet. “Cada carga añade retraso en dos dispositivos cableados” les da un punto de partida más claro que “mi Internet es lento”.</p>
+<h3 id="can-changing-dns-fix-bufferbloat">¿Puede cambiar DNS fijar bufferbloat?</h3>
+<p>No acortará la cola de paquetes que se construye durante una carga. Un servicio DNS diferente puede cambiar la rapidez con que se busca un nombre de sitio, pero no se arreglará un salto repetible entre latencia ociosa y latencia bajo carga.</p>
+<h3 id="do-i-need-a-faster-internet-plan">¿Necesito un plan de internet más rápido?</h3>
+<p>Intenta tapar la carga o configurar la conexión primero. Un plan con más capacidad de carga puede ayudar si el hogar necesita regularmente más ancho de banda al mismo tiempo, pero el tráfico todavía puede hacer cola cuando una conexión está llena.</p>
+
+
+        
+
+        
+
+
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      
+
+      <p><a href="/howto/internet-lags-when-uploading/">Original en inglés</a> · Traducción asistida por computadora.</p></main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
+</body>
+</html>

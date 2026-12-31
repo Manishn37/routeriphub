@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo vaciar la caché de DNS en Windows, Mac y Chrome | Router IP Hub</title>
+  <meta name="description" content="Cómo vaciar la caché de DNS en Windows, Mac y Chrome">
+  <link rel="canonical" href="https://routeriphub.com/es/howto/how-to-flush-dns-cache/">
+  <link rel="alternate" hreflang="en" href="https://routeriphub.com/howto/how-to-flush-dns-cache/">
+  <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/howto/how-to-flush-dns-cache/">
+  <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/howto/how-to-flush-dns-cache/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:url" content="https://routeriphub.com/es/howto/how-to-flush-dns-cache/">
+  <meta property="og:title" content="Cómo vaciar la caché de DNS en Windows, Mac y Chrome">
+  <meta property="og:description" content="Cómo vaciar la caché de DNS en Windows, Mac y Chrome">
+
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
+  
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+<style>.es-guide{max-width:880px;padding-block:2rem;line-height:1.65;overflow-wrap:anywhere}.es-guide :is(h1,h2,h3){line-height:1.25;margin:1.2em 0 .6em}.es-guide :is(p,li,figure){margin:.85em 0}.es-guide :is(ol,ul){padding-left:1.6em}.es-guide ol{list-style:decimal}.es-guide ul{list-style:disc}.es-guide table{width:100%;border-collapse:collapse}.es-guide :is(td,th){padding:.6em;border:1px solid #8094aa66;vertical-align:top}.es-guide pre{white-space:pre-wrap}.es-guide input{width:100%;padding:1em}.es-guide small{display:block}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/es/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
+          <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span class="rh-full">Español</span><span class="rh-short">ES</span>
+          </summary>
+          <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/howto/how-to-flush-dns-cache/" hreflang="en" lang="en">English</a></nav>
+        </details>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container prose es-guide"><nav><a href="/es/ip/">Directorio IP</a> · <a href="/es/howto/">Guías</a> · <a href="/howto/how-to-flush-dns-cache/" lang="en">English</a></nav>
+        
+
+        <h1>Cómo vaciar la caché de DNS en Windows, Mac y Chrome</h1>
+        <p><a href="https://routeriphub.com/text/howto/how-to-flush-dns-cache.md">Versión de texto en inglés</a></p>
+
+        
+        
+<p>Si un sitio web no abre en tu computadora pero funciona en otro dispositivo en el mismo Wi-Fi, una entrada DNS rancio es una posibilidad. En Windows, ejecutar ipconfig / flushdns. Si sólo Chrome falla, eliminar su caché de host primero. En un Mac que utiliza mDNSResponder, vea los pasos de Terminal abajo.<small>Original · ipconfig /flushdns</small></p>
+<div><table>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Donde falla</th>
+<th>¿Qué limpiar</th>
+<th>Lo que deberías ver</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Varias aplicaciones de Windows</td>
+<td>Caché del solucionador de DNS de Windows: ipconfig /flushdns</td>
+<td>Windows confirma que el DNS Resolver Cache fue coloreado.</td>
+</tr>
+<tr>
+<td>Varias aplicaciones Mac</td>
+<td>Siga los pasos de Mac que se indican a continuación si su versión utiliza mDNSResponder</td>
+<td>Comprobar si hay errores, luego volver a probar el mismo nombre de host.</td>
+</tr>
+<tr>
+<td>Sólo Chrome en este dispositivo</td>
+<td>Caché de host Chrome: cromo://net-internas/#dns<small>Original · chrome://net-internals/#dns</small></td>
+<td>El botón Clear host caché puede no mostrar un mensaje de éxito. Reintentar el sitio.</td>
+</tr>
+</tbody>
+</table></div>
+<p>DNS es la forma en que tu dispositivo busca la dirección para un nombre de host. Una caché local puede recordar una respuesta antigua o una búsqueda fallida. Limpiar la caché hace que el dispositivo o aplicación deje caer lo que recordaba; el servicio DNS que pide a continuación puede tener su propia respuesta en caché. Es por eso que el rubor no corregirá un error tipográfico, publicar un registro que falta, o traer un sitio web fuera de línea de nuevo.</p>
+<h2 id="windows-dns-flush">Ventanas</h2>
+<h3 id="windows-11-and-windows-10">Windows 11 y Windows 10</h3>
+<ol>
+<li>Abre Inicio, busque el programa de órdenes y seleccione Ejecutar como administrador. Si se trata de un ordenador administrado, no deje de lado el indicador de administrador.</li>
+<li>Ejecute ipconfig /flushdns y pulse Intro.</li>
+<li>Busque con éxito el DNS Resolver Cache. Abre el nombre de host exacto de nuevo y ver si el navegador todavía muestra el mismo error. Si Chrome solo todavía falla, siga los pasos de Chrome a continuación.</li>
+</ol>
+<p>La documentación de ipconfig de Microsoft explica que el comando borra entradas en caché, incluyendo entradas negativas (buscaciones fallidas en caché). No cambia la configuración del adaptador, elegir un servidor DNS diferente o borrar las cachés de otros dispositivos. Si su comando muestra un error, no asuma que la caché fue borrada. <a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig">[1]</a></p>
+<figure>
+<a href="https://routeriphub.com/images/howto/windows-flush-dns-command-prompt.webp">Ver imagen original</a>
+<figcaption>Ejemplo: Windows confirma el color de la caché del solucionador. Pruebe el sitio por separado.</figcaption>
+</figure>
+<h3 id="windows-8-and-windows-7">Windows 8 y Windows 7</h3>
+<p>En estas versiones anteriores de Windows, abre Inicio, busque el programa de comandos, haga clic con el botón derecho y seleccione Ejecutar como administrador. Use ipconfig /flushdns y busque la confirmación. Reabra el mismo sitio. El comando no arreglará un navegador que ya no puede conectarse a un sitio moderno, y no es una razón para seguir utilizando una versión de Windows en línea no soportado.</p>
+<h2 id="mac-dns-flush">Mac</h2>
+<h3 id="macos-with-mdnsresponder">macOS con mDNSResponder</h3>
+<p>Cheque menú Apple → Acerca de este Mac para que sepa qué versión está resolviendo problemas. Si sólo una aplicación falla, deje de usar y vuelva a abrir esa aplicación antes de cambiar cualquier cosa en todo el sistema. Si varias aplicaciones en este Mac no están de acuerdo con otro dispositivo en el mismo Wi-Fi, una comprobación de caché local tiene más sentido.</p>
+<p>Si tu Mac utiliza mDNSResponder como su solucionador de sistema y tienes acceso a administrador, abre Terminal y ejecuta:</p>
+<pre>sudo killall -HUP mDNSResponder</pre>
+<p>La parte -HUP importa. Envía una señal al servicio nombrado; no es un comando para forzarlo a salir. El código fuente de resolución de macOS publicado por Apple muestra el controlador de depuración de registros en caché y reiniciar consultas DNS en esa versión. No asuma que todas las versiones anteriores utilizan el mismo servicio. <a href="https://github.com/apple-oss-distributions/mDNSResponder/blob/mDNSResponder-2559.40.32/mDNSMacOSX/daemon.c#L621-L634">[1]</a></p>
+<p>Si Terminal pide tu contraseña, no se hará eco de lo que escribas. Sólo proceder en un Mac que administra. Un retorno silencioso a la solicitud no confirma que el sitio está fijo. Volver a abrir el mismo nombre de host. Si Terminal informa que no se encontró ningún proceso de coincidencia o que no tiene permiso, pare en lugar de probar un nombre de servicio diferente.</p>
+<h3 id="older-macos-versions">Versiones de macOS anteriores</h3>
+<p>No asuma que las mismas instrucciones de Terminal se aplican a cada Mac antiguo. Algunas versiones anteriores utilizaron diferentes servicios. Confirme las instrucciones para la versión exacta antes de utilizar un comando de administrador. Para un primer paso de menor riesgo, deje de usar y vuelva a abrir las aplicaciones afectadas, o reinicia el Mac si el problema afecta a varias aplicaciones y puede interrumpir su trabajo. Reintenta el mismo nombre de host antes de cambiar la configuración de DNS.</p>
+<h2 id="google-chrome-dns-flush">Google Chrome</h2>
+<p>Si otro navegador en el mismo dispositivo abre el sitio, pero Chrome no, empezar con Chrome en lugar de la router.</p>
+<ol>
+<li>Introduzca cromo://net-internos / #dns en la barra de direcciones de Chrome .<small>Original · chrome://net-internals/#dns</small></li>
+<li>Haga clic en Borrar caché de host. Puede no hacer nada visible cuando se hace clic.</li>
+<li>Abre el mismo nombre de host de nuevo. Si está comparando navegadores, asegúrate de que ambos utilizan el mismo nombre de Host, incluyendo cualquier prefijo www..</li>
+</ol>
+<p>La pestaña Sockets en cromo://net-internals / #sockets tiene un control de las piscinas de socket Flush separado. Generalmente no lo necesita para limpiar la caché de Chrome. Si aún sospecha que una conexión reutilizada, guardar el trabajo activo del navegador y dejar de fumar y volver a abrir Chrome. La apertura de conexiones puede interrumpir las pestañas en uso. No limpie las cookies, el historial de navegación o las contraseñas guardadas sólo para solucionar problemas con un nombre de host.<small>Original · chrome://net-internals/#sockets</small></p>
+<p>En un navegador gestionado, la página interna puede no estar disponible. Si no se abre, comparar con otro navegador y preguntar a su administrador en lugar de cambiar las políticas o instalar una extensión.</p>
+<h2 id="when-to-flush-dns">Cuándo se debe eliminar el DNS</h2>
+<p>DNS también puede estar funcionando cuando un sitio muestra HTTP 403, 404 o una advertencia de certificado. Estos son diferentes modos de fallo. Un color de caché no es una razón para evitar una advertencia del navegador. Si un inicio de sesión del router falla en una dirección numérica como 192.168.1.1, la dirección numérica en sí no necesita búsqueda DNS. Comience con las comprobaciones de acceso del router en su lugar. <a href="https://routeriphub.com/ip/192-168-1-1/">[1]</a> <a href="/es/howto/access-my-router-settings-page/">[2]</a></p>
+<p>Las pistas más limpias son un sitio web recientemente movido que todavía se abre en su antiguo servidor en un solo dispositivo, o un nombre de host que solía fallar pero ahora funciona en otro dispositivo. Comprueba la URL exacta primero. Si casi todo falla, ver si el dispositivo tiene acceso a Internet antes de asumir que DNS es la culpa.</p>
+<div><table>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Síntoma</th>
+<th>Primera comprobación</th>
+<th>Lo que el resultado te dice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DNS_PROBE_FINISHED_NXDOMAIN</td>
+<td>Comprueba la ortografía y compare el mismo nombre de host en otro dispositivo.</td>
+<td>Si ambos dispositivos fallan, es posible que falte un registro o una respuesta aguas arriba. Es poco probable que los sofocos locales repetidos ayuden.</td>
+</tr>
+<tr>
+<td>ERR_NAME_NOT_RESOLVED</td>
+<td>Pruebe la dirección exacta en un segundo navegador.</td>
+<td>Si sólo Chrome falla, borrar la caché de Chrome. Si ambos fallan, comparar otro dispositivo antes de cambiar la configuración.</td>
+</tr>
+<tr>
+<td>DNS_PROBE_STARTED no desaparece</td>
+<td>Pruebe un sitio de trabajo conocido no relacionado.</td>
+<td>Si varios sitios fallan, primero solucione la conexión o el solucionador. El mensaje por sí solo no identifica la causa.</td>
+</tr>
+<tr>
+<td>DNS_PROBE_FINISHED_BAD_CONFIG</td>
+<td>Comprueba si se trata de una red de trabajo/VPN o de un dispositivo de inicio con DNS configurado manualmente.</td>
+<td>No sobrescriba los ajustes requeridos. En un dispositivo de casa, compare primero con un dispositivo de trabajo.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="if-the-problem-continues">Si el problema continúa</h2>
+<ul>
+<li>Sólo este dispositivo falla: Pruebe un segundo navegador y comparar con otro dispositivo en la misma red. Si recientemente cambió una configuración del navegador, comprueba que antes de hacer cambios en todo el router.</li>
+<li>Todo en casa falla Wi-Fi, pero el celular funciona: Comprueba si otros sitios web funcionan en Wi-Fi. Si no funciona, comience con Wi-Fi conectado pero sin Internet. Si reinicia el router, utilice su control de alimentación o desenchufe y vuelva a conectarlo. Espere un breve corte para todos en la red. Espere a que el indicador de Internet vuelva a su estado habitual antes de volver a probar. No presione el botón de fábrica-restablecer, que puede borrar su configuración. <a href="/es/howto/wifi-connected-no-internet-android-iphone/">[1]</a></li>
+<li>El mismo dominio falla en redes no relacionadas: Si es dueño del dominio, compare las respuestas DNS usando el Comprobador de Propagación DNS. Un resultado es un punto de comparación, no prueba de lo que tu navegador está usando. Si usted no es dueño del sitio y otros sitios funcionan, el operador del sitio puede tener que arreglar el registro. Cuando un registro acaba de cambiar, un solucionador de aguas arriba puede mantener la respuesta anterior hasta que su vida útil de caché expire. Un flujo local no acortar que esperar. <a href="https://routeriphub.com/tools/dns-propagation/">[1]</a></li>
+<li>El problema sólo ocurre en una VPN o red de trabajo: Pregúntele al administrador de red antes de cambiar DNS o desactivar protecciones requeridas. Algunos nombres de host privados solo se resuelven a través de la conexión aprobada. Para su propio equipo doméstico, revise la guía DNS del router antes de hacer un cambio que afecta a todos. <a href="/es/howto/change-router-dns/">[1]</a></li>
+</ul>
+
+        <h2 id="faqs">FAQs</h2>
+        <div>
+          
+        <div>
+          <h3>¿Qué es lo que realmente hace la caché DNS?</h3>
+          <p>Elimina las entradas de búsqueda en caché para la capa que se limpia. Windows’ comando despeja la caché de resolución de Windows DNS. Botón de Chrome limpia su caché de host. Ni limpia la caché del servicio DNS o actualizaciones de los registros de un sitio web.</p>
+        </div>
+        <div>
+          <h3>¿Cuándo debería tirar mi caché DNS?</h3>
+          <p>Pruébelo cuando un dispositivo o navegador todavía no puede resolver una dirección que funciona en otro lugar, especialmente después de un cambio de nombre de host. Una comparación con otro dispositivo es más útil que el lavado repetido cuando el mismo error aparece en todas partes.</p>
+        </div>
+        <div>
+          <h3>¿El lavado de DNS elimina mi historial de navegación o contraseñas guardadas?</h3>
+          <p>No. Los comandos de caché en esta guía no aclaran el historial del navegador, contraseñas guardadas o cookies. No es necesario utilizar el control de navegación de Delete de Chrome.</p>
+        </div>
+        <div>
+          <h3>¿Qué significa 'Error exitoso de la Caché Resolver DNS'?</h3>
+          <p>Significa que el comando de caché de Windows se ha completado. No confirma que el nombre de host ahora resuelve o que el sitio web es accesible. Reabrir la dirección para comprobar por separado.</p>
+        </div>
+        <div>
+          <h3>¿Por qué necesito limpiar la caché DNS de Chrome por separado de Windows o Mac?</h3>
+          <p>Es posible que no sea necesario. Pruebe la caché de host de Chrome si el problema aparece en Chrome, pero la misma dirección ya funciona en otro navegador, o si el sistema operativo no cambió lo que muestra Chrome.</p>
+        </div>
+        <div>
+          <h3>¿Qué pasa si el lavado DNS no corrige mi error de conexión?</h3>
+          <p>Compare el mismo nombre de host en otro navegador, en otro dispositivo, luego en una red diferente. El patrón ayuda a distinguir un navegador, conexión a casa o problema de sitio web. No vuelva a configurar tu router de fábrica para un solo sitio web que falla.</p>
+        </div>
+        </div>
+
+        <h2 id="bottom-line">En resumen</h2>
+        <div>
+          <p>Limpiar la caché donde aparece el problema, luego volver a probar la misma dirección. Si un solo nombre de host falla en varias redes, es poco probable que una caché local de color lo arregle. Si cada sitio falla sólo en su Wi-Fi, solucione los problemas de conexión antes de cambiar DNS.</p>
+        </div>
+
+        
+        
+
+        
+
+        
+
+        
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      
+
+      <p><a href="/howto/how-to-flush-dns-cache/">Original en inglés</a> · Traducción asistida por computadora.</p></main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
+</body>
+</html>

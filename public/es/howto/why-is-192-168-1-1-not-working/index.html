@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Por qué no abre 192.168.1.1 y cómo solucionarlo | Router IP Hub</title>
+  <meta name="description" content="Por qué no abre 192.168.1.1 y cómo solucionarlo">
+  <link rel="canonical" href="https://routeriphub.com/es/howto/why-is-192-168-1-1-not-working/">
+  <link rel="alternate" hreflang="en" href="https://routeriphub.com/howto/why-is-192-168-1-1-not-working/">
+  <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/howto/why-is-192-168-1-1-not-working/">
+  <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/howto/why-is-192-168-1-1-not-working/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:url" content="https://routeriphub.com/es/howto/why-is-192-168-1-1-not-working/">
+  <meta property="og:title" content="Por qué no abre 192.168.1.1 y cómo solucionarlo">
+  <meta property="og:description" content="Por qué no abre 192.168.1.1 y cómo solucionarlo">
+
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
+  
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+<style>.es-guide{max-width:880px;padding-block:2rem;line-height:1.65;overflow-wrap:anywhere}.es-guide :is(h1,h2,h3){line-height:1.25;margin:1.2em 0 .6em}.es-guide :is(p,li,figure){margin:.85em 0}.es-guide :is(ol,ul){padding-left:1.6em}.es-guide ol{list-style:decimal}.es-guide ul{list-style:disc}.es-guide table{width:100%;border-collapse:collapse}.es-guide :is(td,th){padding:.6em;border:1px solid #8094aa66;vertical-align:top}.es-guide pre{white-space:pre-wrap}.es-guide input{width:100%;padding:1em}.es-guide small{display:block}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/es/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
+          <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span class="rh-full">Español</span><span class="rh-short">ES</span>
+          </summary>
+          <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/howto/why-is-192-168-1-1-not-working/" hreflang="en" lang="en">English</a></nav>
+        </details>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container prose es-guide"><nav><a href="/es/ip/">Directorio IP</a> · <a href="/es/howto/">Guías</a> · <a href="/howto/why-is-192-168-1-1-not-working/" lang="en">English</a></nav>
+        
+
+        <h1>Por qué no abre 192.168.1.1 y cómo solucionarlo</h1>
+        <p><a href="https://routeriphub.com/text/howto/why-is-192-168-1-1-not-working.md">Versión de texto en inglés</a></p>
+
+        
+        
+<p>Respuesta rápida: Únete al Wi-Fi principal de tu router o conéctate a un puerto LAN. Revisa la puerta IPv4 de esa conexión antes de intentar de nuevo 192.168.1.1. Si la pantalla de administración esperada se abre pero rechaza tu contraseña, la dirección está funcionando. Utilice los pasos de recuperación de contraseña de administración de su modelo antes de considerar un restablecimiento. <a href="https://routeriphub.com/ip/192-168-1-1/">[1]</a></p>
+<figure>
+        <a href="https://routeriphub.com/images/howto/access-router-settings-page-steps.webp">Ver imagen original</a>
+        <figcaption>Conéctese a su propia red y verifica la pasarela de tu router antes de iniciar sesión.</figcaption>
+      </figure>
+
+<h2 id="quick-answer">Respuesta rápida</h2>
+<div><table>
+<thead>
+<tr>
+<th>Causa probable</th>
+<th>Qué comprobar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Conexión de red incorrecta</td>
+<td>Conéctese al Wi-Fi del router o utilice un cable Ethernet</td>
+</tr>
+<tr>
+<td>Router utiliza una dirección diferente</td>
+<td>Lea primero su dirección de puerta de enlace. Si el dispositivo que necesita es un punto de acceso, comprueba su dirección de gestión asignada. <a href="/es/howto/find-router-ip/">[1]</a></td>
+</tr>
+<tr>
+<td>La misma dirección funciona en otro navegador</td>
+<td>Comprueba la configuración del navegador original para esta dirección, no el router. Si sólo funciona tu teléfono, compare tu navegador y puerta de enlace con tu ordenador. <a href="/es/howto/router-login-works-on-phone-not-computer/">[1]</a></td>
+</tr>
+<tr>
+<td>Error de mecanografía</td>
+<td>Introduzca 192.168.1.1 exactamente, sin .com</td>
+</tr>
+<tr>
+<td>Gateway está en blanco en la conexión activa</td>
+<td>Comprueba Wi-Fi o el enlace Ethernet antes de volver a probar una dirección.</td>
+</tr>
+<tr>
+<td>Una página inesperada de inicio de sesión aparece</td>
+<td>Verifica la red y el dispositivo antes de entrar en cualquier cosa.</td>
+</tr>
+</tbody>
+</table></div>
+<p>192.168.1.1 es una dirección IP privada utilizada por muchos routers. No es una dirección web pública, por lo que debe abrirse desde un dispositivo conectado a la red local del router.</p>
+<h2 id="first-confirm-you-are-on-the-right-network">Primero: Confirmar que usted está en la red correcta</h2>
+<p>Conecta tu teléfono, tableta o computadora a la red Wi-Fi que transmite el router que desea administrar. Para una prueba más confiable, conecta un ordenador directamente a uno de los puertos LAN del router usando Ethernet.</p>
+<p>Utilice la conexión Wi-Fi principal, no datos móviles o una red de invitados que puedan bloquear el acceso a la administración. Durante una prueba directa Ethernet, apague brevemente Wi-Fi en el ordenador y confirme que el adaptador Ethernet muestra una puerta de enlace. Eso te dice que estás probando la conexión de cable en lugar de la vieja ruta Wi-Fi.</p>
+<p>El gateway es generalmente el router que maneja el tráfico de tu red actual. Un nodo de malla, extensor o segundo router en modo punto de acceso puede tener una dirección de gestión diferente. Si posee o administra la red, busque la dirección asignada a ese dispositivo en la lista de dispositivos del router principal o siga las instrucciones de gestión del fabricante. Vea qué cambios en el modo de punto de acceso. <a href="/es/howto/two-routers-access-point-mode/">[1]</a></p>
+<h2 id="check-the-address-first">Comprueba la dirección primero</h2>
+<p>Introduzca la dirección directamente en la barra de direcciones de tu navegador:</p>
+<p>http://192.168.1.1</p>
+<p>No escriba en un motor de búsqueda. Una página de resultados de búsqueda no es la página de inicio de sesión de tu router.</p>
+<p>Entrada correcta</p>
+<ul>
+<li>http://192.168.1.1</li>
+</ul>
+<p>Entradas comunes incorrectas</p>
+<ul>
+<li>192.168.l.1</li>
+<li>192.168.1.l</li>
+<li>192.168.1.1.com</li>
+<li>192.168.1.1 acceso al router<small>Original · 192.168.1.1 router login</small></li>
+<li>192.168.1.1/admin cuando solo necesita la página principal de acceso</li>
+</ul>
+<p>La letra minúscula l se parece al número 1, así que doble comprobación de los dígitos. Utilice la dirección y HTTP o HTTPS esquema de sus documentos de modelo. Algunos navegadores prueban HTTPS automáticamente. Si ve una advertencia de certificado o aterriza en una página inesperada, detenga y comprueba la dirección, la red y las instrucciones del fabricante antes de introducir credenciales. Utilice la guía de advertencia de privacidad del navegador para distinguir esto de una etiqueta HTTP local. <a href="/es/howto/router-login-connection-not-private/">[1]</a></p>
+<figure>
+        <a href="https://routeriphub.com/images/howto/browser-address-bar-vs-search-bar-192-168-1-1.webp">Ver imagen original</a>
+        <figcaption>Escriba la dirección del router confirmado en la barra de direcciones del navegador. La VPN del gráfico y la configuración del proxy son ejemplos, no pasos que necesita seguir.</figcaption>
+      </figure>
+
+<h2 id="try-another-common-router-address">Pruebe otra dirección común del router</h2>
+<p>Estos son ejemplos, no una lista para adivinar. Comprueba la puerta de enlace o la documentación exacta de su modelo antes de abrir una dirección diferente. Si está buscando un extensor o punto de acceso, utilice su dirección de gestión asignada cuando el manual lo solicite.</p>
+<div><table>
+<thead>
+<tr>
+<th>Dirección</th>
+<th>Uso frecuente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://routeriphub.com/ip/192-168-0-1/">http://192.168.0.1</a></td>
+<td>Común en TP-Link, D-Link y algunos otros routers <a href="https://routeriphub.com/brands/tp-link/">[1]</a> <a href="https://routeriphub.com/brands/d-link/">[2]</a></td>
+</tr>
+<tr>
+<td><a href="https://routeriphub.com/ip/192-168-1-1/">http://192.168.1.1</a></td>
+<td>Común en Linksys, ASUS, Netgear y muchos otros routers <a href="https://routeriphub.com/brands/linksys/">[1]</a> <a href="https://routeriphub.com/brands/asus/">[2]</a> <a href="https://routeriphub.com/brands/netgear/">[3]</a></td>
+</tr>
+<tr>
+<td><a href="https://routeriphub.com/ip/10-0-0-1/">http://10.0.0.1</a></td>
+<td><a href="https://routeriphub.com/isp/xfinity-gateway-login-admin-access/">Común en las pasarelas Xfinity y algunas otras redes</a></td>
+</tr>
+<tr>
+<td><a href="https://routeriphub.com/ip/192-168-1-254/">http://192.168.1.254</a></td>
+<td><a href="https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/">Común en las pasarelas AT&amp;T</a></td>
+</tr>
+<tr>
+<td>http://192.168.1.253</td>
+<td><a href="https://routeriphub.com/extenders/">Utilizado por algunos repetidores y extensores</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>No asuma que cada dispositivo en su hogar utiliza la misma dirección. Un repetidor, extensor, nodo de malla o router separado puede tener su propia dirección de gestión.</p>
+<h2 id="find-your-routers-real-gateway-address">Encuentre la dirección de la pasarela real de tu router</h2>
+<p>Lea la puerta de enlace para la red a la que está conectado. Esta comprobación funciona incluso si el Internet está desconectado. El Auto-Detector de pasarela puede ayudar, pero utilice la configuración del adaptador activo para confirmar cualquier resultado. <a href="https://routeriphub.com/tools/detect-gateway/">[1]</a></p>
+<h3>En Windows</h3>
+<ol>
+<li>Abre el comando Prompt y ejecute ipconfig.</li>
+<li>Encuentre el adaptador Wi-Fi o Ethernet que está conectado al router. Ignore los adaptadores VPN y desconectados.</li>
+<li>Lea la dirección IPv4 junto a la puerta de enlace predeterminada y pruébelo en el navegador. Si el campo está en blanco, comprueba la conexión primero. La referencia de configuración ipconfig de Microsoft explica lo que informa el comando. <a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig">[1]</a></li>
+</ol>
+<figure><a href="https://routeriphub.com/images/howto/windows-ipconfig-default-gateway-example.webp">Ver imagen original</a><figcaption>Ejemplo: utilice el valor de Gateway por defecto para su adaptador activo. Su dirección puede diferir.</figcaption></figure>
+<h3>En Mac</h3>
+<ol>
+<li>Abre Configuración del sistema.</li>
+<li>Vaya a Wi-Fi o a Network.</li>
+<li>Abre los detalles para tu conexión activa.</li>
+<li>Encuentra Router o Gateway.</li>
+<li>Introduzca esa dirección en tu navegador.</li>
+</ol>
+<h3>En Android</h3>
+<ol>
+<li>Abre Configuración.</li>
+<li>Vaya a Red e Internet o conexiones.</li>
+<li>Abre la conexión Wi-Fi.</li>
+<li>Toque tu red conectada.</li>
+<li>Busque en los detalles de red Gateway o Router. Las etiquetas varían según el dispositivo. Si ninguna de las dos aparece, comprueba desde otro dispositivo en el mismo Wi-Fi en lugar de cambiar el teléfono a una IP estática.</li>
+</ol>
+<h3>En el iPhone o iPad</h3>
+<ol>
+<li>Abre Configuración.</li>
+<li>Ve a Wi-Fi.</li>
+<li>Pulsa el icono de información junto a tu red conectada.</li>
+<li>Encuentra a Router.</li>
+<li>Introduzca esa dirección en tu navegador.</li>
+</ol>
+<p>Introduzca la dirección IPv4 verificada directamente. Vea los pasos específicos del teléfono si está usando iPhone o Android. Si muestra la página de administración o estado esperado, el navegador llegó al dispositivo. Si muestra otro router, es posible que haya encontrado la puerta de enlace principal en lugar del dispositivo que está tratando de configurar. <a href="/es/howto/open-192-168-1-1-on-phone/">[1]</a></p>
+<h2 id="fix-browser-and-network-settings">Arreglar las preferencias del navegador y de la red</h2>
+<h3>1. Pruebe otro navegador</h3>
+<p>Abre la dirección en Chrome, Firefox, Edge, o Safari. Si funciona en otro navegador, borrar la caché y los datos del sitio en el navegador original.</p>
+<h3>2. Desactivar temporalmente la VPN</h3>
+<p>Algunas VPN restringen el acceso a la red local. Para su propio router, pruebe otro dispositivo de confianza que no esté usando la VPN, o use la opción de la VPN documentada de la red local. Si hace una pausa breve en una VPN personal para comparar el resultado, enciéndalo de nuevo después del cheque. Deje el lugar de trabajo o la configuración de la escuela solos.</p>
+<h3>3. Desactivar la configuración del proxy</h3>
+<p>Si utiliza un proxy que se configura, compare con un dispositivo que no lo está utilizando. Si sólo el dispositivo proxy falla, comprueba la documentación de su proxy para el manejo de direcciones locales. No apague un proxy administrado para llegar a la página.</p>
+<h3>4. Comprueba DNS privado</h3>
+<p>El DNS privado resuelve nombres, no una IP numérica tecleada directamente en la barra de direcciones. Déjelo activado mientras se comprueba una IP local. Si sólo falla un nombre de host de configuración, verifica el nombre o dirección alternativa en el manual de su modelo.</p>
+<h3>5. Desactivar extensiones del navegador</h3>
+<p>Pruebe una ventana privada u otro navegador primero. Si la página funciona allí, comprueba extensiones y datos del sitio para esa dirección local. Las ventanas privadas todavía pueden ejecutar extensiones que usted permitió explícitamente, así que utilice un segundo navegador si el resultado no está claro.</p>
+<h2 id="restart-the-router">Reiniciar el router</h2>
+<p>Si la página del router todavía no se abrirá:</p>
+<ol>
+<li>Si nadie confía en la conexión, utilice la opción de reinicio normal o siga las instrucciones de ciclo de potencia de su modelo. No presione el botón de reinicio.</li>
+<li>Espera a que los indicadores de inicio normales para tu modelo. No es necesario esperar a que el servicio de Internet para probar la página local.</li>
+<li>Reconectar a la red Wi-Fi o LAN principal. Confirmar la puerta de enlace IPv4 de nuevo, luego abrir esa dirección.</li>
+</ol>
+<p>Un reinicio preserva la configuración del router. No lo confunda con un reinicio de fábrica.</p>
+<h2 id="check-the-router-status-lights">Comprueba las luces de estado del router</h2>
+<div><table>
+<thead>
+<tr>
+<th>Comportamiento de la luz</th>
+<th>¿Qué significa eso?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sin luz de alimentación</td>
+<td>Comprueba el adaptador de alimentación y la salida</td>
+</tr>
+<tr>
+<td>Apagar la luz Wi-Fi</td>
+<td>Wi-Fi puede estar desactivado o el router puede necesitar un reinicio</td>
+</tr>
+<tr>
+<td>Apagado la luz de Internet</td>
+<td>El router puede estar conectado pero no recibir servicio</td>
+</tr>
+<tr>
+<td>Luces parpadeando normalmente</td>
+<td>El router puede estar funcionando; comprueba la dirección de gestión</td>
+</tr>
+<tr>
+<td>Luces atascadas o inusuales</td>
+<td>Reinicia el router y comprueba su manual</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un router puede estar en línea sin su página de configuración de apertura. El problema puede ser la dirección, conexión o navegador en lugar del servicio de Internet en sí.</p>
+<h2 id="if-the-page-opens-but-login-fails">Si la página se abre pero falla el inicio de sesión</h2>
+<p>Si el formulario de inicio de sesión del router esperado se abre en la dirección verificada, la conexión local está funcionando. Comprueba qué tipo de inicio de sesión el router quiere antes de escribir una contraseña. Algunos modelos usan una contraseña de administrador local, mientras que otros usan una cuenta de fabricante o ISP.</p>
+<div><table>
+<thead>
+<tr>
+<th>Situación de acceso</th>
+<th>Qué usar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>La etiqueta del router lista las credenciales de administrador</td>
+<td>Úsalos sólo si tu modelo dice que son para administración y que no han sido cambiados.</td>
+</tr>
+<tr>
+<td>Creaste una contraseña durante la configuración</td>
+<td>Utilice su contraseña de administrador personalizada</td>
+</tr>
+<tr>
+<td>La página le pide que cree una contraseña</td>
+<td>Crear y guardar una nueva contraseña fuerte</td>
+</tr>
+<tr>
+<td>La página pide credenciales de Wi-Fi</td>
+<td>Comprueba si está en la página de inicio de sesión correcta</td>
+</tr>
+</tbody>
+</table></div>
+<p>La contraseña del administrador del router no es necesariamente la contraseña Wi-Fi. Comprueba el campo de etiquetado Admin Password, Router Password o Network Settings Password, o revise nuestra guía de inicio de sesión de Router Settings. <a href="/es/howto/access-my-router-settings-page/">[1]</a></p>
+<h2 id="when-to-factory-reset-the-router">Cuándo se debe volver a fabricar el router</h2>
+<p>Antes de restablecer la fábrica, confirme el dispositivo y la dirección, pruebe otra conexión local y pruebe la cuenta del modelo o la recuperación de contraseña si está disponible. Para una puerta de enlace administrada por ISP, pregunte primero al proveedor. Un restablecimiento de fábrica puede borrar:</p>
+<ul>
+<li>Nombres y contraseñas Wi-Fi personalizados.</li>
+<li>Contraseñas del administrador.</li>
+<li>Ajustes de control parental.</li>
+<li>Reglas de transporte de puerto.</li>
+<li>Otra configuración de router personalizada.</li>
+</ul>
+<p>Antes de volver a configurar, registre los ajustes que necesita restaurar. Siga las instrucciones de restablecimiento para su modelo exacto de router, porque el tiempo de reset-botón y el comportamiento de recuperación varían (ver pasos de restablecimiento de fábrica). <a href="/es/howto/30-second-hard-factory-reset/">[1]</a></p>
+<h2 id="common-mistakes">Errores comunes</h2>
+<ul>
+<li>Usando datos móviles en lugar de conectarse a la red del router.</li>
+<li>Tecleando 192.168.1.1 en un motor de búsqueda.</li>
+<li>Añadir .com a una dirección IP.</li>
+<li>Suponiendo que cada router use 192.168.1.1.</li>
+<li>Usar la contraseña Wi-Fi como contraseña de administrador.</li>
+<li>Fábrica de reajuste antes de comprobar las instrucciones exactas de recuperación del router.</li>
+</ul>
+
+        <h2 id="faqs">FAQs</h2>
+        <div>
+          
+        <div>
+          <h3>¿Por qué no se abre 192.168.1.1?</h3>
+          <p>Es posible que tu dispositivo no esté conectado al router, que el router pueda utilizar una dirección diferente, o que una configuración de VPN, proxy o navegador esté bloqueando el acceso.</p>
+        </div>
+        <div>
+          <h3>¿Es 192.168.1.1 lo mismo para cada router?</h3>
+          <p>No. Muchos routers usan 192.168.1.1, pero otros usan 192.168.0.1, 10.0.0.1, 192.168.1.254, u otra dirección.</p>
+        </div>
+        <div>
+          <h3>¿Puedo abrir 192.168.1.1 sin Wi-Fi?</h3>
+          <p>Necesita una conexión a la red local del router. Use Wi-Fi o un cable Ethernet. Los datos móviles no abrirán una página de router local.</p>
+        </div>
+        <div>
+          <h3>¿Por qué 192.168.1.1 dice que “el sitio no se puede llegar”?</h3>
+          <p>El navegador no podía cargar una página en esa dirección. Verificar la puerta de enlace, probar un segundo dispositivo en tu red principal, y confirmar el router correcto. Un tiempo de espera no muestra si la dirección está mal o la página simplemente no respondió.</p>
+        </div>
+        <div>
+          <h3>¿Requiere Internet 192.168.1.1?</h3>
+          <p>No. Puede abrir la página de configuración del router desde la red local, incluso si el servicio de Internet no está disponible temporalmente.</p>
+        </div>
+        <div>
+          <h3>¿Qué debo hacer si la página de inicio de sesión se abre pero mi contraseña falla?</h3>
+          <p>Utilice la contraseña del administrador, no la contraseña Wi-Fi. Si ha cambiado la contraseña previamente, utilice la contraseña personalizada actual.</p>
+        </div>
+        </div>
+
+        <h2 id="bottom-line">En resumen</h2>
+        <div>
+          <p>Comience con la puerta de enlace activa en lugar de adivinar direcciones. Confirme la pantalla de inicio de sesión esperada antes de introducir una contraseña. Si la dirección verificada sigue fallando en Wi-Fi y Ethernet directo, comprueba las instrucciones de soporte del modelo antes de cambiar la configuración o restablecerla.</p>
+        </div>
+
+        
+        
+
+        
+
+        
+
+        
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      
+
+      <p><a href="/howto/why-is-192-168-1-1-not-working/">Original en inglés</a> · Traducción asistida por computadora.</p></main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
+</body>
+</html>

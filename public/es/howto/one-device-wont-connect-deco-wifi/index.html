@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qué hacer si un solo dispositivo no se conecta al Wi-Fi de Deco | Router IP Hub</title>
+  <meta name="description" content="Qué hacer si un solo dispositivo no se conecta al Wi-Fi de Deco">
+  <link rel="canonical" href="https://routeriphub.com/es/howto/one-device-wont-connect-deco-wifi/">
+  <link rel="alternate" hreflang="en" href="https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/">
+  <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/howto/one-device-wont-connect-deco-wifi/">
+  <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:url" content="https://routeriphub.com/es/howto/one-device-wont-connect-deco-wifi/">
+  <meta property="og:title" content="Qué hacer si un solo dispositivo no se conecta al Wi-Fi de Deco">
+  <meta property="og:description" content="Qué hacer si un solo dispositivo no se conecta al Wi-Fi de Deco">
+
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
+  
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+<style>.es-guide{max-width:880px;padding-block:2rem;line-height:1.65;overflow-wrap:anywhere}.es-guide :is(h1,h2,h3){line-height:1.25;margin:1.2em 0 .6em}.es-guide :is(p,li,figure){margin:.85em 0}.es-guide :is(ol,ul){padding-left:1.6em}.es-guide ol{list-style:decimal}.es-guide ul{list-style:disc}.es-guide table{width:100%;border-collapse:collapse}.es-guide :is(td,th){padding:.6em;border:1px solid #8094aa66;vertical-align:top}.es-guide pre{white-space:pre-wrap}.es-guide input{width:100%;padding:1em}.es-guide small{display:block}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/es/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
+          <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span class="rh-full">Español</span><span class="rh-short">ES</span>
+          </summary>
+          <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/howto/one-device-wont-connect-deco-wifi/" hreflang="en" lang="en">English</a></nav>
+        </details>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container prose es-guide"><nav><a href="/es/ip/">Directorio IP</a> · <a href="/es/howto/">Guías</a> · <a href="/howto/one-device-wont-connect-deco-wifi/" lang="en">English</a></nav>
+        
+
+        <h1>Qué hacer si un solo dispositivo no se conecta al Wi-Fi de Deco</h1>
+        <p><a href="https://routeriphub.com/text/howto/one-device-wont-connect-deco-wifi.md">Versión de texto en inglés</a></p>
+
+
+        <div><div>Respuesta rápida</div><p>Cuando un dispositivo no se conecta a Deco Wi-Fi, pruebe un segundo dispositivo en la misma red en la misma habitación. Si funciona, comprueba dónde se detiene el primer dispositivo. Falta un nombre Wi-Fi, una contraseña rechazada y una conexión sin internet cada llamada para una solución diferente.</p></div>
+<figure>
+<a href="https://routeriphub.com/images/howto/deco-one-device-wifi-comparison.webp">Ver imagen original</a>
+<figcaption>Compare otro dispositivo en la misma habitación antes de cambiar la configuración de malla.</figcaption>
+</figure>
+
+<h2 id="start-with-the-message-on-the-device">Comience con el mensaje en el dispositivo</h2>
+<div><table>
+<thead>
+<tr>
+<th>Lo que ves</th>
+<th>Qué comprobar primero</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tu red Deco no aparece</td>
+<td>Bandas Wi-Fi compatibles y si la red es visible</td>
+</tr>
+<tr>
+<td>El prompt de contraseña sigue devolviendo</td>
+<td>Nombre exacto de Wi-Fi, contraseña guardada y compatibilidad de seguridad</td>
+</tr>
+<tr>
+<td>El dispositivo permanece en “Obtención de la dirección IP”</td>
+<td>Configuración IP automática y el router que reparte direcciones</td>
+</tr>
+<tr>
+<td>Conectado, sin internet</td>
+<td>Controles de acceso y si el dispositivo puede llegar a la web</td>
+</tr>
+<tr>
+<td>Se une, luego se cae cuando se mueve</td>
+<td>El comportamiento vinculado Deco y roaming</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mantenga el teléfono de trabajo conectado. Es posible que lo necesite para abrir la aplicación Deco. Evite cambiar la contraseña del hogar mientras todavía está tratando de arreglar un solo dispositivo.</p>
+<h2 id="the-wi-fi-name-is-missing">Falta el nombre Wi-Fi</h2>
+<p>Abre Más → Configuración Wi-Fi en el teléfono de trabajo. Compare el nombre que aparece allí con la lista del dispositivo problema. Comprueba si la red principal está oculta y si una banda que el dispositivo soporta está habilitada.</p>
+<p>Una impresora más antigua puede ver la red principal de 2,4 GHz y nunca mostrar una red separada de 6 GHz. Si la impresora lista varias redes vecinas, su radio está al menos escaneando. Si no muestra nada junto al Deco principal, comprueba el modo inalámbrico de la impresora antes de cambiar la malla.</p>
+<p>Pruebe el dispositivo cerca del Deco principal. Si la red aparece sólo allí, compare la cobertura en las dos habitaciones. Un problema de rango puede parecer una red que falta. <a href="/es/howto/wifi-slow-in-one-room/">[1]</a></p>
+<h2 id="the-password-works-on-other-devices">La contraseña funciona en otros dispositivos</h2>
+<p>Un teléfono que ya está conectado puede estar usando una contraseña guardada. Comprueba la contraseña Wi-Fi actual en la aplicación Deco antes de eliminar la red guardada en el dispositivo que falla. Utilice la contraseña para ese nombre Wi-Fi específico. La contraseña de tu cuenta de TP-Link te inicia en la aplicación.</p>
+<div><table>
+<thead>
+<tr>
+<th>Dispositivo</th>
+<th>Eliminar sólo la entrada de Wi-Fi guardada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>iPhone o iPad</td>
+<td>En Configuración → Wi-Fi, pulse el botón de información al lado de la red o pulse Editar para encontrar redes guardadas y luego elija Olvidar esta red si está disponible.</td>
+</tr>
+<tr>
+<td>Ventanas 11</td>
+<td>Abrir Configuración → Red e Internet → Wi-Fi → Administrar redes conocidas. Seleccione la red guardada y elija Olvidar.</td>
+</tr>
+<tr>
+<td>Impresora o TV</td>
+<td>Utilice su menú de configuración inalámbrica para seleccionar la red de nuevo. Comprueba las instrucciones del fabricante antes de limpiar otros ajustes.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Inscríbase de nuevo y introduzca manualmente la contraseña verificada. Si ha cambiado el router recientemente, las credenciales antiguas pueden permanecer incluso cuando reutilizó el nombre de la red. Apple y Microsoft documentan los controles de la red guardada. Apple señala que olvidar una red también puede eliminar sus credenciales guardadas de otros dispositivos en la misma cuenta de Apple usando iCloud Keychain. Mantén otra forma de trabajar para administrar el Deco antes de hacerlo; también puedes apagar y volver a encender el Wi-Fi primero. <a href="https://support.apple.com/en-us/102480">[1]</a> <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows">[2]</a></p>
+<p>Si la contraseña es correcta, comprueba los modos de seguridad que se enumeran en el manual del dispositivo. Para dispositivos que utilizan Wi-Fi 7 MLO, compare las redes regulares y MLO. Una impresora antigua que sólo admite WPA2 no puede unirse a una red WPA3 solo. Si tu modelo ofrece una red IoT protegida separada, pruébala con un modo de seguridad protegido y compatible, como WPA2-Personal para un dispositivo que lo requiera. Deja la red principal protegida; no crees una red abierta. La guía de aplicaciones Deco de TP-Link documenta la configuración de banda de IoT y seguridad. <a href="/es/howto/tp-link-deco-wifi-7-mlo-not-working/">[1]</a> <a href="https://static.tp-link.com/upload/manual/2025/202501/20250108/1910013892_Deco%20App%20User%20Guide_FW1.12.0.pdf#page=69">[2]</a></p>
+
+<figure>
+<a href="https://routeriphub.com/images/howto/deco-one-device-saved-wifi.webp">Ver imagen original</a>
+<figcaption>Comprueba el nombre exacto de la red y la contraseña guardadas antes de olvidar la entrada.</figcaption>
+</figure>
+<h3 id="check-whether-deco-is-rejecting-this-particular-device">Comprueba si Deco está rechazando este dispositivo en particular</h3>
+<p>En las redes que lo soportan, abre Security → Control de acceso Wi-Fi. En el modo Lista de bloques, comprueba si el dispositivo fue bloqueado accidentalmente. En el modo Permitir lista, sólo los dispositivos aprobados pueden unirse a la red protegida (el acceso de invitados puede tener una excepción). Haga que el propietario de la red revise la entrada. El firmware antiguo puede ofrecer un menú de lista de bloques.</p>
+<p>Compare la dirección Wi-Fi que el dispositivo utiliza para esta red con la entrada en Deco. Un iPhone puede usar una dirección Wi-Fi privada que difiere de la de la caja. Verifica esa dirección antes de editar una regla de acceso. Puede dejar la protección de privacidad activada. Recheque la dirección actual después de olvidarse y vuelva a una red porque puede haber cambiado. <a href="https://support.apple.com/en-us/102509">[1]</a></p>
+<p>La guía de control de acceso de TP-Link explica por qué el menú puede faltar en sistemas mixtos. Todas las unidades necesitan soportar la función. <a href="https://www.tp-link.com/us/support/faq/3833/">[1]</a></p>
+<h2 id="the-device-joins-but-doesnt-get-online">El dispositivo se une pero no se conecta</h2>
+<p>Busque en los detalles de red del dispositivo una dirección IP y una puerta de enlace predeterminada. Si previamente asignó una IP manual en otra red, escriba los valores antiguos. En un dispositivo personal que normalmente utiliza DHCP, devuelve la asignación IP a la conexión automática y reconecta. Deje la configuración asignada de un dispositivo de trabajo/escuela gestionado solo y pregunte a su administrador. Si un PC de Windows muestra una dirección IPv4 169.254.x.x sin una pasarela IPv4 y las páginas fallan, es posible que no haya recibido una concesión DHCP DHCP; eso por sí solo no descarta el funcionamiento de IPv6.</p>
+<div><table>
+<thead>
+<tr>
+<th>Comparación</th>
+<th>Qué intentar después</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El dispositivo se une a una red de invitados protegida pero falla en la principal</td>
+<td>Compare el modo de seguridad de la red principal y las reglas de acceso. El Wi-Fi de los huéspedes puede limitar el acceso a la impresora local.</td>
+</tr>
+<tr>
+<td>Un dispositivo tiene una IP válida y una pasarela, pero su acceso a Internet está bloqueado</td>
+<td>Pida al propietario de la red que comprueba cualquier perfil de Deco Family o Controles Parentales y restricciones de tiempo antes de cambiar la configuración del router. <a href="https://www.tp-link.com/us/support/faq/2996/">[1]</a></td>
+</tr>
+<tr>
+<td>Un PC de Windows se une pero los sitios web no se abrirán</td>
+<td><a href="/es/howto/wifi-connected-no-internet-windows/">Siga las ventanas conectadas sin controles de Internet.</a></td>
+</tr>
+<tr>
+<td>Un teléfono se une pero las aplicaciones fallan</td>
+<td>Si es seguro, apague los datos celulares brevemente y pruebe las comprobaciones de conexión del iPhone y Android. Encienda los datos celulares de nuevo después de la prueba. <a href="/es/howto/wifi-connected-no-internet-android-iphone/">[1]</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="try-a-roaming-change-only-if-simpler-checks-fail">Intenta un cambio de itinerancia solo si fallan las comprobaciones más simples</h2>
+<p>Algunos dispositivos clientes tienen problemas para unirse cuando Fast Roaming está activado. En Más → Avanzado → Fast Roading, tenga en cuenta la configuración original. Si está activada, elija un momento tranquilo para apagarla para una prueba. Fast Roaming es un ajuste de red, por lo que otros dispositivos pueden verse afectados. Pruebe el mismo dispositivo en el mismo lugar.</p>
+<p>Restaurar la configuración si no hace ninguna diferencia. Si desactivarlo constantemente ayuda, comprueba para una actualización al controlador Wi-Fi o firmware del cliente. Guía de conexión de TP-Link describe este problema de compatibilidad. <a href="https://www.tp-link.com/us/support/faq/2718/">[1]</a></p>
+<h2 id="frequently-asked-questions">Preguntas frecuentes</h2>
+
+<figure>
+<a href="https://routeriphub.com/images/howto/deco-one-device-printer-network.webp">Ver imagen original</a>
+<figcaption>Comprueba los detalles de la propia red de la impresora antes de cambiar el router.</figcaption>
+</figure>
+<h3 id="my-printer-is-listed-online-why-cant-i-print">Mi impresora se muestra en línea. ¿Por qué no puedo imprimir?</h3>
+<p>La impresora puede haberse unido con éxito mientras que el equipo todavía apunta a su antigua dirección, o el equipo y la impresora pueden estar en redes que no pueden llegar a la otra. Comprueba los detalles de la red actual de la impresora en la entrada guardada del equipo. Para una impresora HP, utilice la impresora comprueba después de un cambio de router. <a href="/es/howto/hp-printer-offline-after-router-change/">[1]</a></p>
+<h3 id="should-i-factory-reset-the-main-deco-for-one-device">¿Debería restablecer el Deco principal para un dispositivo?</h3>
+<p>Normalmente no. Pruebe ese dispositivo en otra red de confianza y vea si puede conectarse allí. Si falla en ambos, póngase en contacto con el fabricante del dispositivo con el error exacto. Si falla sólo en Deco, incluya su modelo y la configuración de red que comparó.</p>
+<hr>
+<p>Cómo comprobamos esta guía</p>
+<p>Comprobamos el consejo de compatibilidad de TP-Link junto con las instrucciones de configuración de red de Apple y Microsoft. No realizamos pruebas de hardware prácticas.</p>
+
+
+        
+
+        
+
+
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      
+
+      
+      <p><a href="/howto/one-device-wont-connect-deco-wifi/">Original en inglés</a> · Traducción asistida por computadora.</p></main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
+</body>
+</html>

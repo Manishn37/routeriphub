@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A qué puerto conectar tu router en una puerta de enlace de AT&amp;T | Router IP Hub</title>
+  <meta name="description" content="A qué puerto conectar tu router en una puerta de enlace de AT&amp;T">
+  <link rel="canonical" href="https://routeriphub.com/es/howto/which-port-plug-router-att-gateway/">
+  <link rel="alternate" hreflang="en" href="https://routeriphub.com/howto/which-port-plug-router-att-gateway/">
+  <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/howto/which-port-plug-router-att-gateway/">
+  <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/howto/which-port-plug-router-att-gateway/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:url" content="https://routeriphub.com/es/howto/which-port-plug-router-att-gateway/">
+  <meta property="og:title" content="A qué puerto conectar tu router en una puerta de enlace de AT&amp;T">
+  <meta property="og:description" content="A qué puerto conectar tu router en una puerta de enlace de AT&amp;T">
+
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
+  
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+<style>.es-guide{max-width:880px;padding-block:2rem;line-height:1.65;overflow-wrap:anywhere}.es-guide :is(h1,h2,h3){line-height:1.25;margin:1.2em 0 .6em}.es-guide :is(p,li,figure){margin:.85em 0}.es-guide :is(ol,ul){padding-left:1.6em}.es-guide ol{list-style:decimal}.es-guide ul{list-style:disc}.es-guide table{width:100%;border-collapse:collapse}.es-guide :is(td,th){padding:.6em;border:1px solid #8094aa66;vertical-align:top}.es-guide pre{white-space:pre-wrap}.es-guide input{width:100%;padding:1em}.es-guide small{display:block}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/es/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
+          <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span class="rh-full">Español</span><span class="rh-short">ES</span>
+          </summary>
+          <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/howto/which-port-plug-router-att-gateway/" hreflang="en" lang="en">English</a></nav>
+        </details>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container prose es-guide"><nav><a href="/es/ip/">Directorio IP</a> · <a href="/es/howto/">Guías</a> · <a href="/howto/which-port-plug-router-att-gateway/" lang="en">English</a></nav>
+        
+
+        <h1>A qué puerto conectar tu router en una puerta de enlace de AT&amp;T</h1>
+        <p><a href="https://routeriphub.com/text/howto/which-port-plug-router-att-gateway.md">Versión de texto en inglés</a></p>
+
+        
+        
+<p>Conecta un puerto Ethernet LAN en la puerta de AT&amp;T al WAN o puerto de Internet en su propio router. En un BGW320, utilice el puerto azul 5Gb LAN cuando ambos dispositivos admiten un enlace superior a 1 Gbps. Un puerto amarillo gigabit LAN funciona para una conexión estándar gigabit. Deje la fibra entrante o el cable ONT donde está.</p>
+<h2 id="correct-connection">Conexión correcta</h2>
+<pre>AT&amp;T gateway Ethernet LAN → Ethernet cable → your router WAN / Internet</pre>
+<p>El portal de AT&amp;T todavía maneja la conexión a su servicio de Internet. El cable anterior conecta tu router a esa puerta de enlace; no reemplaza la fibra o la puerta de enlace en sí. Si la conexión AT&amp;T ya funciona, deje tu conexión entrante y encienda el cable Ethernet mientras se sienta.</p>
+<p>Asegúrate de que tu router está en modo router para este diagrama. Si está añadiendo cobertura Wi-Fi y desea que la pasarela AT&amp;T siga gestionando todos los dispositivos, utilice el modo de punto de acceso documentado de tu router. Su puerto de enlace ascendente puede diferir del puerto de modo router. Siga la aplicación o manual en lugar de asumir que cada punto de acceso utiliza el mismo jack. <a href="/es/howto/two-routers-access-point-mode/">[1]</a></p>
+<h2 id="which-att-port-to-use">Qué puerto de AT&amp;T usar</h2>
+<p>El BGW320 tiene tres puertos LAN de gigabit amarillo y un puerto LAN azul etiquetado 5Gb. Siga las etiquetas en lugar de semejanza: el gato ONT rojo puede aceptar un enchufe Ethernet, pero es el puerto WAN entrante de la puerta de entrada. La guía de productos Nokia BGW320-505 muestra estos jacks por separado. Comprueba la etiqueta de su unidad, especialmente si sus puertos se ven diferentes de una foto del producto. <a href="https://fccid.io/2ADZRBGW320/User-Manual/User-Manual-4471406.pdf#page=38">[1]</a></p>
+<div><table>
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Su conexión</th>
+<th>Final de la pasarela de AT&amp;T</th>
+<th>Tu router final</th>
+<th>Qué comprobar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BGW320 con servicio de gigabit o un router de gigabits</td>
+<td>Un puerto LAN Ethernet amarillo</td>
+<td>WAN / Internet</td>
+<td>El router informa de un enlace a 1 Gbps, si muestra un valor de la tasa de enlace.</td>
+</tr>
+<tr>
+<td>BGW320 con servicio más rápido y un router compatible</td>
+<td>Puerto LAN Ethernet 5Gb azul</td>
+<td>El puerto asignado como WAN multi-gig</td>
+<td>Comprueba la tasa negociada real. Un puerto anunciado en un máximo más alto puede no soportar cada velocidad Ethernet intermedia.</td>
+</tr>
+<tr>
+<td>BGW210 u otra puerta de enlace</td>
+<td>Un puerto de las etiquetas de modelo Ethernet LAN</td>
+<td>WAN / Internet</td>
+<td>Utilice el manual de su modelo para identificar los puertos LAN y su velocidad. No asuma que tiene el puerto azul de la BGW320.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un enlace con una calificación de 1 Gbps normalmente proporciona menos de 1 GbPS de tráfico de aplicación medido. Esa cifra describe el cable entre estos dos dispositivos, no la velocidad de cada dispositivo conectado directamente a la puerta de entrada AT&amp;T. Con un enlace WAN de 2.5 Gbps, por ejemplo, una sola conexión detrás de tu router no puede utilizar un completo 5 Gbps de servicio. Comprueba las capacidades WAN y LAN del router si un ordenador con cable necesita velocidades múltiples.</p>
+<h3 id="do-not-plug-your-router-into-these-sockets">No conecta tu router en estos calcetines</h3>
+<ul>
+<li>El puerto de fibra/SFP o ONT rojo es para la conexión que entra en la puerta de entrada. No desenchufe ni mueva el cable de servicio existente.</li>
+<li>El jack de teléfono es para el servicio de voz. No entrega servicio de Internet a tu router.</li>
+<li>Un conector USB y la entrada de energía tampoco son puertos de red. Utilice un conector Ethernet etiquetado LAN.</li>
+</ul>
+<h2 id="how-to-connect-your-router">Cómo conectar el router (paso a paso)</h2>
+<h3 id="check-that-the-gateway-works">Comprueba que la pasarela funciona</h3>
+<p>Antes de cambiar nada, abre un sitio de trabajo conocido desde un dispositivo conectado a la pasarela AT&amp;T. Si esa conexión ya falla, un segundo router no lo restaurará. Resolver el problema de pasarela o servicio primero. Anote en qué modo está tu router personal si es posible que necesite deshacer la configuración.</p>
+<h3 id="connect-ethernet-cable-to-att-gateway-lan">Conectar el cable Ethernet a AT&amp;T Gateway LAN</h3>
+<p>Elija un puerto LAN no utilizado y empuje el conector hasta que haga clic. Utilice un cable Ethernet conocido y bueno, con la calificación de velocidad y distancia en su configuración. Para un plan multi-gig en BGW320, comience con el jack azul, luego mida el enlace en lugar de asumir que comprar un cable diferente lo arreglará.</p>
+<h3 id="connect-opposite-end-to-router-waninternet-port">Conectar extremo opuesto al router WAN/Puerto de Internet</h3>
+<p>Busque WAN, Internet o un icono de globo. En hardware con un conector configurable WAN/LAN, la etiqueta por sí sola no es suficiente: seleccione el puerto previsto en la pantalla de configuración del router. Deje el resto de los puertos LAN del router disponibles para sus propios dispositivos con cable.</p>
+<h3 id="if-needed-restart-the-att-gateway-first">Si es necesario, reinicia la pasarela de AT&amp;T primero</h3>
+<p>No se requiere un reinicio solo para insertar un cable. Si no se produce un enlace o una concesión DHCP y usted decide reiniciar, espere que el servicio se detenga para todos los que lo usen. Reinicia la puerta de enlace primero y espere a que su indicador de servicio alcance el estado normal documentado para ese modelo. No utilice el botón de fábrica-reestablecimiento.</p>
+<h3 id="power-on-your-third-party-router">Enciende tu router de terceros</h3>
+<p>Si ya estaba en marcha, comprueba su estado WAN antes de reiniciarlo. En una configuración normal detrás de esta pasarela WAN del router debe obtener dirección automáticamente. En un BGW320, un indicador de enlace Ethernet iluminado muestra un dispositivo conectado; no prueba que tu router tiene una dirección o que el servicio de Internet está arriba.</p>
+<h3 id="connect-your-device-and-test-access">Conecta tu dispositivo y pruebe el acceso</h3>
+<p>Únete al Wi-Fi del router personal por nombre o conecta el ordenador de prueba a uno de sus puertos LAN. Abre dos sitios web y comprueba la página WAN del router personal. Si los sitios web cargan pero la dirección WAN IPv4 está en el rango de LAN privado de la pasarela, que es una conexión de trabajo detrás de otro router. Es una pregunta independiente si desea cambiar ese arreglo de enrutamiento.</p>
+<h2 id="avoid-double-nat">Evite el doble NAT: Cuando ayuda IP Passthrough</h2>
+<p>Si ambas cajas están enrutando, el tráfico de la LAN de tu router personal puede ser traducido dos veces. Esto se llama doble NAT. La navegación diaria puede funcionar bajo doble NAT, por lo que una configuración de trabajo no necesita cambiar sólo porque dos cajas están conectadas.</p>
+<div><table>
+<colgroup>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Lo que quieres</th>
+<th>Configuración que vale la pena considerar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Más cobertura Wi-Fi con una red doméstica</td>
+<td>Mantenga el enrutamiento de pasarela AT&amp;T y utilice el modo de punto de acceso compatible con la otra unidad.</td>
+</tr>
+<tr>
+<td>Una red separada para su propio router y no necesita acceso entrante</td>
+<td>El modo Router puede funcionar detrás de la puerta de enlace sin cambiar el paso. Asegúrate de que las dos subredes LAN difieren.</td>
+</tr>
+<tr>
+<td>El router personal maneja tu red y necesita la dirección WAN IPv4 asignada a la pasarela</td>
+<td>En un modelo soportado, considere IP Passthrough a la interfaz WAN del router. Mantenga encendido el firewall del router personal.</td>
+</tr>
+</tbody>
+</table></div>
+<p>El doble NAT puede complicar algunas conexiones entrantes o juegos. No rompe automáticamente cada VPN, juego o dispositivo de hogar inteligente. El paso IP tampoco es lo mismo que eliminar la pasarela AT&amp;T o conectar cada dispositivo aguas abajo. Entrega la dirección WAN asignada al dispositivo seleccionado; otros clientes todavía pueden utilizar la red privada del portal.</p>
+<h2 id="enable-ip-passthrough">Cómo activar el paso IP en una pasarela AT&amp;T</h2>
+<p>Estos pasos se aplican al firmware BGW210/BGW320 con Firewall → IP Passthrough. Si el control no está presente, comprueba su modelo exacto con AT&amp;T en lugar de sustituir el procedimiento de otro modelo. Haga el cambio mientras todavía puede conectarse directamente a la puerta de enlace, y note la configuración actual para que pueda volver a rodar.</p>
+<h3 id="connect-to-the-att-gateway">Conectarse a la pasarela AT&amp;T</h3>
+<p>Utilice un puerto LAN de puerta de enlace o su Wi-Fi. Si el router personal ya está conectado, asegúrate de que está conectado a la puerta de enlace en sí para estos cambios, no sólo el Wi-Fi aguas abajo del router.</p>
+<h3 id="open-the-gateway-management-page">Abre la página de administración de pasarelas</h3>
+<p>En la red de la pasarela, escriba 192.168.1.254 en la barra de direcciones utilizando la dirección de gestión local para su modelo. Confirme que la pantalla pertenece a su propia puerta de entrada AT&amp;T antes de introducir nada. Si esa dirección no se abre, utilice la etiqueta o ayuda de inicio de sesión del modelo de la puerta de enlace en lugar de forzar una dirección diferente. <a href="https://routeriphub.com/ip/192-168-1-254/">[1]</a> <a href="https://routeriphub.com/isp/att-fiber-gateway-login-admin-access/">[2]</a></p>
+<h3 id="navigate-to-firewall-settings">Navegar a la configuración de cortafuegos</h3>
+<p>Abre Firewall y luego IP Passthrough. No deshabilite los filtros de paquetes o el cortafuegos de tu router para pasar por estos pasos. AT&amp;T documenta una configuración específica para el dispositivo seleccionado.</p>
+<h3 id="authenticate-with-device-access-code">Autenticar con código de acceso al dispositivo</h3>
+<p>Si se le solicita, utilice el código de acceso de dispositivos de la puerta de enlace, o el reemplazo que se establece. No es necesariamente la contraseña Wi-Fi. Manténgala privada y no publique una foto de la etiqueta cuando se solucionen problemas.</p>
+<h3 id="configure-passthrough-parameters">Configurar parámetros de paso</h3>
+<p>En el modo de asignación, elija Passthrough. En el modo Passthrough, elija DHCPS-fijo. Elija la dirección MAC WAN real del router personal para el puerto WAN Ethernet que está utilizando, a continuación, guardar la configuración. Obtener el MAC de su página de estado de Internet o WAN o la documentación para ese puerto. El Wi-Fi o LAN MAC puede ser diferente, y adivinar desde el último carácter puede seleccionar el dispositivo incorrecto.</p>
+<p>La conexión a Internet del router personal debe configurarse para obtener su dirección a través de DHCP. La elección fija en el gateway identifica el dispositivo que recibe el alquiler; no significa que usted debe escribir manualmente una dirección WAN estática en su propio router. Véase la guía modelo de AT&amp;T. <a href="https://www.att.com/support/article/internet/KM1322413/">[1]</a></p>
+<h3 id="decide-whether-to-keep-att-gateway-wi-fi">Decida si debe mantener la conexión Wi-Fi de AT&amp;T Gateway</h3>
+<p>IP Passthrough no apaga el Wi-Fi de la pasarela. Mantenlo encendido si los dispositivos todavía dependen de él. Si usted tiene la intención de utilizar sólo la red del router personal, mueva esos dispositivos primero y confirme que puede llegar a la puerta de enlace por Ethernet antes de desactivar su Wi-Fi. Esta es una opción separada, no un requisito de paso.</p>
+<h3 id="save-settings-and-renew-the-routers-wan-lease">Guardar configuración y renovar la concesión DHCP WAN del router</h3>
+<p>Siga cualquier aviso de reinicio desde la puerta de enlace, deja que se vuelva a conectar, a continuación, renovar la concesión DHCP WAN del router personal o reiniciar ese router. Comprueba su dirección WAN IPv4 en la dirección IPv4 de banda ancha de la pasarela y abrir un sitio web desde la red del router personal. Eso confirma la dirección y la conexión a Internet ordinaria; no garantiza ningún servicio de entrada en particular funciona.</p>
+<p>Si la configuración interrumpe el servicio, vuelva a conectarse directamente a la pasarela de AT&amp;T y restablezca el modo de asignación que registró. Guarde y renueve la concesión DHCP del router. No es necesario un restablecimiento de fábrica para revertir este cambio.</p>
+<h2 id="common-mistakes">Errores comunes que hay que evitar</h2>
+<p>Subredes de LAN superpuestas. Si la LAN del router personal y la LAN de pasarela AT&amp;T están usando la misma subred privada, el router puede no saber a qué lado llegar. En modo router, ponga la LAN personal en una subred privada gratuita utilizando su propia guía de configuración. Cambiar esa dirección desconectará brevemente a los clientes actuales. Si sólo desea una red, utilice el modo de punto de acceso en su lugar.</p>
+<p>Tratar la velocidad de enlace WAN como una prueba de velocidad. El estado del puerto puede mostrar un enlace de 2,5 Gbps mientras que el Wi-Fi o un puerto Ethernet aguas abajo es más lento. Comprueba cada enlace en la ruta. Si el estado de WAN muestra de forma inesperada 100 Mbps, vuelva a colocar el enchufe y pruebe un cable y puerto conocidos antes de cambiar la configuración de firewall o IP.</p>
+<p>Mezclar redes separadas de forma involuntaria. Los dispositivos de AT&amp;T Wi-Fi y los dispositivos detrás del router personal todavía pueden llegar a Internet. Es posible que no se descubran localmente. Para dispositivos como un teléfono y tu impresora, intenta unirse a la misma LAN antes de solucionar problemas con el hardware.</p>
+<h2 id="troubleshooting">Solución de problemas de conexión</h2>
+<div><table>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Lo que ves</th>
+<th>Primera comprobación</th>
+<th>Qué hacer a continuación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sin enlace Ethernet</td>
+<td>Comprueba que ambos dispositivos tienen energía, ambos enchufes hacen clic en, y el conector router se asigna a WAN.</td>
+<td>Pruebe un cable conocido; pruebe un puerto LAN alternativo. No mueva el cable de servicio.</td>
+</tr>
+<tr>
+<td>Enlace está arriba pero tu router no tiene dirección WAN</td>
+<td>Confirme que su tipo de Internet es DHCP y que la puerta de enlace ya funciona directamente.</td>
+<td>Renovar la concesión DHCP WAN del router y comprobar que las dos subredes LAN no se superponen.</td>
+</tr>
+<tr>
+<td>El router personal tiene un WAN IPv4 privado y Internet funciona</td>
+<td>Comprueba si IP Passthrough fue configurado y si era necesario.</td>
+<td>Deje una configuración de trabajo solo si sólo necesita Internet todos los días. Si ha configurado passthrough, confirme el WAN MAC seleccionado y renovar la concesión DHCP.</td>
+</tr>
+<tr>
+<td>Velocidad se detiene cerca de gigabit</td>
+<td>Lea tanto la tasa de WAN negociada como la tasa de enlace cableada del equipo de prueba.</td>
+<td>Busca un puerto de puerta de enlace de gigabit amarillo, un puerto de router solo para gigabit o un interruptor intermedio.</td>
+</tr>
+<tr>
+<td>Gateway funciona, pero una impresora o aplicación local no puede ver un dispositivo</td>
+<td>Comprueba qué Wi-Fi o LAN utiliza cada dispositivo.</td>
+<td>Póngalos en la misma red prevista antes de intentar cambios de configuración.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Si la conexión de pasarela funciona por sí misma pero falla a través de tu router, mantenga la prueba en Ethernet hasta que sepa qué paso falla. Un dispositivo Wi-Fi puede permanecer conectado a la red guardada incorrecta incluso después de mover el cable. Comprueba el nombre de la red antes de atribuir un resultado de velocidad al nuevo router. Para la primera comprobación de velocidad, detenga las descargas grandes y compare una prueba con cable detrás del router personal con una prueba con cable en la puerta de enlace. Si cualquiera de los adaptadores Ethernet solo informa de 1 Gbps, esa prueba no puede establecer si el servicio mismo está entregando 2 o 5 Gbps.</p>
+
+        <h2 id="faqs">FAQs</h2>
+        <div>
+          
+        <div>
+          <h3>¿En qué puerto conecto en una pasarela de AT&amp;T BGW320?</h3>
+          <p>Conecta un puerto Ethernet LAN a su propio puerto WAN. Utilice el puerto 5Gb LAN azul cuando necesite y pueda negociar más que gigabit. Un puerto LAN amarillo funciona para el servicio gigabit o para un router con un puerto WAN gigabit.</p>
+        </div>
+        <div>
+          <h3>¿Puedo conectar mi router al puerto verde o de fibra en una pasarela AT&amp;T?</h3>
+          <p>No. El conector del teléfono y la conexión óptica no son salidas Ethernet LAN. En un modelo con un puerto Ethernet ONT rojo separado, ese conector es una conexión entrante, no un puerto para tu router personal.</p>
+        </div>
+        <div>
+          <h3>¿Cuál es el puerto Ethernet azul del AT&amp;T BGW320?</h3>
+          <p>Es el puerto Ethernet LAN multi-gig, etiquetado 5Gb en hardware BGW320. Puede dar un router compatible más que un gigabit de capacidad de enlace cableado. Rendimiento real depende de la velocidad de negociación de los puertos y en el resto de la red.</p>
+        </div>
+        <div>
+          <h3>¿Por qué mi internet está limitado a 1 Gbps en un plan AT&amp;T 2 Gig o 5 Gig?</h3>
+          <p>Comprueba la tasa de enlace por cable en el estado WAN de tu router. Un puerto de puerta de enlace de gigabit amarillo o puerto de router solo gigabit explica un enlace de 1 Gbps. Si el enlace de WAN es más rápido, mire el puerto LAN del router, el dispositivo de prueba y cualquier cambio entre ellos.</p>
+        </div>
+        <div>
+          <h3>¿Por qué necesito habilitar el paso IP en mi pasarela AT&amp;T?</h3>
+          <p>Normalmente no lo necesitas solo para conectarte o extender Wi-Fi. Úsalo cuando tu pasarela soportada necesite suministrar su dirección WAN IPv4 a tu propio router. Si sólo desea más cobertura Wi-Fi en la misma red, el modo de punto de acceso es generalmente el ajuste más simple.</p>
+        </div>
+        <div>
+          <h3>¿Deshará IP Passthrough Wi-Fi en mi pasarela AT&amp;T?</h3>
+          <p>No. La configuración Wi-Fi de la puerta de enlace está separada. Déjelos activados si los dispositivos todavía los utilizan. Si decide desactivarlos, mueva a esos clientes y organice una forma cableada para administrar la puerta de enlace primero.</p>
+        </div>
+        </div>
+
+        <h2 id="bottom-line">En resumen</h2>
+        <div>
+          <p>Conecta LAN en la puerta de AT&amp;T a WAN en tu router. Confirme el enlace primero, luego la dirección WAN del router, luego que un cliente puede navegar. Un puerto azul de 5Gb de BGW320 es útil cuando ambos extremos soportan Ethernet multi-gig. Cambie el paso IP sólo cuando necesite el router personal para recibir la dirección WAN IPv4.</p>
+        </div>
+
+        
+        
+
+        
+
+        
+
+        
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      
+
+      <p><a href="/howto/which-port-plug-router-att-gateway/">Original en inglés</a> · Traducción asistida por computadora.</p></main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
+</body>
+</html>

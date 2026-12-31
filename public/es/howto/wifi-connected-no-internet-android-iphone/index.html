@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo recuperar Internet en Android o iPhone cuando el Wi-Fi está conectado | Router IP Hub</title>
+  <meta name="description" content="Cómo recuperar Internet en Android o iPhone cuando el Wi-Fi está conectado">
+  <link rel="canonical" href="https://routeriphub.com/es/howto/wifi-connected-no-internet-android-iphone/">
+  <link rel="alternate" hreflang="en" href="https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/">
+  <link rel="alternate" hreflang="es" href="https://routeriphub.com/es/howto/wifi-connected-no-internet-android-iphone/">
+  <link rel="alternate" hreflang="x-default" href="https://routeriphub.com/howto/wifi-connected-no-internet-android-iphone/">
+
+  <!-- Favicon Suite -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0284c7">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RouterIPHub">
+  <meta property="og:url" content="https://routeriphub.com/es/howto/wifi-connected-no-internet-android-iphone/">
+  <meta property="og:title" content="Cómo recuperar Internet en Android o iPhone cuando el Wi-Fi está conectado">
+  <meta property="og:description" content="Cómo recuperar Internet en Android o iPhone cuando el Wi-Fi está conectado">
+
+
+  <!-- Instant Theme Initializer (Light Mode Default, 0ms FOUT) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
+  <link rel="stylesheet" href="/css/task-first.css?v=f7c15a6bc5">
+  <link rel="stylesheet" href="/css/idioma.css?v=2e78c7a4bf">
+  <link rel="stylesheet" href="/css/ip-es.css?v=47680f498e">
+  <script src="/js/app-es.js?v=1fe9424586" data-search-version="2e4dd3a1b361" defer></script>
+  <script defer src="/js/task-first.js?v=b1fab4a79f"></script>
+  
+  <!-- Production Analytics Gatekeeper -->
+  <script>
+    var isProdDomain = (location.hostname === 'routeriphub.com' || location.hostname === 'www.routeriphub.com');
+    var isBotOrHeadless = navigator.webdriver || /HeadlessChrome|Lighthouse|bot|crawl|spider/i.test(navigator.userAgent);
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (Production Only) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XN1CYSRXXR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (isProdDomain && !isBotOrHeadless) {
+      gtag('js', new Date());
+      gtag('config', 'G-XN1CYSRXXR');
+    }
+  </script>
+
+  <!-- Google Tag Manager (Production Only) -->
+  <script>
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-547N7K2L');
+    }
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Microsoft Clarity (Production Only - Excludes Vercel Previews & Headless Bots) -->
+  <script type="text/javascript">
+    if (isProdDomain && !isBotOrHeadless) {
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zbfhxripke");
+    }
+  </script>
+<style>.es-guide{max-width:880px;padding-block:2rem;line-height:1.65;overflow-wrap:anywhere}.es-guide :is(h1,h2,h3){line-height:1.25;margin:1.2em 0 .6em}.es-guide :is(p,li,figure){margin:.85em 0}.es-guide :is(ol,ul){padding-left:1.6em}.es-guide ol{list-style:decimal}.es-guide ul{list-style:disc}.es-guide table{width:100%;border-collapse:collapse}.es-guide :is(td,th){padding:.6em;border:1px solid #8094aa66;vertical-align:top}.es-guide pre{white-space:pre-wrap}.es-guide input{width:100%;padding:1em}.es-guide small{display:block}</style></head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-547N7K2L"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand-logo" aria-label="Inicio de RouterIPHub">
+        <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        <span class="brand-badge">2026</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navegación principal" class="desktop-nav">
+        <ul class="nav-links">
+                    <li class="nav-dropdown-wrapper">
+            <a href="/routers/" class="nav-dropdown-trigger ">
+              <span>Routers</span>
+              <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="nav-dropdown-menu" aria-label="Marcas de routers">
+              <div class="dropdown-top-bar">
+                <span class="dropdown-title">Categorías por marca</span>
+                <a href="/routers/" class="dropdown-all-link">Ver los 252 modelos →</a>
+              </div>
+              <div class="dropdown-brands-grid">
+                <a href="/brands/eero/" class="dropdown-brand-item">Amazon Eero</a>
+                <a href="/brands/arris/" class="dropdown-brand-item">Arris</a>
+                <a href="/brands/asus/" class="dropdown-brand-item">ASUS</a>
+                <a href="/brands/avm-fritzbox/" class="dropdown-brand-item">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/" class="dropdown-brand-item">Cisco</a>
+                <a href="/brands/d-link/" class="dropdown-brand-item">D-Link</a>
+                <a href="/brands/draytek/" class="dropdown-brand-item">DrayTek</a>
+                <a href="/brands/gl-inet/" class="dropdown-brand-item">GL.iNet</a>
+                <a href="/brands/google-nest/" class="dropdown-brand-item">Google Nest</a>
+                <a href="/brands/huawei/" class="dropdown-brand-item">Huawei</a>
+                <a href="/brands/linksys/" class="dropdown-brand-item">Linksys</a>
+                <a href="/brands/mikrotik/" class="dropdown-brand-item">MikroTik</a>
+                <a href="/brands/motorola/" class="dropdown-brand-item">Motorola</a>
+                <a href="/brands/netgear/" class="dropdown-brand-item">Netgear</a>
+                <a href="/routers/pldt/" class="dropdown-brand-item">PLDT</a>
+                <a href="/brands/synology/" class="dropdown-brand-item">Synology</a>
+                <a href="/brands/tp-link/" class="dropdown-brand-item">TP-Link</a>
+                <a href="/brands/ubiquiti/" class="dropdown-brand-item">Ubiquiti</a>
+                <a href="/brands/xfinity/" class="dropdown-brand-item">Xfinity</a>
+                <a href="/brands/zyxel/" class="dropdown-brand-item">Zyxel</a>
+              </div>
+              <div class="dropdown-bottom-bar">
+                <a href="/brands/"><span>Ver las 20 marcas</span> &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="/isp/" class="">Proveedores</a></li>
+          <li><a href="/extenders/" class="">Repetidores</a></li>
+          <li><a href="/tools/" class="">Herramientas</a></li>
+          <li><a href="/brands/" class="">Marcas</a></li>
+          <li><a href="/es/ip/" class="active">Directorio IP</a></li>
+          <li><a href="/es/howto/" class="">Guías</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions"><details class="rh-lang">
+          <summary aria-label="Cambiar idioma (Español)" title="Cambiar idioma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span class="rh-full">Español</span><span class="rh-short">ES</span>
+          </summary>
+          <nav aria-label="Cambiar idioma"><span lang="es" aria-current="page">Español</span><a href="/howto/wifi-connected-no-internet-android-iphone/" hreflang="en" lang="en">English</a></nav>
+        </details>
+        <!-- Global Search Bar Button -->
+        <button class="search-trigger-btn" aria-label="Buscar en todo el sitio" title="Buscar en el sitio (/ o Ctrl+K)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-trigger-text">Buscar...</span>
+          <kbd class="search-trigger-kbd">Ctrl K</kbd>
+        </button>
+
+        <!-- Theme Switcher Button -->
+        <button class="theme-toggle-btn" aria-label="Alternar modo claro y oscuro" title="Cambiar tema">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir o cerrar el menú móvil" aria-controls="mobile-nav-drawer" aria-expanded="false">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" role="navigation" aria-label="Navegación móvil" aria-hidden="true">
+      <div class="container">
+        <div style="margin-bottom: 0.75rem;">
+          <button class="search-trigger-btn" style="width: 100%; border-radius: var(--radius-md); justify-content: flex-start; padding: 0.75rem 1rem; min-height: 48px; background: var(--bg-card); gap: 0.75rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span style="font-size: 0.95rem; color: var(--text-muted);">Buscar entre más de 250 modelos, IP y herramientas...</span>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+                    <li class="mobile-dropdown-wrapper">
+            <div class="mobile-dropdown-row">
+              <a href="/routers/" class=""><span>Routers</span></a>
+              <button type="button" class="mobile-dropdown-btn" id="mobile-routers-toggle" aria-controls="mobile-routers-sub" aria-expanded="false" aria-label="Mostrar u ocultar las marcas">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </div>
+            <div class="mobile-dropdown-sub" id="mobile-routers-sub">
+              <div class="mobile-router-section-heading">
+                <span>Categorías por marca</span>
+                <a class="mobile-router-all-link" href="/routers/">Ver los 252 modelos →</a>
+              </div>
+              <div class="mobile-brands-chips">
+                <a href="/brands/eero/">Amazon Eero</a>
+                <a href="/brands/arris/">Arris</a>
+                <a href="/brands/asus/">ASUS</a>
+                <a href="/brands/avm-fritzbox/">AVM FRITZ!Box</a>
+                <a href="/brands/cisco/">Cisco</a>
+                <a href="/brands/d-link/">D-Link</a>
+                <a href="/brands/draytek/">DrayTek</a>
+                <a href="/brands/gl-inet/">GL.iNet</a>
+                <a href="/brands/google-nest/">Google Nest</a>
+                <a href="/brands/huawei/">Huawei</a>
+                <a href="/brands/linksys/">Linksys</a>
+                <a href="/brands/mikrotik/">MikroTik</a>
+                <a href="/brands/motorola/">Motorola</a>
+                <a href="/brands/netgear/">Netgear</a>
+                <a href="/routers/pldt/">PLDT</a>
+                <a href="/brands/synology/">Synology</a>
+                <a href="/brands/tp-link/">TP-Link</a>
+                <a href="/brands/ubiquiti/">Ubiquiti</a>
+                <a href="/brands/xfinity/">Xfinity</a>
+                <a href="/brands/zyxel/">Zyxel</a>
+              </div>
+              <a class="mobile-all-brands-link" href="/brands/">Ver las 20 marcas →</a>
+            </div>
+          </li>
+          <li><a href="/isp/" class=""><span>Proveedores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/extenders/" class=""><span>Repetidores</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/tools/" class=""><span>Herramientas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/brands/" class=""><span>Marcas</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/ip/" class="active"><span>Directorio IP</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/es/howto/" class=""><span>Guías</span><span aria-hidden="true">&rarr;</span></a></li>
+          <li style="margin-top: 0.5rem; border-top: 1px solid var(--border-color); padding-top: 0.5rem;">
+            <button class="theme-toggle-btn" style="width: 100%; border-radius: var(--radius-md); font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.15rem; background: var(--bg-card); height: auto; min-height: 48px;">
+              <span>Cambiar tema</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Alternar</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container prose es-guide"><nav><a href="/es/ip/">Directorio IP</a> · <a href="/es/howto/">Guías</a> · <a href="/howto/wifi-connected-no-internet-android-iphone/" lang="en">English</a></nav>
+        
+
+        <h1>Cómo recuperar Internet en Android o iPhone cuando el Wi-Fi está conectado</h1>
+        <p><a href="https://routeriphub.com/text/howto/wifi-connected-no-internet-android-iphone.md">Versión de texto en inglés</a></p>
+
+        
+        
+<p>Si su Android o iPhone está conectado a Wi-Fi, pero las páginas no se cargan, probar un segundo dispositivo en la misma red primero. Si ambos fallan, comprueba el router o proveedor de Internet. Si sólo falla el teléfono, vuelva a conectarlo y comprueba sus ajustes de red. En el hotel o aeropuerto Wi-Fi, terminar el inicio de sesión antes de cambiar nada.</p>
+<figure>
+<a href="https://routeriphub.com/images/howto/wifi-connected-no-internet-troubleshooting.webp">Ver imagen original</a>
+<figcaption>Pruebe otro dispositivo en el mismo Wi-Fi antes de cambiar la configuración del router.</figcaption>
+</figure>
+<h2 id="quick-diagnostic-table">Tabla de diagnóstico rápido</h2>
+<p>El símbolo Wi-Fi le dice que el teléfono se unió a una red. No prueba que la red puede llegar a Internet. Utilice los resultados siguientes para decidir si funciona en el teléfono, el Wi-Fi, o la conexión a Internet. Los propietarios de Deco también pueden comparar los dispositivos de trabajo y los dispositivos defectuosos. <a href="/es/howto/one-device-wont-connect-deco-wifi/">[1]</a></p>
+<div><table>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>¿Qué pasa?</th>
+<th>Lo que reduce</th>
+<th>Prueba esto siguiente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sólo este teléfono falla en casa Wi-Fi</td>
+<td>El teléfono o tu conexión a esta red en particular necesita una mirada más de cerca.</td>
+<td>Pruebe el teléfono en otra red Wi-Fi conocida. Comprueba la conexión guardada antes de cambiar el router.</td>
+</tr>
+<tr>
+<td>Dos dispositivos en el mismo hogar Wi-Fi no puede cargar dos sitios no relacionados</td>
+<td>Es menos probable que una aplicación o un teléfono sea la causa.</td>
+<td>Comprueba el estado de su puerta de enlace y la información de interrupción del proveedor.</td>
+</tr>
+<tr>
+<td>Casa Wi-Fi falla, pero un ordenador con cable funciona</td>
+<td>Internet alcanza al menos un dispositivo con cable; la ruta inalámbrica o la configuración de red pueden diferir.</td>
+<td>Comprueba el nombre de la red Wi-Fi, la señal y la configuración de invitados antes de tocar la configuración WAN.</td>
+</tr>
+<tr>
+<td>Un hotel, aeropuerto o café de la red muestra “No Internet”</td>
+<td>Podrá aplicarse un inicio de sesión, un plazo de tiempo o un límite del dispositivo.</td>
+<td>Busque el aviso de inicio de sesión de la red y confirme la red con el personal.</td>
+</tr>
+<tr>
+<td>Un sitio web falla, pero otras páginas abiertas</td>
+<td>Toda la conexión no ha caído.</td>
+<td>Pruebe la misma dirección en otro dispositivo. Comprueba el sitio o el navegador antes de cambiar DNS.</td>
+</tr>
+<tr>
+<td>El problema comenzó justo después de cambiar la configuración de VPN, DNS o router</td>
+<td>El último cambio le da una prueba específica y reversible.</td>
+<td>Restaurar ese ajuste donde esté autorizado, luego volver a probar las mismas páginas.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="first-steps">Primeros pasos</h2>
+<p>Abre la configuración de Wi-Fi y comprueba el nombre exacto de la red. Puede estar en una red de invitados, una red de extensión con nombre separado, o un punto de acceso recordado en lugar de su Wi-Fi habitual en casa. Párate cerca del router para la primera prueba, así que una señal poco fiable en el borde de la cobertura no confunde el resultado.</p>
+<p>Abre dos sitios web no relacionados en una pestaña de navegador nueva. Una aplicación que todavía muestra mensajes o fotos puede estar mostrando contenido que ya se ha cargado. Si el teléfono puede cambiar a celular, apague brevemente los datos móviles mientras prueba si puede hacerlo sin interrumpir nada importante, a continuación, restaurarlo. Haga lo mismo en el segundo teléfono, o utilice un portátil sólo Wi-Fi. Esto hace que una prueba exitosa signifique que el Wi-Fi funcionó.</p>
+<h3 id="turn-wi-fi-off-and-on">Apagar y activar el Wi-Fi</h3>
+<p>En Android, abre Configuración y encuentra Internet o Wi-Fi. En un Pixel, comienza en Red &amp; Internet → Internet; otros teléfonos pueden usar un nombre de menú diferente. En iPhone, abre Configuración → Wi-Fi y usa el interruptor allí. Apagar Wi-Fi, volver a encenderlo y seleccionar la red deseada si no se reconecta por sí mismo.</p>
+<p>Comprueba que el teléfono muestra el nombre de red esperado, luego vuelva a cargar ambas páginas de prueba. No es necesario esperar un número exacto de segundos. Si el teléfono se une repetidamente a una red diferente, elija manualmente y resuelva esa confusión primero.</p>
+<h3 id="restart-your-phone">Reiniciar el teléfono</h3>
+<p>Si un segundo dispositivo funciona con el mismo Wi-Fi y el Wi-Fi de toggling no ayudó, reinicia el teléfono con sus controles de alimentación normales. Para Android, utilice el menú de alimentación o el método de reinicio documentado de su modelo; la combinación de botones laterales no es la misma en cada dispositivo. Para iPhone, utilice los pasos normales de apagado y inicio para su modelo. Un reinicio normal no borra la configuración.</p>
+<p>Después de que el teléfono comience, reingresa a la red y prueba las mismas páginas. Si el teléfono funciona ahora, detente en lugar de cambiar DNS o borrar todas las configuraciones de la red. Si el teléfono funciona en todas partes excepto en este Wi-Fi, mantenga los siguientes controles específicos de esa red.</p>
+<h3 id="finish-public-wi-fi-sign-in">Finalizar el inicio de sesión público de Wi-Fi</h3>
+<p>En Wi-Fi público, espere a que la pantalla de inicio de sesión después de unirse. Si no aparece, abre los detalles de Wi-Fi y busque la opción de inicio de sesión o pregunte al lugar para el nombre oficial de la red y las instrucciones de acceso. En el iPhone, el botón de información de la red puede ofrecer Unirse a la red. Si ha seleccionado Sin Internet antes, vuelva a conectarse y termine la pantalla de bienvenida de la red.</p>
+<p>Utilice sólo la red y la página de inicio de sesión que usted espera. Si el portal pide información sensible inesperada o el navegador advierte que la página no es segura, pare y pregunte al lugar en lugar de eludir la advertencia. Si otros visitantes pueden conectarse en línea pero el suyo expira después de unos minutos, pregunte si el lugar limita el número de dispositivos por habitación, billete o cuenta.</p>
+<h2 id="restart-the-router">Reiniciar el router</h2>
+<p>Reinicia el router si más de un dispositivo está afectado, o si ha reducido el problema a su propia Wi-Fi hogar. Comprueba la página de interrupción del proveedor primero utilizando datos celulares si está disponible. Mientras se confirma un corte, reiniciar repetidamente no traerá la línea de vuelta.</p>
+<p>Utilice el control de reinicio documentado del equipo, o su cable de alimentación si las instrucciones del proveedor lo requieren. Esto afecta temporalmente a todos en la red, incluyendo los dispositivos que podrían confiar en él para llamadas o monitoreo. Si hay un módem o unidad de fibra separada, comprueba las instrucciones del proveedor para saber qué reiniciar y en qué orden. No desconecta el cable de fibra ni presione un botón de Reset empotrado.</p>
+<p>Espere el estado normal de preparación para el servicio para su modelo. Algunos equipos tienen una luz de estado única; otros informan de estado de internet o banda ancha por separado. Comprueba la etiqueta o el manual del dispositivo en lugar de asumir que un color en particular siempre significa conectado. Una vez que el servicio se vea listo, pruebe las mismas dos páginas en dos dispositivos. Si nada cambia, escriba lo que el dispositivo reporta en lugar de reiniciar de nuevo.</p>
+<h2 id="forget-and-reconnect-to-wi-fi">Olvidar y volver a conectar a Wi-Fi</h2>
+<p>Olvida solo la red afectada si el teléfono no puede reconectarse correctamente después de un reinicio o después de que cambie su contraseña. Comprueba que primero tiene la contraseña Wi-Fi correcta. En la escuela u oficina Wi-Fi, pregunte al administrador antes de eliminar una conexión que utilice un perfil o certificado.</p>
+<h3 id="forget-network-on-android">Olvidar la red en Android</h3>
+<ol>
+<li>En Configuración, abrir Internet o Wi-Fi.</li>
+<li>Seleccione la red guardada afectada. Busque Olvidar en sus detalles o en la lista de la red guardada.</li>
+<li>Elija la red de nuevo, introduzca la contraseña correcta y confirme que el teléfono se reúne.</li>
+<li>Pruebe los mismos dos sitios web. Si el teléfono no se une, comprueba la contraseña o las instrucciones de inicio de sesión antes de solucionar problemas de acceso a Internet.</li>
+</ol>
+<h3 id="forget-network-on-iphone">Olvidar la red en el iPhone</h3>
+<ol>
+<li>Vaya a Configuración → Wi-Fi y pulse el botón de información junto a la red afectada.</li>
+<li>Elija Olvidar esta red, si está disponible, y confirme.</li>
+<li>Seleccione la misma red de nuevo e introduzca la contraseña Wi-Fi. Comprueba si hay un indicador de inicio de sesión en la red si se trata de un punto de acceso público.</li>
+<li>Busque la marca de verificación junto a la red esperada y vuelva a probar los sitios. La marca de verificación por sí sola no confirma el acceso a Internet.</li>
+</ol>
+<h2 id="check-other-devices">Comprobar otros dispositivos</h2>
+<p>Para la comparación más limpia, use el mismo nombre de red, los mismos dos sitios, y aproximadamente la misma ubicación. Un portátil conectado a la red principal puede funcionar mientras tu teléfono está en una red de invitados con diferentes restricciones. Del mismo modo, un teléfono que cambia automáticamente a datos móviles puede hacer que un corte parezca un problema Wi-Fi que afecta a un solo dispositivo.</p>
+<div><table>
+<colgroup>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Comparación</th>
+<th>Cómo interpretarlo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Otro dispositivo funciona en el mismo SSID, y tu teléfono funciona en una red Wi-Fi diferente</td>
+<td>Enfóquese en la relación del teléfono con la red original: credenciales guardadas, la red de invitados, un límite de conexión o un cambio de configuración reciente.</td>
+</tr>
+<tr>
+<td>Tu teléfono falla en dos redes Wi-Fi no relacionadas que funcionan para otros dispositivos</td>
+<td>Los ajustes de teléfono, software o hardware son candidatos más fuertes. Trabaje a través de las comprobaciones del dispositivo y utilice el soporte del fabricante si persiste.</td>
+</tr>
+<tr>
+<td>Dos dispositivos fallan tanto en el Wi-Fi doméstico como en la LAN directa por cable</td>
+<td>Póngase en contacto con su proveedor o comprueba el estado del servicio de la pasarela. Este resultado no le indica por sí solo si es un problema de módem, línea o cuenta.</td>
+</tr>
+<tr>
+<td>La LAN con cable directo funciona pero varios dispositivos Wi-Fi fallan</td>
+<td>Comprueba el estado inalámbrico del router, SSID y punto de acceso o conexión de malla. No cambie el tipo de conexión a Internet sólo porque la Wi-Fi está fallando.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="fix-dns-settings">Arreglar las preferencias de DNS</h2>
+<p>DNS traduce nombres como el sitio web de su banco en direcciones de red. Una búsqueda fallida es una posible razón por la que las páginas no se abren. Un portal cautivo, un problema específico del navegador, una conexión de origen rota o una VPN que no está conectada puede parecer similar. No cambie los servidores DNS sólo porque el teléfono dice “No hay Internet”.</p>
+<p>Primero, confirme que el problema afecta a más de un nombre de host. Si ha cambiado recientemente DNS en su propio teléfono, restaurar la configuración de trabajo conocido anterior, intenta las mismas direcciones y ver si el error cambia. Si cada dispositivo falla en el mismo Wi-Fi, pruebe el gateway o servicio antes de editar cada teléfono.</p>
+<h3 id="change-dns-on-android">Cambiar DNS en Android</h3>
+<p>En un teléfono Android compatible, busque Configuración para DNS Privado. Para Pixel, busque en Red e Internet. Si usted introdujo un nombre de host del proveedor personalizado y el problema comenzó después, tenga en cuenta lo que había allí y cambie a Automático para una comparación corta en su propio dispositivo. Un campo de hostname del proveedor espera un nombre de host, no una dirección IPv4 cruda.</p>
+<p>Abre los mismos dos sitios de nuevo. Si Automatic funciona, eso indica una diferencia en cómo se alcanza su solucionador personalizado, no necesariamente un fallo en el router. Si nada cambia, vuelva a la configuración que tenía intención de usar. No sobresuelva la configuración de DNS administrada o trabaje. Pregunte al administrador si las opciones están controladas o los nombres fallidos son servicios privados.</p>
+<h3 id="change-dns-on-iphone">Cambiar DNS en el iPhone</h3>
+<p>Para una red Wi-Fi personal, abre Configuración → Wi-Fi y pulse el botón de información junto a la red afectada. Si Configure DNS está disponible y alguien lo ajusta a Manual, anote las entradas actuales y compare con Automático. Este control es para la red Wi-Fi seleccionada; no es lo mismo que una aplicación DNS, VPN o perfil de trabajo que gestiona el dispositivo de forma más amplia.</p>
+<p>Pruebe las dos direcciones de nuevo después de guardar. Si sólo un sitio falla en múltiples dispositivos y redes, un cambio DNS local es menos probable que sea útil. Para un ordenador en la misma conexión, la guía de caché DNS explica cómo distinguir una búsqueda local rancio de una anterior. <a href="/es/howto/how-to-flush-dns-cache/">[1]</a></p>
+<h2 id="reset-network-settings">Reiniciar las preferencias de red</h2>
+<p>Guarde esto para un teléfono que sigue fallando después de las comprobaciones específicas. Es más amplio que olvidar una red. Asegúrate de que puede volver a conectarse a redes Wi-Fi importantes y restaurar cualquier configuración en la que confíe. En un teléfono gestionado, pregunte al administrador antes de ejecutar un restablecimiento. No debería tener que borrar todo el contenido o restablecer el router de fábrica para este paso.</p>
+<div><table>
+<colgroup>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Teléfono</th>
+<th>Qué esperar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>iPhone</td>
+<td>Apple dice que Reiniciar configuración de red elimina redes y contraseñas Wi-Fi guardadas y reinicia la configuración de celular, VPN y APN. Tenga en cuenta cualquier configuración que necesite restaurar.</td>
+</tr>
+<tr>
+<td>Android</td>
+<td>Los menús de reinicio y lo que se reinicia varían según el dispositivo. Un reinicio combinado de Wi-Fi/Bluetooth puede eliminar redes guardadas y emparejamientos. Un reinicio de red móvil puede estar separado. Lea la confirmación en su modelo.</td>
+</tr>
+</tbody>
+</table></div>
+<p>En el iPhone, vaya a Ajustes → General → Transferir o restablecer el iPhone → Restablecer → Restablecer ajustes de red. No elija Borrar contenidos y ajustes. En Android, busque las opciones de restablecimiento en Ajustes y comprueba cuál corresponde al Wi-Fi. Si la pantalla muestra más ajustes de los que desea borrar, deténgase y consulte las instrucciones del fabricante.</p>
+<p>Después de que el reinicio termine, vuelva a conectarse a una red de confianza, introduzca su contraseña y pruebe en el navegador antes de restaurar una configuración DNS personalizada opcional o VPN personal. Si el teléfono sigue fallando en varias redes conocidas, póngase en contacto con Apple o el fabricante de teléfonos Android en lugar de intentar otro reinicio.</p>
+<h2 id="check-router-settings">Comprobar las preferencias del router</h2>
+<p>Utilice esta sección después de los puntos de comprobación del segundo dispositivo hacia la red. Confirmar el estado normal de la energía y de Internet del router en su aplicación, en su pantalla o a través de sus indicadores específicos de modelo. En una puerta de enlace y router separados, comprueba que la conexión Ethernet al puerto WAN/Internet del router está sentado. Deje las conexiones de fibra o coax del proveedor solos a menos que el soporte le indique lo contrario.</p>
+<p>Para una comprobación de configuración, busque la dirección del router en los informes del dispositivo y abre la pantalla de gestión esperada antes de introducir credenciales. Si la dirección de entrada es 192.168.1.1, que por lo general llega a un dispositivo local y no prueba que Internet esté arriba. Busque un estado de Internet/WAN o diagnósticos específicos de modelos. Siga estos controles de acceso al router local durante un corte antes de cambiar la configuración. Si un cambio que acaba de hacer causó el corte, deshágase de ese cambio si conoce el valor anterior. <a href="/es/howto/find-router-ip/">[1]</a> <a href="https://routeriphub.com/ip/192-168-1-1/">[2]</a> <a href="/es/howto/access-router-settings-without-internet/">[3]</a></p>
+<p>Si el teléfono se conecta a una red Wi-Fi en el router pero no a otra, compare los nombres o acérquese al punto de acceso principal y vuelva a probarlo. Una red de invitados restringida, un dispositivo pausado en una aplicación de control parental, o un nodo de malla sin conexión puede afectar a algunos dispositivos mientras la puerta de enlace está en marcha. No deshabilitar la seguridad o restablecer de fábrica el router como una primera respuesta al problema de conexión de un teléfono. <a href="/es/howto/30-second-hard-factory-reset/">[1]</a></p>
+<h2 id="check-vpn-and-dns-separately">Comprobar VPN y DNS por separado</h2>
+<p>Una conexión VPN y una configuración DNS son comprobaciones diferentes. Si un problema comenzó después de cambiar uno de los dos, compare un solo cambio a la vez en una red en la que confía. Una VPN de trabajo puede bloquear el tráfico intencionalmente cuando no puede conectarse. No deshabilite una VPN, perfil o protección requeridos; pregunte a su administrador de TI.</p>
+<h3 id="on-android">En Android</h3>
+<p>Comprueba la aplicación VPN o la configuración de la VPN de Android primero. En tu teléfono personal, si normalmente utiliza una VPN que controla, vuelva a conectarlo y ver si el navegador funciona. Si sus ajustes permiten una comparación corta sin ella en una red de confianza, restaurarla inmediatamente después de la prueba. Comprueba DNS privado por separado, especialmente si se ha introducido un nombre de host personalizado poco antes de que el fallo.</p>
+<h3 id="on-iphone">En el iPhone</h3>
+<p>Comprueba si una aplicación VPN o un perfil instalado gestionan la conexión. Si es una VPN personal y puede probar sin ella de forma segura, compare con su Wi-Fi de confianza y luego vuelva a activarla. No elimine los perfiles de trabajo o de escuela para solucionar problemas en una conexión doméstica. Aplique la comprobación DNS por red por separado para saber qué cambio, si alguno, afectó el resultado.</p>
+<h2 id="update-your-phone">Actualizar el teléfono</h2>
+<p>Si el problema sigue el teléfono a través de las redes, comprueba si hay actualizaciones de software usando una conexión que funcione. En el iPhone, consulte Configuración → General → Actualización de software. En Android, la búsqueda de configuración para la actualización del sistema o software y seguir las instrucciones del fabricante del dispositivo. No inicie una actualización grande sobre el celular sin comprobar su plan de datos. Después de instalar cualquier actualización disponible, vuelva a conectarse y ejecute la misma comparación.</p>
+<p>Si las páginas son lentas en lugar de estar completamente indisponibles, intenta cerca del router principal y luego donde suele utilizar el teléfono. Un fallo que aparece de forma fiable sólo más lejos es un problema diferente de un fallo justo al lado del router. Tenga en cuenta si el teléfono está en un nodo de malla o extensor y si el problema sigue a ese nodo. Si un dispositivo con cable funciona y Wi-Fi funciona junto al router principal, la fuente de Internet probablemente no es lo primero que debe cambiar.</p>
+<p>Si un navegador o aplicación por sí solo está roto, probar otro navegador, a continuación, comprobar la configuración propia de la aplicación afectada o el estado del servicio. No limpie todos los datos de navegación o restablecer el teléfono para reparar un sitio hasta que haya comprobado si el mismo sitio falla en otro lugar.</p>
+<h2 id="when-to-contact-your-internet-provider">Cuándo contactar con su proveedor de Internet</h2>
+<p>Póngase en contacto con el proveedor cuando al menos dos dispositivos en tu red doméstica fallan constantemente, especialmente si una prueba por cable también falla o los informes de pasarela que no puede conectarse. Comparte el modelo de pasarela, el estado que muestra, aproximadamente cuando el problema comenzó y si un reinicio normal cambió algo. Nunca incluyas tu contraseña de router o una foto completa con la etiqueta de dispositivo en un post de soporte público.</p>
+<p>Si el mismo teléfono falla en redes no relacionadas que funcionan para otros dispositivos, póngase en contacto con el fabricante de teléfonos en su lugar. Si sólo falla una red de hotel o lugar de trabajo, pregunte al operador de esa red. Guía de solución de problemas Wi-Fi de Apple y guía de Google Pixel Wi-Fi ambos utilizan pruebas de la segunda red para reducir el problema. <a href="https://support.apple.com/en-us/111786">[1]</a> <a href="https://support.google.com/pixelphone/answer/6183600">[2]</a></p>
+<h2 id="frequently-asked-questions">Preguntas frecuentes</h2>
+<p>Utilice estas respuestas para distinguir una conexión Wi-Fi fallida, un corte de Internet y un cambio en la configuración de la red del teléfono.</p>
+
+        <h2 id="faqs">FAQs</h2>
+        <div>
+          
+        <div>
+          <h3>¿Por qué mi teléfono dice Conectado sin Internet o sin conexión a Internet?</h3>
+          <p>El teléfono se ha unido a Wi-Fi, pero no ha confirmado el acceso a Internet. La red puede requerir iniciar sesión, tener un corte en el nivel superior, o bloquear la comprobación de conectividad del teléfono. Pruebe dos sitios y un segundo dispositivo en la misma red para reducirlo.</p>
+        </div>
+        <div>
+          <h3>¿Reestablecer la configuración de red eliminará mis fotos, mensajes o aplicaciones?</h3>
+          <p>El restablecimiento de red solamente no borra esos elementos. Elimina o restaura la configuración de red, y los efectos exactos dependen del teléfono y la opción de restablecimiento. Lea la confirmación y asegúrate de que no ha seleccionado una borrar teléfono completo.</p>
+        </div>
+        <div>
+          <h3>¿Por qué funciona Wi-Fi en mi portátil o TV pero no en mi teléfono?</h3>
+          <p>Primero asegúrate de que están usando el mismo nombre de red. Luego, pruebe tu teléfono en una red Wi-Fi diferente conocido. Esa distinción es más útil que cambiar la configuración del router cuando todos los demás pueden conectarse.</p>
+        </div>
+        <div>
+          <h3>¿Cómo sé si el problema Wi-Fi es mi teléfono o mi router?</h3>
+          <p>Pruebe los mismos sitios en un segundo dispositivo en el mismo Wi-Fi. Si ambos fallan, intenta un dispositivo con cable cuando sea posible. Si sólo falla el teléfono, vea si funciona en otra red antes de asumir que el teléfono mismo necesita reparación.</p>
+        </div>
+        <div>
+          <h3>¿Por qué aplicaciones como WhatsApp funcionan en Wi-Fi pero los navegadores web no abren páginas?</h3>
+          <p>La aplicación puede mostrar contenido en caché, utilizar datos celulares o llegar a un servicio diferente que todavía funciona. Con el celular temporalmente apagado, comparar dos sitios no relacionados y verificar que la aplicación puede obtener algo nuevo. Los fallos del navegador sólo no prueban un corte DNS.</p>
+        </div>
+        <div>
+          <h3>¿Cuál es la diferencia entre Android DNS privado y iPhone Manual DNS?</h3>
+          <p>Android Private DNS es un dispositivo que puede especificar un proveedor de DNS cifrado por nombre de host. DNS manual en iPhone La configuración Wi-Fi se aplica a la red seleccionada. Las aplicaciones, VPN y perfiles instalados pueden utilizar configuraciones separadas.</p>
+        </div>
+        </div>
+
+        <h2 id="bottom-line">En resumen</h2>
+        <div>
+          <p>Utilice la prueba de segundo dispositivo antes de empezar a cambiar la configuración. Cuando ambos dispositivos fallan, comprueba la conexión de la casa o termine el inicio de sesión de la red pública. Cuando un teléfono falla, comience con reconectarlo. Guardar reinicios de red y cambios de router para los casos donde las comprobaciones más simples apuntan a ellos.</p>
+        </div>
+
+        
+        
+
+        
+
+        
+
+        
+      <!-- Related Gateway Subnets, Brand Portals & Tools -->
+      
+
+      <p><a href="/howto/wifi-connected-no-internet-android-iphone/">Original en inglés</a> · Traducción asistida por computadora.</p></main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="/" class="brand-logo" style="margin-bottom: 0.75rem;" aria-label="Inicio de RouterIPHub">
+          <svg class="brand-mark" width="44" height="30" viewBox="0 0 118 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- Antenna -->
+  <path class="logo-navy" d="M13 46L7.5 13C7.1 10.8 8.7 8.8 10.9 8.8C12.8 8.8 14.4 10.1 14.8 12L21 46H13Z"/>
+  <!-- Wi-Fi Waves -->
+  <path class="logo-wave" d="M23 19C32.5 10.5 46.5 10.5 56 19" stroke-width="5.5" stroke-linecap="round"/>
+  <path class="logo-wave" d="M29 28.5C35 23 44 23 50 28.5" stroke-width="5.2" stroke-linecap="round"/>
+  <circle class="logo-navy" cx="39.5" cy="37" r="4"/>
+  <!-- Router Chassis & Foot -->
+  <rect class="logo-navy" x="10" y="68" width="14" height="5" rx="2"/>
+  <path class="logo-blue" d="M6 52C6 48.134 9.134 45 13 45H57L49 69H13C9.134 69 6 65.866 6 62V52Z"/>
+  <circle fill="#ffffff" cx="15.5" cy="57" r="4.2"/>
+  <circle fill="#ffffff" cx="26.5" cy="57" r="2.2"/>
+  <circle fill="#ffffff" cx="34.5" cy="57" r="2.2"/>
+  <!-- Orange Network Branch -->
+  <path class="logo-orange" d="M72 15L60 32L72 28" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-orange" cx="72" cy="14" r="5"/>
+  <circle class="logo-orange" cx="59" cy="32" r="5"/>
+  <!-- Teal Network Graph -->
+  <path class="logo-teal" d="M74 42L90 27V57L74 72V53" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-teal" cx="90" cy="27" r="5"/>
+  <circle class="logo-teal" cx="90" cy="57" r="5"/>
+  <circle class="logo-teal" cx="74" cy="72" r="5"/>
+  <!-- Diagnostic Wrench Overlay -->
+  <path class="logo-cutout" stroke-width="3.5" stroke-linejoin="round" d="M77.5 34.5C73.5 32.5 68.5 33.5 65.5 37C63.2 39.7 62.7 43.4 64 46.5L51.5 59C49.5 61 49.5 64.2 51.5 66.2C53.5 68.2 56.7 68.2 58.7 66.2L71.2 53.7C74.3 55 78 54.5 80.7 52.2C84.2 49.2 85.2 44.2 83.2 40.2L77.5 45.9L71.8 40.2L77.5 34.5Z"/>
+  <circle fill="#ffffff" cx="55.1" cy="62.6" r="2.2"/>
+</svg>
+<span class="brand-wordmark">
+  <span class="brand-name">Router<span class="brand-ip">IP</span>Hub</span>
+  <span class="brand-tld">.com</span>
+</span>
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+          Guías sobre direcciones de acceso a routers, credenciales de fábrica, diagnóstico de luces LED y herramientas de red.
+        </p>
+        <ul class="footer-links">
+          <li><a href="/routers/">Directorio de routers (252 modelos)</a></li>
+          <li><a href="/extenders/">Extensores y repetidores Wi-Fi</a></li>
+          <li><a href="/brands/">Marcas de equipos (20)</a></li>
+          <li><a href="/isp/">Equipos del proveedor</a></li>
+          <li><a href="/tools/">Herramientas interactivas</a></li>
+        </ul>
+        <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-badge" aria-label="Valorar RouterIPHub en Trustpilot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+            <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+          </svg>
+          <span>Valórenos en <strong>Trustpilot</strong></span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Direcciones IP habituales</p>
+        <ul class="footer-links">
+          <li><a href="/es/ip/192-168-1-1/">192.168.1.1 (Netgear/ASUS)</a></li>
+          <li><a href="/es/ip/192-168-0-1/">192.168.0.1 (TP-Link/D-Link)</a></li>
+          <li><a href="/es/ip/10-0-0-1/">10.0.0.1 (Xfinity/Comcast)</a></li>
+          <li><a href="/es/ip/192-168-1-254/">192.168.1.254 (AT&amp;T/BT)</a></li>
+          <li><a href="/es/ip/192-168-2-1/">192.168.2.1 (Belkin/SMC)</a></li>
+          <li><a href="/es/ip/192-168-1-250/">192.168.1.250 (repetidores NETGEAR)</a></li>
+          <li><a href="/es/ip/">Todas las direcciones IP →</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Diagnóstico y guías</p>
+        <ul class="footer-links">
+          <li><a href="/find-router-ip/">Buscar la IP del router en Windows</a></li>
+          <li><a href="/find-router-ip/#mac">Buscar la IP del router en macOS</a></li>
+          <li><a href="/find-router-ip/#ios">Buscar la IP del router en el móvil</a></li>
+          <li><a href="/howto/">Guías de configuración</a></li>
+          <li><a href="/tools/subnet-calculator/">Calculadora de subredes</a></li>
+          <li><a href="/tools/router-password-generator/">Generador de contraseñas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-col-title">Datos abiertos y desarrolladores</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/routeriphub/default-router-ip-database" target="_blank" rel="noopener">Datos de routers de código abierto (GitHub)</a></li>
+          <li><a href="/developers/">API y conjuntos de datos</a></li>
+          <li><a href="/data/routers.json" download>routers.json (API REST)</a></li>
+          <li><a href="/llms.txt">llms.txt (directorio para IA)</a></li>
+          <li><a href="/llms-full.txt">llms-full.txt (datos completos)</a></li>
+          <li><a href="/sitemap.xml">Índice de mapas del sitio XML</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-trust-bar">
+      <a href="/about/">Acerca del sitio y laboratorio</a>
+      <a href="/authors/">Equipo editorial</a>
+      <a href="/authors/vikas-behl/">Vikas Behl</a>
+      <a href="/editorial-policy/">Política editorial</a>
+      <a href="/contact/">Contacto y correcciones</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="/terms/">Condiciones de uso</a>
+      <a href="https://www.trustpilot.com/review/routeriphub.com" target="_blank" rel="noopener nofollow" class="footer-trustpilot-link">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: middle;">
+          <path d="M12 1.5l3.24 6.57 7.26 1.05-5.25 5.12 1.24 7.23L12 18l-6.49 3.47 1.24-7.23-5.25-5.12 7.26-1.05L12 1.5z" fill="#00b67a"/>
+          <path d="M14.67 13.97l.79 4.62-3.46-1.85V6.75l1.97 3.99 4.41.64-3.19 3.11-.52.48z" fill="#005128"/>
+        </svg>
+        Reseñas de Trustpilot
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 RouterIPHub. Todos los derechos reservados. Datos abiertos con licencia CC BY 4.0.</div>
+      <div style="font-size: 0.8rem; color: var(--text-muted);">Referencia técnica independiente. Todas las marcas pertenecen a sus respectivos propietarios.</div>
+    </div>
+  </footer>
+</body>
+</html>
