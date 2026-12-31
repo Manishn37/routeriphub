@@ -150,5 +150,12 @@
       "alt": "Gateway T-Mobile de red móvil y teléfono que muestra el estado de conexión",
       "caption": "Consulta el estado local y comprueba si tu modelo requiere T-Life para editar el Wi-Fi. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.128.1": {
+    "primary": {
+      "filename": "192-168-128-1-acceso-hotspot-zte.webp",
+      "alt": "Punto de acceso portátil ZTE y portátil con el panel de administración de red en español",
+      "caption": "Conéctate al Wi-Fi del ZTE y confirma su dirección mediante el manual del modelo. La interfaz puede variar según el modelo."
+    }
   }
 }
