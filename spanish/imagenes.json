@@ -38,5 +38,12 @@
       "alt": "Módem de cable conectado y portátil con una tabla de canales DOCSIS",
       "caption": "Consulta el estado y los canales DOCSIS del módem y guarda las lecturas antes de reiniciarlo. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.50.1": {
+    "primary": {
+      "filename": "192-168-50-1-acceso-router-asus.webp",
+      "alt": "Router ASUS junto a un portátil con el panel de configuración de red",
+      "caption": "Verifica la dirección actual de tu router ASUS y usa la cuenta de administración que creaste. La interfaz puede variar según el modelo."
+    }
   }
 }
