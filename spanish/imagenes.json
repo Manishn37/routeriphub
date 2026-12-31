@@ -80,5 +80,12 @@
       "alt": "Nodo Google Nest Wifi y teléfono con los detalles de la conexión de red",
       "caption": "Consulta la dirección de red y usa Google Home para gestionar el Wi-Fi. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.112.1": {
+    "primary": {
+      "filename": "192-168-112-1-ajustes-amplifi.webp",
+      "alt": "Router AmpliFi con pantalla circular y teléfono con ajustes de Wi-Fi",
+      "caption": "Comprueba las funciones de administración que admite tu AmpliFi y usa su aplicación cuando corresponda. La interfaz puede variar según el modelo."
+    }
   }
 }
