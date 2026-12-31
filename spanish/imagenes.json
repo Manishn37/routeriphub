@@ -10,5 +10,12 @@
       "alt": "Portátil conectado por cable Ethernet a un router TP-Link, con una pantalla de inicio de sesión en español",
       "caption": "Si el acceso por Wi-Fi no funciona, conecta la computadora a un puerto LAN del router y vuelve a comprobar su dirección. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.1.1": {
+    "primary": {
+      "filename": "192-168-1-1-acceso-router-celular.webp",
+      "alt": "Teléfono con la pantalla de acceso al router en español y router doméstico al fondo",
+      "caption": "Abre la dirección del router desde el navegador de tu teléfono conectado a la red principal. La interfaz puede variar según el modelo."
+    }
   }
 }
