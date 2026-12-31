@@ -87,5 +87,12 @@
       "alt": "Router AmpliFi con pantalla circular y teléfono con ajustes de Wi-Fi",
       "caption": "Comprueba las funciones de administración que admite tu AmpliFi y usa su aplicación cuando corresponda. La interfaz puede variar según el modelo."
     }
+  },
+  "10.0.1.1": {
+    "primary": {
+      "filename": "10-0-1-1-configurar-base-airport.webp",
+      "alt": "Estación base AirPort y computadora Mac con ventana de ajustes de red",
+      "caption": "Usa Utilidad AirPort para editar la estación base y verifica la conexión activa. La interfaz puede variar según el modelo."
+    }
   }
 }
