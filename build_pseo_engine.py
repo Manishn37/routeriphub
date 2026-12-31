@@ -898,7 +898,7 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
     <div class="container nav-wrap">
       <a href="/" class="brand-logo" aria-label="RouterIPHub Home">
         {BRAND_LOGO_HTML}
-        <span class="brand-badge">2026</span>
+        <span class="brand-badge">2027</span>
       </a>
 
       <!-- Desktop Navigation Links -->
