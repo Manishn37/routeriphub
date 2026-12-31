@@ -171,5 +171,12 @@
       "alt": "Router MikroTik con puertos Ethernet conectados y portátil con pantalla de administración",
       "caption": "Consulta la guía del modelo antes de elegir WebFig o WinBox para administrar RouterOS. La interfaz puede variar según el modelo."
     }
+  },
+  "10.0.0.138": {
+    "primary": {
+      "filename": "10-0-0-138-identificar-modem-telstra.webp",
+      "alt": "Módem Telstra y portátil con los detalles de conexión de red en español",
+      "caption": "Identifica primero la generación del módem, porque los modelos actuales pueden usar otra dirección. La interfaz puede variar según el modelo."
+    }
   }
 }
