@@ -20,7 +20,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 100 guide posts
+Showing 103 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -69,6 +69,8 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Check cable modem signal levels](https://routeriphub.com/howto/check-modem-signal-levels/) | Compare downstream power, SNR and upstream readings with the limits for your exact modem. |
 | [Access router settings without internet](https://routeriphub.com/howto/access-router-settings-without-internet/) | Compare local access and WAN status during an outage before restarting or resetting equipment. |
 | [Run a Bell Home Hub speed test](https://routeriphub.com/howto/bell-home-hub-speed-test/) | Measure the modem’s connection, then compare a wired or Wi-Fi device result. |
+| [Check a missing WAN IP address](https://routeriphub.com/howto/router-wan-ip-0-0-0-0/) | Check the active WAN address, physical link and saved provider connection type. |
+| [Save and read router system logs](https://routeriphub.com/howto/check-router-system-logs/) | Preserve outage evidence and match the clock to the sequence of log events. |
 
 ### Phones, computers and connected devices
 
@@ -121,6 +123,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [One device won’t connect to Deco](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/) | Check one client’s Wi-Fi settings before changing the mesh. |
 | [Deco Wi-Fi 7 MLO troubleshooting](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/) | Verify model/client support and compare regular and MLO Wi-Fi. |
 | [Separate 2.4 GHz and 5 GHz Wi-Fi](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/) | Choose which band retains the old name, then check both names after saving. |
+| [Identify duplicate Wi-Fi names](https://routeriphub.com/howto/wifi-name-showing-twice/) | Check exact names, radio identities and separate networks before changing Wi-Fi. |
 
 ### Firmware and security
 
@@ -166,6 +169,42 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: Phone Wi-Fi list showing HomeWiFi and HomeWiFi_EXT]](https://routeriphub.com/howto/wifi-name-showing-twice/)
+
+Wi-Fi Names Wi-Fi & Mesh • Dec 31, 2026 • 5 min read • RouterIPHub
+
+## [Why Is My Router’s Wi-Fi Name Showing Twice?](https://routeriphub.com/howto/wifi-name-showing-twice/)
+
+Seeing your Wi-Fi name twice? Compare the exact names on your phone, check the router and extender, and find out when multiple signals are normal at home.
+
+SSIDWi-Fi NameExtenderMesh
+
+ [Read Full Guide →](https://routeriphub.com/howto/wifi-name-showing-twice/)
+
+[[Image: Laptop showing a generic router System Log and Save button beside a router]](https://routeriphub.com/howto/check-router-system-logs/)
+
+Router Logs Troubleshooting • Dec 31, 2026 • 5 min read • RouterIPHub
+
+## [How to Check Router System Logs After an Internet Outage](https://routeriphub.com/howto/check-router-system-logs/)
+
+Save router system logs after an outage, match the router clock to your phone and read WAN events in order. Includes steps for ASUS and TP-Link routers.
+
+System LogWANOutageUptime
+
+ [Read Full Guide →](https://routeriphub.com/howto/check-router-system-logs/)
+
+[[Image: Laptop beside a router showing Internet IPv4 Address 0.0.0.0 and Disconnected]](https://routeriphub.com/howto/router-wan-ip-0-0-0-0/)
+
+WAN IP Troubleshooting • Dec 31, 2026 • 5 min read • RouterIPHub
+
+## [Why Does My Router Show 0.0.0.0 as Its WAN IP?](https://routeriphub.com/howto/router-wan-ip-0-0-0-0/)
+
+Find out why your router shows 0.0.0.0 as its WAN IP. Check the Ethernet link, modem status and ISP connection type before changing the router settings.
+
+WAN IP0.0.0.0DHCPPPPoE
+
+ [Read Full Guide →](https://routeriphub.com/howto/router-wan-ip-0-0-0-0/)
 
 [[Image: Home office with printer, laptop and router and person reading a network report]](https://routeriphub.com/howto/fix-ip-address-conflict/)
 

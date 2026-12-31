@@ -61,7 +61,7 @@ If you belong to multiple Deco networks, check which account owns the one you're
 
 ## Export a Deco system log without the app
 
-If TP-Link support needs a log after a dropout, note the time and which room lost Wi-Fi. On a supported interface with the log option, TP-Link's [system log procedure](https://www.tp-link.com/us/support/faq/4825/) directs you to open **Advanced → System → System Log**. Set **Log Type** to **ALL**, then choose **SAVE TO LOCAL**.
+If TP-Link support needs a log after a dropout, note the time and which room lost Wi-Fi. Use [the router event-sequence checks](https://routeriphub.com/howto/check-router-system-logs/) for interpreting the log. On a supported interface with the log option, TP-Link's [system log procedure](https://www.tp-link.com/us/support/faq/4825/) directs you to open **Advanced → System → System Log**. Set **Log Type** to **ALL**, then choose **SAVE TO LOCAL**.
 
 [Image: Browser view of the system log controls with Log Type ALL and SAVE TO LOCAL]
 

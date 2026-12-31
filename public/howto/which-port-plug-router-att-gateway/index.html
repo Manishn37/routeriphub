@@ -59,7 +59,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
-  <script src="/js/app.js?v=42ecab06" defer></script>
+  <script src="/js/app.js?v=d456bfc7c2f1" data-search-version="ca0b28078c99" defer></script>
 
   <script type="speculationrules">
   {
@@ -503,7 +503,7 @@
 <h3 id="if-needed-restart-the-att-gateway-first">If Needed, Restart the AT&amp;T Gateway First</h3>
 <p>A reboot isn’t required just to insert a cable. If a link or lease won’t come up and you choose to reboot, expect service to pause for everyone using it. Restart the gateway first and wait for its service indicator to reach the normal state documented for that model. Don’t use the factory-reset button.</p>
 <h3 id="power-on-your-third-party-router">Power On Your Third-Party Router</h3>
-<p>If it was already on, check its WAN status before rebooting it. In a normal setup behind this gateway the router’s WAN should obtain addressing automatically. On a BGW320, a lit Ethernet link indicator shows a connected device; it doesn’t prove that your router has an address or that internet service is up.</p>
+<p>If it was already on, check its WAN status before rebooting it. In a normal setup behind this gateway the router’s WAN should obtain addressing automatically. On a BGW320, a lit Ethernet link indicator shows a connected device; it doesn’t prove that your router has an address or that internet service is up. If the personal router’s WAN IPv4 remains zero, <a href="/howto/router-wan-ip-0-0-0-0/">diagnose a missing WAN address</a> before changing modes.</p>
 <h3 id="connect-your-device-and-test-access">Connect Your Device and Test Access</h3>
 <p>Join the personal router’s Wi-Fi by name or plug the test computer into one of its LAN ports. Open two websites and check the personal router’s WAN page. If websites load but the WAN IPv4 address is in the gateway’s private LAN range, that’s a working connection behind another router. It’s a separate question whether you want to change that routing arrangement.</p>
 <h2 id="avoid-double-nat">Avoid Double NAT: When IP Passthrough Helps</h2>

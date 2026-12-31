@@ -530,3 +530,40 @@ LINKS += [('/howto/fix-ip-address-conflict/',
   'rely on just to test this theory.',
   'rely on just to test this theory. If two devices report the same address simultaneously, use the <a '
   'href="/howto/fix-ip-address-conflict/">IP conflict troubleshooting guide</a> instead.')]
+
+LINKS += [('/howto/router-wan-ip-0-0-0-0/',
+  '/howto/which-port-plug-router-att-gateway/',
+  'it doesn’t prove that your router has an address or that internet service is up.',
+  'it doesn’t prove that your router has an address or that internet service is up. If the personal router’s '
+  'WAN IPv4 remains zero, <a href="/howto/router-wan-ip-0-0-0-0/">diagnose a missing WAN address</a> before '
+  'changing modes.'),
+ ('/howto/router-wan-ip-0-0-0-0/',
+  '/howto/fiber-ont-bridge-mode-setup/',
+  'Avoid a factory reset just to undo a single change.',
+  'Avoid a factory reset just to undo a single change. If the new router never obtains an IPv4 address, '
+  'follow the <a href="/howto/router-wan-ip-0-0-0-0/">missing WAN IP checks</a> before changing more '
+  'settings.')]
+
+LINKS += [('/howto/check-router-system-logs/',
+  '/howto/router-keeps-restarting/',
+  'Save the uptime reading and any log entries around the outage.',
+  'Save the uptime reading and any log entries around the outage. For clock and log checks, <a '
+  'href="/howto/check-router-system-logs/">save and read the system log</a>.'),
+ ('/howto/check-router-system-logs/',
+  '/howto/access-tp-link-deco-without-app/',
+  'which room lost Wi-Fi.',
+  'which room lost Wi-Fi. Use <a href="/howto/check-router-system-logs/">the router event-sequence '
+  'checks</a> for interpreting the log.')]
+
+LINKS += [('/howto/wifi-name-showing-twice/',
+  '/howto/separate-2-4-ghz-and-5-ghz-wifi/',
+  'Confirm both radios are enabled and neither SSID is hidden.',
+  'Confirm both radios are enabled and neither SSID is hidden. If the same Wi-Fi name appears twice, <a '
+  'href="/howto/wifi-name-showing-twice/">compare each network before changing it</a>.'),
+ ('/howto/wifi-name-showing-twice/',
+  '/howto/install-wifi-extender/',
+  '<p>Use a separate name during setup if you want to tell the two connections apart. A shared name is '
+  'convenient later, but doesn’t guarantee roaming.',
+  '<p>Use a separate name during setup if you want to tell the two connections apart. A shared name is '
+  'convenient later, but doesn’t guarantee roaming. If two names look alike, <a '
+  'href="/howto/wifi-name-showing-twice/">identify the actual Wi-Fi network</a> first.')]

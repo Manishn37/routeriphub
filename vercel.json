@@ -5,6 +5,42 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/wifi-name-showing-twice/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/wifi-name-showing-twice.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/check-router-system-logs/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/check-router-system-logs.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/router-wan-ip-0-0-0-0/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/router-wan-ip-0-0-0-0.md",
+      "permanent": false
+    },
+    {
       "source": "/es/ip/",
       "has": [
         {
@@ -3601,6 +3637,72 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/wifi-name-showing-twice/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/wifi-name-showing-twice.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/wifi-name-showing-twice/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/check-router-system-logs/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/check-router-system-logs.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/check-router-system-logs/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/router-wan-ip-0-0-0-0/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/router-wan-ip-0-0-0-0.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/router-wan-ip-0-0-0-0/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/es/ip/",
       "headers": [

@@ -49,7 +49,7 @@ Keeping the 2.4 GHz name can avoid re-pairing compatible accessories.
 
 ## Only one name appears after saving
 
-First read the two SSID fields again. A disabled Smart Connect switch and two identical names can still produce a single entry in your phone’s list. Confirm both radios are enabled and neither SSID is hidden.
+First read the two SSID fields again. A disabled Smart Connect switch and two identical names can still produce a single entry in your phone’s list. Confirm both radios are enabled and neither SSID is hidden. If the same Wi-Fi name appears twice, [compare each network before changing it](https://routeriphub.com/howto/wifi-name-showing-twice/).
 
 | What you see | What to check |
 | --- | --- |

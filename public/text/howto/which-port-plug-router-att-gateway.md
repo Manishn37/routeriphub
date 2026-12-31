@@ -55,7 +55,7 @@ A reboot isn’t required just to insert a cable. If a link or lease won’t com
 
 ### Power On Your Third-Party Router
 
-If it was already on, check its WAN status before rebooting it. In a normal setup behind this gateway the router’s WAN should obtain addressing automatically. On a BGW320, a lit Ethernet link indicator shows a connected device; it doesn’t prove that your router has an address or that internet service is up.
+If it was already on, check its WAN status before rebooting it. In a normal setup behind this gateway the router’s WAN should obtain addressing automatically. On a BGW320, a lit Ethernet link indicator shows a connected device; it doesn’t prove that your router has an address or that internet service is up. If the personal router’s WAN IPv4 remains zero, [diagnose a missing WAN address](https://routeriphub.com/howto/router-wan-ip-0-0-0-0/) before changing modes.
 
 ### Connect Your Device and Test Access
 

@@ -66,7 +66,7 @@ For a single overnight restart, check the firmware history. The router may have 
 
 ## What to try if the restarts are random
 
-Save the uptime reading and any log entries around the outage. Then change one thing at a time.
+Save the uptime reading and any log entries around the outage. For clock and log checks, [save and read the system log](https://routeriphub.com/howto/check-router-system-logs/). Then change one thing at a time.
 
 1. Check the power supply. Use the original adapter or a replacement approved for your model. Stop using a damaged adapter or cable. If both look intact, check the plug and try a different wall outlet. Note the time you moved it so you can account for that restart.
 2. Give the router room to cool. Clear the vents and move it off the modem or out of a closed cabinet. If it usually restarts during an evening of streaming, see whether it gets through a similar evening in the new spot.

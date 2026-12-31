@@ -1,5 +1,29 @@
 [
   {
+    "title": "Why Is My Router\u2019s Wi-Fi Name Showing Twice?",
+    "category": "Setup Guide",
+    "badge": "Wi-Fi Names",
+    "url": "/howto/wifi-name-showing-twice/",
+    "snippet": "Seeing your Wi-Fi name twice? Compare the exact names on your phone, check the router and extender, and find out when multiple signals are normal at home.",
+    "keywords": "why is my router\u2019s wi-fi name showing twice? wifi name showing twice ssid wi-fi name extender mesh"
+  },
+  {
+    "title": "How to Check Router System Logs After an Internet Outage",
+    "category": "Setup Guide",
+    "badge": "Router Logs",
+    "url": "/howto/check-router-system-logs/",
+    "snippet": "Save router system logs after an outage, match the router clock to your phone and read WAN events in order. Includes steps for ASUS and TP-Link routers.",
+    "keywords": "how to check router system logs after an internet outage check router system logs system log wan outage uptime"
+  },
+  {
+    "title": "Why Does My Router Show 0.0.0.0 as Its WAN IP?",
+    "category": "Setup Guide",
+    "badge": "WAN IP",
+    "url": "/howto/router-wan-ip-0-0-0-0/",
+    "snippet": "Find out why your router shows 0.0.0.0 as its WAN IP. Check the Ethernet link, modem status and ISP connection type before changing the router settings.",
+    "keywords": "why does my router show 0.0.0.0 as its wan ip? router wan ip 0 0 0 0 wan ip 0.0.0.0 dhcp pppoe"
+  },
+  {
     "title": "How to Fix an IP Address Conflict on Your Home Network",
     "category": "Setup Guide",
     "badge": "IP Conflict",

@@ -3,6 +3,9 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [Why Is My Router’s Wi-Fi Name Showing Twice?](https://routeriphub.com/text/howto/wifi-name-showing-twice.md) ([HTML](https://routeriphub.com/howto/wifi-name-showing-twice/))
+- [How to Check Router System Logs After an Internet Outage](https://routeriphub.com/text/howto/check-router-system-logs.md) ([HTML](https://routeriphub.com/howto/check-router-system-logs/))
+- [Why Does My Router Show 0.0.0.0 as Its WAN IP?](https://routeriphub.com/text/howto/router-wan-ip-0-0-0-0.md) ([HTML](https://routeriphub.com/howto/router-wan-ip-0-0-0-0/))
 - [How to Fix an IP Address Conflict on Your Home Network](https://routeriphub.com/text/howto/fix-ip-address-conflict.md) ([HTML](https://routeriphub.com/howto/fix-ip-address-conflict/))
 - [How to Block a Device From Your Home Wi-Fi](https://routeriphub.com/text/howto/block-device-from-wifi.md) ([HTML](https://routeriphub.com/howto/block-device-from-wifi/))
 - [Why Is My Router Showing Unknown Connected Devices?](https://routeriphub.com/text/howto/unknown-devices-on-router.md) ([HTML](https://routeriphub.com/howto/unknown-devices-on-router/))

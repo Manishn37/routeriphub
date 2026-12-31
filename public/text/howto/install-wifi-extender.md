@@ -120,7 +120,7 @@ During setup, join the extender’s documented setup network and enter its local
 
 ### Should a Wi-Fi extender have the same name as my router?
 
-Use a separate name during setup if you want to tell the two connections apart. A shared name is convenient later, but doesn’t guarantee roaming. For coordinated roaming, confirm that both devices support the same mesh system on their current firmware.
+Use a separate name during setup if you want to tell the two connections apart. A shared name is convenient later, but doesn’t guarantee roaming. If two names look alike, [identify the actual Wi-Fi network](https://routeriphub.com/howto/wifi-name-showing-twice/) first. For coordinated roaming, confirm that both devices support the same mesh system on their current firmware.
 
 ## The Bottom Line
 

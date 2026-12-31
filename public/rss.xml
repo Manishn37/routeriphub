@@ -6,8 +6,29 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:30:00 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>Why Is My Router’s Wi-Fi Name Showing Twice?</title>
+      <link>https://routeriphub.com/howto/wifi-name-showing-twice/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/wifi-name-showing-twice/</guid>
+      <description>Seeing your Wi-Fi name twice? Compare the exact names on your phone, check the router and extender, and find out when multiple signals are normal at home.</description>
+      <pubDate>Thu, 31 Dec 2026 14:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Check Router System Logs After an Internet Outage</title>
+      <link>https://routeriphub.com/howto/check-router-system-logs/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/check-router-system-logs/</guid>
+      <description>Save router system logs after an outage, match the router clock to your phone and read WAN events in order. Includes steps for ASUS and TP-Link routers.</description>
+      <pubDate>Thu, 31 Dec 2026 14:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Why Does My Router Show 0.0.0.0 as Its WAN IP?</title>
+      <link>https://routeriphub.com/howto/router-wan-ip-0-0-0-0/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/router-wan-ip-0-0-0-0/</guid>
+      <description>Find out why your router shows 0.0.0.0 as its WAN IP. Check the Ethernet link, modem status and ISP connection type before changing the router settings.</description>
+      <pubDate>Thu, 31 Dec 2026 14:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>How to Fix an IP Address Conflict on Your Home Network</title>
       <link>https://routeriphub.com/howto/fix-ip-address-conflict/</link>

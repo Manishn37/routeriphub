@@ -67,6 +67,8 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [Check cable modem signal levels](https://routeriphub.com/howto/check-modem-signal-levels/) | Compare downstream power, SNR and upstream readings with the limits for your exact modem. |
 | [Access router settings without internet](https://routeriphub.com/howto/access-router-settings-without-internet/) | Compare local access and WAN status during an outage before restarting or resetting equipment. |
 | [Run a Bell Home Hub speed test](https://routeriphub.com/howto/bell-home-hub-speed-test/) | Measure the modem’s connection, then compare a wired or Wi-Fi device result. |
+| [Check a missing WAN IP address](https://routeriphub.com/howto/router-wan-ip-0-0-0-0/) | Check the active WAN address, physical link and saved provider connection type. |
+| [Save and read router system logs](https://routeriphub.com/howto/check-router-system-logs/) | Preserve outage evidence and match the clock to the sequence of log events. |
 
 ### Phones, computers and connected devices
 
@@ -118,6 +120,7 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [One device won’t connect to Deco](https://routeriphub.com/howto/one-device-wont-connect-deco-wifi/) | Check one client’s Wi-Fi settings before changing the mesh. |
 | [Deco Wi-Fi 7 MLO troubleshooting](https://routeriphub.com/howto/tp-link-deco-wifi-7-mlo-not-working/) | Verify model/client support and compare regular and MLO Wi-Fi. |
 | [Separate 2.4 GHz and 5 GHz Wi-Fi](https://routeriphub.com/howto/separate-2-4-ghz-and-5-ghz-wifi/) | Choose which band retains the old name, then check both names after saving. |
+| [Identify duplicate Wi-Fi names](https://routeriphub.com/howto/wifi-name-showing-twice/) | Check exact names, radio identities and separate networks before changing Wi-Fi. |
 
 ### Firmware and security
 
