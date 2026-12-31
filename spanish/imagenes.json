@@ -52,5 +52,12 @@
       "alt": "Portátil con lista de dispositivos conectados e impresora en una oficina doméstica",
       "caption": "La lista de clientes del router ayuda a identificar qué equipo tiene asignada 192.168.1.2. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.1.250": {
+    "primary": {
+      "filename": "192-168-1-250-buscar-ip-repetidor-netgear.webp",
+      "alt": "Persona con portátil junto a un repetidor de red conectado a una toma eléctrica",
+      "caption": "Consulta la IP actual del repetidor en la lista de clientes del router principal; puede ser distinta de 192.168.1.250. La interfaz puede variar según el modelo."
+    }
   }
 }
