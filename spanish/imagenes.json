@@ -178,5 +178,12 @@
       "alt": "Módem Telstra y portátil con los detalles de conexión de red en español",
       "caption": "Identifica primero la generación del módem, porque los modelos actuales pueden usar otra dirección. La interfaz puede variar según el modelo."
     }
+  },
+  "10.10.10.1": {
+    "primary": {
+      "filename": "10-10-10-1-verificar-puerta-enlace.webp",
+      "alt": "Persona consultando los datos de red en un portátil junto a un router de oficina",
+      "caption": "Confirma la puerta de enlace de tu conexión activa y consulta al administrador si la red no es tuya. La interfaz puede variar según el modelo."
+    }
   }
 }
