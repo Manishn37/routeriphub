@@ -59,5 +59,12 @@
       "alt": "Persona con portátil junto a un repetidor de red conectado a una toma eléctrica",
       "caption": "Consulta la IP actual del repetidor en la lista de clientes del router principal; puede ser distinta de 192.168.1.250. La interfaz puede variar según el modelo."
     }
+  },
+  "192.168.68.1": {
+    "primary": {
+      "filename": "192-168-68-1-configurar-wifi-deco.webp",
+      "alt": "Dos unidades de malla TP-Link Deco y teléfono con los ajustes de red en español",
+      "caption": "Para cambiar el Wi-Fi de Deco, usa la aplicación y comprueba qué funciones web admite tu modelo. La interfaz puede variar según el modelo."
+    }
   }
 }
