@@ -33,18 +33,8 @@ def alternates(path):
 
 
 def menu(path, spanish=False):
-    home = path=='/'
-    target = INDEX if home else '/es'+path
-    current,short,language,other,href,other_label,aria = (
-        ('Español','ES','es','en',path,'English','Cambiar idioma') if spanish else
-        ('English','EN','en','es',target,'Guías IP en español' if home else 'Español','Change language'))
-    return f'''<details class="rh-lang">
-          <summary aria-label="{aria} ({current})" title="{aria}">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
-            <span class="rh-full">{current}</span><span class="rh-short">{short}</span>
-          </summary>
-          <nav aria-label="{aria}"><span lang="{language}" aria-current="page">{current}</span><a href="{href}" hreflang="{other}" lang="{other}">{other_label}</a></nav>
-        </details>'''
+    from language_selector import menu as shared_menu
+    return shared_menu(path, spanish, target=INDEX if path=="/" else "/es"+path)
 
 
 def english(source,path,assets):

@@ -23,6 +23,7 @@ import re
 import hashlib
 from datetime import datetime
 from pathlib import Path
+from language_selector import header_menu, assets as language_assets
 from generate_pseo_data import (
     ROUTER_MODELS,
     ISP_GATEWAYS,
@@ -758,6 +759,8 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
         for href, key, label in NAV_MAIN_LINKS
     )
     mobile_routers_active = "active" if active_nav == "routers" else ""
+    lang_menu = header_menu(canonical_url)
+    lang_assets = language_assets()
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -817,6 +820,9 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
     }})();
   </script>
   <link rel="stylesheet" href="/css/style.css?v={css_ver}">
+<!-- rh-locale:head -->
+{lang_assets}
+<!-- /rh-locale:head -->
   <script src="/js/app.js?v={app_ver}" defer></script>{tools_script_tag}
 
   <script type="speculationrules">
@@ -927,7 +933,8 @@ def get_header(title, description, canonical_url, active_nav="", breadcrumbs=Non
       </nav>
 
       <!-- Header Actions -->
-      <div class="header-actions">
+      <div class="header-actions"><!-- rh-locale:menu -->
+        {lang_menu}<!-- /rh-locale:menu -->
         <!-- Global Search Bar Button -->
         <button class="search-trigger-btn" aria-label="Search entire website" title="Search site (Press / or Ctrl+K)">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
