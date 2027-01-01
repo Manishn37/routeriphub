@@ -422,9 +422,9 @@
       
       <section style="margin-top: 3.5rem;">
         <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);" id="understanding-ipv6-prefix-delegation-48-56-64">Understanding IPv6 Prefix Delegation (/48, /56, /64)</h2>
-        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
-          Unlike IPv4, residential and enterprise IPv6 networks do not use Network Address Translation (NAT). Instead, ISPs delegate a prefix block (typically <code>/56</code> or <code>/60</code> for homes, and <code>/48</code> for businesses) to your router via DHCPv6-PD. Your router then assigns a dedicated <code>/64</code> prefix to each local VLAN or Wi-Fi SSID, supporting SLAAC (Stateless Address Autoconfiguration).
-        </p>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">A prefix tells you how many leading bits of the address are fixed. Use the prefix delegated to your router when planning several networks. A /64 shown on a laptop usually describes its own network and may be only one part of a larger allocation.</p>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">Try <code>2001:db8:1234:ab00::1</code> with <code>/56</code>. The first 56 bits stay fixed. That leaves eight bits for choosing a /64, giving you 256 possible networks. The first is <code>2001:db8:1234:ab00::/64</code> and the last is <code>2001:db8:1234:abff::/64</code>.</p>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">For example, you could plan one /64 for the home network and another for guests. Two Wi-Fi names that share a single LAN do not need separate prefixes merely because their names differ. The example address is reserved for documentation. Use the actual delegation shown by your router for your plan.</p>
       </section>
 
 

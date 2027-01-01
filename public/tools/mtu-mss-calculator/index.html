@@ -416,9 +416,9 @@
       
       <section style="margin-top: 3.5rem;">
         <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);" id="fixing-fragmentation-with-correct-mtu-and-tcp-mss">Fixing Fragmentation with Correct MTU &amp; TCP MSS</h2>
-        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
-          Standard Ethernet supports a 1500-byte Maximum Transmission Unit (MTU). However, PPPoE fiber/DSL connections consume 8 bytes for encapsulation (reducing optimal MTU to <strong>1492</strong>), and VPN tunnels like WireGuard or OpenVPN consume 80&ndash;100 bytes. Setting your router's WAN MTU and TCP MSS clamping accurately prevents stalled HTTPS handshakes and slow downloads.
-        </p>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">MTU is the largest IP packet size that a link can carry without fragmentation. TCP MSS describes the data portion of a TCP segment. For a simple estimate, subtract the fixed IP and TCP headers from the effective IP MTU.</p>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">For example, with an MTU of 1,500 bytes, subtract 20 bytes for IPv4 and 20 for TCP. That gives an MSS of 1,460 bytes. With a 40-byte IPv6 header and the same TCP header, the result is 1,440 bytes. These examples use the base headers.</p>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">If your provider specifies an MTU of 1,492, the corresponding IPv4 estimate is 1,452 bytes. Tunnel overhead varies. If the MTU you entered already accounts for a tunnel, subtracting its overhead again would give a misleading result. Record your existing settings before making any changes.</p>
       </section>
 
 

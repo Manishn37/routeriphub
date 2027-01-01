@@ -417,9 +417,9 @@
       
       <section style="margin-top: 3.5rem;">
         <h2 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary);" id="cgnat-100-64-0-0-10-vs-double-nat-explained">CGNAT (100.64.0.0/10) vs. Double NAT Explained</h2>
-        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">
-          If your port forwarding rules fail even when configured correctly, your router likely lacks a direct public IPv4 address. If your router's WAN IP falls inside <code>100.64.0.0 &ndash; 100.127.255.255</code>, your ISP uses <strong>Carrier-Grade NAT (RFC 6598)</strong>—common on Starlink, T-Mobile 5G, and regional fiber ISPs. If your WAN IP starts with <code>192.168.</code>, <code>10.</code>, or <code>172.16&ndash;31.</code>, you have local <strong>Double NAT</strong> caused by an upstream ISP gateway that needs Bridge Mode or <a href="/howto/fiber-ont-bridge-mode-setup/">IP Passthrough</a> enabled.
-        </p>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">Compare the WAN IPv4 address shown by your router with the public IPv4 seen from the same home connection. A phone using mobile data or a browser using a VPN can produce a misleading difference.</p>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">If your router reports <code>100.72.8.14</code>, it falls within the shared address range from <code>100.64.0.0</code> through <code>100.127.255.255</code>. Ask your provider whether it uses CGNAT and whether a public IPv4 address is available.</p>
+        <p style="margin-bottom: 1rem; color: var(--text-secondary); line-height: 1.7;">If the WAN address is <code>192.168.1.20</code>, check the device connected to the WAN port. When that device is another router, compare its WAN address as well. A private address alone cannot tell you who operates the upstream router. Check this before changing bridge mode or buying a static IP.</p>
       </section>
 
 
