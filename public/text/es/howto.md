@@ -9,7 +9,67 @@ Encuentra instrucciones paso a paso para acceder al router, resolver problemas d
 
 Filtrar guías por tema o palabra clave
 
-100 guías disponibles
+105 guías disponibles
+
+[[Imagen: Puerta de enlace blanca del proveedor y router personal negro conectados en un estante doméstico]](https://routeriphub.com/es/howto/solucionar-doble-nat/)
+
+Solución de problemasSolución de problemas•1 ene 2027•5 min de lectura•RouterIPHub
+
+## [Cómo solucionar el doble NAT sin reemplazar tu router](https://routeriphub.com/es/howto/solucionar-doble-nat/)
+
+Soluciona el doble NAT sin comprar un router nuevo. Elige el modo punto de acceso o el modo puente, comprueba qué podrías perder y confirma qué router gestiona tu red doméstica.
+
+Doble NATModo puentePunto de acceso
+
+[Leer guía completa →](https://routeriphub.com/es/howto/solucionar-doble-nat/)
+
+[[Imagen: Portátil mostrando la dirección IPv4 WAN 100.72.8.14 junto a un router]](https://routeriphub.com/es/howto/saber-si-tu-isp-usa-cgnat/)
+
+Solución de problemasSolución de problemas•1 ene 2027•5 min de lectura•RouterIPHub
+
+## [Cómo saber si tu proveedor de internet usa CGNAT](https://routeriphub.com/es/howto/saber-si-tu-isp-usa-cgnat/)
+
+Comprueba si tu ISP usa CGNAT comparando tus direcciones IPv4 WAN y pública. Conoce el rango de IP compartidas y qué preguntar antes de pagar por una IP estática.
+
+CGNATIPv4 WANIP pública
+
+[Leer guía completa →](https://routeriphub.com/es/howto/saber-si-tu-isp-usa-cgnat/)
+
+[[Imagen: Lista de Wi-Fi del teléfono mostrando HomeWiFi y HomeWiFi_EXT]](https://routeriphub.com/es/howto/nombre-wifi-aparece-dos-veces/)
+
+Wi-Fi y MeshWi-Fi y Mesh•31 dic 2026•5 min de lectura•RouterIPHub
+
+## [¿Por qué el nombre del Wi-Fi de mi router aparece dos veces?](https://routeriphub.com/es/howto/nombre-wifi-aparece-dos-veces/)
+
+¿Ves el nombre de tu Wi-Fi dos veces? Compara los nombres exactos en tu teléfono, revisa el router y el extensor, y descubre cuándo es normal tener varias señales en casa.
+
+Wi-FiSSIDBSSID
+
+[Leer guía completa →](https://routeriphub.com/es/howto/nombre-wifi-aparece-dos-veces/)
+
+[[Imagen: Portátil mostrando un Registro del sistema genérico del router y el botón Guardar junto a un router]](https://routeriphub.com/es/howto/revisar-registros-del-sistema-router/)
+
+Solución de problemasSolución de problemas•31 dic 2026•5 min de lectura•RouterIPHub
+
+## [Cómo revisar los registros del sistema del router después de un corte de internet](https://routeriphub.com/es/howto/revisar-registros-del-sistema-router/)
+
+Guarda los registros del sistema del router tras un corte, sincroniza el reloj del router con tu teléfono y lee los eventos WAN en orden. Incluye pasos para routers ASUS y TP-Link.
+
+Registro del sistemaCortes de InternetHora del router
+
+[Leer guía completa →](https://routeriphub.com/es/howto/revisar-registros-del-sistema-router/)
+
+[[Imagen: Portátil junto a un router mostrando Dirección IPv4 de Internet 0.0.0.0 y Desconectado]](https://routeriphub.com/es/howto/router-muestra-ip-wan-0-0-0-0/)
+
+Solución de problemasSolución de problemas•31 dic 2026•5 min de lectura•RouterIPHub
+
+## [¿Por qué mi router muestra 0.0.0.0 como su IP WAN?](https://routeriphub.com/es/howto/router-muestra-ip-wan-0-0-0-0/)
+
+Descubre por qué tu router muestra 0.0.0.0 como su IP WAN. Comprueba el enlace Ethernet, el estado del módem y el tipo de conexión del ISP antes de cambiar la configuración del router.
+
+IPv4 WAN0.0.0.0DHCPPPPoE
+
+[Leer guía completa →](https://routeriphub.com/es/howto/router-muestra-ip-wan-0-0-0-0/)
 
 [[Imagen: Dos dispositivos pueden entrar en conflicto cuando ambos reclaman una dirección IPv4 en la misma red.]](https://routeriphub.com/es/howto/fix-ip-address-conflict/)
 

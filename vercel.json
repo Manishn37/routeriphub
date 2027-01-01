@@ -5,6 +5,66 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/es/howto/solucionar-doble-nat/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/howto/solucionar-doble-nat.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/howto/saber-si-tu-isp-usa-cgnat/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/howto/saber-si-tu-isp-usa-cgnat.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/howto/nombre-wifi-aparece-dos-veces/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/howto/nombre-wifi-aparece-dos-veces.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/howto/revisar-registros-del-sistema-router/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/howto/revisar-registros-del-sistema-router.md",
+      "permanent": false
+    },
+    {
+      "source": "/es/howto/router-muestra-ip-wan-0-0-0-0/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/es/howto/router-muestra-ip-wan-0-0-0-0.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/fix-double-nat/",
       "has": [
         {
@@ -3661,6 +3721,116 @@
     }
   ],
   "headers": [
+    {
+      "source": "/es/howto/solucionar-doble-nat/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/howto/solucionar-doble-nat.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/howto/solucionar-doble-nat/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/howto/saber-si-tu-isp-usa-cgnat/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/howto/saber-si-tu-isp-usa-cgnat.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/howto/saber-si-tu-isp-usa-cgnat/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/howto/nombre-wifi-aparece-dos-veces/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/howto/nombre-wifi-aparece-dos-veces.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/howto/nombre-wifi-aparece-dos-veces/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/howto/revisar-registros-del-sistema-router/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/howto/revisar-registros-del-sistema-router.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/howto/revisar-registros-del-sistema-router/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/howto/router-muestra-ip-wan-0-0-0-0/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/es/howto/router-muestra-ip-wan-0-0-0-0.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/es/howto/router-muestra-ip-wan-0-0-0-0/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/fix-double-nat/",
       "headers": [
