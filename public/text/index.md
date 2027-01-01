@@ -3,6 +3,8 @@
 Public Markdown versions of the canonical RouterIPHub pages.
 Normal HTML pages remain available. Interactive tools are HTML-only.
 
+- [How to Fix Double NAT Without Replacing Your Router](https://routeriphub.com/text/howto/fix-double-nat.md) ([HTML](https://routeriphub.com/howto/fix-double-nat/))
+- [How to Tell If Your Internet Provider Uses CGNAT](https://routeriphub.com/text/howto/check-if-isp-uses-cgnat.md) ([HTML](https://routeriphub.com/howto/check-if-isp-uses-cgnat/))
 - [Why Is My Router’s Wi-Fi Name Showing Twice?](https://routeriphub.com/text/howto/wifi-name-showing-twice.md) ([HTML](https://routeriphub.com/howto/wifi-name-showing-twice/))
 - [How to Check Router System Logs After an Internet Outage](https://routeriphub.com/text/howto/check-router-system-logs.md) ([HTML](https://routeriphub.com/howto/check-router-system-logs/))
 - [Why Does My Router Show 0.0.0.0 as Its WAN IP?](https://routeriphub.com/text/howto/router-wan-ip-0-0-0-0.md) ([HTML](https://routeriphub.com/howto/router-wan-ip-0-0-0-0/))

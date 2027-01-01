@@ -567,3 +567,27 @@ LINKS += [('/howto/wifi-name-showing-twice/',
   '<p>Use a separate name during setup if you want to tell the two connections apart. A shared name is '
   'convenient later, but doesn’t guarantee roaming. If two names look alike, <a '
   'href="/howto/wifi-name-showing-twice/">identify the actual Wi-Fi network</a> first.')]
+
+LINKS += [('/howto/check-if-isp-uses-cgnat/',
+  '/howto/port-forwarding-gaming-servers/',
+  'Don’t try to clear the problem by opening more ports or disabling the firewall.',
+  'Don’t try to clear the problem by opening more ports or disabling the firewall. Use the <a '
+  'href="/howto/check-if-isp-uses-cgnat/">WAN and public IPv4 comparison</a> to check whether upstream '
+  'translation is likely.'),
+ ('/howto/check-if-isp-uses-cgnat/',
+  '/howto/fiber-ont-bridge-mode-setup/',
+  'Neither setting promises a public IP, and the ISP’s equipment and service rules still apply.',
+  'Neither setting promises a public IP, and the ISP’s equipment and service rules still apply. For a shared '
+  'or private WAN address, <a href="/howto/check-if-isp-uses-cgnat/">check for provider CGNAT</a> before '
+  'changing modes.')]
+
+LINKS += [('/howto/fix-double-nat/',
+  '/howto/port-forwarding-gaming-servers/',
+  'Check which box performs routing before adding a second rule.',
+  'Check which box performs routing before adding a second rule. See <a href="/howto/fix-double-nat/">how to '
+  'remove local double NAT</a> while preserving needed router features.'),
+ ('/howto/fix-double-nat/',
+  '/howto/check-if-isp-uses-cgnat/',
+  'Removing the extra NAT layer at home does not remove the provider’s layer.',
+  'Removing the extra NAT layer at home does not remove the provider’s layer. If both of your own routing '
+  'boxes perform NAT, <a href="/howto/fix-double-nat/">choose which router should keep routing</a>.')]

@@ -59,7 +59,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
-  <script src="/js/app.js?v=42ecab06" defer></script>
+  <script src="/js/app.js?v=d456bfc7c2f1" data-search-version="08153caf807c" defer></script>
 
   <script type="speculationrules">
   {
@@ -449,8 +449,8 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>Double NAT:</strong> If an ISP gateway sits in front of your personal router, your router may have a private WAN address even though the gateway has a public one. Check which box performs routing before adding a second rule. If you only use the second router for Wi-Fi, access-point mode can avoid double NAT. If you want your own router in charge, check the provider’s <a href="/howto/fiber-ont-bridge-mode-setup/">supported bridge or passthrough options</a> and don’t change the provider gateway without the right instructions.</p>
-<p><strong>Shared IPv4:</strong> A WAN address in <code>100.64.0.0/10</code> is a clue that your ISP may use carrier-grade NAT. Under CGNAT, forwarding at your router alone cannot make an unsolicited inbound IPv4 connection work. Ask the provider what plans support incoming connections, or use the game’s supported hosted server or relay. Don’t try to clear the problem by opening more ports or disabling the firewall.</p>
+<p><strong>Double NAT:</strong> If an ISP gateway sits in front of your personal router, your router may have a private WAN address even though the gateway has a public one. Check which box performs routing before adding a second rule. See <a href="/howto/fix-double-nat/">how to remove local double NAT</a> while preserving needed router features. If you only use the second router for Wi-Fi, access-point mode can avoid double NAT. If you want your own router in charge, check the provider’s <a href="/howto/fiber-ont-bridge-mode-setup/">supported bridge or passthrough options</a> and don’t change the provider gateway without the right instructions.</p>
+<p><strong>Shared IPv4:</strong> A WAN address in <code>100.64.0.0/10</code> is a clue that your ISP may use carrier-grade NAT. Under CGNAT, forwarding at your router alone cannot make an unsolicited inbound IPv4 connection work. Ask the provider what plans support incoming connections, or use the game’s supported hosted server or relay. Don’t try to clear the problem by opening more ports or disabling the firewall. Use the <a href="/howto/check-if-isp-uses-cgnat/">WAN and public IPv4 comparison</a> to check whether upstream translation is likely.</p>
 <h3 id="references-for-the-faqs">References for the FAQs</h3>
 <ul>
 <li><a href="https://www.t-mobile.com/support/home-internet/connect" target="_blank" rel="nofollow noopener">T-Mobile’s Home Internet help</a></li>

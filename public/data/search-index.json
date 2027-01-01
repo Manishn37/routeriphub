@@ -1,5 +1,21 @@
 [
   {
+    "title": "How to Fix Double NAT Without Replacing Your Router",
+    "category": "Setup Guide",
+    "badge": "Double NAT",
+    "url": "/howto/fix-double-nat/",
+    "snippet": "Fix double NAT without buying a new router. Choose access point or bridge mode, check what you may lose and confirm which router runs your home network.",
+    "keywords": "how to fix double nat without replacing your router fix double nat double nat access point bridge mode wan"
+  },
+  {
+    "title": "How to Tell If Your Internet Provider Uses CGNAT",
+    "category": "Setup Guide",
+    "badge": "CGNAT",
+    "url": "/howto/check-if-isp-uses-cgnat/",
+    "snippet": "Check whether your ISP uses CGNAT by comparing your WAN and public IPv4 addresses. Learn the shared IP range and what to ask before paying for a static IP.",
+    "keywords": "how to tell if your internet provider uses cgnat check if isp uses cgnat cgnat wan ipv4 public ipv4 isp"
+  },
+  {
     "title": "Why Is My Router\u2019s Wi-Fi Name Showing Twice?",
     "category": "Setup Guide",
     "badge": "Wi-Fi Names",

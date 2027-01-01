@@ -151,6 +151,8 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [AT&T Device Access Code not working](https://routeriphub.com/howto/att-device-access-code-not-working/) | Check the installed gateway label, the correct credential prompt and recovery options before a reset. |
 | [Access Huawei fiber router settings](https://routeriphub.com/howto/access-huawei-fiber-router-settings/) | Identify the Huawei ONT, confirm its local web address and locate provider-supported WLAN controls. |
 | [Find missing PLDT Wi-Fi settings](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/) | Determine whether the Fiber gateway, a mesh system or a wireless Home WiFi device manages the network. |
+| [Check if your ISP uses CGNAT](https://routeriphub.com/howto/check-if-isp-uses-cgnat/) | Compare the outermost WAN IPv4 and the public lookup on the same connection. |
+| [Fix local double NAT](https://routeriphub.com/howto/fix-double-nat/) | Choose one routing device, check mode restrictions and verify the new gateway. |
 
 ### DNS, IPv6 and gaming
 

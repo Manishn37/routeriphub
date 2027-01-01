@@ -20,7 +20,7 @@ Can’t get online? Try the same website on a second device using your home Wi-F
 
 Filter guides by topic or keyword
 
-Showing 103 guide posts
+Showing 105 guide posts
 
 Browse guides by troubleshooting topic
 
@@ -154,6 +154,8 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 | [AT&T Device Access Code not working](https://routeriphub.com/howto/att-device-access-code-not-working/) | Check the installed gateway label, the correct credential prompt and recovery options before a reset. |
 | [Access Huawei fiber router settings](https://routeriphub.com/howto/access-huawei-fiber-router-settings/) | Identify the Huawei ONT, confirm its local web address and locate provider-supported WLAN controls. |
 | [Find missing PLDT Wi-Fi settings](https://routeriphub.com/howto/pldt-home-wifi-settings-missing/) | Determine whether the Fiber gateway, a mesh system or a wireless Home WiFi device manages the network. |
+| [Check if your ISP uses CGNAT](https://routeriphub.com/howto/check-if-isp-uses-cgnat/) | Compare the outermost WAN IPv4 and the public lookup on the same connection. |
+| [Fix local double NAT](https://routeriphub.com/howto/fix-double-nat/) | Choose one routing device, check mode restrictions and verify the new gateway. |
 
 ### DNS, IPv6 and gaming
 
@@ -169,6 +171,30 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 ## Which device controls your Wi-Fi?
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
+
+[[Image: White provider gateway and black personal router connected on a home shelf]](https://routeriphub.com/howto/fix-double-nat/)
+
+Double NAT Troubleshooting • Jan 1, 2027 • 5 min read • RouterIPHub
+
+## [How to Fix Double NAT Without Replacing Your Router](https://routeriphub.com/howto/fix-double-nat/)
+
+Fix double NAT without buying a new router. Choose access point or bridge mode, check what you may lose and confirm which router runs your home network.
+
+Double NATAccess PointBridge ModeWAN
+
+ [Read Full Guide →](https://routeriphub.com/howto/fix-double-nat/)
+
+[[Image: Laptop displaying WAN IPv4 address 100.72.8.14 beside a router]](https://routeriphub.com/howto/check-if-isp-uses-cgnat/)
+
+CGNAT Troubleshooting • Jan 1, 2027 • 5 min read • RouterIPHub
+
+## [How to Tell If Your Internet Provider Uses CGNAT](https://routeriphub.com/howto/check-if-isp-uses-cgnat/)
+
+Check whether your ISP uses CGNAT by comparing your WAN and public IPv4 addresses. Learn the shared IP range and what to ask before paying for a static IP.
+
+CGNATWAN IPv4Public IPv4ISP
+
+ [Read Full Guide →](https://routeriphub.com/howto/check-if-isp-uses-cgnat/)
 
 [[Image: Phone Wi-Fi list showing HomeWiFi and HomeWiFi_EXT]](https://routeriphub.com/howto/wifi-name-showing-twice/)
 

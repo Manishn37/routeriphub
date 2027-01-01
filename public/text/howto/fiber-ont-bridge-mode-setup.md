@@ -7,7 +7,7 @@ Resets & ISP Bridge 5 min read • [All Setup Guides](https://routeriphub.com/ho
 
 **Quick answer:** If you only need better Wi-Fi, keep the ISP gateway routing and use your own router in access-point mode. If your router needs to manage the connection itself, check which mode your provider supports. AT&T IP Passthrough, a separate Fios ONT, and a cable gateway’s Bridge Mode work differently.
 
-An optical network terminal (ONT) converts the fiber connection to a form your network equipment can use. It can be a separate box or part of a gateway. Bridge Mode typically turns off routing in the provider’s gateway; IP Passthrough hands the connection’s IPv4 address to one router while the provider gateway stays in the setup. Neither setting promises a public IP, and the ISP’s equipment and service rules still apply.
+An optical network terminal (ONT) converts the fiber connection to a form your network equipment can use. It can be a separate box or part of a gateway. Bridge Mode typically turns off routing in the provider’s gateway; IP Passthrough hands the connection’s IPv4 address to one router while the provider gateway stays in the setup. Neither setting promises a public IP, and the ISP’s equipment and service rules still apply. For a shared or private WAN address, [check for provider CGNAT](https://routeriphub.com/howto/check-if-isp-uses-cgnat/) before changing modes.
 
 | Provider | Equipment or address to check | What to confirm |
 | --- | --- | --- |

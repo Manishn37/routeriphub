@@ -59,7 +59,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/css/style.css?v=4a393aaf">
-  <script src="/js/app.js?v=d456bfc7c2f1" data-search-version="ca0b28078c99" defer></script>
+  <script src="/js/app.js?v=d456bfc7c2f1" data-search-version="08153caf807c" defer></script>
 
   <script type="speculationrules">
   {
@@ -409,7 +409,7 @@
         <p data-text-version style="font-size:0.875rem;margin:0.35rem 0 1rem"><a href="/text/howto/fiber-ont-bridge-mode-setup.md">Text version</a></p>
 
 <div class="answer-box"><p><strong>Quick answer:</strong> If you only need better Wi-Fi, keep the ISP gateway routing and use your own router in access-point mode. If your router needs to manage the connection itself, check which mode your provider supports. AT&amp;T IP Passthrough, a separate Fios ONT, and a cable gateway’s Bridge Mode work differently.</p></div>
-<p>An optical network terminal (ONT) converts the fiber connection to a form your network equipment can use. It can be a separate box or part of a gateway. Bridge Mode typically turns off routing in the provider’s gateway; IP Passthrough hands the connection’s IPv4 address to one router while the provider gateway stays in the setup. Neither setting promises a public IP, and the ISP’s equipment and service rules still apply.</p>
+<p>An optical network terminal (ONT) converts the fiber connection to a form your network equipment can use. It can be a separate box or part of a gateway. Bridge Mode typically turns off routing in the provider’s gateway; IP Passthrough hands the connection’s IPv4 address to one router while the provider gateway stays in the setup. Neither setting promises a public IP, and the ISP’s equipment and service rules still apply. For a shared or private WAN address, <a href="/howto/check-if-isp-uses-cgnat/">check for provider CGNAT</a> before changing modes.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Troubleshooting reference" style="overflow-x:auto"><table>
 <colgroup>
 <col style="width: 33%" />

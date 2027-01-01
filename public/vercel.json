@@ -5,6 +5,30 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/howto/fix-double-nat/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/fix-double-nat.md",
+      "permanent": false
+    },
+    {
+      "source": "/howto/check-if-isp-uses-cgnat/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/howto/check-if-isp-uses-cgnat.md",
+      "permanent": false
+    },
+    {
       "source": "/howto/wifi-name-showing-twice/",
       "has": [
         {
@@ -3637,6 +3661,50 @@
     }
   ],
   "headers": [
+    {
+      "source": "/howto/fix-double-nat/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/fix-double-nat.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/fix-double-nat/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/howto/check-if-isp-uses-cgnat/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/howto/check-if-isp-uses-cgnat.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/howto/check-if-isp-uses-cgnat/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/howto/wifi-name-showing-twice/",
       "headers": [

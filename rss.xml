@@ -6,8 +6,22 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:30:00 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>How to Fix Double NAT Without Replacing Your Router</title>
+      <link>https://routeriphub.com/howto/fix-double-nat/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/fix-double-nat/</guid>
+      <description>Fix double NAT without buying a new router. Choose access point or bridge mode, check what you may lose and confirm which router runs your home network.</description>
+      <pubDate>Fri, 01 Jan 2027 00:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Tell If Your Internet Provider Uses CGNAT</title>
+      <link>https://routeriphub.com/howto/check-if-isp-uses-cgnat/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/check-if-isp-uses-cgnat/</guid>
+      <description>Check whether your ISP uses CGNAT by comparing your WAN and public IPv4 addresses. Learn the shared IP range and what to ask before paying for a static IP.</description>
+      <pubDate>Fri, 01 Jan 2027 00:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>Why Is My Router’s Wi-Fi Name Showing Twice?</title>
       <link>https://routeriphub.com/howto/wifi-name-showing-twice/</link>
