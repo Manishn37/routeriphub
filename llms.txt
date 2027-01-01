@@ -59,6 +59,8 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [Verizon Fios Gateway Admin Guide](https://routeriphub.com/isp/verizon-fios-gateway-login-admin-access/): 192.168.1.1 login, CR1000A / G3100 setup, and admin password recovery.
 - [Spectrum Router Admin Guide](https://routeriphub.com/isp/spectrum-router-login-admin-access/): 192.168.1.1 login, My Spectrum app pairing, and Wi-Fi management.
 - [mywifiext.net Netgear Extender Guide](https://routeriphub.com/extenders/mywifiext-net/): Independent NETGEAR setup guide: choose the local hostname for your exact model.
+- [192.168.254.254 Admin Login for Kinetic and Frontier Routers](https://routeriphub.com/ip/192-168-254-254/): Open 192.168.254.254 on supported Kinetic and Frontier gateways. Check your model, choose HTTP or HTTPS and find the admin password on the right label.
+- [192.168.0.100 Login – Is It Your Router or Another Device?](https://routeriphub.com/ip/192-168-0-100/): Find out what uses 192.168.0.100 on your home network. Compare the gateway and device IP, identify the right hardware and learn when a login page should open.
 - [192.168.1.250 Extender IP Guide](https://routeriphub.com/ip/192-168-1-250/): Find the extender’s current address in your router’s device list after pairing.
 - [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link extender setup, documented 192.168.0.254 fallback on supported models, and current IP lookup after pairing.
 

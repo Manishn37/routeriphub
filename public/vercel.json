@@ -5,6 +5,30 @@
   "outputDirectory": "public",
   "redirects": [
     {
+      "source": "/ip/192-168-254-254/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-254-254.md",
+      "permanent": false
+    },
+    {
+      "source": "/ip/192-168-0-100/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*$"
+        }
+      ],
+      "destination": "/text/ip/192-168-0-100.md",
+      "permanent": false
+    },
+    {
       "source": "/es/howto/solucionar-doble-nat/",
       "has": [
         {
@@ -3721,6 +3745,50 @@
     }
   ],
   "headers": [
+    {
+      "source": "/ip/192-168-254-254/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-254-254.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-254-254/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ip/192-168-0-100/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/text/ip/192-168-0-100.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "<https://routeriphub.com/ip/192-168-0-100/>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/es/howto/solucionar-doble-nat/",
       "headers": [

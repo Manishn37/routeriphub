@@ -151,6 +151,8 @@ Normal HTML pages remain available. Interactive tools are HTML-only.
 - [192.168.0.1: Router Login, Default Passwords & Setup Guide](https://routeriphub.com/text/ip/192-168-0-1.md) ([HTML](https://routeriphub.com/ip/192-168-0-1/))
 - [192.168.1.1: Router Login, Default Passwords & Setup Guide](https://routeriphub.com/text/ip/192-168-1-1.md) ([HTML](https://routeriphub.com/ip/192-168-1-1/))
 - [192.168.1.2: Secondary Router, AP Login & Setup Guide](https://routeriphub.com/text/ip/192-168-1-2.md) ([HTML](https://routeriphub.com/ip/192-168-1-2/))
+- [192.168.254.254 Admin Login for Kinetic and Frontier Routers](https://routeriphub.com/text/ip/192-168-254-254.md) ([HTML](https://routeriphub.com/ip/192-168-254-254/))
+- [192.168.0.100 Login – Is It Your Router or Another Device?](https://routeriphub.com/text/ip/192-168-0-100.md) ([HTML](https://routeriphub.com/ip/192-168-0-100/))
 - [192.168.1.250: Find Your NETGEAR Extender IP After Setup](https://routeriphub.com/text/ip/192-168-1-250.md) ([HTML](https://routeriphub.com/ip/192-168-1-250/))
 - [192.168.1.254: Gateway Login, Access Code & Setup Guide](https://routeriphub.com/text/ip/192-168-1-254.md) ([HTML](https://routeriphub.com/ip/192-168-1-254/))
 - [192.168.10.1 TRENDnet Login and Model Check](https://routeriphub.com/text/ip/192-168-10-1.md) ([HTML](https://routeriphub.com/ip/192-168-10-1/))

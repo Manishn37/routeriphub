@@ -18,11 +18,21 @@ Choose the address that matches your task. Your gateway, modem and connected dev
 | [**192.168.0.1**](https://routeriphub.com/ip/192-168-0-1/) | TP-Link, D-Link, Arris, Sky Broadband | Check the gateway and use the exact model’s sign-in instructions. | Primary Default Gateway |
 | [**10.0.0.1**](https://routeriphub.com/ip/10-0-0-1/) | Supported Xfinity gateways and some other routers | On supported Xfinity gateways, start in the Xfinity app to enable Admin Tool access. | Class A ISP Gateway |
 | [**192.168.1.254**](https://routeriphub.com/ip/192-168-1-254/) | AT&T Fiber (BGW320), BT Smart Hub 2 | AT&T Device Access Code and BT Hub admin password are different. Follow your provider’s guide. | Highest Host Gateway |
+| [**192.168.254.254**](https://routeriphub.com/ip/192-168-254-254/) | Supported Kinetic Actiontec and Frontier ARRIS gateways | Check your model and the documented HTTP or HTTPS address. | Model-specific router login |
+| [**192.168.0.100**](https://routeriphub.com/ip/192-168-0-100/) | Client devices, printers, access points | Compare the current gateway and connected-device list before signing in. | Assigned device address |
 | [**192.168.1.2**](https://routeriphub.com/ip/192-168-1-2/) | Client Laptops, Phones, Printers, Extenders | Identify the device in your router’s connected-device list first. | Client Device (Not Router) |
 | [**192.168.100.1**](https://routeriphub.com/ip/192-168-100-1/) | DOCSIS Cable Modems, Fiber ONTs | For signal levels or event logs, confirm the modem address in its manual. | Bridge Mode Diagnostic IP |
 | [**192.168.1.250**](https://routeriphub.com/ip/192-168-1-250/) | Compatible NETGEAR extenders | Already paired? Look up its current IP in the connected-device list. | Extender setup fallback |
 
 ## Router and gateway logins
+
+Model-specific gatewayPrivate IPv4
+
+### [192.168.254.254](https://routeriphub.com/ip/192-168-254-254/)
+
+Kinetic Actiontec and Frontier ARRIS gateways
+
+Router login[Guide for 192.168.254.254 →](https://routeriphub.com/ip/192-168-254-254/)
 
 255.255.255.0 (/24) Class C Private
 
@@ -221,6 +231,14 @@ Selected Zyxel Multy mesh devices
 Multy setup [Guide for 192.168.212.1 →](https://routeriphub.com/ip/192-168-212-1/)
 
 ## Extenders and assigned addresses
+
+Assigned device IPPrivate IPv4
+
+### [192.168.0.100](https://routeriphub.com/ip/192-168-0-100/)
+
+Printers, computers, secondary routers and access points
+
+Identify the device[Guide for 192.168.0.100 →](https://routeriphub.com/ip/192-168-0-100/)
 
 Client / Extender IP Class C Private
 

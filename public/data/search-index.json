@@ -3462,5 +3462,21 @@
     "keywords": "tp-link deco mesh troubleshoot by symptom",
     "title": "TP-Link Deco Troubleshooting by Symptom",
     "snippet": "Find the right TP-Link Deco guide for a red light, Wi-Fi drops, slow speeds, app access or a device that won\u2019t connect. Check which Deco is affected first."
+  },
+  {
+    "title": "192.168.254.254 Admin Login for Kinetic and Frontier Routers",
+    "category": "Gateway IP",
+    "badge": "192.168.254.254",
+    "url": "/ip/192-168-254-254/",
+    "snippet": "Open 192.168.254.254 on supported Kinetic and Frontier gateways. Check your model, choose HTTP or HTTPS and find the admin password on the right label.",
+    "keywords": "192.168.254.254 192-168-254-254 login admin gateway router 192.168.254.254 admin login for kinetic and frontier routers"
+  },
+  {
+    "title": "192.168.0.100 Login \u2013 Is It Your Router or Another Device?",
+    "category": "Gateway IP",
+    "badge": "192.168.0.100",
+    "url": "/ip/192-168-0-100/",
+    "snippet": "Find out what uses 192.168.0.100 on your home network. Compare the gateway and device IP, identify the right hardware and learn when a login page should open.",
+    "keywords": "192.168.0.100 192-168-0-100 login admin gateway router 192.168.0.100 login \u2013 is it your router or another device?"
   }
 ]
