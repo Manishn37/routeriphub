@@ -35,7 +35,7 @@ El doble NAT puede interferir con las conexiones entrantes y con algunos juegos.
 
 Guarda la configuración actual, toma una foto de las conexiones de cables y asegúrate de saber cómo deshacer el cambio. Revisa primero cualquier requisito de televisión o teléfono del proveedor. **Cambia un equipo a la vez.** Poner ambos en modo puente puede dejar la casa sin router.
 
-[Imagen: Portátil mostrando una configuración genérica de Modo de operación con Punto de acceso seleccionado]
+[Imagen: Portátil mostrando una configuración genérica de Modo de funcionamiento con Punto de acceso seleccionado]
 
 Usa el modo punto de acceso compatible si la puerta de enlace del proveedor debe seguir encargándose del enrutamiento.
 
@@ -54,9 +54,9 @@ Abre [10.0.0.1](https://routeriphub.com/es/ip/10-0-0-1/) en la red doméstica. E
 
 Ten a mano un cable Ethernet. Xfinity requiere una conexión por cable a la puerta de enlace para volver a desactivar el modo puente.
 
-[Imagen: Persona en un escritorio con un panel de modo puente de la puerta de enlace y un portátil conectado por cable]
+[Imagen: Portátil junto a un router conectado por cable, con el mensaje Modo puente y Consultar compatibilidad con tu proveedor]
 
-Consulta las instrucciones de modo puente de tu propia puerta de enlace y mantén el acceso por cable para recuperación; se muestra solo como orientación.
+Comprueba con tu proveedor si la puerta de enlace admite el modo puente y mantén el acceso por cable para recuperación. La pantalla es ilustrativa.
 
 ### ¿Cómo sé si funcionó?
 

@@ -7,7 +7,7 @@ Wi-Fi y Mesh 5 min de lectura • [Todas las guías](https://routeriphub.com/es/
 
 Comprueba dónde aparece el segundo nombre de Wi-Fi. Distintas radios de la misma red doméstica pueden compartir un mismo nombre. Nombres similares en tu teléfono pueden indicar bandas separadas, Wi-Fi de invitados o un extensor. Dos redes cercanas independientes también pueden usar un nombre idéntico. Compara la ortografía exacta antes de conectarte a cualquiera de ellas.
 
-[Imagen: Lista de Wi-Fi del teléfono mostrando HomeWiFi y HomeWiFi_EXT]
+[Imagen: Teléfono mostrando dos entradas con el nombre de red Wi-Fi MiRed_Casa junto a un router]
 
 Compara los nombres exactos antes de asumir que dos señales pertenecen a la misma red.
 
@@ -24,7 +24,7 @@ Un hogar con un router y dos puntos de red en malla puede tener varias radios tr
 
 **SSID** es el nombre de red que eliges. **BSSID** identifica un servicio inalámbrico concreto en un punto de acceso. Dos BSSID diferentes con un mismo SSID pueden ser normales incluso si solo tienes un router físico.
 
-[Imagen: Portátil mostrando 2.4 GHz y 5 GHz ambos llamados HomeWiFi junto a un teléfono]
+[Imagen: Portátil mostrando las bandas de 2,4 GHz y 5 GHz con el mismo nombre MiRed_Casa junto a un dispositivo de red]
 
 Las radios de una misma red prevista pueden compartir un nombre; una sola entrada en el teléfono no demuestra propiedad.
 
@@ -41,7 +41,7 @@ Abre la lista de Wi-Fi en un segundo teléfono en la misma habitación. Compara 
 
 Estas terminaciones son pistas. Cualquiera puede elegir un nombre de red, así que el sufijo por sí solo no puede verificar quién es su propietario.
 
-[Imagen: Persona comparando dos dispositivos router independientes conectados con Ethernet]
+[Imagen: Persona comparando un router y un punto de acceso identificados con etiquetas en español]
 
 Comprueba si los dispositivos pertenecen a una sola red gestionada o a redes separadas.
 

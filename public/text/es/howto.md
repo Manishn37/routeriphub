@@ -35,7 +35,7 @@ CGNATIPv4 WANIP pública
 
 [Leer guía completa →](https://routeriphub.com/es/howto/saber-si-tu-isp-usa-cgnat/)
 
-[[Imagen: Lista de Wi-Fi del teléfono mostrando HomeWiFi y HomeWiFi_EXT]](https://routeriphub.com/es/howto/nombre-wifi-aparece-dos-veces/)
+[[Imagen: Teléfono mostrando dos entradas con el nombre de red Wi-Fi MiRed_Casa junto a un router]](https://routeriphub.com/es/howto/nombre-wifi-aparece-dos-veces/)
 
 Wi-Fi y MeshWi-Fi y Mesh•31 dic 2026•5 min de lectura•RouterIPHub
 
@@ -59,7 +59,7 @@ Registro del sistemaCortes de InternetHora del router
 
 [Leer guía completa →](https://routeriphub.com/es/howto/revisar-registros-del-sistema-router/)
 
-[[Imagen: Portátil junto a un router mostrando Dirección IPv4 de Internet 0.0.0.0 y Desconectado]](https://routeriphub.com/es/howto/router-muestra-ip-wan-0-0-0-0/)
+[[Imagen: Portátil junto a un router mostrando Dirección IPv4 WAN 0.0.0.0 y Desconectado]](https://routeriphub.com/es/howto/router-muestra-ip-wan-0-0-0-0/)
 
 Solución de problemasSolución de problemas•31 dic 2026•5 min de lectura•RouterIPHub
 

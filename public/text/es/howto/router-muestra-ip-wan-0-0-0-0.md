@@ -7,7 +7,7 @@ Solución de problemas 5 min de lectura • [Todas las guías](https://routeriph
 
 Una dirección IPv4 WAN de `0.0.0.0` suele significar que el router no ha obtenido una dirección IPv4 utilizable en esa conexión. Comprueba si el puerto WAN detecta un cable y luego verifica cómo asigna direcciones tu proveedor. Si internet sigue funcionando, confirma que estás consultando la conexión activa.
 
-[Imagen: Portátil junto a un router mostrando Dirección IPv4 de Internet 0.0.0.0 y Desconectado]
+[Imagen: Portátil junto a un router mostrando Dirección IPv4 WAN 0.0.0.0 y Desconectado]
 
 Confirma que el cero está en el campo de dirección IPv4 de Internet o WAN, no solo en un campo de ruta o DNS.
 

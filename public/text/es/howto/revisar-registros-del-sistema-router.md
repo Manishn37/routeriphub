@@ -26,7 +26,7 @@ La retención de registros varía según el modelo de router y el firmware; algu
 | Interfaz web de TP-Link con menú System | **Advanced → System → System Log → Save to Local** |
 | App del proveedor sin botón de exportación | Anota las horas visibles de los eventos o pide a soporte el historial de conexión. |
 
-[Imagen: Portátil mostrando la Hora del sistema y el Tiempo de actividad del router junto al reloj de un teléfono]
+[Imagen: Portátil mostrando la hora del sistema, zona horaria y tiempo de actividad del router junto al reloj de un teléfono]
 
 Compara ambos relojes y zonas horarias antes de interpretar las horas de los eventos.
 

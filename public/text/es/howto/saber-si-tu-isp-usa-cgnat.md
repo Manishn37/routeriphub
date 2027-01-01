@@ -41,9 +41,9 @@ Compara tus propias lecturas completas de IPv4 en privado; la dirección públic
 
 Solo una parte del rango que empieza por 100 está reservada para uso compartido. Por ejemplo, `100.128.0.1` queda fuera de ese bloque. Una dirección pública que cambia tampoco dice mucho sobre CGNAT por sí sola.
 
-[Imagen: Puerta de enlace doméstica del proveedor y router en malla personal separados conectados por Ethernet]
+[Imagen: Equipo del proveedor y router personal conectados por un cable Ethernet azul]
 
-Si ambos equipos enrutan, compara la dirección orientada al proveedor en lugar de asumir que la WAN de la red en malla demuestra CGNAT.
+Si ambos equipos enrutan, compara la dirección WAN del equipo conectado al proveedor antes de concluir que hay CGNAT.
 
 ## Dos hogares, dos respuestas diferentes
 
