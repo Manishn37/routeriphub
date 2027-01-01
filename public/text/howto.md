@@ -172,6 +172,18 @@ Try the words you see on the screen, such as **No internet**, or the model on th
 
 If you use the Wi-Fi built into your provider’s box, start with [ISP gateway logins](https://routeriphub.com/isp/). For a separate mesh system, start with its own app. To reach a plug-in repeater in another room, use [Wi-Fi extender setup and login](https://routeriphub.com/extenders/).
 
+## [UniFi OS 6.1.13: Affected Devices and Firmware Fixes](https://routeriphub.com/howto/unifi-os-6-1-13/)
+
+Find the UniFi OS 6.1.13 fixes and release notes for your device. Check affected versions, plus separate updates for Express, Express 7 and UniFi OS Server.
+
+## [UniFi Router Security Update: 10 Vulnerabilities Fixed](https://routeriphub.com/howto/unifi-router-security-update-075/)
+
+Check which UniFi routers need a security update after Ubiquiti disclosed 10 flaws. Find the fixed OS version and learn what to do if you spot account changes.
+
+## [How to Update Your UniFi Dream Router Safely](https://routeriphub.com/howto/update-unifi-dream-router/)
+
+Update your UniFi Dream Router safely. Save a system backup, find the right UniFi OS update, and verify your Wi-Fi and internet connection after the restart.
+
 [[Image: White provider gateway and black personal router connected on a home shelf]](https://routeriphub.com/howto/fix-double-nat/)
 
 Double NAT Troubleshooting • Jan 1, 2027 • 5 min read • RouterIPHub

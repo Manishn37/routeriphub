@@ -1,5 +1,29 @@
 [
   {
+    "title": "UniFi OS 6.1.13: Affected Devices and Firmware Fixes",
+    "category": "Setup Guide",
+    "badge": "UniFi OS",
+    "url": "/howto/unifi-os-6-1-13/",
+    "snippet": "Find the UniFi OS 6.1.13 fixes and release notes for your device. Check affected versions, plus separate updates for Express, Express 7 and UniFi OS Server.",
+    "keywords": "unifi os 6.1.13: affected devices and firmware fixes unifi os firmware ubiquiti 6.1.13"
+  },
+  {
+    "title": "UniFi Router Security Update: 10 Vulnerabilities Fixed",
+    "category": "Setup Guide",
+    "badge": "Security update",
+    "url": "/howto/unifi-router-security-update-075/",
+    "snippet": "Check which UniFi routers need a security update after Ubiquiti disclosed 10 flaws. Find the fixed OS version and learn what to do if you spot account changes.",
+    "keywords": "unifi router security update: 10 vulnerabilities fixed unifi security bulletin 075 ubiquiti firmware"
+  },
+  {
+    "title": "How to Update Your UniFi Dream Router Safely",
+    "category": "Setup Guide",
+    "badge": "Dream Router",
+    "url": "/howto/update-unifi-dream-router/",
+    "snippet": "Update your UniFi Dream Router safely. Save a system backup, find the right UniFi OS update, and verify your Wi-Fi and internet connection after the restart.",
+    "keywords": "how to update your unifi dream router safely unifi dream router update manager firmware backup"
+  },
+  {
     "title": "How to Fix Double NAT Without Replacing Your Router",
     "category": "Setup Guide",
     "badge": "Double NAT",

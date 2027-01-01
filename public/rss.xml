@@ -6,8 +6,29 @@
     <atom:link href="https://routeriphub.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Authoritative router setup guides, private gateway IP directories, Wi-Fi extender configuration, and carrier gateway diagnostics.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:09:38 GMT</lastBuildDate>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+    <item>
+      <title>UniFi OS 6.1.13: Affected Devices and Firmware Fixes</title>
+      <link>https://routeriphub.com/howto/unifi-os-6-1-13/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/unifi-os-6-1-13/</guid>
+      <description>Find the UniFi OS 6.1.13 fixes and release notes for your device. Check affected versions, plus separate updates for Express, Express 7 and UniFi OS Server.</description>
+      <pubDate>Fri, 01 Jan 2027 15:09:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>UniFi Router Security Update: 10 Vulnerabilities Fixed</title>
+      <link>https://routeriphub.com/howto/unifi-router-security-update-075/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/unifi-router-security-update-075/</guid>
+      <description>Check which UniFi routers need a security update after Ubiquiti disclosed 10 flaws. Find the fixed OS version and learn what to do if you spot account changes.</description>
+      <pubDate>Fri, 01 Jan 2027 15:09:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Update Your UniFi Dream Router Safely</title>
+      <link>https://routeriphub.com/howto/update-unifi-dream-router/</link>
+      <guid isPermaLink="true">https://routeriphub.com/howto/update-unifi-dream-router/</guid>
+      <description>Update your UniFi Dream Router safely. Save a system backup, find the right UniFi OS update, and verify your Wi-Fi and internet connection after the restart.</description>
+      <pubDate>Fri, 01 Jan 2027 15:09:38 GMT</pubDate>
+    </item>
     <item>
       <title>How to Fix Double NAT Without Replacing Your Router</title>
       <link>https://routeriphub.com/howto/fix-double-nat/</link>

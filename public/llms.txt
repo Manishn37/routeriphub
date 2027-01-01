@@ -65,6 +65,9 @@ RouterIPHub indexes 252 specific router models, 20 major hardware brands, 10 car
 - [tplinkrepeater.net TP-Link Extender Guide](https://routeriphub.com/extenders/tplinkrepeater-net/): TP-Link extender setup, documented 192.168.0.254 fallback on supported models, and current IP lookup after pairing.
 
 ## Network Setup & Troubleshooting Guides
+- [UniFi OS 6.1.13: Affected Devices and Firmware Fixes](https://routeriphub.com/howto/unifi-os-6-1-13/): Find the UniFi OS 6.1.13 fixes and release notes for your device. Check affected versions, plus separate updates for Express, Express 7 and UniFi OS Server.
+- [UniFi Router Security Update: 10 Vulnerabilities Fixed](https://routeriphub.com/howto/unifi-router-security-update-075/): Check which UniFi routers need a security update after Ubiquiti disclosed 10 flaws. Find the fixed OS version and learn what to do if you spot account changes.
+- [How to Update Your UniFi Dream Router Safely](https://routeriphub.com/howto/update-unifi-dream-router/): Update your UniFi Dream Router safely. Save a system backup, find the right UniFi OS update, and verify your Wi-Fi and internet connection after the restart.
 - [fritz.repeater Not Working? Find Your FRITZ!Repeater’s IP](https://routeriphub.com/extenders/fritz-repeater-not-working/): Open your FRITZ!Repeater settings from the FRITZ!Box Mesh Overview or find the repeater’s current IP on another router.
 - [tplinkmodem.net Not Working? Fix the TP-Link Modem Login](https://routeriphub.com/howto/tplinkmodem-net-not-working/): Find the right TP-Link modem address, fix a login page that will not open, and troubleshoot without a factory reset.
 - [jiofi.local.html Login: What to Do if It Won’t Open](https://routeriphub.com/howto/jiofi-local-html-login/): Open the JioFi local settings, find its current router address if the page fails, and change the Wi-Fi password without resetting.
